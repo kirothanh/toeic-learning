@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOEIC Writing</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main>
+  <h1 class="page-title">📝 Writing</h1>
+  <p class="subtitle">Từ câu đơn → email → bài luận. Bài viết tự lưu trong trình duyệt.</p>
+  <div class="tabs">
+    <button class="tab" data-tab="theory">📘 Lý thuyết</button>
+    <button class="tab" data-tab="scramble">🧩 Sắp xếp câu</button>
+    <button class="tab" data-tab="keyword">🖼️ Câu theo từ khóa</button>
+    <button class="tab" data-tab="errors">🔍 Sửa lỗi sai</button>
+    <button class="tab" data-tab="email">✉️ Email</button>
+    <button class="tab" data-tab="essay">📄 Essay</button>
+    <button class="tab" data-tab="journal">📓 Nhật ký từ vựng</button>
+  </div>
+  <div id="content"></div>
+</main>
+<script src="assets/app.js"></script>
+<script src="data/vocab.js"></script>
+<script src="data/writing.js"></script>
+<script>
+(function () {
+  const { Store, shuffle, esc, todayStr, SRS } = App;
+  const content = document.getElementById('content');
+  const TABS = ['theory', 'scramble', 'keyword', 'errors', 'email', 'essay', 'journal'];
+  let timerId = null;
+
+  const norm = s => s.toLowerCase().replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').replace(/\s*([.,?!;:])\s*/g, '$1 ').trim().replace(/[.!?]$/, '');
+  const wordCount = s => (s.trim().match(/[A-Za-z0-9'’-]+/g) || []).length;
+
+  function show(tab) {
+    clearInterval(timerId);
+    document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+    ({ theory, scramble, keyword, errors, email, essay, journal })[tab]();
+  }
+  document.querySelectorAll('.tab').forEach(b => b.onclick = () => { history.replaceState(null, '', '#' + b.dataset.tab); show(b.dataset.tab); });
+
+  /* ---------- shared: timer + AI-review prompt ---------- */
+  function timerHtml(min) {
+    return `<span class="timer" data-timer>${String(min).padStart(2, '0')}:00</span> <button class="btn sm" data-tstart>▶ Bấm giờ ${min}'</button>`;
+  }
+  function bindTimer(root, min) {
+    const el = root.querySelector('[data-timer]');
+    root.querySelector('[data-tstart]').onclick = () => {
+      clearInterval(timerId);
+      let left = min * 60;
+      const tick = () => {
+        el.textContent = String(Math.floor(left / 60)).padStart(2, '0') + ':' + String(left % 60).padStart(2, '0');
+        el.classList.toggle('low', left <= 60);
+        if (left <= 0) { clearInterval(timerId); el.textContent = 'Hết giờ!'; }
+        left--;
+      };
+      tick();
+      timerId = setInterval(tick, 1000);
+    };
+  }
+  function aiPrompt(kind, task, text) {
+    const rubric = kind === 'email'
+      ? 'TOEIC Writing Questions 6-7 (Respond to a written request), thang điểm 0-4'
+      : 'TOEIC Writing Question 8 (Write an opinion essay), thang điểm 0-5';
+    return `Bạn là giám khảo TOEIC Writing. Hãy chấm bài viết dưới đây theo tiêu chí ${rubric}.
+Hãy trả lời bằng tiếng Việt, gồm:
+1. Điểm ước tính và lý do.
+2. Bài đã đáp ứng đủ yêu cầu đề chưa?
+3. Liệt kê TẤT CẢ lỗi ngữ pháp/từ vựng: câu gốc → câu sửa → giải thích ngắn.
+4. 3 gợi ý cụ thể để nâng điểm (từ vựng/cấu trúc nâng cao nên dùng).
+5. Viết lại một phiên bản cải thiện (giữ ý của tôi).
+
+ĐỀ BÀI:
+${task}
+
+BÀI VIẾT CỦA TÔI:
+${text}`;
+  }
+  function copy(text, btn) {
+    const done = () => { const o = btn.textContent; btn.textContent = '✔ Đã copy!'; setTimeout(() => btn.textContent = o, 1500); };
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, () => fallback());
+    else fallback();
+    function fallback() { const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (e) {} ta.remove(); }
+  }
+  const stripHtml = h => { const d = document.createElement('div'); d.innerHTML = h; return d.textContent.trim(); };
+
+  /* ---------- theory ---------- */
+  function theory() { content.innerHTML = `<div class="card theory">${WRITING.theory}</div>`; }
+
+  /* ---------- scramble ---------- */
+  function scramble() {
+    const done = Store.get('wr:scramble', {});
+    let idx = Store.get('wr:scrambleIdx', 0);
+    function render() {
+      const sent = WRITING.scramble[idx];
+      const tokens = sent.split(' ');
+      let pool = shuffle(tokens.map((t, i) => ({ t, i })));
+      if (pool.every((x, i) => x.i === i) && pool.length > 1) pool = pool.reverse();
+      const picked = [];
+      content.innerHTML = `<div class="card">
+        <div class="row"><b>Câu ${idx + 1}/${WRITING.scramble.length}</b> <span class="badge ${done[idx] ? 'ok' : ''}">${done[idx] ? '✔ Đã đúng' : 'Chưa làm'}</span>
+          <div class="spacer"></div><span class="small muted">Đã đúng ${Object.keys(done).length}/${WRITING.scramble.length}</span></div>
+        <p class="small muted">Bấm các từ theo đúng thứ tự để tạo câu hoàn chỉnh. Bấm từ ở ô trên để bỏ ra.</p>
+        <div class="scramble-chips answer-box" id="ans"></div>
+        <div class="scramble-chips" id="pool"></div>
+        <div class="row"><button class="btn primary" id="chk">Kiểm tra</button><button class="btn" id="rs">Làm lại</button><button class="btn" id="sh">Xem đáp án</button>
+          <div class="spacer"></div><button class="btn" id="prev">←</button><button class="btn" id="next">Câu tiếp →</button></div>
+        <div id="res" style="margin-top:10px"></div></div>
+        <div class="card small muted">💡 Bài này luyện trật tự từ & cấu trúc câu chuẩn – nền tảng để viết email và essay không sai ngữ pháp. Sau khi làm đúng, hãy <b>đọc to câu đó 2 lần</b>.</div>`;
+      const ansEl = document.getElementById('ans'), poolEl = document.getElementById('pool');
+      function draw() {
+        ansEl.innerHTML = ''; poolEl.innerHTML = '';
+        picked.forEach((x, k) => { const b = document.createElement('button'); b.className = 'chip'; b.textContent = x.t; b.onclick = () => { picked.splice(k, 1); pool.push(x); draw(); }; ansEl.appendChild(b); });
+        pool.forEach((x, k) => { const b = document.createElement('button'); b.className = 'chip'; b.textContent = x.t; b.onclick = () => { pool.splice(k, 1); picked.push(x); draw(); }; poolEl.appendChild(b); });
+      }
+      draw();
+      document.getElementById('chk').onclick = () => {
+        const ok = picked.map(x => x.t).join(' ') === sent;
+        document.getElementById('res').innerHTML = ok ? '<span class="badge ok">✔ Chính xác!</span>' : pool.length ? '<span class="badge">Chưa dùng hết các từ</span>' : '<span class="badge bad">✘ Chưa đúng, thử lại nhé</span>';
+        if (ok) { done[idx] = 1; Store.set('wr:scramble', done); App.speak(sent); }
+        App.recordResult(null, ok);
+      };
+      document.getElementById('rs').onclick = render;
+      document.getElementById('sh').onclick = () => document.getElementById('res').innerHTML = `<div class="sample">${esc(sent)}</div>`;
+      document.getElementById('prev').onclick = () => { idx = (idx - 1 + WRITING.scramble.length) % WRITING.scramble.length; Store.set('wr:scrambleIdx', idx); render(); };
+      document.getElementById('next').onclick = () => { idx = (idx + 1) % WRITING.scramble.length; Store.set('wr:scrambleIdx', idx); render(); };
+    }
+    render();
+  }
+
+  /* ---------- keyword sentences (Q1-5) ---------- */
+  function keyword() {
+    const saved = Store.get('wr:keyword', {});
+    content.innerHTML = `<div class="card"><p>Mô phỏng câu 1–5: đọc mô tả bức tranh, viết <b>1 câu</b> có dùng <b>cả 2 từ khóa</b> (được đổi dạng từ). Mục tiêu: ~1.5 phút/câu.</p>
+      <div class="row">${timerHtml(8)}<span class="small muted">(8 phút cho 5 câu như đề thật)</span></div></div>
+      ${WRITING.keyword.map((k, i) => `<div class="q" data-i="${i}">
+        <div class="q-head"><span class="q-num">${i + 1}</span><div class="q-text">🖼️ ${esc(k.scene)}<br>Từ khóa: ${k.keys.map(x => `<span class="badge pri">${esc(x)}</span>`).join(' / ')}</div></div>
+        <input type="text" style="width:100%" placeholder="Viết câu tiếng Anh..." value="${esc(saved[i] || '')}">
+        <div class="row" style="margin-top:8px"><button class="btn sm primary" data-chk>Kiểm tra</button></div>
+        <div class="expl" hidden></div></div>`).join('')}`;
+    bindTimer(content, 8);
+    content.querySelectorAll('.q').forEach(card => {
+      const i = +card.dataset.i, k = WRITING.keyword[i];
+      const inp = card.querySelector('input'), ex = card.querySelector('.expl');
+      inp.oninput = () => { saved[i] = inp.value; Store.set('wr:keyword', saved); };
+      card.querySelector('[data-chk]').onclick = () => {
+        const v = inp.value.trim();
+        const lv = v.toLowerCase();
+        const checks = k.keys.map(key => {
+          const stem = key.toLowerCase().split(' ')[0].replace(/e$/, '');
+          return [key, lv.includes(stem)];
+        });
+        const notes = [];
+        checks.forEach(([key, ok]) => notes.push(ok ? `✔ Có dùng "<b>${esc(key)}</b>"` : `✘ Thiếu từ khóa "<b>${esc(key)}</b>"`));
+        if (v && !/^[A-Z]/.test(v)) notes.push('✘ Câu nên bắt đầu bằng chữ in hoa');
+        if (v && !/[.!?]$/.test(v)) notes.push('✘ Câu nên kết thúc bằng dấu chấm');
+        if (wordCount(v) < 5) notes.push('⚠ Câu hơi ngắn – thêm chi tiết (nơi chốn, đối tượng)');
+        ex.hidden = false;
+        ex.innerHTML = `${notes.join('<br>')}<br><b>Câu mẫu:</b>${k.samples.map(s => `<div class="sample">${esc(s)}</div>`).join('')}<p class="small muted">Tự so sánh ngữ pháp (chia động từ, mạo từ a/the, giới từ) với câu mẫu.</p>`;
+      };
+    });
+  }
+
+  /* ---------- error correction ---------- */
+  function errors() {
+    content.innerHTML = `<div class="card"><p>Mỗi câu có <b>1 lỗi sai</b> (đôi khi 2). Sửa trực tiếp trong ô rồi bấm Kiểm tra. Đây là các lỗi người Việt hay mắc nhất khi viết.</p></div>
+      ${WRITING.errors.map((x, i) => `<div class="q" data-i="${i}">
+        <div class="q-head"><span class="q-num">${i + 1}</span><div class="q-text">❌ ${esc(x.w)}</div></div>
+        <input type="text" style="width:100%" value="${esc(x.w)}">
+        <div class="row" style="margin-top:8px"><button class="btn sm primary" data-chk>Kiểm tra</button><button class="btn sm" data-show>Xem đáp án</button></div>
+        <div class="expl" hidden></div></div>`).join('')}`;
+    content.querySelectorAll('.q').forEach(card => {
+      const x = WRITING.errors[+card.dataset.i];
+      const inp = card.querySelector('input'), ex = card.querySelector('.expl');
+      const reveal = ok => { ex.hidden = false; ex.innerHTML = `${ok === true ? '<span class="res-ok">✔ Chính xác!</span><br>' : ok === false ? '<span class="res-bad">✘ Chưa đúng.</span><br>' : ''}✅ <b>${esc(x.r)}</b><br>${esc(x.why)}`; };
+      card.querySelector('[data-chk]').onclick = () => { const ok = norm(inp.value) === norm(x.r); App.recordResult(null, ok); reveal(ok); };
+      card.querySelector('[data-show]').onclick = () => reveal(null);
+    });
+  }
+
+  /* ---------- email / essay ---------- */
+  function writingTask(kind) {
+    const list = kind === 'email' ? WRITING.emails : WRITING.essays;
+    const key = 'wr:' + kind;
+    let idx = Store.get(key + 'Idx', 0);
+    const drafts = Store.get(key, {});
+    const min = kind === 'email' ? 10 : 30;
+    const target = kind === 'email' ? [80, 150] : [300, 400];
+    const checklist = kind === 'email'
+      ? ['Có lời chào & câu mở đầu nêu mục đích', 'Làm ĐỦ số câu hỏi / yêu cầu / đề xuất theo đề', 'Mỗi ý một đoạn hoặc dùng First / Second / Finally', 'Giọng văn lịch sự (Could you..., I would appreciate...)', 'Có câu kết + ký tên', 'Đọc lại: chia động từ, mạo từ, số ít/nhiều']
+      : ['Mở bài nêu RÕ quan điểm', 'Mỗi đoạn thân bài có 1 lý do + ví dụ cụ thể', 'Dùng từ nối đa dạng', '≥ 300 từ', 'Kết bài nhắc lại quan điểm', 'Đọc lại: chia động từ, mạo từ, số ít/nhiều'];
+    function render() {
+      const it = list[idx];
+      const taskText = kind === 'email' ? stripHtml(it.prompt) + '\n\nDirections: ' + stripHtml(it.task) : it.prompt;
+      content.innerHTML = `<div class="card row">
+          <label>${kind === 'email' ? 'Đề email' : 'Đề essay'}:
+            <select id="pick">${list.map((x, i) => `<option value="${i}" ${i === idx ? 'selected' : ''}>${i + 1}. ${esc(kind === 'email' ? x.title : x.prompt.slice(0, 70) + '…')}${drafts[i] ? ' ✎' : ''}</option>`).join('')}</select></label>
+          <div class="spacer"></div>${timerHtml(min)}
+        </div>
+        <div class="grid grid-2">
+          <div>
+            ${kind === 'email' ? `<div class="passage"><div class="p-label">E-mail</div>${it.prompt}</div><div class="tip"><b>Directions:</b> ${it.task}</div>`
+              : `<div class="passage"><div class="p-label">Question 8</div><p>${esc(it.prompt)}</p><p class="small muted">Directions: Write an essay of at least 300 words. You have 30 minutes.</p></div>`}
+            <div class="card checklist"><b>✅ Tự kiểm tra trước khi nộp</b>${checklist.map((c, k) => `<label><input type="checkbox"> ${esc(c)}</label>`).join('')}</div>
+          </div>
+          <div>
+            <textarea id="draft" style="min-height:${kind === 'email' ? 300 : 460}px" placeholder="Viết bài của bạn ở đây...">${esc(drafts[idx] || '')}</textarea>
+            <div class="row"><span class="counter" id="wc"></span><div class="spacer"></div>
+              <button class="btn sm" id="ai" title="Copy đề + bài viết + yêu cầu chấm điểm để dán vào Claude/ChatGPT">🤖 Copy để nhờ AI chấm</button>
+              ${it.outline ? '<button class="btn sm" id="outl">Xem dàn ý gợi ý</button>' : ''}
+              ${it.sample ? '<button class="btn sm" id="samp">Xem bài mẫu</button>' : ''}</div>
+            <div id="extra"></div>
+          </div>
+        </div>`;
+      bindTimer(content, min);
+      const ta = document.getElementById('draft'), wc = document.getElementById('wc');
+      const upd = () => {
+        const n = wordCount(ta.value);
+        wc.innerHTML = `${n} từ · mục tiêu ${target[0]}–${target[1]} ${n >= target[0] ? '✔' : ''}`;
+        drafts[idx] = ta.value; Store.set(key, drafts);
+      };
+      ta.oninput = upd; upd();
+      document.getElementById('pick').onchange = e => { idx = +e.target.value; Store.set(key + 'Idx', idx); render(); };
+      document.getElementById('ai').onclick = e => {
+        if (wordCount(ta.value) < 20) { alert('Hãy viết bài trước đã nhé!'); return; }
+        copy(aiPrompt(kind, taskText, ta.value), e.target);
+      };
+      const ex = document.getElementById('extra');
+      if (it.outline) document.getElementById('outl').onclick = () => ex.innerHTML = `<h3>Dàn ý gợi ý</h3><div class="sample">${esc(it.outline)}</div>`;
+      if (it.sample) document.getElementById('samp').onclick = () => ex.innerHTML = `<h3>Bài mẫu (${wordCount(it.sample)} từ)</h3><div class="sample">${esc(it.sample)}</div>`;
+    }
+    render();
+  }
+  function email() { writingTask('email'); }
+  function essay() { writingTask('essay'); }
+
+  /* ---------- vocab journal ---------- */
+  function journal() {
+    const ALL = [];
+    VOCAB_SETS.forEach(s => s.words.forEach((w, i) => ALL.push({ key: SRS.key(s.id, i), w: w[0], pos: w[1], vi: w[2], ex: w[3] })));
+    const srs = SRS.load();
+    const j = Store.get('journal', {});
+    const day = todayStr();
+    let today = j[day];
+    if (!today) {
+      let pool = ALL.filter(x => srs[x.key]);
+      // ưu tiên từ hay quên và từ mới học
+      pool.sort((a, b) => ((srs[b.key].l || 0) - (srs[a.key].l || 0)) || ((srs[b.key].added || 0) - (srs[a.key].added || 0)));
+      pool = pool.slice(0, 15);
+      if (pool.length < 5) pool = ALL.slice(0, 20);
+      today = shuffle(pool).slice(0, 5).map(x => ({ key: x.key, w: x.w, s: '' }));
+      j[day] = today; Store.set('journal', j);
+    }
+    const byKey = Object.fromEntries(ALL.map(x => [x.key, x]));
+    const history = Object.keys(j).filter(d => d !== day).sort().reverse().slice(0, 14);
+    content.innerHTML = `<div class="card"><p>Viết <b>1 câu của riêng bạn</b> cho mỗi từ – liên quan đến công việc/cuộc sống của bạn. Tự đặt câu là cách nhớ từ <b>sâu và lâu nhất</b>. Từ được chọn tự động từ các từ bạn hay quên hoặc vừa học.</p></div>
+      ${today.map((t, i) => { const x = byKey[t.key] || { w: t.w, vi: '', pos: '', ex: '' };
+        return `<div class="q"><div class="q-head"><span class="q-num">${i + 1}</span><div class="q-text"><b>${esc(x.w)}</b> <span class="muted">(${esc(x.pos)}) – ${esc(x.vi)}</span> <button class="speak" data-say="${esc(x.w)}" style="width:28px;height:28px;font-size:.8rem">🔊</button><br><span class="small muted">VD: ${esc(x.ex)}</span></div></div>
+          <input type="text" data-i="${i}" style="width:100%" placeholder="Câu của bạn với “${esc(x.w)}”..." value="${esc(t.s)}"><div class="small" data-st="${i}"></div></div>`; }).join('')}
+      <div class="row"><button class="btn" id="newWords">🔄 Đổi bộ 5 từ khác</button><button class="btn" id="aiJ">🤖 Copy để nhờ AI sửa câu</button></div>
+      ${history.length ? `<h3 style="margin-top:20px">Nhật ký các ngày trước</h3>${history.map(d => `<div class="card small"><b>${d}</b><ul>${j[d].filter(t => t.s).map(t => `<li><b>${esc(t.w)}</b>: ${esc(t.s)}</li>`).join('') || '<li class="muted">(trống)</li>'}</ul></div>`).join('')}` : ''}`;
+    content.querySelectorAll('[data-say]').forEach(b => b.onclick = () => App.speak(b.dataset.say));
+    const status = i => {
+      const t = today[i], el = content.querySelector(`[data-st="${i}"]`);
+      const stem = t.w.toLowerCase().split(' ')[0].replace(/[ey]$/, '');
+      el.innerHTML = !t.s ? '' : t.s.toLowerCase().includes(stem) ? (wordCount(t.s) >= 6 ? '<span class="badge ok">✔ Đã lưu</span>' : '<span class="badge">Thêm chi tiết cho câu dài hơn</span>') : '<span class="badge bad">Câu chưa chứa từ này</span>';
+    };
+    content.querySelectorAll('input[data-i]').forEach(inp => {
+      const i = +inp.dataset.i; status(i);
+      inp.oninput = () => { today[i].s = inp.value; j[day] = today; Store.set('journal', j); status(i); };
+    });
+    document.getElementById('newWords').onclick = () => { if (today.some(t => t.s) && !confirm('Đổi từ sẽ xóa các câu đã viết hôm nay. Tiếp tục?')) return; delete j[day]; Store.set('journal', j); journal(); };
+    document.getElementById('aiJ').onclick = e => {
+      const lines = today.filter(t => t.s).map(t => `- (${t.w}) ${t.s}`).join('\n');
+      if (!lines) { alert('Hãy viết ít nhất 1 câu.'); return; }
+      copy(`Tôi đang học từ vựng TOEIC. Hãy sửa các câu sau (trả lời bằng tiếng Việt): với mỗi câu cho biết đúng/sai, câu sửa, giải thích lỗi, và gợi ý 1 câu tự nhiên hơn dùng đúng từ đó trong ngữ cảnh công việc.\n\n${lines}`, e.target);
+    };
+  }
+
+  const h = location.hash.slice(1);
+  show(TABS.includes(h) ? h : 'theory');
+})();
+</script>
+</body>
+</html>

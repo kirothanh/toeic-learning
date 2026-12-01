@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Part 6 & Part 7</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main>
+  <h1 class="page-title">📖 Reading – Part 6 & Part 7</h1>
+  <p class="subtitle">Bấm giờ theo thời gian mục tiêu, đọc giải thích để học cách nhận ra paraphrase.</p>
+  <div class="layout-side">
+    <div class="side-list" id="list"></div>
+    <div id="detail"></div>
+  </div>
+</main>
+<script src="assets/app.js"></script>
+<script src="data/reading.js"></script>
+<script>
+(function () {
+  const { Store, esc } = App;
+  const ALLP = [...PART6.map(p => Object.assign(p, { part: 6 })), ...PART7.map(p => Object.assign(p, { part: 7 }))];
+  ALLP.forEach(p => p.questions.forEach((q, i) => { q.id = `${p.id}-${i}`; App.shuffleOptions(q); }));
+  let current = location.hash.slice(1) || 'tips';
+  if (current !== 'tips' && !ALLP.find(p => p.id === current)) current = 'tips';
+  let timerId = null;
+
+  function renderList() {
+    const scores = Store.get('scores', {});
+    const item = p => {
+      const s = scores['read:' + p.id];
+      const badge = s ? `<span class="badge ${s.best >= 90 ? 'ok' : s.best >= 70 ? 'pri' : 'bad'}">${s.best}%</span>` : '';
+      return `<button class="side-item ${p.id === current ? 'active' : ''}" data-id="${p.id}"><span>${esc(p.title)}${p.type ? `<br><span class="small muted">${esc(p.type)}</span>` : ''}</span>${badge}</button>`;
+    };
+    document.getElementById('list').innerHTML =
+      `<button class="side-item ${current === 'tips' ? 'active' : ''}" data-id="tips"><span>🧭 Chiến thuật & thời gian</span></button>
+       <div class="small muted" style="margin:8px 4px 2px"><b>PART 6</b> – Điền vào đoạn văn</div>${PART6.map(item).join('')}
+       <div class="small muted" style="margin:8px 4px 2px"><b>PART 7</b> – Đọc hiểu</div>${PART7.map(item).join('')}`;
+    document.querySelectorAll('#list [data-id]').forEach(b => b.onclick = () => {
+      current = b.dataset.id;
+      history.replaceState(null, '', '#' + current);
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    App.revealActive(document.getElementById('list'));
+  }
+
+  function render() {
+    clearInterval(timerId);
+    renderList();
+    const el = document.getElementById('detail');
+    if (current === 'tips') {
+      el.innerHTML = `<div class="card">${READING_TIPS}</div>`;
+      return;
+    }
+    const p = ALLP.find(x => x.id === current);
+    const target = p.part === 6 ? 120 * p.questions.length / 4 : 60 * p.questions.length;
+    el.innerHTML = `
+      <div class="card row">
+        <div><b>${esc(p.title)}</b><br><span class="small muted">Part ${p.part}${p.type ? ' · ' + esc(p.type) : ''} · ${p.questions.length} câu</span></div>
+        <div class="spacer"></div>
+        <div style="text-align:right"><span class="timer" id="timer">00:00</span><br><span class="small muted">mục tiêu ${Math.round(target / 60 * 10) / 10} phút</span></div>
+        <button class="btn sm" id="resetTimer">↺</button>
+      </div>
+      <div class="reading-layout">
+        <div class="passage-col">${p.texts.map(t => `<div class="passage"><div class="p-label">${esc(t.label)}</div>${t.html}</div>`).join('')}</div>
+        <div id="quiz"></div>
+      </div>
+      <div class="row" style="margin-top:12px">${navBtns(p)}</div>`;
+    let secs = 0;
+    const tEl = document.getElementById('timer');
+    const tick = () => { secs++; tEl.textContent = String(Math.floor(secs / 60)).padStart(2, '0') + ':' + String(secs % 60).padStart(2, '0'); tEl.classList.toggle('low', secs > target); };
+    timerId = setInterval(tick, 1000);
+    document.getElementById('resetTimer').onclick = () => { secs = -1; tick(); };
+    const qs = p.questions.map((q, i) => Object.assign({}, q, { num: p.part === 6 ? `[${i + 1}]` : i + 1 }));
+    App.renderQuiz(document.getElementById('quiz'), qs, {
+      instant: true, scoreKey: 'read:' + p.id,
+      onFinish: (c, t) => { clearInterval(timerId); renderList(); }
+    });
+    document.querySelectorAll('[data-nav]').forEach(b => b.onclick = () => { current = b.dataset.nav; history.replaceState(null, '', '#' + current); render(); window.scrollTo({ top: 0 }); });
+  }
+  function navBtns(p) {
+    const i = ALLP.indexOf(p);
+    const prev = ALLP[i - 1], next = ALLP[i + 1];
+    return `${prev ? `<button class="btn" data-nav="${prev.id}">← ${esc(prev.title)}</button>` : ''}<div class="spacer"></div>${next ? `<button class="btn primary" data-nav="${next.id}">${esc(next.title)} →</button>` : ''}`;
+  }
+  render();
+})();
+</script>
+</body>
+</html>

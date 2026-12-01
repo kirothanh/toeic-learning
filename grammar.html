@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ngữ pháp Part 5</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main>
+  <h1 class="page-title">✏️ Ngữ pháp Part 5</h1>
+  <p class="subtitle">14 chủ đề · Lý thuyết ngắn gọn → làm ngay bài tập, có giải thích từng câu.</p>
+  <div class="layout-side">
+    <div class="side-list" id="topicList"></div>
+    <div id="topicDetail"></div>
+  </div>
+</main>
+<script src="assets/app.js"></script>
+<script src="data/grammar.js"></script>
+<script>
+(function () {
+  const { Store, shuffle, esc } = App;
+  GRAMMAR.forEach(t => t.questions.forEach((q, i) => { q.id = `g-${t.id}-${i}`; App.shuffleOptions(q); }));
+  let current = (location.hash.slice(1) && GRAMMAR.find(t => t.id === location.hash.slice(1))) ? location.hash.slice(1) : null;
+
+  function renderList() {
+    const scores = Store.get('scores', {});
+    document.getElementById('topicList').innerHTML =
+      `<button class="side-item ${!current ? 'active' : ''}" data-id=""><span>📊 Tổng quan</span></button>` +
+      GRAMMAR.map((t, i) => {
+        const s = scores['grammar:' + t.id];
+        const badge = s ? `<span class="badge ${s.best >= 90 ? 'ok' : s.best >= 70 ? 'pri' : 'bad'}">${s.best}%</span>` : '';
+        return `<button class="side-item ${t.id === current ? 'active' : ''}" data-id="${t.id}"><span>${i + 1}. ${esc(t.title)}</span>${badge}</button>`;
+      }).join('');
+    document.querySelectorAll('#topicList [data-id]').forEach(b => b.onclick = () => {
+      current = b.dataset.id || null;
+      history.replaceState(null, '', current ? '#' + current : location.pathname);
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    App.revealActive(document.getElementById('topicList'));
+  }
+
+  function renderOverview() {
+    const scores = Store.get('scores', {});
+    const total = GRAMMAR.reduce((n, t) => n + t.questions.length, 0);
+    document.getElementById('topicDetail').innerHTML = `
+      <div class="card"><h2>Bắt đầu thế nào?</h2>
+        <ol>
+          <li>Học theo thứ tự trong <a href="index.html">Lộ trình</a> (mỗi ngày 1 chủ đề).</li>
+          <li>Đọc lý thuyết 5–10 phút → làm bài tập, <b>đọc giải thích cả câu đúng</b>.</li>
+          <li>Điểm &lt; 90% → đọc lại lý thuyết, làm lại vào hôm sau.</li>
+          <li>Câu sai tự động vào <a href="test.html#wrong">Sổ lỗi sai</a> – chỉ bị gỡ khi bạn làm đúng 2 lần liên tiếp.</li>
+        </ol>
+        <p class="muted">Tổng cộng <b>${total}</b> câu luyện tập. Thêm câu Part 5 tổng hợp ở <a href="test.html#mini">Mini Test</a>.</p>
+      </div>
+      <div class="card table-wrap"><table>
+        <tr><th>#</th><th>Chủ đề</th><th>Tần suất</th><th>Điểm cao nhất</th></tr>
+        ${GRAMMAR.map((t, i) => { const s = scores['grammar:' + t.id];
+          return `<tr><td>${i + 1}</td><td><a href="#${t.id}" data-go="${t.id}">${esc(t.title)}</a></td><td class="small muted">${esc(t.tag)}</td><td>${s ? s.best + '%' : '–'}</td></tr>`; }).join('')}
+      </table></div>`;
+    document.querySelectorAll('[data-go]').forEach(a => a.onclick = e => { e.preventDefault(); current = a.dataset.go; history.replaceState(null, '', '#' + current); render(); });
+  }
+
+  function renderTopic() {
+    const t = GRAMMAR.find(x => x.id === current);
+    const el = document.getElementById('topicDetail');
+    el.innerHTML = `
+      <div class="card">
+        <div class="row"><h2 style="margin:0">${esc(t.title)}</h2><span class="badge pri">${esc(t.tag)}</span></div>
+        <details class="theory" open style="margin-top:10px"><summary>📘 Lý thuyết</summary>${t.theory}</details>
+      </div>
+      <div class="card row">
+        <b>📝 Bài tập (${t.questions.length} câu)</b><div class="spacer"></div>
+        <label class="small"><input type="checkbox" id="examMode"> Chế độ thi (chấm khi nộp)</label>
+        <button class="btn sm" id="shuffleBtn">🔀 Trộn câu</button>
+        <button class="btn sm" id="collapseBtn">Ẩn lý thuyết</button>
+      </div>
+      <div id="quiz"></div>`;
+    const exam = document.getElementById('examMode');
+    exam.checked = Store.get('grammarExam', false);
+    const run = qs => App.renderQuiz(document.getElementById('quiz'), qs, { instant: !exam.checked, scoreKey: 'grammar:' + t.id, onFinish: renderList, reshuffle: false });
+    run(t.questions);
+    exam.onchange = () => { Store.set('grammarExam', exam.checked); run(t.questions); };
+    document.getElementById('shuffleBtn').onclick = () => run(shuffle(t.questions));
+    document.getElementById('collapseBtn').onclick = () => {
+      const d = el.querySelector('details'); d.open = !d.open;
+      document.getElementById('collapseBtn').textContent = d.open ? 'Ẩn lý thuyết' : 'Hiện lý thuyết';
+    };
+  }
+
+  function render() {
+    renderList();
+    if (current) renderTopic(); else renderOverview();
+  }
+  render();
+})();
+</script>
+</body>
+</html>

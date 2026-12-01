@@ -1,0 +1,41 @@
+# TOEIC 800+ trong 30 ngày (Reading + Writing)
+
+Website học TOEIC tĩnh (HTML/CSS/JS thuần, không cần cài đặt, chạy offline) cho lộ trình **600 → 800+**, tập trung **Reading**, có thêm **từ vựng nhớ lâu bằng SRS** và **Writing**.
+
+## Cách dùng
+
+Mở file `index.html` bằng trình duyệt (Chrome/Edge/Firefox), không cần server.
+
+Tiến độ được lưu trong trình duyệt (localStorage). Muốn chuyển sang máy khác thì vào **Lộ trình → Sao lưu tiến độ → Xuất dữ liệu**, rồi **Nhập dữ liệu** ở máy mới.
+
+## Nội dung
+
+| Trang | Nội dung |
+|---|---|
+| `index.html` | Lộ trình 30 ngày (4 tuần) có checklist, nhiệm vụ hôm nay, thống kê, lịch học 3h/ngày, phương pháp nhớ từ |
+| `vocab.html` | **480 từ / 24 chủ đề** TOEIC: flashcard SRS (thuật toán SM-2 rút gọn), phát âm 🔊, 4 dạng luyện tập: *Gõ từ*, *Điền từ vào câu*, *Việt → Anh*, *Anh → Việt* |
+| `grammar.html` | **14 chủ đề ngữ pháp Part 5**, lý thuyết ngắn + **229 câu** có giải thích tiếng Việt |
+| `reading.html` | Chiến thuật & phân bổ thời gian, **6 đoạn Part 6** + **12 bài Part 7** (đơn, chuỗi tin nhắn, chat, đoạn đôi, đoạn ba), có bấm giờ |
+| `writing.html` | Lý thuyết TOEIC Writing, 30 câu sắp xếp, 20 câu viết theo từ khóa, 24 câu sửa lỗi, 6 email, 6 essay (có bài mẫu/dàn ý), nhật ký từ vựng, nút **"Copy để nhờ AI chấm"** |
+| `test.html` | Mini Test ngẫu nhiên (P5 + P6 + P7, bấm giờ, ước lượng điểm), Part 5 tốc độ (30 câu / 10 phút), **Sổ lỗi sai** tự động, lịch sử điểm |
+
+## Cấu trúc
+
+```
+assets/style.css   giao diện (hỗ trợ sáng/tối, mobile)
+assets/app.js      lưu trữ, quiz engine, SRS, phát âm
+data/vocab.js      bộ từ vựng
+data/grammar.js    lý thuyết + bài tập Part 5
+data/reading.js    Part 6, Part 7, chiến thuật
+data/writing.js    bài tập Writing
+data/plan.js       lộ trình 30 ngày
+```
+
+Muốn thêm câu hỏi hoặc từ mới thì chỉ cần sửa các file trong `data/` theo đúng định dạng đang có.
+
+## Phương pháp nhớ từ lâu
+
+1. **Spaced Repetition (SRS):** ôn đúng lúc sắp quên (1 → 3 → 7 → 17 → 40 ngày…).
+2. **Active Recall:** tự nhớ lại trước khi xem đáp án; chế độ *Gõ từ* là hiệu quả nhất.
+3. **Ngữ cảnh + collocation + họ từ:** luôn học kèm câu ví dụ và word family.
+4. **Tự đặt câu** mỗi ngày trong *Nhật ký từ vựng*.

@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Từ vựng TOEIC – SRS</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main>
+  <h1 class="page-title">📚 Từ vựng TOEIC</h1>
+  <p class="subtitle">480 từ / 24 chủ đề · Lặp lại ngắt quãng (SRS) + chủ động nhớ lại để nhớ lâu.</p>
+
+  <div class="tabs" id="tabs">
+    <button class="tab" data-tab="review">🔁 Ôn tập hôm nay</button>
+    <button class="tab" data-tab="sets">🗂️ Bộ từ & học mới</button>
+    <button class="tab" data-tab="practice">🎯 Luyện tập</button>
+    <button class="tab" data-tab="how">❓ Cách dùng</button>
+  </div>
+
+  <!-- REVIEW -->
+  <section id="tab-review" class="hidden">
+    <div class="card row">
+      <div><b id="dueCount">0</b> thẻ cần ôn · <span class="muted" id="srsSummary"></span></div>
+      <div class="spacer"></div>
+      <label class="small"><input type="checkbox" id="reverseMode"> Đảo chiều (nghĩa → từ)</label>
+      <label class="small"><input type="checkbox" id="autoSpeak" checked> Tự đọc từ</label>
+      <button class="btn primary" id="startReview">▶ Bắt đầu ôn</button>
+    </div>
+    <div id="reviewArea"></div>
+  </section>
+
+  <!-- SETS -->
+  <section id="tab-sets" class="hidden">
+    <div class="layout-side">
+      <div class="side-list" id="setList"></div>
+      <div id="setDetail"></div>
+    </div>
+  </section>
+
+  <!-- PRACTICE -->
+  <section id="tab-practice" class="hidden">
+    <div class="card">
+      <div class="row">
+        <label>Nguồn từ:
+          <select id="pSource"></select>
+        </label>
+        <label>Dạng bài:
+          <select id="pMode">
+            <option value="type">⌨️ Gõ từ (nhớ sâu nhất)</option>
+            <option value="cloze">🧩 Điền từ vào câu</option>
+            <option value="vi2en">🇻🇳 → 🇬🇧 Chọn từ theo nghĩa</option>
+            <option value="en2vi">🇬🇧 → 🇻🇳 Chọn nghĩa</option>
+          </select>
+        </label>
+        <label>Số câu: <select id="pCount"><option>10</option><option selected>20</option><option>40</option><option value="999">Tất cả</option></select></label>
+        <button class="btn primary" id="pStart">▶ Bắt đầu</button>
+      </div>
+      <p class="small muted" style="margin:8px 0 0">Câu làm sai sẽ được đưa vào hàng ôn SRS ngay hôm nay (nếu từ đó đã có trong SRS).</p>
+    </div>
+    <div id="practiceArea"></div>
+  </section>
+
+  <!-- HOW -->
+  <section id="tab-how" class="hidden">
+    <div class="card">
+      <h2>Quy trình mỗi ngày</h2>
+      <ol>
+        <li><b>Ôn tập hôm nay</b> trước tiên: làm hết các thẻ đến hạn.</li>
+        <li><b>Bộ từ</b> → chọn bộ của ngày → đọc to từng từ + câu ví dụ (bấm 🔊) → bấm <b>"Bắt đầu học bộ này"</b>.</li>
+        <li><b>Luyện tập</b> bộ vừa học: <i>Gõ từ</i> (bắt buộc) + <i>Điền từ vào câu</i>.</li>
+        <li>Viết 5 câu với từ mới ở <a href="writing.html#journal">Nhật ký từ vựng</a>.</li>
+      </ol>
+      <h2>Chấm điểm thẻ</h2>
+      <div class="table-wrap"><table>
+        <tr><th>Nút</th><th>Khi nào bấm</th><th>Lần ôn tiếp theo</th></tr>
+        <tr><td>😵 Quên (1)</td><td>Không nhớ ra hoặc nhớ sai</td><td>Ôn lại ngay trong phiên, khoảng cách reset</td></tr>
+        <tr><td>😐 Khó (2)</td><td>Nhớ ra nhưng phải nghĩ rất lâu</td><td>Khoảng cách tăng ít</td></tr>
+        <tr><td>🙂 Nhớ (3)</td><td>Nhớ đúng sau vài giây</td><td>1 → 3 → 7 → 17 → 40 ngày…</td></tr>
+        <tr><td>😎 Dễ (4)</td><td>Biết ngay lập tức</td><td>Khoảng cách tăng mạnh</td></tr>
+      </table></div>
+      <p>Phím tắt: <kbd>Space</kbd> lật thẻ, <kbd>1</kbd>–<kbd>4</kbd> chấm điểm, <kbd>S</kbd> đọc từ.</p>
+      <div class="tip">💡 Vì sao SRS hiệu quả? Não quên theo "đường cong lãng quên": sau 1 ngày mất ~50–70% nếu không ôn. Mỗi lần ôn đúng lúc sắp quên, trí nhớ được củng cố và lần quên sau đến chậm hơn. Sau 4–5 lần ôn, từ gần như vào trí nhớ dài hạn.</div>
+    </div>
+  </section>
+</main>
+
+<script src="assets/app.js"></script>
+<script src="data/vocab.js"></script>
+<script>
+(function () {
+  const { Store, SRS, speak, shuffle, esc } = App;
+
+  /* ---------- data ---------- */
+  const ALL = [];
+  VOCAB_SETS.forEach(s => s.words.forEach((w, i) => ALL.push({
+    set: s.id, idx: i, key: SRS.key(s.id, i), w: w[0], pos: w[1], vi: w[2], ex: w[3], note: w[4] || ''
+  })));
+  const byKey = Object.fromEntries(ALL.map(x => [x.key, x]));
+
+  function findWord(w, ex) {
+    const lw = w.toLowerCase();
+    const multi = /[\s]/.test(lw);
+    const cands = [lw];
+    if (!multi && lw.endsWith('e')) cands.push(lw.slice(0, -1));
+    if (!multi && lw.endsWith('y')) cands.push(lw.slice(0, -1) + 'i');
+    for (const c of cands) {
+      const re = new RegExp('\\b' + c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + (multi ? '' : '[a-z]*'), 'i');
+      const m = ex.match(re);
+      if (m) return { start: m.index, text: m[0] };
+    }
+    return null;
+  }
+  function highlight(item) {
+    const f = findWord(item.w, item.ex);
+    if (!f) return esc(item.ex);
+    return esc(item.ex.slice(0, f.start)) + '<mark>' + esc(f.text) + '</mark>' + esc(item.ex.slice(f.start + f.text.length));
+  }
+  function cloze(item) {
+    const f = findWord(item.w, item.ex);
+    if (!f) return null;
+    return { html: esc(item.ex.slice(0, f.start)) + '<b>_______</b>' + esc(item.ex.slice(f.start + f.text.length)), form: f.text };
+  }
+
+  /* ---------- tabs ---------- */
+  const tabs = ['review', 'sets', 'practice', 'how'];
+  function showTab(name) {
+    tabs.forEach(t => {
+      document.getElementById('tab-' + t).classList.toggle('hidden', t !== name);
+      document.querySelector(`.tab[data-tab="${t}"]`).classList.toggle('active', t === name);
+    });
+    if (name === 'review') renderReviewHeader();
+    if (name === 'sets') renderSets();
+    if (name === 'practice') renderPracticeSources();
+  }
+  document.querySelectorAll('.tab').forEach(b => b.onclick = () => { history.replaceState(null, '', '#' + b.dataset.tab); showTab(b.dataset.tab); });
+
+  /* ---------- REVIEW ---------- */
+  const revEl = document.getElementById('reverseMode');
+  const autoEl = document.getElementById('autoSpeak');
+  revEl.checked = Store.get('vocabReverse', false);
+  autoEl.checked = Store.get('vocabAutoSpeak', true);
+  revEl.onchange = () => Store.set('vocabReverse', revEl.checked);
+  autoEl.onchange = () => Store.set('vocabAutoSpeak', autoEl.checked);
+
+  function dueKeys() {
+    const d = SRS.load(), now = Date.now();
+    return Object.keys(d).filter(k => byKey[k] && d[k].d <= now).sort((a, b) => d[a].d - d[b].d);
+  }
+  function renderReviewHeader() {
+    const d = SRS.load();
+    const keys = Object.keys(d);
+    const due = dueKeys().length;
+    document.getElementById('dueCount').textContent = due;
+    const lv = [0, 0, 0, 0, 0];
+    keys.forEach(k => lv[SRS.level(d[k])]++);
+    document.getElementById('srsSummary').innerHTML =
+      `Tổng ${keys.length} từ · <span class="lvl l1"></span> mới ${lv[1]} · <span class="lvl l2"></span> đang học ${lv[2]} · <span class="lvl l3"></span> khá ${lv[3]} · <span class="lvl l4"></span> nhớ lâu ${lv[4]}`;
+    if (!sessionActive) {
+      document.getElementById('reviewArea').innerHTML = due
+        ? `<div class="card muted">Bấm <b>Bắt đầu ôn</b> để ôn ${due} thẻ.</div>`
+        : keys.length
+          ? `<div class="card">🎉 Hôm nay không còn thẻ nào cần ôn. Vào <a href="#sets" onclick="document.querySelector('[data-tab=sets]').click();return false;">Bộ từ</a> để học bộ mới.</div>`
+          : `<div class="card">Bạn chưa học từ nào. Vào tab <b>Bộ từ & học mới</b> → chọn Bộ 1 → bấm <b>"Bắt đầu học bộ này"</b>.</div>`;
+    }
+  }
+
+  let sessionActive = false, queue = [], flipped = false, sessDone = 0, sessAgain = 0;
+  document.getElementById('startReview').onclick = () => startSession(dueKeys());
+
+  function startSession(keys) {
+    if (!keys.length) { renderReviewHeader(); return; }
+    showTab('review');
+    sessionActive = true; queue = keys.slice(); sessDone = 0; sessAgain = 0;
+    showCard();
+  }
+  function showCard() {
+    const area = document.getElementById('reviewArea');
+    if (!queue.length) {
+      sessionActive = false;
+      area.innerHTML = `<div class="card" style="text-align:center"><h2>✅ Hoàn thành phiên ôn!</h2><p>Đã ôn <b>${sessDone}</b> thẻ · quên <b>${sessAgain}</b> lần.</p><p class="muted">Quay lại vào ngày mai để ôn các thẻ đến hạn tiếp theo.</p></div>`;
+      renderReviewHeader();
+      return;
+    }
+    flipped = false;
+    const item = byKey[queue[0]];
+    const rev = revEl.checked;
+    const cz = cloze(item);
+    const front = rev
+      ? `<div class="meaning">${esc(item.vi)}</div><div class="pos">${esc(item.pos)}</div>${cz ? `<div class="example">${cz.html}</div>` : ''}<p class="muted small">Nghĩ ra từ tiếng Anh rồi lật thẻ</p>`
+      : `<div class="word">${esc(item.w)} <button class="speak" data-say>🔊</button></div><div class="pos">${esc(item.pos)}</div><p class="muted small" style="margin-top:20px">Nghĩ nghĩa của từ rồi lật thẻ</p>`;
+    area.innerHTML = `<div class="flash-wrap">
+      <p class="small muted" style="text-align:center">Còn ${queue.length} thẻ · Bộ ${item.set}</p>
+      <div class="flash" id="flash">${front}<div id="back"></div></div>
+      <div id="controls" style="margin-top:14px;text-align:center"><button class="btn primary" id="flipBtn">Lật thẻ (Space)</button></div>
+    </div>`;
+    area.querySelectorAll('[data-say]').forEach(b => b.onclick = () => speak(item.w));
+    document.getElementById('flipBtn').onclick = flip;
+    if (!rev && autoEl.checked) speak(item.w);
+  }
+  function flip() {
+    if (flipped || !queue.length) return;
+    flipped = true;
+    const item = byKey[queue[0]];
+    const card = SRS.load()[item.key] || {};
+    const back = document.getElementById('back');
+    back.innerHTML = `<hr style="border:none;border-top:1px solid var(--border);margin:16px 0">
+      ${revEl.checked ? `<div class="word">${esc(item.w)} <button class="speak" data-say>🔊</button></div>` : `<div class="meaning">${esc(item.vi)}</div>`}
+      <div class="example">${highlight(item)} <button class="speak" data-sayex>🔊</button></div>
+      ${item.note ? `<div class="fnote">📎 ${esc(item.note)}</div>` : ''}`;
+    back.querySelectorAll('[data-say]').forEach(b => b.onclick = () => speak(item.w));
+    back.querySelector('[data-sayex]').onclick = () => speak(item.ex);
+    if (revEl.checked && autoEl.checked) speak(item.w);
+    const labels = [['😵 Quên', 'bad'], ['😐 Khó', ''], ['🙂 Nhớ', 'primary'], ['😎 Dễ', 'ok']];
+    document.getElementById('controls').innerHTML = `<div class="rate-row">${labels.map(([l, c], r) =>
+      `<button class="btn ${c}" data-r="${r}">${l}<small>${SRS.preview(card, r)} · phím ${r + 1}</small></button>`).join('')}</div>`;
+    document.querySelectorAll('[data-r]').forEach(b => b.onclick = () => rate(+b.dataset.r));
+  }
+  function rate(r) {
+    if (!flipped) return;
+    const key = queue.shift();
+    const d = SRS.load();
+    d[key] = SRS.next(d[key], r);
+    SRS.save(d);
+    sessDone++;
+    if (r === 0) { sessAgain++; queue.splice(Math.min(queue.length, 5), 0, key); }
+    App.recordResult(null, r > 0);
+    showCard();
+  }
+  document.addEventListener('keydown', e => {
+    if (!sessionActive || document.getElementById('tab-review').classList.contains('hidden')) return;
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT') return;
+    if (e.code === 'Space') { e.preventDefault(); flip(); }
+    else if (['1', '2', '3', '4'].includes(e.key)) rate(+e.key - 1);
+    else if (e.key === 's' || e.key === 'S') { if (queue.length) speak(byKey[queue[0]].w); }
+  });
+
+  /* ---------- SETS ---------- */
+  let currentSet = 1;
+  function setProgress(id) {
+    const d = SRS.load();
+    const items = ALL.filter(x => x.set === id);
+    const inSrs = items.filter(x => d[x.key]).length;
+    return { inSrs, total: items.length };
+  }
+  function renderSets() {
+    const list = document.getElementById('setList');
+    list.innerHTML = VOCAB_SETS.map(s => {
+      const p = setProgress(s.id);
+      const badge = p.inSrs === p.total ? '<span class="badge ok">✔</span>' : p.inSrs ? `<span class="badge">${p.inSrs}/${p.total}</span>` : '';
+      return `<button class="side-item ${s.id === currentSet ? 'active' : ''}" data-set="${s.id}"><span><b>${s.id}.</b> ${esc(s.topic)}</span>${badge}</button>`;
+    }).join('');
+    list.querySelectorAll('[data-set]').forEach(b => b.onclick = () => {
+      currentSet = +b.dataset.set;
+      history.replaceState(null, '', '#set=' + currentSet);
+      renderSets();
+      document.getElementById('setDetail').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    renderSetDetail();
+    App.revealActive(document.getElementById('setList'));
+  }
+  function renderSetDetail() {
+    const s = VOCAB_SETS[currentSet - 1];
+    const d = SRS.load();
+    const items = ALL.filter(x => x.set === s.id);
+    const p = setProgress(s.id);
+    const el = document.getElementById('setDetail');
+    el.innerHTML = `<div class="card">
+      <div class="row"><h2 style="margin:0">Bộ ${s.id}: ${esc(s.topic)}</h2><div class="spacer"></div>
+        <span class="badge">${p.inSrs}/${p.total} đã vào SRS</span></div>
+      <p class="small muted" style="margin-top:6px">Đọc to từng từ & câu ví dụ, chú ý cột ghi chú (họ từ, collocation). Sau đó bấm học.</p>
+      <div class="row">
+        <button class="btn primary" id="learnSet">${p.inSrs < p.total ? '➕ Bắt đầu học bộ này' : '🔁 Ôn lại cả bộ ngay'}</button>
+        <button class="btn" id="practiceType">⌨️ Gõ từ bộ này</button>
+        <button class="btn" id="practiceCloze">🧩 Điền từ vào câu</button>
+        <button class="btn" id="hideToggle">🙈 Ẩn nghĩa (tự kiểm tra)</button>
+      </div>
+    </div>
+    <div class="card table-wrap"><table class="word-table" id="wordTable">
+      <tr><th></th><th>Từ</th><th>Nghĩa</th><th>Ví dụ & ghi chú</th></tr>
+      ${items.map(x => {
+        const lvl = SRS.level(d[x.key]);
+        return `<tr><td><span class="lvl l${lvl}" title="Mức nhớ"></span></td>
+          <td>${esc(x.w)} <button class="speak" data-say="${esc(x.w)}" style="width:28px;height:28px;font-size:.8rem">🔊</button><br><span class="muted small">${esc(x.pos)}</span></td>
+          <td class="vi-cell">${esc(x.vi)}</td>
+          <td><span style="font-family:Georgia,serif">${highlight(x)}</span> <button class="speak" data-say="${esc(x.ex)}" style="width:28px;height:28px;font-size:.8rem">🔊</button>${x.note ? `<br><span class="small muted">📎 ${esc(x.note)}</span>` : ''}</td></tr>`;
+      }).join('')}
+    </table></div>`;
+    el.querySelectorAll('[data-say]').forEach(b => b.onclick = () => speak(b.dataset.say));
+    let hidden = false;
+    document.getElementById('hideToggle').onclick = () => {
+      hidden = !hidden;
+      el.querySelectorAll('.vi-cell').forEach(td => { td.style.color = hidden ? 'transparent' : ''; td.style.background = hidden ? 'var(--surface-2)' : ''; td.title = hidden ? 'Di chuột/chạm để xem' : ''; });
+    };
+    el.querySelectorAll('.vi-cell').forEach(td => td.onclick = () => { td.style.color = ''; td.style.background = ''; });
+    document.getElementById('learnSet').onclick = () => {
+      const data = SRS.load();
+      const now = Date.now();
+      let added = 0;
+      items.forEach(x => { if (!data[x.key]) { data[x.key] = { i: 0, e: 2.5, r: 0, l: 0, d: now, added: now }; added++; } });
+      SRS.save(data);
+      history.replaceState(null, '', '#review');
+      startSession(added ? items.map(x => x.key).filter(k => data[k].r === 0) : shuffle(items.map(x => x.key)));
+    };
+    document.getElementById('practiceType').onclick = () => goPractice('set:' + s.id, 'type');
+    document.getElementById('practiceCloze').onclick = () => goPractice('set:' + s.id, 'cloze');
+  }
+
+  /* ---------- PRACTICE ---------- */
+  function renderPracticeSources() {
+    const sel = document.getElementById('pSource');
+    const cur = sel.value;
+    const d = SRS.load();
+    const learnedCount = Object.keys(d).length;
+    sel.innerHTML = `<option value="learned">Tất cả từ đã học (${learnedCount})</option>
+      <option value="weak">Từ hay quên (đã quên ≥ 1 lần)</option>
+      ${VOCAB_SETS.map(s => `<option value="set:${s.id}">Bộ ${s.id}: ${esc(s.topic)}</option>`).join('')}
+      <option value="all">Toàn bộ 480 từ</option>`;
+    if (cur) sel.value = cur;
+  }
+  function goPractice(source, mode) {
+    showTab('practice');
+    history.replaceState(null, '', '#practice');
+    document.getElementById('pSource').value = source;
+    document.getElementById('pMode').value = mode;
+    startPractice();
+  }
+  document.getElementById('pStart').onclick = startPractice;
+
+  function poolFor(source) {
+    const d = SRS.load();
+    if (source === 'learned') return ALL.filter(x => d[x.key]);
+    if (source === 'weak') return ALL.filter(x => d[x.key] && d[x.key].l > 0);
+    if (source === 'all') return ALL.slice();
+    if (source.startsWith('set:')) return ALL.filter(x => x.set === +source.slice(4));
+    return [];
+  }
+  function markWrong(item) {
+    const d = SRS.load();
+    if (d[item.key]) { d[item.key].d = Date.now(); SRS.save(d); }
+  }
+  function distractors(item, field, n) {
+    let pool = ALL.filter(x => x.set === item.set && x.key !== item.key && x[field] !== item[field]);
+    if (pool.length < n) pool = ALL.filter(x => x.key !== item.key);
+    return shuffle(pool).slice(0, n);
+  }
+  function startPractice() {
+    const source = document.getElementById('pSource').value;
+    const mode = document.getElementById('pMode').value;
+    const count = +document.getElementById('pCount').value;
+    const area = document.getElementById('practiceArea');
+    let pool = shuffle(poolFor(source));
+    if (mode === 'cloze' || mode === 'type') pool = pool.filter(x => cloze(x));
+    if (!pool.length) {
+      area.innerHTML = `<div class="card">Chưa có từ nào trong nguồn này. Hãy học một bộ từ trước (tab <b>Bộ từ</b>).</div>`;
+      return;
+    }
+    pool = pool.slice(0, count);
+    if (mode === 'type') return typingPractice(area, pool);
+    const qs = pool.map(item => {
+      let q, opts, answer;
+      if (mode === 'vi2en') {
+        const ds = distractors(item, 'w', 3);
+        opts = shuffle([item, ...ds]);
+        q = `<b>${esc(item.vi)}</b> <span class="muted">(${esc(item.pos)})</span>`;
+        return { q, o: opts.map(x => esc(x.w)), a: opts.indexOf(item), e: `${esc(item.w)} – ${highlight(item)}`, item };
+      }
+      if (mode === 'en2vi') {
+        const ds = distractors(item, 'vi', 3);
+        opts = shuffle([item, ...ds]);
+        q = `<b>${esc(item.w)}</b> <span class="muted">(${esc(item.pos)})</span>`;
+        return { q, o: opts.map(x => esc(x.vi)), a: opts.indexOf(item), e: highlight(item), item };
+      }
+      // cloze
+      const cz = cloze(item);
+      const ds = distractors(item, 'w', 3);
+      opts = shuffle([item, ...ds]);
+      answer = opts.indexOf(item);
+      return { q: cz.html, o: opts.map(x => x === item ? esc(cz.form) : esc(x.w)), a: answer, e: `<b>${esc(item.w)}</b>: ${esc(item.vi)}${item.note ? ' · ' + esc(item.note) : ''}`, item };
+    });
+    App.renderQuiz(area, qs, { instant: true, onAnswer: (q, ok) => { if (!ok) markWrong(q.item); } });
+  }
+
+  function typingPractice(area, pool) {
+    let i = 0, correct = 0;
+    const wrongList = [];
+    function norm(s) { return s.toLowerCase().replace(/[’']/g, "'").replace(/\s+/g, ' ').trim(); }
+    function show() {
+      if (i >= pool.length) {
+        area.innerHTML = `<div class="card"><h2>Kết quả: ${correct}/${pool.length}</h2>
+          ${wrongList.length ? `<p>Từ cần ôn thêm:</p><ul>${wrongList.map(x => `<li><b>${esc(x.w)}</b> – ${esc(x.vi)}</li>`).join('')}</ul>` : '<p>🔥 Hoàn hảo!</p>'}
+          <button class="btn primary" id="again">Làm lại</button></div>`;
+        document.getElementById('again').onclick = () => typingPractice(area, shuffle(pool));
+        return;
+      }
+      const item = pool[i];
+      const cz = cloze(item);
+      area.innerHTML = `<div class="flash-wrap"><div class="flash">
+        <p class="small muted">Câu ${i + 1}/${pool.length} · Đúng ${correct}</p>
+        <div class="meaning">${esc(item.vi)}</div><div class="pos">${esc(item.pos)}</div>
+        <div class="example">${cz.html}</div>
+        <p class="small muted">Gợi ý: bắt đầu bằng "<b>${esc(item.w[0])}</b>", ${item.w.length} ký tự</p>
+        <div class="row" style="justify-content:center"><input type="text" id="typeIn" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gõ từ tiếng Anh…" style="min-width:240px;text-align:center;font-size:1.1rem">
+        <button class="btn primary" id="checkBtn">Kiểm tra</button></div>
+        <div id="typeRes" style="margin-top:12px"></div>
+      </div></div>`;
+      const inp = document.getElementById('typeIn');
+      inp.focus();
+      let checked = false;
+      function check() {
+        if (checked) { i++; show(); return; }
+        checked = true;
+        const v = norm(inp.value);
+        const ok = v === norm(item.w) || v === norm(cz.form);
+        if (ok) correct++; else { wrongList.push(item); markWrong(item); }
+        App.recordResult(null, ok);
+        speak(item.w);
+        document.getElementById('typeRes').innerHTML = `${ok ? '<span class="badge ok">✔ Chính xác</span>' : `<span class="badge bad">✘ Đáp án: ${esc(item.w)}</span>`}
+          <div class="example">${highlight(item)}</div>${item.note ? `<div class="fnote">📎 ${esc(item.note)}</div>` : ''}<p class="small muted">Nhấn Enter để tiếp tục</p>`;
+        document.getElementById('checkBtn').textContent = 'Tiếp →';
+      }
+      document.getElementById('checkBtn').onclick = check;
+      inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); check(); } };
+    }
+    show();
+  }
+
+  /* ---------- init from hash ---------- */
+  const h = location.hash.slice(1);
+  if (h.startsWith('set=')) { currentSet = Math.min(24, Math.max(1, +h.slice(4) || 1)); showTab('sets'); }
+  else if (tabs.includes(h)) showTab(h);
+  else showTab(dueKeys().length ? 'review' : 'sets');
+})();
+</script>
+</body>
+</html>

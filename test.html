@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini Test & Sổ lỗi sai</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .exam .sb-submit, .exam .sb-retry { display: none; }
+  .sec-title { margin: 22px 0 10px; }
+</style>
+</head>
+<body>
+<main>
+  <h1 class="page-title">⏱️ Mini Test & 📕 Sổ lỗi sai</h1>
+  <div class="tabs">
+    <button class="tab" data-tab="mini">⏱️ Mini Test</button>
+    <button class="tab" data-tab="speed">⚡ Part 5 tốc độ</button>
+    <button class="tab" data-tab="wrong">📕 Sổ lỗi sai</button>
+    <button class="tab" data-tab="history">📈 Lịch sử</button>
+  </div>
+  <div id="content"></div>
+</main>
+<script src="assets/app.js"></script>
+<script src="data/grammar.js"></script>
+<script src="data/reading.js"></script>
+<script>
+(function () {
+  const { Store, shuffle, esc } = App;
+  const content = document.getElementById('content');
+  GRAMMAR.forEach(t => t.questions.forEach((q, i) => { q.id = `g-${t.id}-${i}`; q.topic = t.title; App.shuffleOptions(q); }));
+  const P5 = [].concat(...GRAMMAR.map(t => t.questions));
+  const PASS = [...PART6.map(p => Object.assign(p, { part: 6 })), ...PART7.map(p => Object.assign(p, { part: 7 }))];
+  PASS.forEach(p => p.questions.forEach((q, i) => { q.id = `${p.id}-${i}`; App.shuffleOptions(q); }));
+  let timerId = null;
+
+  function show(tab) {
+    clearInterval(timerId);
+    document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+    ({ mini: () => intro('mini'), speed: () => intro('speed'), wrong, history: hist })[tab]();
+  }
+  document.querySelectorAll('.tab').forEach(b => b.onclick = () => { history.replaceState(null, '', '#' + b.dataset.tab); show(b.dataset.tab); });
+
+  function estimate(pct) {
+    const t = [[95, '455–495'], [90, '420–455'], [85, '395–420'], [80, '370–395'], [75, '345–370'], [70, '320–345'], [65, '295–320'], [60, '270–295'], [50, '220–270'], [0, '< 220']];
+    return t.find(([p]) => pct >= p)[1];
+  }
+
+  function intro(kind) {
+    const isMini = kind === 'mini';
+    content.innerHTML = `<div class="card">
+      <h2>${isMini ? 'Mini Test tổng hợp' : 'Part 5 tốc độ'}</h2>
+      ${isMini ? `<p>30 câu Part 5 + 2 đoạn Part 6 + 3 bài Part 7, chọn ngẫu nhiên. Chấm khi nộp bài, giống thi thật.</p>
+        <p class="small muted">Thời gian: 12' (P5) + 2'/đoạn P6 + 1'/câu P7.</p>`
+      : `<p>30 câu Part 5 ngẫu nhiên trong <b>10 phút</b> (20 giây/câu). Mục tiêu 800+: đúng ≥ 27/30 trong thời gian quy định.</p>`}
+      <button class="btn primary" id="go">▶ Bắt đầu</button></div>`;
+    document.getElementById('go').onclick = () => runTest(kind);
+  }
+
+  function runTest(kind) {
+    const isMini = kind === 'mini';
+    const p5 = shuffle(P5).slice(0, 30);
+    const p6 = isMini ? shuffle(PART6).slice(0, 2) : [];
+    const p7 = isMini ? shuffle(PART7).slice(0, 3) : [];
+    const nQ = 30 + p6.reduce((n, p) => n + p.questions.length, 0) + p7.reduce((n, p) => n + p.questions.length, 0);
+    const totalSec = isMini ? (12 * 60 + p6.length * 120 + p7.reduce((n, p) => n + p.questions.length, 0) * 60) : 600;
+
+    content.innerHTML = `<div class="card row" style="position:sticky;top:56px;z-index:15">
+        <b>${isMini ? 'Mini Test' : 'Part 5 tốc độ'}</b> · ${nQ} câu<div class="spacer"></div>
+        <span class="timer" id="timer"></span><button class="btn primary" id="submitAll">Nộp bài</button></div>
+      <div id="result"></div>
+      <h2 class="sec-title">Part 5</h2><div id="s5" class="exam"></div>
+      ${p6.map((p, i) => `<h2 class="sec-title">Part 6 – ${esc(p.title)}</h2><div class="reading-layout"><div class="passage-col">${p.texts.map(t => `<div class="passage"><div class="p-label">${esc(t.label)}</div>${t.html}</div>`).join('')}</div><div id="s6-${i}" class="exam"></div></div>`).join('')}
+      ${p7.map((p, i) => `<h2 class="sec-title">Part 7 – ${esc(p.type)}</h2><div class="reading-layout"><div class="passage-col">${p.texts.map(t => `<div class="passage"><div class="p-label">${esc(t.label)}</div>${t.html}</div>`).join('')}</div><div id="s7-${i}" class="exam"></div></div>`).join('')}`;
+
+    const submits = [];
+    const results = {};
+    let finished = 0;
+    const sections = [['s5', p5.map(q => Object.assign({}, q, { pre: '' }))]];
+    p6.forEach((p, i) => sections.push([`s6-${i}`, p.questions.map((q, k) => Object.assign({}, q, { num: `[${k + 1}]` }))]));
+    p7.forEach((p, i) => sections.push([`s7-${i}`, p.questions]));
+    sections.forEach(([id, qs]) => App.renderQuiz(document.getElementById(id), qs, {
+      instant: false,
+      registerSubmit: fn => submits.push(fn),
+      onFinish: (c, t) => { results[id] = [c, t]; finished++; if (finished === sections.length) done(); }
+    }));
+
+    let left = totalSec;
+    const tEl = document.getElementById('timer');
+    const tick = () => {
+      tEl.textContent = String(Math.floor(Math.max(left, 0) / 60)).padStart(2, '0') + ':' + String(Math.max(left, 0) % 60).padStart(2, '0');
+      tEl.classList.toggle('low', left <= 60);
+      if (left <= 0) { clearInterval(timerId); alert('Hết giờ! Bài sẽ được nộp.'); submitAll(); }
+      left--;
+    };
+    tick(); timerId = setInterval(tick, 1000);
+    const btn = document.getElementById('submitAll');
+    let submitted = false;
+    function submitAll() {
+      if (submitted) return;
+      submitted = true; btn.disabled = true; clearInterval(timerId);
+      submits.forEach(f => f());
+    }
+    btn.onclick = () => { if (confirm('Nộp bài?')) submitAll(); };
+
+    function done() {
+      const used = totalSec - Math.max(left, 0);
+      let c = 0, t = 0; Object.values(results).forEach(([a, b]) => { c += a; t += b; });
+      const p5r = results.s5;
+      const pct = Math.round(c / t * 100);
+      const h = Store.get('testHistory', []);
+      h.push({ at: Date.now(), kind, c, t, p5: p5r, sec: used });
+      Store.set('testHistory', h);
+      document.getElementById('result').innerHTML = `<div class="card">
+        <h2>Kết quả: ${c}/${t} (${pct}%)</h2>
+        <p>Part 5: <b>${p5r[0]}/${p5r[1]}</b>${isMini ? ` · Part 6+7: <b>${c - p5r[0]}/${t - p5r[1]}</b>` : ''} · Thời gian: ${Math.floor(used / 60)}' ${used % 60}"</p>
+        ${isMini ? `<p>Ước lượng Reading (rất thô, chỉ để tham khảo): <b>${estimate(pct)}</b></p>` : ''}
+        <p class="small muted">Cuộn xuống xem giải thích từng câu. Câu sai đã được thêm vào <a href="#wrong" onclick="document.querySelector('[data-tab=wrong]').click();return false;">Sổ lỗi sai</a>.</p>
+        <button class="btn" onclick="location.reload()">Làm bài mới</button></div>`;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }
+
+  function wrong() {
+    const w = Store.get('wrong', {});
+    const ids = Object.keys(w);
+    const gq = P5.filter(q => w[q.id]).sort((a, b) => (w[b.id].n || 1) - (w[a.id].n || 1));
+    const byPassage = PASS.map(p => ({ p, n: p.questions.filter(q => w[q.id]).length })).filter(x => x.n);
+    content.innerHTML = `<div class="card">
+      <p>Câu làm sai ở mọi trang sẽ vào đây. Một câu được <b>gỡ khỏi sổ khi bạn làm đúng 2 lần liên tiếp</b>. Hãy làm sổ này 2–3 lần/tuần.</p>
+      <div class="row"><span class="badge bad">${ids.length} câu</span><div class="spacer"></div><button class="btn sm" id="clear">Xóa sổ</button></div></div>
+      ${byPassage.length ? `<div class="card"><h3>📖 Part 6/7 cần làm lại</h3><ul>${byPassage.map(x => `<li><a href="reading.html#${x.p.id}">${esc(x.p.title)}</a> – sai ${x.n} câu</li>`).join('')}</ul></div>` : ''}
+      ${gq.length ? `<h3>✏️ Part 5 (${gq.length} câu – câu sai nhiều lần ở trên)</h3><div id="wq"></div>` : ''}
+      ${!ids.length ? '<div class="card">🎉 Sổ lỗi sai đang trống. Làm thêm bài tập nhé!</div>' : ''}`;
+    if (gq.length) App.renderQuiz(document.getElementById('wq'), gq.map(q => Object.assign({}, q, { pre: `${esc(q.topic)} · sai ${w[q.id].n || 1} lần` })), { instant: true });
+    document.getElementById('clear').onclick = () => { if (confirm('Xóa toàn bộ sổ lỗi sai?')) { Store.set('wrong', {}); wrong(); } };
+  }
+
+  function hist() {
+    const h = Store.get('testHistory', []).slice().reverse();
+    content.innerHTML = h.length ? `<div class="card table-wrap"><table>
+      <tr><th>Ngày</th><th>Loại</th><th>Điểm</th><th>Part 5</th><th>Thời gian</th></tr>
+      ${h.map(x => `<tr><td>${new Date(x.at).toLocaleString('vi-VN')}</td><td>${x.kind === 'mini' ? 'Mini Test' : 'P5 tốc độ'}</td><td><b>${x.c}/${x.t}</b> (${Math.round(x.c / x.t * 100)}%)</td><td>${x.p5 ? x.p5[0] + '/' + x.p5[1] : ''}</td><td>${Math.floor(x.sec / 60)}' ${x.sec % 60}"</td></tr>`).join('')}
+    </table></div>` : '<div class="card">Chưa có bài test nào.</div>';
+  }
+
+  const hh = location.hash.slice(1);
+  show(['mini', 'speed', 'wrong', 'history'].includes(hh) ? hh : 'mini');
+})();
+</script>
+</body>
+</html>

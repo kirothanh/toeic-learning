@@ -1,0 +1,301 @@
+/* TOEIC 800+ — shared helpers: storage, nav, quiz engine, TTS, SRS */
+(function () {
+  'use strict';
+  const PREFIX = 'toeic800:';
+
+  const Store = {
+    get(key, def) {
+      try {
+        const v = localStorage.getItem(PREFIX + key);
+        return v == null ? def : JSON.parse(v);
+      } catch (e) { return def; }
+    },
+    set(key, val) {
+      try { localStorage.setItem(PREFIX + key, JSON.stringify(val)); } catch (e) { /* ignore */ }
+    },
+    exportAll() {
+      const out = {};
+      try {
+        for (let i = 0; i < localStorage.length; i++) {
+          const k = localStorage.key(i);
+          if (k && k.startsWith(PREFIX)) out[k] = localStorage.getItem(k);
+        }
+      } catch (e) { /* ignore */ }
+      return out;
+    },
+    importAll(obj) {
+      Object.keys(obj).forEach(k => {
+        if (k.startsWith(PREFIX)) { try { localStorage.setItem(k, obj[k]); } catch (e) { /* ignore */ } }
+      });
+    }
+  };
+
+  /* ---------- Theme ---------- */
+  function applyTheme() {
+    const t = Store.get('theme', null);
+    if (t) document.documentElement.setAttribute('data-theme', t);
+  }
+  applyTheme();
+
+  /* ---------- Nav ---------- */
+  const NAV = [
+    ['index.html', '🗺️ Lộ trình'],
+    ['vocab.html', '📚 Từ vựng'],
+    ['grammar.html', '✏️ Ngữ pháp P5'],
+    ['reading.html', '📖 Part 6 & 7'],
+    ['writing.html', '📝 Writing'],
+    ['test.html', '⏱️ Mini Test & Sổ lỗi sai']
+  ];
+  function renderNav() {
+    const here = (location.pathname.split('/').pop() || 'index.html');
+    const header = document.createElement('header');
+    header.className = 'topbar';
+    header.innerHTML = `<div class="topbar-inner">
+      <a class="brand" href="index.html">TOEIC <span>800+</span></a>
+      <nav class="nav">${NAV.map(([href, label]) =>
+        `<a href="${href}" class="${href === here ? 'active' : ''}">${label}</a>`).join('')}</nav>
+      <button class="theme-btn" title="Đổi giao diện sáng/tối" id="themeBtn">🌓</button>
+    </div>`;
+    document.body.prepend(header);
+    header.querySelector('#themeBtn').onclick = () => {
+      const cur = document.documentElement.getAttribute('data-theme');
+      const isDark = cur ? cur === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      const next = isDark ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      Store.set('theme', next);
+    };
+    const f = document.createElement('footer');
+    f.innerHTML = 'Tiến độ được lưu trong trình duyệt (localStorage). Vào <a href="index.html#backup">Lộ trình → Sao lưu</a> để xuất/nhập dữ liệu.';
+    document.body.appendChild(f);
+  }
+
+  /* ---------- Utils ---------- */
+  function shuffle(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+  function todayStr(d) {
+    d = d || new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+
+  /* ---------- Text-to-speech ---------- */
+  function speak(text) {
+    try {
+      if (!('speechSynthesis' in window)) return;
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = 'en-US';
+      u.rate = 0.9;
+      const voices = speechSynthesis.getVoices();
+      const v = voices.find(v => /en[-_]US/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang));
+      if (v) u.voice = v;
+      speechSynthesis.speak(u);
+    } catch (e) { /* ignore */ }
+  }
+
+  /* ---------- Result tracking & wrong-answer notebook ---------- */
+  function recordResult(qid, correct) {
+    // daily activity log (used for streak)
+    const log = Store.get('activity', {});
+    const day = todayStr();
+    log[day] = log[day] || { q: 0, c: 0 };
+    log[day].q++; if (correct) log[day].c++;
+    Store.set('activity', log);
+    if (!qid) return;
+    const wrong = Store.get('wrong', {});
+    if (correct) {
+      if (wrong[qid]) {
+        wrong[qid].streak = (wrong[qid].streak || 0) + 1;
+        if (wrong[qid].streak >= 2) delete wrong[qid]; // đúng 2 lần liên tiếp → gỡ khỏi sổ
+      }
+    } else {
+      wrong[qid] = { t: Date.now(), streak: 0, n: ((wrong[qid] && wrong[qid].n) || 0) + 1 };
+    }
+    Store.set('wrong', wrong);
+    const ans = Store.get('answered', {});
+    ans[qid] = correct ? 1 : 0;
+    Store.set('answered', ans);
+  }
+
+  /**
+   * Render a multiple-choice quiz.
+   * questions: [{id, q, o:[...], a: index, e: explanation, pre?: html shown above}]
+   * opts: {instant: true|false, onFinish(correct,total), numberFrom: 1, scoreKey}
+   */
+  function renderQuiz(container, questions, opts) {
+    opts = Object.assign({ instant: true, numberFrom: 1 }, opts || {});
+    container.innerHTML = '';
+    const state = questions.map(() => ({ chosen: null, done: false }));
+    let doneCount = 0, correctCount = 0;
+
+    const list = document.createElement('div');
+    container.appendChild(list);
+
+    questions.forEach((q, idx) => {
+      const card = document.createElement('div');
+      card.className = 'q';
+      card.innerHTML = `${q.pre ? `<div class="small muted" style="margin-bottom:6px">${q.pre}</div>` : ''}
+        <div class="q-head"><span class="q-num">${q.num || (opts.numberFrom + idx)}</span><div class="q-text">${q.q}</div></div>
+        <div class="opts"></div><div class="expl" hidden></div>`;
+      const optsEl = card.querySelector('.opts');
+      const expl = card.querySelector('.expl');
+      const buttons = q.o.map((o, i) => {
+        const b = document.createElement('button');
+        b.className = 'opt';
+        b.innerHTML = `<b>(${'ABCD'[i]})</b> ${o}`;
+        b.onclick = () => choose(i);
+        optsEl.appendChild(b);
+        return b;
+      });
+      function choose(i) {
+        const st = state[idx];
+        if (st.done) return;
+        st.chosen = i;
+        buttons.forEach((b, j) => b.classList.toggle('selected', j === i));
+        if (opts.instant) reveal();
+        else updateBar();
+      }
+      function reveal() {
+        const st = state[idx];
+        if (st.done) return;
+        st.done = true;
+        doneCount++;
+        const ok = st.chosen === q.a;
+        if (ok) correctCount++;
+        recordResult(q.id, ok);
+        if (opts.onAnswer) opts.onAnswer(q, ok);
+        buttons.forEach((b, j) => {
+          b.disabled = true;
+          b.classList.remove('selected');
+          if (j === q.a) b.classList.add('correct');
+          else if (j === st.chosen) b.classList.add('wrong');
+        });
+        expl.hidden = false;
+        const head = st.chosen == null ? '<span class="res-bad">Chưa trả lời.</span>'
+          : ok ? '<span class="res-ok">✔ Chính xác!</span>' : `<span class="res-bad">✘ Sai.</span> Đáp án đúng: <b>(${'ABCD'[q.a]})</b>.`;
+        expl.innerHTML = `${head} ${q.e ? '<br>' + q.e : ''}`;
+        updateBar();
+        if (doneCount === questions.length) finish();
+      }
+      state[idx].reveal = reveal;
+      list.appendChild(card);
+    });
+
+    const bar = document.createElement('div');
+    bar.className = 'scorebar';
+    bar.innerHTML = `<span class="sb-text"></span><div class="progress"><div></div></div>
+      ${opts.instant ? '' : '<button class="btn primary sb-submit">Nộp bài</button>'}
+      <button class="btn sb-retry">Làm lại</button>`;
+    container.appendChild(bar);
+    const sbText = bar.querySelector('.sb-text');
+    const prog = bar.querySelector('.progress > div');
+    bar.querySelector('.sb-retry').onclick = () => renderQuiz(container, opts.reshuffle ? shuffle(questions) : questions, opts);
+    const submitBtn = bar.querySelector('.sb-submit');
+    if (submitBtn) submitBtn.onclick = () => {
+      const unanswered = state.filter(s => s.chosen == null).length;
+      if (unanswered && !confirm(`Còn ${unanswered} câu chưa làm. Vẫn nộp bài?`)) return;
+      state.forEach(s => s.reveal());
+      submitBtn.disabled = true;
+    };
+    if (opts.registerSubmit) opts.registerSubmit(() => { state.forEach(s => s.reveal()); if (submitBtn) submitBtn.disabled = true; });
+
+    function updateBar() {
+      if (opts.instant) {
+        sbText.innerHTML = `Đã làm <b>${doneCount}/${questions.length}</b> · Đúng <b>${correctCount}</b>`;
+        prog.style.width = (doneCount / questions.length * 100) + '%';
+      } else {
+        const chosen = state.filter(s => s.chosen != null).length;
+        const finished = doneCount === questions.length;
+        sbText.innerHTML = finished
+          ? `Kết quả: <b>${correctCount}/${questions.length}</b> (${Math.round(correctCount / questions.length * 100)}%)`
+          : `Đã chọn <b>${chosen}/${questions.length}</b>`;
+        prog.style.width = ((finished ? doneCount : chosen) / questions.length * 100) + '%';
+      }
+    }
+    function finish() {
+      const pct = Math.round(correctCount / questions.length * 100);
+      if (opts.scoreKey) {
+        const scores = Store.get('scores', {});
+        const prev = scores[opts.scoreKey];
+        scores[opts.scoreKey] = { c: correctCount, t: questions.length, best: Math.max(pct, prev ? prev.best : 0), at: Date.now() };
+        Store.set('scores', scores);
+      }
+      sbText.innerHTML = `Hoàn thành: <b>${correctCount}/${questions.length}</b> (${pct}%) ${pct >= 90 ? '🔥 Xuất sắc!' : pct >= 75 ? '👍 Tốt, xem lại câu sai nhé.' : '💪 Đọc lại lý thuyết rồi làm lại!'}`;
+      if (opts.onFinish) opts.onFinish(correctCount, questions.length);
+    }
+    updateBar();
+  }
+
+  /* ---------- SRS (simplified SM-2) ---------- */
+  const DAY = 86400000;
+  const SRS = {
+    load() { return Store.get('srs', {}); },
+    save(d) { Store.set('srs', d); },
+    key(setId, idx) { return setId + ':' + idx; },
+    // rating: 0 = Quên, 1 = Khó, 2 = Nhớ, 3 = Dễ
+    next(card, rating) {
+      const c = Object.assign({ i: 0, e: 2.5, r: 0, l: 0 }, card);
+      if (rating === 0) {
+        c.r = 0; c.i = 0; c.l++; c.e = Math.max(1.3, c.e - 0.2);
+        c.d = Date.now() + 60 * 1000; // ôn lại trong phiên
+        return c;
+      }
+      if (rating === 1) { c.i = c.r === 0 ? 1 : Math.max(1, Math.round(c.i * 1.2)); c.e = Math.max(1.3, c.e - 0.15); }
+      if (rating === 2) { c.i = c.r === 0 ? 1 : c.r === 1 ? 3 : Math.round(c.i * c.e); }
+      if (rating === 3) { c.i = c.r === 0 ? 4 : Math.round(c.i * c.e * 1.3); c.e += 0.15; }
+      c.r++;
+      // due at 4 AM of the target day so cards are ready in the morning
+      const due = new Date(Date.now() + c.i * DAY);
+      due.setHours(4, 0, 0, 0);
+      c.d = due.getTime();
+      return c;
+    },
+    preview(card, rating) {
+      const n = SRS.next(card || {}, rating);
+      if (rating === 0) return '<1 phút';
+      return n.i + ' ngày';
+    },
+    level(card) {
+      if (!card) return 0;
+      if (card.i >= 21) return 4;
+      if (card.i >= 7) return 3;
+      if (card.i >= 2) return 2;
+      return 1;
+    }
+  };
+
+  /* Shuffle answer options deterministically by question id (stable across visits),
+     so the correct answer isn't predictable by position. Ordered options like [1]..[4] are kept. */
+  function shuffleOptions(q) {
+    if (q._shuf || !q.id || q.o.some(o => /^\[\d\]$/.test(o))) return q;
+    let h = 2166136261;
+    for (const ch of q.id) h = Math.imul(h ^ ch.charCodeAt(0), 16777619) >>> 0;
+    h = h || 1;
+    const rnd = () => { h ^= h << 13; h >>>= 0; h ^= h >>> 17; h ^= h << 5; h >>>= 0; return h / 4294967296; };
+    const idx = q.o.map((_, i) => i);
+    for (let i = idx.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [idx[i], idx[j]] = [idx[j], idx[i]]; }
+    q.o = idx.map(i => q.o[i]);
+    q.a = idx.indexOf(q.a);
+    q._shuf = 1;
+    return q;
+  }
+
+  /* On narrow screens side lists scroll horizontally: keep the active item visible */
+  function revealActive(listEl) {
+    try {
+      const a = listEl && listEl.querySelector('.active');
+      if (a && window.innerWidth <= 820) listEl.scrollLeft = a.offsetLeft - listEl.offsetLeft - 16;
+    } catch (e) { /* ignore */ }
+  }
+
+  window.App = { revealActive, Store, renderNav, shuffle, esc, speak, recordResult, renderQuiz, SRS, todayStr, shuffleOptions };
+  document.addEventListener('DOMContentLoaded', renderNav);
+})();

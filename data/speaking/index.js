@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-05",
+  "dialogues": [
+   {
+    "id": "2026-12-05-1",
+    "title": "Leaving a Message for Mr. Park",
+    "field": "Phone calls",
+    "fieldVi": "Gọi điện thoại",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hoa gọi điện đến một công ty thiết kế để gặp ông Park nhưng ông không có mặt.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-05-2",
+    "title": "Exchanging a Sweater",
+    "field": "Shopping",
+    "fieldVi": "Mua sắm",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Mia trả lại một chiếc áo len bị chật và cuối cùng đổi sang màu khác.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-05-3",
+    "title": "The Weekly Launch Meeting",
+    "field": "Meetings",
+    "fieldVi": "Họp hành",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Priya chủ trì cuộc họp dự án hằng tuần và bàn với Carlos về việc ra mắt ứng dụng bị trễ.",
+    "lines": 15,
+    "phrases": 9
+   },
+   {
+    "id": "2026-12-05-4",
+    "title": "Opening a Savings Account",
+    "field": "Banking & Money",
+    "fieldVi": "Ngân hàng – Tiền bạc",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Anna đến ngân hàng mở tài khoản tiết kiệm vì vừa bắt đầu công việc mới.",
+    "lines": 13,
+    "phrases": 8
+   },
+   {
+    "id": "2026-12-05-5",
+    "title": "A Marketing Job Interview",
+    "field": "Job interview",
+    "fieldVi": "Phỏng vấn xin việc",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Daniel được bà Chen phỏng vấn cho vị trí điều phối marketing tại một thương hiệu phong cách sống.",
+    "lines": 22,
+    "phrases": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "dialogues": [
    {

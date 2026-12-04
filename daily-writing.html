@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viết mỗi ngày</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .day-cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+  .scard { text-align: left; cursor: pointer; font: inherit; color: var(--text); }
+  .scard:hover { border-color: var(--primary); }
+  .scard h3 { margin: 6px 0; }
+  .lgroup h3 { margin: 14px 0 6px; font-size: 1rem; }
+  .lrow { border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; background: var(--surface); }
+  .lrow .usage { font-size: .92rem; margin-top: 4px; }
+  .lrow .ex { font-family: Georgia, serif; color: var(--muted); font-size: .95rem; margin-top: 4px; }
+  .struct li { margin-bottom: 6px; }
+  .comb { margin-bottom: 16px; }
+  .comb textarea { width: 100%; min-height: 60px; font: inherit; padding: 8px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); box-sizing: border-box; }
+  .draft-row { display: flex; gap: 8px; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); padding: 8px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1 class="page-title">🖊️ Viết mỗi ngày</h1>
+  <p class="subtitle">Mỗi ngày 3 bài viết mẫu ở các chủ đề khác nhau · <b>cụm liên kết</b> được tô màu theo chức năng, bấm vào để xem cách dùng · luyện nối câu · rồi tự viết bài của bạn.</p>
+  <div class="layout-side">
+    <div>
+      <div class="row" style="margin-bottom:8px"><label class="small"><input type="checkbox" id="todoOnly"> Chưa viết</label></div>
+      <div class="side-list" id="list"></div>
+    </div>
+    <div id="detail"></div>
+  </div>
+</main>
+<script src="assets/app.js"></script>
+<script src="assets/daily.js"></script>
+<script src="data/dwriting/index.js"></script>
+<script>
+(function () {
+  const { Store, esc } = App;
+  const INDEX = window.DWRITING_INDEX || [];
+  const META = [];
+  INDEX.forEach(d => d.pieces.forEach(p => META.push(Object.assign({ date: d.date }, p))));
+  const FUNC_ORDER = ['addition', 'contrast', 'cause', 'example', 'sequence', 'conclusion', 'emphasis', 'reference'];
+  let current = location.hash.slice(1) || null;
+
+  const drafts = () => Store.get('dwDrafts', {});
+  function saveDraft(id, patch) {
+    const d = drafts();
+    d[id] = Object.assign(d[id] || {}, patch, { at: Date.now() });
+    Store.set('dwDrafts', d);
+  }
+  const wc = t => (t.match(/[A-Za-z0-9'’-]+/g) || []).length;
+
+  const todo = document.getElementById('todoOnly');
+  todo.checked = Store.get('dwTodoOnly', false);
+  todo.onchange = () => { Store.set('dwTodoOnly', todo.checked); renderList(); };
+
+  function renderList() {
+    const d = drafts();
+    Daily.renderSide({
+      el: document.getElementById('list'), index: INDEX, listKey: 'pieces', current,
+      filter: p => !todo.checked || !(d[p.id] && d[p.id].done),
+      label: p => `${esc(p.title)}<br><span class="small muted">${esc(p.typeVi)} · ${p.level}</span>`,
+      isDone: id => d[id] && d[id].done ? '<span class="badge ok">✔</span>' : (d[id] && d[id].text ? '<span class="badge">✎</span>' : ''),
+      onGo: go
+    });
+  }
+  function go(id) {
+    current = id;
+    history.replaceState(null, '', id ? '#' + id : location.pathname);
+    try { speechSynthesis.cancel(); } catch (e) {}
+    renderList(); render();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  /* ---------- overview ---------- */
+  function renderOverview() {
+    const el = document.getElementById('detail');
+    if (!INDEX.length) { el.innerHTML = '<div class="card">Chưa có bài nào. Bài mới được tạo tự động lúc 0h mỗi đêm.</div>'; return; }
+    const d = drafts(), day = INDEX[0];
+    const mine = META.filter(m => d[m.id] && d[m.id].text);
+    el.innerHTML = `<div class="card"><h2 style="margin:0">Bài ngày ${Daily.fmtDate(day.date)}</h2>
+        <span class="small muted">Đã viết ${day.pieces.filter(p => d[p.id] && d[p.id].done).length}/3 hôm nay · tổng ${META.filter(m => d[m.id] && d[m.id].done).length}/${META.length} bài</span></div>
+      <div class="day-cards">${day.pieces.map(p => `<button class="card scard" data-go="${p.id}">
+        <div class="row"><span class="badge pri">${esc(p.typeVi)}</span><span class="badge">${p.level}</span>${d[p.id] && d[p.id].done ? '<span class="badge ok">✔ Đã viết</span>' : ''}</div>
+        <h3>${esc(p.title)}</h3>
+        <p class="small muted" style="margin:0">${esc(p.summaryVi)}</p>
+        <p class="small muted" style="margin:6px 0 0">Chủ đề: ${esc(p.topic)} · ${p.words} chữ · ${p.linkers} cụm liên kết</p>
+      </button>`).join('')}</div>
+      <div class="card small"><b>💡 Cách học hiệu quả</b><ol style="margin-bottom:0">
+        <li>Đọc bài mẫu, để ý các cụm tô màu: mỗi màu là một <b>chức năng</b> (thêm ý, đối lập, nguyên nhân…).</li>
+        <li>Đọc phần <b>"Vì sao bài này mạch lạc"</b> để thấy bố cục từng đoạn.</li>
+        <li>Làm bài tập nối câu, rồi <b>tự viết bài</b> và cố dùng hết các cụm trong danh sách gợi ý.</li>
+        <li>Bấm <b>"Copy để nhờ AI chấm"</b> và dán vào Claude để được sửa bài.</li></ol></div>
+      <div class="card"><h2 style="margin-top:0">📒 Bài của tôi (${mine.length})</h2>
+        ${mine.length ? mine.map(m => `<div class="draft-row"><span><b>${esc(m.title)}</b><br><span class="small muted">${Daily.fmtDate(m.date)} · ${wc(d[m.id].text)} chữ</span></span>
+          <span>${d[m.id].done ? '<span class="badge ok">✔ Xong</span>' : '<span class="badge">Nháp</span>'} <button class="btn sm" data-go="${m.id}">Mở</button></span></div>`).join('')
+          : '<p class="muted small">Bạn chưa viết bài nào.</p>'}</div>`;
+    el.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
+  }
+
+  /* ---------- one piece ---------- */
+  function render() {
+    Daily.hidePop();
+    if (!current) { renderOverview(); return; }
+    const meta = META.find(m => m.id === current);
+    if (!meta) { current = null; renderOverview(); return; }
+    const el = document.getElementById('detail');
+    el.innerHTML = '<div class="card muted">Đang tải…</div>';
+    Daily.loadDay('dwriting', meta.date).then(day => {
+      const p = day.pieces.find(x => x.id === current);
+      if (p) renderPiece(meta, p, day.funcs);
+    }).catch(() => { el.innerHTML = '<div class="card">Không tải được bài này.</div>'; });
+  }
+
+  function renderPiece(meta, p, FUNCS) {
+    const el = document.getElementById('detail');
+    const L = {};
+    p.linkers.forEach(l => L[l.key] = l);
+    const funcsUsed = FUNC_ORDER.filter(f => p.linkers.some(l => l.func === f));
+    const body = p.paragraphs.map(t => '<p>' + Daily.markup(t, (shown, key) =>
+      `<button class="lk f-${L[key] ? L[key].func : 'reference'}" data-pop data-k="${esc(key)}">${shown}</button>`) + '</p>').join('');
+    const srsKeys = p.linkers.map(l => 'wp:' + l.key);
+    const have = Daily.inSrs(srsKeys);
+    const idx = META.findIndex(m => m.id === p.id);
+    const prev = META[idx + 1], next = META[idx - 1];
+    const dr = drafts()[p.id] || {};
+
+    el.innerHTML = `
+      <div class="card">
+        <div class="row"><span class="badge pri">${esc(p.typeVi)}</span><span class="badge">${p.level}</span><span class="badge">${esc(p.topic)}</span><span class="small muted">${meta.words} chữ</span></div>
+        <h2 style="margin:10px 0 6px">${esc(p.title)}</h2>
+        <div class="note small"><b>Tình huống của bài mẫu:</b> ${esc(p.context)}</div>
+        <div class="row" style="margin-top:8px">
+          <button class="btn sm" id="play">🔊 Nghe bài</button><button class="btn sm" id="stop">⏹ Dừng</button>
+          <button class="btn sm" id="sum">🇻🇳 Tóm tắt</button><button class="btn sm" id="plainBtn">👁️ Ẩn tô màu</button>
+        </div>
+        <div id="sumBox" class="note" hidden>${esc(p.summaryVi)}</div>
+      </div>
+      <div class="card"><div class="legend">${funcsUsed.map(f => `<span class="lk f-${f}">${esc(FUNCS[f])}</span>`).join('')}</div></div>
+      <div class="card prose" id="prose">${body}</div>
+
+      <div class="card"><h2 style="margin-top:0">🧩 Vì sao bài này mạch lạc</h2>
+        <ol class="struct">${p.structure.map(s => `<li>${esc(s)}</li>`).join('')}</ol></div>
+
+      <div class="card">
+        <div class="row"><h2 style="margin:0">🔗 Cụm liên kết (${p.linkers.length})</h2><div class="spacer"></div>
+          <button class="btn primary sm" id="addSrs">${have === srsKeys.length ? '✔ Đã có trong SRS' : `➕ Thêm ${srsKeys.length - have} cụm vào SRS`}</button></div>
+        ${funcsUsed.map(f => `<div class="lgroup"><h3><span class="lk f-${f}" style="cursor:default">${esc(FUNCS[f])}</span></h3>
+          ${p.linkers.filter(l => l.func === f).map(l => `<div class="lrow">
+            <div class="row" style="gap:8px"><b>${esc(l.phrase)}</b><span style="color:var(--primary);font-weight:600">🇻🇳 ${esc(l.vi)}</span>
+              <button class="speak" data-say="${esc(Daily.plain(l.example || l.phrase))}" style="width:28px;height:28px;font-size:.8rem">🔊</button></div>
+            <div class="usage">📐 ${esc(l.usage)}</div>
+            ${l.alternatives && l.alternatives.length ? `<div class="small">≈ ${l.alternatives.map(a => `<span class="alt">${esc(a)}</span>`).join('')}</div>` : ''}
+            ${l.example ? `<div class="ex">“${esc(l.example)}”</div>` : ''}
+          </div>`).join('')}</div>`).join('')}
+      </div>
+
+      <h2 style="margin-top:22px">📝 Chọn từ nối đúng</h2>
+      <div id="choose"></div>
+
+      <h2 style="margin-top:22px">🧷 Nối hai câu thành một</h2>
+      <div class="card" id="combine">${p.combine.map((c, i) => `<div class="comb" data-i="${i}">
+        <div><b>${i + 1}.</b> ${esc(c.a)} <span class="muted">+</span> ${esc(c.b)}</div>
+        <div class="small muted" style="margin:4px 0">Dùng: <b>${esc(c.use)}</b></div>
+        <textarea placeholder="Viết câu đã nối của bạn…"></textarea>
+        <div class="row"><button class="btn sm primary" data-check>Kiểm tra</button><button class="btn sm" data-show>Xem đáp án mẫu</button></div>
+        <div class="small" data-res></div></div>`).join('')}</div>
+
+      <h2 style="margin-top:22px">✍️ Đến lượt bạn</h2>
+      <div class="card">
+        <p style="margin-top:0"><b>${esc(p.task.prompt)}</b></p>
+        <p class="small muted">🇻🇳 ${esc(p.task.promptVi)} · Độ dài: ${p.task.words[0]}–${p.task.words[1]} chữ</p>
+        <div class="small" style="margin-bottom:6px">Cố gắng dùng các cụm sau (tự tích ✔ khi bạn dùng):</div>
+        <div class="check-list" id="targets">${p.task.targets.map(t => `<span data-t="${esc(t)}">${esc(t)}</span>`).join('')}</div>
+        <textarea class="writebox" id="mine" placeholder="Viết bài của bạn ở đây… (tự lưu)" style="margin-top:10px">${esc(dr.text || '')}</textarea>
+        <div class="row" style="margin-top:8px"><span id="count" class="small muted"></span><div class="spacer"></div>
+          <button class="btn" id="copyAI">🤖 Copy để nhờ AI chấm</button><button class="btn primary" id="done">${dr.done ? '✔ Đã viết xong' : '✅ Đánh dấu đã viết xong'}</button></div>
+        <div id="copyMsg" class="small muted"></div>
+      </div>
+
+      <div class="row" style="margin-top:14px">
+        ${prev ? `<button class="btn" data-nav="${prev.id}">← ${esc(prev.title)}</button>` : ''}<div class="spacer"></div>
+        ${next ? `<button class="btn primary" data-nav="${next.id}">${esc(next.title)} →</button>` : ''}</div>`;
+
+    // popovers
+    el.querySelectorAll('#prose .lk').forEach(b => b.onclick = e => {
+      e.stopPropagation();
+      const l = L[b.dataset.k];
+      if (!l) return;
+      Daily.showPop(b, `<div class="row" style="gap:6px"><span class="pt">${esc(l.phrase)}</span><span class="lk f-${l.func}" style="cursor:default;font-size:.8rem">${esc(l.funcVi || FUNCS[l.func])}</span></div>
+        <div style="color:var(--primary);font-weight:600;margin-top:4px">🇻🇳 ${esc(l.vi)}</div>
+        <div style="margin-top:4px">📐 ${esc(l.usage)}</div>
+        ${l.alternatives && l.alternatives.length ? `<div class="small" style="margin-top:4px">≈ ${l.alternatives.map(a => `<span class="alt">${esc(a)}</span>`).join('')}</div>` : ''}`);
+    });
+    el.querySelectorAll('.lrow [data-say]').forEach(b => b.onclick = () => App.speak(b.dataset.say));
+    el.querySelectorAll('[data-nav]').forEach(b => b.onclick = () => go(b.dataset.nav));
+    document.getElementById('sum').onclick = () => { const x = document.getElementById('sumBox'); x.hidden = !x.hidden; };
+    document.getElementById('plainBtn').onclick = e => {
+      const pr = document.getElementById('prose');
+      pr.classList.toggle('plain-marks');
+      e.target.textContent = pr.classList.contains('plain-marks') ? '👁️ Hiện tô màu' : '👁️ Ẩn tô màu';
+    };
+    document.getElementById('play').onclick = () => readAloud(p.paragraphs.map(Daily.plain).join(' '));
+    document.getElementById('stop').onclick = () => { try { speechSynthesis.cancel(); } catch (e) {} };
+
+    document.getElementById('addSrs').onclick = e => {
+      const n = Daily.addToSrs(p.linkers.map(l => ({
+        key: 'wp:' + l.key, w: l.phrase, pos: l.funcVi || FUNCS[l.func], vi: l.vi, ex: l.example || l.phrase,
+        note: [l.usage, l.alternatives && l.alternatives.length ? '≈ ' + l.alternatives.join(', ') : ''].filter(Boolean).join(' · ')
+      })), p.id);
+      e.target.textContent = n ? `✔ Đã thêm ${n} cụm – ôn ở tab Từ vựng` : '✔ Đã có trong SRS';
+    };
+
+    // choose-the-linker MCQ
+    const qs = p.choose.map((q, i) => {
+      const sq = App.shuffleOptions({ id: `${p.id}-c${i}`, q: esc(q.q).replace('____', '<b>_____</b>'), o: q.o.map(esc), a: q.a, e: esc(q.e) });
+      delete sq.id;
+      return sq;
+    });
+    App.renderQuiz(document.getElementById('choose'), qs, { instant: true, scoreKey: 'dw:' + p.id });
+
+    // combine sentences
+    el.querySelectorAll('.comb').forEach(box => {
+      const c = p.combine[+box.dataset.i];
+      const ta = box.querySelector('textarea'), res = box.querySelector('[data-res]');
+      const sample = () => `<br>Đáp án mẫu: ${c.answers.map(a => `<b>${esc(a)}</b>`).join(' / ')}<br>${esc(c.e)}`;
+      box.querySelector('[data-check]').onclick = () => {
+        const v = ta.value.trim();
+        if (!v) { res.innerHTML = 'Hãy viết câu trước.'; return; }
+        const exact = c.answers.some(a => Daily.norm(a) === Daily.norm(v));
+        const used = Daily.containsPhrase(v, c.use);
+        res.innerHTML = exact ? `<span class="res-ok">✔ Chính xác!</span> ${esc(c.e)}`
+          : used ? `<span class="res-ok">✔ Bạn đã dùng "${esc(c.use)}".</span> So sánh với câu mẫu để kiểm tra dấu câu và trật tự từ:${sample()}`
+          : `<span class="res-bad">✘ Câu của bạn chưa dùng "${esc(c.use)}".</span>${sample()}`;
+        App.recordResult(null, exact || used);
+      };
+      box.querySelector('[data-show]').onclick = () => { res.innerHTML = sample().slice(4); };
+    });
+
+    // your turn
+    const ta = document.getElementById('mine');
+    const update = () => {
+      const v = ta.value, n = wc(v);
+      let used = 0;
+      document.querySelectorAll('#targets [data-t]').forEach(s => { const ok = Daily.containsPhrase(v, s.dataset.t); s.classList.toggle('done', ok); if (ok) used++; });
+      const [lo, hi] = p.task.words;
+      document.getElementById('count').innerHTML = `${n} chữ ${n < lo ? `(cần thêm ${lo - n})` : n > hi ? '(hơi dài)' : '✔'} · đã dùng ${used}/${p.task.targets.length} cụm`;
+    };
+    let t;
+    ta.oninput = () => { update(); clearTimeout(t); t = setTimeout(() => { saveDraft(p.id, { text: ta.value }); renderList(); }, 600); };
+    update();
+    document.getElementById('done').onclick = e => {
+      if (wc(ta.value) < 30) { alert('Hãy viết bài trước khi đánh dấu xong nhé.'); return; }
+      saveDraft(p.id, { text: ta.value, done: true });
+      App.recordResult(null, true);
+      e.target.textContent = '✔ Đã viết xong';
+      renderList();
+    };
+    document.getElementById('copyAI').onclick = () => {
+      const txt = `Bạn là giáo viên tiếng Anh. Hãy chấm và sửa bài viết của tôi (trình độ khoảng B1–B2, đang luyện viết mạch lạc).
+
+ĐỀ BÀI: ${p.task.prompt}
+Độ dài yêu cầu: ${p.task.words[0]}–${p.task.words[1]} chữ.
+Các cụm liên kết tôi cần luyện: ${p.task.targets.join(', ')}
+
+BÀI CỦA TÔI:
+${ta.value}
+
+Hãy trả lời bằng tiếng Việt:
+1. Điểm ước lượng /10 cho: mạch lạc & liên kết, ngữ pháp, từ vựng, hoàn thành yêu cầu đề.
+2. Nhận xét cách tôi dùng từ nối và cụm liên kết: dùng đúng chưa, đúng dấu câu chưa, chỗ nào nên thêm hoặc thay.
+3. Liệt kê từng lỗi sai: câu gốc → câu sửa → giải thích ngắn.
+4. Viết lại bài của tôi thành một bản tốt hơn, giữ ý của tôi, in đậm các cụm liên kết.`;
+      const ok = () => document.getElementById('copyMsg').textContent = '✔ Đã copy. Mở claude.ai và dán vào (Ctrl+V).';
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).then(ok, () => fallbackCopy(txt, ok)); else fallbackCopy(txt, ok);
+    };
+  }
+  function fallbackCopy(txt, ok) {
+    const t = document.createElement('textarea'); t.value = txt; document.body.appendChild(t); t.select();
+    try { document.execCommand('copy'); ok(); } catch (e) { alert('Không copy được, hãy chọn và copy thủ công.'); }
+    t.remove();
+  }
+  function readAloud(text) {
+    if (!('speechSynthesis' in window)) return;
+    speechSynthesis.cancel();
+    const parts = text.match(/[^.!?]+[.!?]+["”’)]*|\S[^.!?]*$/g) || [text];
+    const voices = speechSynthesis.getVoices();
+    const v = voices.find(x => /en[-_]US/i.test(x.lang)) || voices.find(x => /^en/i.test(x.lang));
+    parts.forEach(s => { const u = new SpeechSynthesisUtterance(s.trim()); u.lang = 'en-US'; u.rate = 0.95; if (v) u.voice = v; speechSynthesis.speak(u); });
+  }
+
+  renderList();
+  render();
+})();
+</script>
+</body>
+</html>

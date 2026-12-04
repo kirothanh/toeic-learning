@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speaking</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .day-cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+  .scard { text-align: left; cursor: pointer; font: inherit; color: var(--text); }
+  .scard:hover { border-color: var(--primary); }
+  .scard h3 { margin: 6px 0; }
+  .modes { display: flex; flex-wrap: wrap; gap: 6px; }
+  .modes button.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .panel { position: sticky; bottom: 10px; z-index: 5; margin-top: 12px; }
+  .prow { border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; background: var(--surface); }
+  .prow .ex { font-family: Georgia, serif; color: var(--muted); font-size: .95rem; margin-top: 4px; }
+  .fill-item { margin-bottom: 12px; }
+  .fill-item input { min-width: 180px; }
+  .fill-item .ok { border-color: var(--ok); background: var(--ok-soft); }
+  .fill-item .bad { border-color: var(--bad); background: var(--bad-soft); }
+  .rec audio { height: 32px; vertical-align: middle; max-width: 100%; }
+</style>
+</head>
+<body>
+<main>
+  <h1 class="page-title">🗣️ Speaking</h1>
+  <p class="subtitle">Mỗi ngày 5 đoạn hội thoại (ngắn, vừa, dài) ở nhiều tình huống · <span class="ph" style="cursor:default">cụm hay dùng</span> được in đậm · nghe, shadowing, nhập vai, ghi âm giọng bạn.</p>
+  <div class="layout-side">
+    <div>
+      <div class="row" style="margin-bottom:8px"><label class="small"><input type="checkbox" id="todoOnly"> Chưa luyện</label></div>
+      <div class="side-list" id="list"></div>
+    </div>
+    <div id="detail"></div>
+  </div>
+</main>
+<script src="assets/app.js"></script>
+<script src="assets/daily.js"></script>
+<script src="data/speaking/index.js"></script>
+<script>
+(function () {
+  const { Store, esc } = App;
+  const INDEX = window.SPEAKING_INDEX || [];
+  const META = [];
+  INDEX.forEach(d => d.dialogues.forEach(x => META.push(Object.assign({ date: d.date }, x))));
+  const LEN_VI = { short: 'Ngắn', medium: 'Vừa', long: 'Dài' };
+  let current = location.hash.slice(1) || null;
+
+  const doneMap = () => Store.get('spDone', {});
+  function markDone(id, patch) { const m = doneMap(); m[id] = Object.assign(m[id] || {}, patch, { at: Date.now() }); Store.set('spDone', m); renderList(); }
+
+  const todo = document.getElementById('todoOnly');
+  todo.checked = Store.get('spTodoOnly', false);
+  todo.onchange = () => { Store.set('spTodoOnly', todo.checked); renderList(); };
+
+  function renderList() {
+    const m = doneMap();
+    Daily.renderSide({
+      el: document.getElementById('list'), index: INDEX, listKey: 'dialogues', current,
+      filter: x => !todo.checked || !m[x.id],
+      label: x => `${esc(x.title)}<br><span class="small muted">${esc(x.fieldVi)} · ${LEN_VI[x.length]}</span>`,
+      isDone: id => m[id] ? `<span class="badge ok">✔${m[id].score != null ? ' ' + m[id].score + '%' : ''}</span>` : '',
+      onGo: go
+    });
+  }
+  function go(id) {
+    current = id;
+    history.replaceState(null, '', id ? '#' + id : location.pathname);
+    stopAll();
+    renderList(); render();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  /* ---------- text to speech with two voices ---------- */
+  let voices = [];
+  const loadVoices = () => { try { voices = speechSynthesis.getVoices().filter(v => /^en/i.test(v.lang)); } catch (e) {} };
+  if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+  const FEMALE = /female|samantha|zira|jenny|aria|karen|susan|victoria|libby|sonia|moira|tessa|fiona|serena|allison|ava|google us english|google uk english female/i;
+  const MALE = /\bmale|david|mark|daniel|guy|ryan|george|alex|fred|thomas|oliver|arthur|google uk english male/i;
+  function voiceFor(gender) {
+    const us = voices.filter(v => /en[-_](US|GB)/i.test(v.lang));
+    const pool = us.length ? us : voices;
+    const re = gender === 'male' ? MALE : FEMALE;
+    return pool.find(v => re.test(v.name) && !(gender === 'female' && /\bmale/i.test(v.name) && !/female/i.test(v.name))) || null;
+  }
+  let rate = Store.get('spRate', 0.9);
+  function say(text, gender, onend) {
+    if (!('speechSynthesis' in window)) { if (onend) onend(); return; }
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-US'; u.rate = rate;
+    const v = voiceFor(gender);
+    if (v) u.voice = v; else { const any = voices.find(x => /en[-_]US/i.test(x.lang)) || voices[0]; if (any) u.voice = any; u.pitch = gender === 'male' ? 0.8 : 1.2; }
+    u.onend = () => onend && onend();
+    u.onerror = () => onend && onend();
+    speechSynthesis.speak(u);
+  }
+  let playToken = 0;
+  function stopAll() { playToken++; try { speechSynthesis.cancel(); } catch (e) {} stopRec(); try { recog && recog.abort(); } catch (e) {} }
+
+  /* ---------- speech recognition & recording ---------- */
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  let recog = null;
+  function listen(onResult, onError) {
+    if (!SR) { onError('Trình duyệt này không hỗ trợ nhận diện giọng nói. Hãy dùng Chrome hoặc Edge.'); return; }
+    if (location.protocol === 'file:') { onError('Nhận diện giọng nói cần mở trang qua link GitHub Pages (https), không chạy khi mở file trên máy.'); return; }
+    try { speechSynthesis.cancel(); } catch (e) {}
+    recog = new SR();
+    recog.lang = 'en-US'; recog.interimResults = false; recog.maxAlternatives = 3;
+    recog.onresult = e => onResult([...e.results[0]].map(r => r.transcript));
+    recog.onerror = e => onError(e.error === 'not-allowed' ? 'Bạn cần cho phép trình duyệt dùng micro.' : e.error === 'no-speech' ? 'Không nghe thấy gì, hãy thử lại.' : 'Lỗi nhận diện: ' + e.error);
+    recog.start();
+  }
+  let rec = null, recChunks = [];
+  function stopRec() { try { if (rec && rec.state === 'recording') rec.stop(); } catch (e) {} }
+  async function toggleRec(btn, out) {
+    if (rec && rec.state === 'recording') { rec.stop(); return; }
+    if (!navigator.mediaDevices || !window.MediaRecorder) { out.innerHTML = '<span class="muted">Trình duyệt không hỗ trợ ghi âm.</span>'; return; }
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      rec = new MediaRecorder(stream); recChunks = [];
+      rec.ondataavailable = e => recChunks.push(e.data);
+      rec.onstop = () => {
+        stream.getTracks().forEach(t => t.stop());
+        const url = URL.createObjectURL(new Blob(recChunks, { type: rec.mimeType || 'audio/webm' }));
+        out.innerHTML = `<audio controls src="${url}"></audio>`;
+        btn.textContent = '⏺ Ghi âm';
+      };
+      rec.start();
+      btn.textContent = '⏹ Dừng ghi';
+      out.innerHTML = '<span class="muted">🔴 Đang ghi âm… nói xong bấm "Dừng ghi".</span>';
+    } catch (e) {
+      out.innerHTML = '<span class="muted">Không dùng được micro (cần cho phép micro; trên điện thoại/máy tính hãy mở qua link GitHub Pages).</span>';
+    }
+  }
+
+  /* ---------- overview ---------- */
+  function renderOverview() {
+    const el = document.getElementById('detail');
+    if (!INDEX.length) { el.innerHTML = '<div class="card">Chưa có hội thoại nào. Bài mới được tạo tự động lúc 0h mỗi đêm.</div>'; return; }
+    const m = doneMap(), day = INDEX[0];
+    el.innerHTML = `<div class="card"><h2 style="margin:0">Hội thoại ngày ${Daily.fmtDate(day.date)}</h2>
+        <span class="small muted">Đã luyện ${day.dialogues.filter(x => m[x.id]).length}/5 hôm nay · tổng ${META.filter(x => m[x.id]).length}/${META.length}</span></div>
+      <div class="day-cards">${day.dialogues.map(x => `<button class="card scard" data-go="${x.id}">
+        <div class="row"><span class="badge pri">${esc(x.fieldVi)}</span><span class="badge">${LEN_VI[x.length]}</span><span class="badge">${x.level}</span>${m[x.id] ? '<span class="badge ok">✔</span>' : ''}</div>
+        <h3>${esc(x.title)}</h3>
+        <p class="small muted" style="margin:0">${esc(x.settingVi)}</p>
+        <p class="small muted" style="margin:6px 0 0">${x.lines} lượt nói · ${x.phrases} cụm hay dùng</p>
+      </button>`).join('')}</div>
+      <div class="card small"><b>💡 Cách luyện nói hiệu quả</b><ol style="margin-bottom:0">
+        <li><b>Nghe</b> cả đoạn 1–2 lần, bấm vào các cụm in đậm để hiểu cách dùng.</li>
+        <li><b>Shadowing</b>: nghe từng câu rồi nói lại ngay, bắt chước cả ngữ điệu.</li>
+        <li><b>Nhập vai</b>: chọn một vai, máy nói vai còn lại, bạn tự nói phần của mình (có thể bật micro để máy kiểm tra).</li>
+        <li><b>Việt → Anh</b>: nhìn câu tiếng Việt, tự nói câu tiếng Anh. Đây là bước giúp bạn dùng được cụm từ khi nói thật.</li>
+        <li>Đưa các cụm vào <b>SRS</b> và thử dùng 2–3 cụm khi nói chuyện trong ngày.</li></ol>
+        <p class="muted" style="margin-bottom:0">🎙️ Nhận diện giọng nói và ghi âm chạy tốt nhất trên Chrome/Edge khi mở qua link GitHub Pages.</p></div>`;
+    el.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
+  }
+
+  /* ---------- one dialogue ---------- */
+  function render() {
+    Daily.hidePop();
+    if (!current) { renderOverview(); return; }
+    const meta = META.find(x => x.id === current);
+    if (!meta) { current = null; renderOverview(); return; }
+    const el = document.getElementById('detail');
+    el.innerHTML = '<div class="card muted">Đang tải…</div>';
+    Daily.loadDay('speaking', meta.date).then(day => {
+      const d = day.dialogues.find(x => x.id === current);
+      if (d) renderDialogue(meta, d);
+    }).catch(() => { el.innerHTML = '<div class="card">Không tải được đoạn này.</div>'; });
+  }
+
+  function renderDialogue(meta, d) {
+    const el = document.getElementById('detail');
+    const P = {}; d.phrases.forEach(ph => P[ph.key] = ph);
+    const SP = { A: d.speakers[0], B: d.speakers[1] };
+    const plainLines = d.lines.map(l => Daily.plain(l.t));
+    const srsKeys = d.phrases.map(ph => 'sp:' + ph.key);
+    const have = Daily.inSrs(srsKeys);
+    const idx = META.findIndex(x => x.id === d.id);
+    const prev = META[idx + 1], next = META[idx - 1];
+    let mode = 'read', role = 'B', pos = 0, showVi = Store.get('spShowVi', false), scores = {};
+
+    el.innerHTML = `
+      <div class="card">
+        <div class="row"><span class="badge pri">${esc(d.fieldVi)}</span><span class="badge">${LEN_VI[d.length]} · ${d.lines.length} lượt</span><span class="badge">${d.level}</span></div>
+        <h2 style="margin:10px 0 6px">${esc(d.title)}</h2>
+        <div class="small">${esc(d.setting)}</div>
+        <div class="small muted">🇻🇳 ${esc(d.settingVi)}</div>
+        <div class="small" style="margin-top:6px">👤 <b>A</b>: ${esc(SP.A.name)} (${esc(SP.A.role)}) · <b>B</b>: ${esc(SP.B.name)} (${esc(SP.B.role)})</div>
+      </div>
+      <div class="card">
+        <div class="modes" id="modes">
+          <button class="btn sm" data-m="read">📖 Đọc & nghe</button><button class="btn sm" data-m="shadow">🔁 Shadowing</button>
+          <button class="btn sm" data-m="role">🎭 Nhập vai</button><button class="btn sm" data-m="vi">🇻🇳 Việt → Anh</button>
+        </div>
+        <div class="row" style="margin-top:10px">
+          <button class="btn sm" id="playAll">▶ Nghe cả đoạn</button><button class="btn sm" id="stop">⏹ Dừng</button>
+          <label class="small">Tốc độ <select id="rate"><option value="0.7">0.7x</option><option value="0.8">0.8x</option><option value="0.9">0.9x</option><option value="1">1x</option></select></label>
+          <label class="small"><input type="checkbox" id="viToggle"> Hiện bản dịch</label>
+        </div>
+        <div id="modeHelp" class="small muted" style="margin-top:6px"></div>
+      </div>
+      <div class="chat" id="chat"></div>
+      <div id="panel"></div>
+
+      <div class="card" style="margin-top:18px">
+        <div class="row"><h2 style="margin:0">💬 Cụm hay dùng (${d.phrases.length})</h2><div class="spacer"></div>
+          <button class="btn primary sm" id="addSrs">${have === srsKeys.length ? '✔ Đã có trong SRS' : `➕ Thêm ${srsKeys.length - have} cụm vào SRS`}</button></div>
+        ${d.phrases.map(ph => `<div class="prow">
+          <div class="row" style="gap:8px"><b>${esc(ph.phrase)}</b><span class="badge">${esc(ph.registerVi)}</span><span style="color:var(--primary);font-weight:600">🇻🇳 ${esc(ph.vi)}</span>
+            <button class="speak" data-say="${esc(ph.example || ph.phrase)}" style="width:28px;height:28px;font-size:.8rem">🔊</button></div>
+          <div class="small" style="margin-top:4px">🕒 ${esc(ph.use)}</div>
+          ${ph.alternatives && ph.alternatives.length ? `<div class="small">≈ ${ph.alternatives.map(a => `<span class="alt">${esc(a)}</span>`).join('')}</div>` : ''}
+          ${ph.example ? `<div class="ex">“${esc(ph.example)}”</div>` : ''}</div>`).join('')}
+      </div>
+
+      <h2 style="margin-top:22px">🤔 Bạn sẽ nói gì?</h2>
+      <div id="mcq"></div>
+      <h2 style="margin-top:22px">✍️ Điền cụm còn thiếu</h2>
+      <div class="card"><div id="fill"></div>
+        <div class="row"><button class="btn primary" id="checkFill">Kiểm tra</button><button class="btn" id="showFill">Xem đáp án</button><span id="fillRes"></span></div></div>
+
+      <div class="row" style="margin-top:14px">
+        ${prev ? `<button class="btn" data-nav="${prev.id}">← ${esc(prev.title)}</button>` : ''}<div class="spacer"></div>
+        ${next ? `<button class="btn primary" data-nav="${next.id}">${esc(next.title)} →</button>` : ''}</div>`;
+
+    const chat = document.getElementById('chat'), panel = document.getElementById('panel');
+    const rateSel = document.getElementById('rate');
+    rateSel.value = String(rate);
+    rateSel.onchange = () => { rate = +rateSel.value; Store.set('spRate', rate); };
+    const viT = document.getElementById('viToggle');
+    viT.checked = showVi;
+    viT.onchange = () => { showVi = viT.checked; Store.set('spShowVi', showVi); drawChat(); };
+    el.querySelectorAll('[data-nav]').forEach(b => b.onclick = () => go(b.dataset.nav));
+    el.querySelectorAll('.prow [data-say]').forEach(b => b.onclick = () => App.speak(b.dataset.say));
+    document.getElementById('stop').onclick = stopAll;
+    document.getElementById('playAll').onclick = () => playFrom(0, d.lines.length);
+    document.getElementById('addSrs').onclick = e => {
+      const n = Daily.addToSrs(d.phrases.map(ph => ({
+        key: 'sp:' + ph.key, w: ph.phrase, pos: ph.registerVi, vi: ph.vi, ex: ph.example || ph.phrase,
+        note: [ph.use, ph.alternatives && ph.alternatives.length ? '≈ ' + ph.alternatives.join(', ') : ''].filter(Boolean).join(' · ')
+      })), d.id);
+      e.target.textContent = n ? `✔ Đã thêm ${n} cụm – ôn ở tab Từ vựng` : '✔ Đã có trong SRS';
+    };
+
+    const HELP = {
+      read: 'Đọc và nghe cả đoạn. Bấm 🔊 ở từng câu để nghe lại, bấm vào cụm in đậm để xem cách dùng.',
+      shadow: 'Nghe một câu → nói lại ngay, bắt chước tốc độ và ngữ điệu. Có thể ghi âm để so với giọng máy.',
+      role: 'Chọn vai của bạn. Máy nói vai còn lại; đến lượt bạn thì câu tiếng Anh bị ẩn, chỉ có gợi ý tiếng Việt. Hãy nói to rồi kiểm tra.',
+      vi: 'Nhìn câu tiếng Việt, tự nói câu tiếng Anh, rồi bấm 👁️ để so với câu gốc.'
+    };
+    document.querySelectorAll('#modes [data-m]').forEach(b => b.onclick = () => setMode(b.dataset.m));
+
+    function setMode(m) {
+      stopAll();
+      mode = m; pos = 0; scores = {}; revealedSet = new Set(); delete panel.dataset.started;
+      document.querySelectorAll('#modes [data-m]').forEach(b => b.classList.toggle('active', b.dataset.m === m));
+      document.getElementById('modeHelp').textContent = HELP[m];
+      drawChat(); drawPanel();
+    }
+
+    function bubble(l, i) {
+      const s = SP[l.s];
+      const revealed = mode === 'role' ? (l.s !== role || i < pos || scores[i] != null || revealedSet.has(i)) : mode === 'vi' ? revealedSet.has(i) : true;
+      const hidden = mode === 'role' && i > pos;
+      if (hidden) return '';
+      const text = Daily.markup(l.t, (shown, key) => `<button class="ph" data-pop data-k="${esc(key)}">${shown}</button>`);
+      const vi = (showVi || mode === 'vi' || (mode === 'role' && l.s === role && !revealed)) ? `<div class="vi">🇻🇳 ${esc(l.vi)}</div>` : '';
+      const sc = scores[i] != null ? `<div class="small" style="margin-top:4px">🎯 ${scores[i].score}% · ${scores[i].html}</div>` : '';
+      return `<div class="bub ${l.s} ${i === pos && mode !== 'read' && mode !== 'vi' ? 'cur' : ''} ${revealed ? '' : 'hide-en'}" data-i="${i}">
+        <div class="who">${esc(s.name)} <button class="mini" data-play="${i}" title="Nghe">🔊</button>${mode === 'vi' && !revealed ? `<button class="mini" data-rev="${i}" title="Xem câu tiếng Anh">👁️</button>` : ''}</div>
+        <div class="en">${text}</div>${vi}${sc}</div>`;
+    }
+    let revealedSet = new Set();
+    function drawChat() {
+      chat.innerHTML = d.lines.map(bubble).join('');
+      chat.querySelectorAll('[data-play]').forEach(b => b.onclick = () => { stopAll(); const i = +b.dataset.play; say(plainLines[i], SP[d.lines[i].s].gender); });
+      chat.querySelectorAll('[data-rev]').forEach(b => b.onclick = () => { const i = +b.dataset.rev; revealedSet.add(i); drawChat(); say(plainLines[i], SP[d.lines[i].s].gender); });
+      chat.querySelectorAll('.ph').forEach(b => b.onclick = e => {
+        e.stopPropagation();
+        const ph = P[b.dataset.k];
+        if (!ph) return;
+        Daily.showPop(b, `<div class="row" style="gap:6px"><span class="pt">${esc(ph.phrase)}</span><span class="badge">${esc(ph.registerVi)}</span>
+            <button class="speak" data-say="${esc(ph.phrase)}" style="width:28px;height:28px;font-size:.8rem">🔊</button></div>
+          <div style="color:var(--primary);font-weight:600;margin-top:4px">🇻🇳 ${esc(ph.vi)}</div>
+          <div style="margin-top:4px">🕒 ${esc(ph.use)}</div>
+          ${ph.alternatives && ph.alternatives.length ? `<div class="small" style="margin-top:4px">≈ ${ph.alternatives.map(a => `<span class="alt">${esc(a)}</span>`).join('')}</div>` : ''}`);
+      });
+      const cur = chat.querySelector('.bub.cur');
+      if (cur && mode !== 'read') cur.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+
+    function playFrom(start, end, done) {
+      stopAll();
+      const tok = playToken;
+      let i = start;
+      const step = () => {
+        if (tok !== playToken || i >= end) { if (tok === playToken && done) done(); return; }
+        const cur = i++;
+        chat.querySelectorAll('.bub').forEach(b => b.classList.toggle('cur', +b.dataset.i === cur));
+        const bEl = chat.querySelector(`.bub[data-i="${cur}"]`);
+        if (bEl) bEl.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        say(plainLines[cur], SP[d.lines[cur].s].gender, () => setTimeout(step, 250));
+      };
+      step();
+    }
+
+    function speechTools(i, after) {
+      return `<button class="btn sm" data-listen>🎙️ Nói & kiểm tra</button><button class="btn sm" data-rec>⏺ Ghi âm</button>
+        <div class="rec small" data-recout style="margin-top:6px"></div><div class="small" data-lres></div>`;
+    }
+    function wireSpeech(i, onScored) {
+      const lres = panel.querySelector('[data-lres]');
+      panel.querySelector('[data-listen]').onclick = e => {
+        e.target.disabled = true; lres.innerHTML = '🎙️ Đang nghe… hãy nói câu tiếng Anh.';
+        listen(alts => {
+          e.target.disabled = false;
+          const best = alts.map(a => Object.assign({ said: a }, Daily.compareSpeech(a, plainLines[i]))).sort((x, y) => y.score - x.score)[0];
+          scores[i] = best;
+          lres.innerHTML = `Máy nghe được: “${esc(best.said)}” → <b>${best.score}%</b> ${best.score >= 85 ? '🎉' : best.score >= 60 ? '👍' : '💪 thử lại nhé'}`;
+          App.recordResult(null, best.score >= 60);
+          drawChat();
+          if (onScored) onScored();
+        }, msg => { e.target.disabled = false; lres.innerHTML = '⚠️ ' + esc(msg); });
+      };
+      panel.querySelector('[data-rec]').onclick = e => toggleRec(e.target, panel.querySelector('[data-recout]'));
+    }
+
+    function drawPanel() {
+      if (mode === 'read' || mode === 'vi') {
+        panel.innerHTML = mode === 'vi' ? `<div class="card panel row"><span class="small">Đã tự nói ${revealedSet.size}/${d.lines.length} câu</span><div class="spacer"></div>
+          <button class="btn sm" id="revAll">👁️ Hiện tất cả</button></div>` : '';
+        const ra = document.getElementById('revAll');
+        if (ra) ra.onclick = () => { d.lines.forEach((_, i) => revealedSet.add(i)); drawChat(); markDone(d.id, {}); drawPanel(); };
+        return;
+      }
+      if (mode === 'shadow') {
+        panel.innerHTML = `<div class="card panel"><div class="row"><b>Câu ${pos + 1}/${d.lines.length}</b><div class="spacer"></div>
+            <button class="btn sm" id="sPrev">◀</button><button class="btn sm primary" id="sPlay">🔊 Nghe</button><button class="btn sm" id="sNext">Câu tiếp ▶</button></div>
+          <div class="row" style="margin-top:8px">${speechTools(pos)}</div></div>`;
+        const playCur = () => { stopAll(); say(plainLines[pos], SP[d.lines[pos].s].gender); };
+        document.getElementById('sPlay').onclick = playCur;
+        document.getElementById('sPrev').onclick = () => { if (pos > 0) { pos--; drawChat(); drawPanel(); playCur(); } };
+        document.getElementById('sNext').onclick = () => {
+          if (pos < d.lines.length - 1) { pos++; drawChat(); drawPanel(); playCur(); }
+          else { markDone(d.id, scoreSummary()); panel.innerHTML = '<div class="card panel">✅ Xong một lượt shadowing! Thử chế độ <b>Nhập vai</b> nhé.</div>'; }
+        };
+        wireSpeech(pos);
+        return;
+      }
+      // role-play
+      if (pos === 0 && !panel.dataset.started) {
+        panel.innerHTML = `<div class="card panel"><b>Bạn muốn đóng vai nào?</b>
+          <div class="row" style="margin-top:8px"><button class="btn primary" data-role="A">A – ${esc(SP.A.name)} (${esc(SP.A.role)})</button>
+          <button class="btn primary" data-role="B">B – ${esc(SP.B.name)} (${esc(SP.B.role)})</button></div></div>`;
+        chat.innerHTML = '';
+        panel.querySelectorAll('[data-role]').forEach(b => b.onclick = () => { role = b.dataset.role; panel.dataset.started = '1'; revealedSet = new Set(); advanceRole(); });
+        return;
+      }
+    }
+    function advanceRole() {
+      drawChat();
+      if (pos >= d.lines.length) {
+        delete panel.dataset.started;
+        const s = scoreSummary();
+        markDone(d.id, s);
+        panel.innerHTML = `<div class="card panel">🎉 Hoàn thành nhập vai!${s.score != null ? ` Điểm trung bình: <b>${s.score}%</b>.` : ''}
+          <div class="row" style="margin-top:8px"><button class="btn sm" id="again">🔁 Làm lại</button><button class="btn sm" id="swap">🔄 Đổi vai</button></div></div>`;
+        document.getElementById('again').onclick = () => { pos = 0; scores = {}; revealedSet = new Set(); panel.dataset.started = '1'; advanceRole(); };
+        document.getElementById('swap').onclick = () => { role = role === 'A' ? 'B' : 'A'; pos = 0; scores = {}; revealedSet = new Set(); panel.dataset.started = '1'; advanceRole(); };
+        return;
+      }
+      const l = d.lines[pos];
+      if (l.s !== role) {
+        panel.innerHTML = `<div class="card panel small">🔊 ${esc(SP[l.s].name)} đang nói… <button class="btn sm" id="skip">Bỏ qua ▶</button></div>`;
+        const tok = playToken + 1;
+        stopAll();
+        document.getElementById('skip').onclick = () => { stopAll(); pos++; advanceRole(); };
+        say(plainLines[pos], SP[l.s].gender, () => { if (tok === playToken) { pos++; advanceRole(); } });
+        return;
+      }
+      panel.innerHTML = `<div class="card panel"><b>🎤 Lượt của bạn</b> <span class="small muted">(gợi ý tiếng Việt ở bong bóng chat)</span>
+        <div class="row" style="margin-top:8px">${speechTools(pos)}<button class="btn sm" id="reveal">👁️ Xem câu</button><button class="btn sm primary" id="next">Tiếp ▶</button></div></div>`;
+      wireSpeech(pos);
+      document.getElementById('reveal').onclick = () => { revealedSet.add(pos); drawChat(); say(plainLines[pos], SP[l.s].gender); };
+      document.getElementById('next').onclick = () => { stopAll(); revealedSet.add(pos); pos++; advanceRole(); };
+    }
+    function scoreSummary() {
+      const v = Object.values(scores).map(s => s.score);
+      return v.length ? { score: Math.round(v.reduce((a, b) => a + b, 0) / v.length) } : {};
+    }
+
+    setMode('read');
+
+    // exercises
+    const qs = d.mcq.map((q, i) => { const sq = App.shuffleOptions({ id: `${d.id}-m${i}`, q: esc(q.q), o: q.o.map(esc), a: q.a, e: esc(q.e) }); delete sq.id; return sq; });
+    let mcqDone = false, fillDone = false;
+    App.renderQuiz(document.getElementById('mcq'), qs, { instant: true, scoreKey: 'sp:' + d.id, onFinish: () => { mcqDone = true; if (fillDone) markDone(d.id, {}); } });
+    const fillEl = document.getElementById('fill');
+    fillEl.innerHTML = d.fill.map((f, i) => {
+      const parts = esc(f.s).split('____');
+      return `<div class="fill-item"><b>${i + 1}.</b> ${parts[0]}<input type="text" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false">${parts[1]}<div class="small" data-r="${i}"></div></div>`;
+    }).join('');
+    const inputs = [...fillEl.querySelectorAll('input')];
+    function checkFill(reveal) {
+      let c = 0;
+      d.fill.forEach((f, i) => {
+        const ok = f.a.some(a => Daily.norm(a) === Daily.norm(inputs[i].value));
+        if (ok) c++;
+        inputs[i].classList.toggle('ok', ok);
+        inputs[i].classList.toggle('bad', !ok && (!!inputs[i].value || reveal));
+        fillEl.querySelector(`[data-r="${i}"]`).innerHTML = ok ? `✔ ${esc(f.e)}` : (reveal || inputs[i].value) ? `✘ Đáp án: <b>${esc(f.a[0])}</b> – ${esc(f.e)}` : '';
+        if (inputs[i].value || reveal) App.recordResult(null, ok);
+      });
+      document.getElementById('fillRes').innerHTML = `<b>${c}/${d.fill.length}</b>`;
+      fillDone = true;
+      if (mcqDone) markDone(d.id, {});
+    }
+    document.getElementById('checkFill').onclick = () => checkFill(false);
+    document.getElementById('showFill').onclick = () => checkFill(true);
+  }
+
+  renderList();
+  render();
+})();
+</script>
+</body>
+</html>

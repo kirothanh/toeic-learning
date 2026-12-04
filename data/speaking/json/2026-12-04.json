@@ -1,0 +1,1177 @@
+{
+ "date": "2026-12-04",
+ "dialogues": [
+  {
+   "id": "2026-12-04-1",
+   "title": "Ordering at a Coffee Shop",
+   "field": "Restaurant & Food",
+   "length": "short",
+   "level": "B1",
+   "setting": "Linh orders a drink and a snack at a busy coffee shop before work.",
+   "settingVi": "Linh gọi đồ uống và bánh ở một quán cà phê đông khách trước giờ làm.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Tom",
+     "role": "barista",
+     "gender": "male"
+    },
+    {
+     "id": "B",
+     "name": "Linh",
+     "role": "customer",
+     "gender": "female"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hi there! [[What can I get for you|what can i get for you]] today?",
+     "vi": "Chào bạn! Hôm nay bạn muốn dùng gì?"
+    },
+    {
+     "s": "B",
+     "t": "Hi! [[Can I get|can i get]] a medium iced latte with oat milk, please?",
+     "vi": "Chào anh! Cho em một ly latte đá cỡ vừa với sữa yến mạch nhé?"
+    },
+    {
+     "s": "A",
+     "t": "Sure. Is that [[for here or to go|for here or to go]]?",
+     "vi": "Được ạ. Bạn uống ở đây hay mang đi?"
+    },
+    {
+     "s": "B",
+     "t": "To go, please.",
+     "vi": "Mang đi ạ."
+    },
+    {
+     "s": "A",
+     "t": "[[Anything else|anything else]]? Our blueberry muffins are fresh out of the oven.",
+     "vi": "Bạn cần gì thêm không? Bánh muffin việt quất vừa mới ra lò đấy."
+    },
+    {
+     "s": "B",
+     "t": "Ooh, [[go on then|go on then]], I'll have one.",
+     "vi": "Ồ, vậy cho em một cái luôn."
+    },
+    {
+     "s": "A",
+     "t": "Great. [[That'll be|that'll be]] seven fifty.",
+     "vi": "Tuyệt. Của bạn hết 7 đô 50."
+    },
+    {
+     "s": "B",
+     "t": "Here's ten. [[Keep the change|keep the change]].",
+     "vi": "Em gửi 10 đô. Anh cứ giữ tiền thừa nhé."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "what can i get for you",
+     "phrase": "What can I get for you?",
+     "vi": "Bạn muốn dùng gì?",
+     "use": "Nhân viên quán hỏi khách muốn gọi gì.",
+     "register": "neutral",
+     "alternatives": [
+      "What would you like?",
+      "Are you ready to order?"
+     ]
+    },
+    {
+     "key": "can i get",
+     "phrase": "Can I get…, please?",
+     "vi": "Cho tôi…",
+     "use": "Cách gọi món tự nhiên nhất ở quán cà phê, cửa hàng đồ ăn nhanh.",
+     "register": "informal",
+     "alternatives": [
+      "Could I have…?",
+      "I'd like…"
+     ]
+    },
+    {
+     "key": "for here or to go",
+     "phrase": "For here or to go?",
+     "vi": "Dùng ở đây hay mang đi?",
+     "use": "Câu hỏi quen thuộc ở quán (tiếng Anh-Anh hay nói 'Eat in or take away?').",
+     "register": "neutral",
+     "alternatives": [
+      "Eat in or take away?"
+     ]
+    },
+    {
+     "key": "anything else",
+     "phrase": "Anything else?",
+     "vi": "Còn gì nữa không?",
+     "use": "Nhân viên hỏi khách có muốn gọi thêm không. Trả lời: 'That's all, thanks.'",
+     "register": "neutral",
+     "alternatives": [
+      "Will that be all?",
+      "Can I get you anything else?"
+     ]
+    },
+    {
+     "key": "go on then",
+     "phrase": "Go on then.",
+     "vi": "Thôi được, chiều bạn vậy.",
+     "use": "Đồng ý một cách vui vẻ sau khi được mời hoặc gợi ý (thân mật, hay dùng ở Anh).",
+     "register": "informal",
+     "alternatives": [
+      "Why not?",
+      "Sure, I'll have one."
+     ]
+    },
+    {
+     "key": "that'll be",
+     "phrase": "That'll be + số tiền",
+     "vi": "Của bạn hết…",
+     "use": "Nhân viên thông báo tổng số tiền cần trả.",
+     "register": "neutral",
+     "alternatives": [
+      "That comes to…",
+      "Your total is…"
+     ]
+    },
+    {
+     "key": "keep the change",
+     "phrase": "Keep the change.",
+     "vi": "Cứ giữ tiền thừa nhé.",
+     "use": "Khi trả dư và muốn để lại tiền thừa làm tiền boa.",
+     "register": "informal",
+     "alternatives": [
+      "You can keep the change."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You want to order a hot chocolate at a café. What is the most natural thing to say?",
+     "o": [
+      "Can I get a hot chocolate, please?",
+      "Give me hot chocolate.",
+      "I want that you give me a hot chocolate.",
+      "Hot chocolate is wanted by me."
+     ],
+     "a": 0,
+     "e": "'Can I get…, please?' vừa tự nhiên vừa lịch sự. 'Give me…' nghe cộc lốc."
+    },
+    {
+     "q": "The cashier asks 'For here or to go?' and you want to take your drink to the office. You say:",
+     "o": [
+      "For here.",
+      "To go, please.",
+      "Yes, please.",
+      "Here you go."
+     ],
+     "a": 1,
+     "e": "Mang đi = 'To go, please.'"
+    },
+    {
+     "q": "You paid $10 for a $9.20 order and don't need the change. You say:",
+     "o": [
+      "You can hold the money.",
+      "No change, thanks you.",
+      "Keep the change.",
+      "Change me, please."
+     ],
+     "a": 2,
+     "e": "'Keep the change.' = cứ giữ tiền thừa."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Cashier: Is that for here or ____? – Customer: For here, thanks.",
+     "phrase": "for here or to go",
+     "a": [
+      "to go"
+     ],
+     "e": "Câu hỏi cố định: 'For here or to go?'"
+    },
+    {
+     "s": "Cashier: OK, ____ eight dollars, please.",
+     "phrase": "that'll be",
+     "a": [
+      "that'll be",
+      "that will be"
+     ],
+     "e": "'That'll be + số tiền' dùng để báo giá tổng."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-2",
+   "title": "Running into an Old Friend",
+   "field": "Socialising",
+   "length": "short",
+   "level": "B1",
+   "setting": "Nam bumps into his old classmate Sarah at a shopping centre.",
+   "settingVi": "Nam tình cờ gặp lại bạn học cũ Sarah ở trung tâm thương mại.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Nam",
+     "role": "old classmate",
+     "gender": "male"
+    },
+    {
+     "id": "B",
+     "name": "Sarah",
+     "role": "old classmate",
+     "gender": "female"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Sarah? Wow, [[long time no see|long time no see]]! How have you been?",
+     "vi": "Sarah à? Trời, lâu quá không gặp! Dạo này cậu thế nào?"
+    },
+    {
+     "s": "B",
+     "t": "Nam! I can't believe it! I've been good, thanks. [[What have you been up to|what have you been up to]]?",
+     "vi": "Nam! Không thể tin được! Mình ổn, cảm ơn cậu. Dạo này cậu làm gì?"
+    },
+    {
+     "s": "A",
+     "t": "Oh, [[this and that|this and that]]. I changed jobs last spring, so things have been pretty busy.",
+     "vi": "À, đủ thứ việc. Mình đổi việc hồi mùa xuân nên khá bận."
+    },
+    {
+     "s": "B",
+     "t": "Really? [[Good for you|good for you]]! Where are you working now?",
+     "vi": "Thật à? Tốt quá! Giờ cậu làm ở đâu?"
+    },
+    {
+     "s": "A",
+     "t": "At a design agency near the river. I love it. How about you? Still teaching?",
+     "vi": "Ở một công ty thiết kế gần bờ sông. Mình rất thích. Còn cậu? Vẫn đi dạy à?"
+    },
+    {
+     "s": "B",
+     "t": "Yep, same school. Listen, I'm in a bit of a hurry right now, but [[we should catch up|we should catch up]] properly sometime.",
+     "vi": "Ừ, vẫn trường cũ. Mà này, giờ mình hơi vội, hôm nào mình gặp nhau nói chuyện cho đã nhé."
+    },
+    {
+     "s": "A",
+     "t": "Definitely. [[Let me grab your number|let me grab your number]] and I'll message you this weekend.",
+     "vi": "Chắc chắn rồi. Cho mình xin số điện thoại, cuối tuần này mình nhắn cậu."
+    },
+    {
+     "s": "B",
+     "t": "Perfect. It was so good to see you! [[Take care|take care]]!",
+     "vi": "Tuyệt. Gặp lại cậu vui quá! Giữ gìn sức khỏe nhé!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "long time no see",
+     "phrase": "Long time no see!",
+     "vi": "Lâu quá không gặp!",
+     "use": "Chào một người quen lâu ngày mới gặp lại (thân mật).",
+     "register": "informal",
+     "alternatives": [
+      "It's been ages!",
+      "It's been a while!"
+     ]
+    },
+    {
+     "key": "what have you been up to",
+     "phrase": "What have you been up to?",
+     "vi": "Dạo này bạn làm gì?",
+     "use": "Hỏi thăm ai đó đã làm gì trong thời gian gần đây.",
+     "register": "informal",
+     "alternatives": [
+      "What's new with you?",
+      "What are you up to these days?"
+     ]
+    },
+    {
+     "key": "this and that",
+     "phrase": "This and that.",
+     "vi": "Đủ thứ linh tinh.",
+     "use": "Trả lời chung chung khi không muốn kể chi tiết.",
+     "register": "informal",
+     "alternatives": [
+      "Not much.",
+      "The usual."
+     ]
+    },
+    {
+     "key": "good for you",
+     "phrase": "Good for you!",
+     "vi": "Tốt quá! / Mừng cho bạn!",
+     "use": "Khen, chúc mừng khi ai đó kể tin vui hoặc thành tích.",
+     "register": "informal",
+     "alternatives": [
+      "That's great!",
+      "Congratulations!",
+      "Well done!"
+     ]
+    },
+    {
+     "key": "we should catch up",
+     "phrase": "We should catch up (sometime).",
+     "vi": "Hôm nào mình gặp nhau nói chuyện nhé.",
+     "use": "Gợi ý gặp lại để trò chuyện lâu hơn, hay dùng khi chia tay.",
+     "register": "informal",
+     "alternatives": [
+      "Let's get together sometime.",
+      "We should grab a coffee."
+     ]
+    },
+    {
+     "key": "let me grab your number",
+     "phrase": "Let me grab your number.",
+     "vi": "Cho mình xin số điện thoại.",
+     "use": "Xin số điện thoại một cách tự nhiên, thân mật.",
+     "register": "informal",
+     "alternatives": [
+      "Can I get your number?",
+      "What's your number?"
+     ]
+    },
+    {
+     "key": "take care",
+     "phrase": "Take care!",
+     "vi": "Giữ gìn sức khỏe nhé! / Bảo trọng!",
+     "use": "Lời chào tạm biệt thân thiện.",
+     "register": "informal",
+     "alternatives": [
+      "See you!",
+      "Look after yourself!"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You meet a friend you haven't seen for two years. A natural greeting is:",
+     "o": [
+      "Long time no see! How have you been?",
+      "Long time not seeing! How are you being?",
+      "Many time no see! How you have been?",
+      "It is a long time that I don't see you."
+     ],
+     "a": 0,
+     "e": "Cụm cố định: 'Long time no see!' + 'How have you been?'"
+    },
+    {
+     "q": "Your friend says she got a promotion. You reply:",
+     "o": [
+      "Good to you!",
+      "Good for you!",
+      "Well for you!",
+      "You are good!"
+     ],
+     "a": 1,
+     "e": "'Good for you!' = mừng cho bạn."
+    },
+    {
+     "q": "You want to end a conversation politely because you're busy. You say:",
+     "o": [
+      "Go away, I'm busy.",
+      "I don't have time for you.",
+      "Finish talking now, please.",
+      "I'm in a bit of a hurry, but we should catch up sometime."
+     ],
+     "a": 3,
+     "e": "Nói mình đang vội + hẹn gặp lại là cách kết thúc lịch sự."
+    }
+   ],
+   "fill": [
+    {
+     "s": "So, what have you been ____ to lately? – Not much, just working.",
+     "phrase": "what have you been up to",
+     "a": [
+      "up"
+     ],
+     "e": "'What have you been up to?' = dạo này bạn làm gì?"
+    },
+    {
+     "s": "It was great to see you. ____! – You too!",
+     "phrase": "take care",
+     "a": [
+      "take care"
+     ],
+     "e": "'Take care!' là lời tạm biệt thân thiện."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-3",
+   "title": "Asking for More Time on a Report",
+   "field": "Workplace",
+   "length": "medium",
+   "level": "B2",
+   "setting": "Hoa, a junior analyst, asks her team leader David for more time to finish a report.",
+   "settingVi": "Hoa, nhân viên phân tích mới, xin trưởng nhóm David thêm thời gian hoàn thành báo cáo.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Hoa",
+     "role": "junior analyst",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "David",
+     "role": "team leader",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hi David, [[do you have a minute|do you have a minute]]?",
+     "vi": "Chào anh David, anh có rảnh một chút không ạ?"
+    },
+    {
+     "s": "B",
+     "t": "Sure, Hoa. What's up?",
+     "vi": "Được chứ Hoa. Có chuyện gì vậy?"
+    },
+    {
+     "s": "A",
+     "t": "It's about the customer survey report. [[I was wondering if|i was wondering if]] I could have a bit more time to finish it.",
+     "vi": "Em muốn nói về báo cáo khảo sát khách hàng. Em đang muốn hỏi liệu em có thể có thêm chút thời gian để hoàn thành không ạ."
+    },
+    {
+     "s": "B",
+     "t": "Hmm, it's due on Thursday, right? What's the problem?",
+     "vi": "Hừm, hạn là thứ Năm đúng không? Có vấn đề gì vậy?"
+    },
+    {
+     "s": "A",
+     "t": "[[To be honest|to be honest]], the data is messier than I expected. About a third of the responses are incomplete, so I need to clean them up first.",
+     "vi": "Thật lòng mà nói, dữ liệu lộn xộn hơn em nghĩ. Khoảng một phần ba câu trả lời bị thiếu, nên em cần làm sạch trước."
+    },
+    {
+     "s": "B",
+     "t": "[[I see what you mean|i see what you mean]]. That always takes longer than people think. How much extra time do you need?",
+     "vi": "Anh hiểu ý em. Việc đó lúc nào cũng mất thời gian hơn người ta nghĩ. Em cần thêm bao lâu?"
+    },
+    {
+     "s": "A",
+     "t": "I think two more days would be enough. I could send it to you on Monday morning.",
+     "vi": "Em nghĩ thêm hai ngày là đủ. Em có thể gửi anh vào sáng thứ Hai."
+    },
+    {
+     "s": "B",
+     "t": "Monday is a bit late, because I'm presenting the results to the managers on Monday afternoon. [[How about|how about]] Friday evening instead?",
+     "vi": "Thứ Hai hơi muộn vì chiều thứ Hai anh phải trình bày kết quả với các quản lý. Hay là tối thứ Sáu nhé?"
+    },
+    {
+     "s": "A",
+     "t": "Friday evening… yes, I think I can manage that if I focus on the main findings first.",
+     "vi": "Tối thứ Sáu… vâng, em nghĩ em làm kịp nếu tập trung vào các kết quả chính trước."
+    },
+    {
+     "s": "B",
+     "t": "Good. And if you get stuck with the data, just ask Minh. He's very good with spreadsheets.",
+     "vi": "Tốt. Nếu bị vướng phần dữ liệu thì cứ hỏi Minh. Cậu ấy rất giỏi bảng tính."
+    },
+    {
+     "s": "A",
+     "t": "Great idea. [[That works for me|that works for me]]. Should I send you a short summary before then?",
+     "vi": "Ý hay ạ. Vậy là ổn với em. Em có nên gửi anh bản tóm tắt ngắn trước không?"
+    },
+    {
+     "s": "B",
+     "t": "That would be helpful. Can you send me the key numbers by Thursday?",
+     "vi": "Như vậy thì tốt. Em gửi anh các số liệu chính trước thứ Năm được không?"
+    },
+    {
+     "s": "A",
+     "t": "Let me check with Minh first, and [[I'll get back to you|i'll get back to you]] this afternoon.",
+     "vi": "Để em hỏi Minh trước rồi chiều nay em báo lại anh."
+    },
+    {
+     "s": "B",
+     "t": "[[No worries|no worries]]. Thanks for letting me know early, Hoa.",
+     "vi": "Không sao đâu. Cảm ơn em đã báo sớm nhé, Hoa."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "do you have a minute",
+     "phrase": "Do you have a minute?",
+     "vi": "Anh/chị có rảnh một chút không?",
+     "use": "Mở lời lịch sự khi muốn nói chuyện với ai đó đang bận, nhất là cấp trên.",
+     "register": "neutral",
+     "alternatives": [
+      "Have you got a second?",
+      "Is now a good time?"
+     ]
+    },
+    {
+     "key": "i was wondering if",
+     "phrase": "I was wondering if I could…",
+     "vi": "Tôi muốn hỏi liệu tôi có thể…",
+     "use": "Cách đề nghị/nhờ vả rất lịch sự và nhẹ nhàng; dùng thì quá khứ để nghe mềm mỏng hơn.",
+     "register": "formal",
+     "alternatives": [
+      "Would it be possible to…?",
+      "Do you think I could…?"
+     ]
+    },
+    {
+     "key": "to be honest",
+     "phrase": "To be honest,",
+     "vi": "Thật lòng mà nói,",
+     "use": "Mở đầu khi nói thật một điều có thể không dễ nghe.",
+     "register": "neutral",
+     "alternatives": [
+      "Honestly,",
+      "Frankly,",
+      "To tell you the truth,"
+     ]
+    },
+    {
+     "key": "i see what you mean",
+     "phrase": "I see what you mean.",
+     "vi": "Tôi hiểu ý bạn.",
+     "use": "Cho thấy bạn hiểu và đồng cảm với điều người kia nói.",
+     "register": "neutral",
+     "alternatives": [
+      "I get it.",
+      "That makes sense."
+     ]
+    },
+    {
+     "key": "how about",
+     "phrase": "How about + V-ing / noun?",
+     "vi": "Hay là…? / … thì sao?",
+     "use": "Đưa ra gợi ý hoặc một phương án khác.",
+     "register": "neutral",
+     "alternatives": [
+      "What about…?",
+      "Why don't we…?"
+     ]
+    },
+    {
+     "key": "that works for me",
+     "phrase": "That works for me.",
+     "vi": "Vậy là ổn với tôi.",
+     "use": "Đồng ý với một đề xuất về thời gian, kế hoạch.",
+     "register": "neutral",
+     "alternatives": [
+      "Sounds good.",
+      "That's fine with me."
+     ]
+    },
+    {
+     "key": "i'll get back to you",
+     "phrase": "I'll get back to you.",
+     "vi": "Tôi sẽ báo lại cho bạn sau.",
+     "use": "Hứa sẽ trả lời sau khi kiểm tra thông tin.",
+     "register": "neutral",
+     "alternatives": [
+      "I'll let you know.",
+      "I'll come back to you on that."
+     ]
+    },
+    {
+     "key": "no worries",
+     "phrase": "No worries.",
+     "vi": "Không sao đâu.",
+     "use": "Đáp lại lời cảm ơn hoặc xin lỗi một cách thân thiện.",
+     "register": "informal",
+     "alternatives": [
+      "No problem.",
+      "Don't worry about it."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You want to talk to your manager, who looks busy. The most polite opener is:",
+     "o": [
+      "Do you have a minute?",
+      "Listen to me now.",
+      "You must talk with me.",
+      "Have you minute?"
+     ],
+     "a": 0,
+     "e": "'Do you have a minute?' là cách mở lời lịch sự."
+    },
+    {
+     "q": "You want to ask politely for a day off. Which is the most polite?",
+     "o": [
+      "Give me Friday off.",
+      "I was wondering if I could take Friday off.",
+      "I take Friday off, OK?",
+      "I want Friday off now."
+     ],
+     "a": 1,
+     "e": "'I was wondering if I could…' rất lịch sự và mềm mỏng."
+    },
+    {
+     "q": "A colleague suggests meeting at 3 p.m., and the time is fine for you. You say:",
+     "o": [
+      "That works me.",
+      "It's work for me.",
+      "That works for me.",
+      "That's working to me."
+     ],
+     "a": 2,
+     "e": "Cụm đúng: 'That works for me.'"
+    }
+   ],
+   "fill": [
+    {
+     "s": "I'm not sure about the budget yet. Let me check and I'll ____ to you tomorrow.",
+     "phrase": "i'll get back to you",
+     "a": [
+      "get back"
+     ],
+     "e": "'get back to someone' = trả lời/báo lại cho ai sau."
+    },
+    {
+     "s": "Is 10 a.m. too early? ____ eleven o'clock instead?",
+     "phrase": "how about",
+     "a": [
+      "how about",
+      "what about"
+     ],
+     "e": "'How about + thời gian/danh từ?' để gợi ý phương án khác."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-4",
+   "title": "At the Pharmacy",
+   "field": "Health",
+   "length": "medium",
+   "level": "B1",
+   "setting": "Kevin has a cold and asks a pharmacist for advice.",
+   "settingVi": "Kevin bị cảm và hỏi dược sĩ nên dùng thuốc gì.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Anna",
+     "role": "pharmacist",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Kevin",
+     "role": "customer",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Good afternoon. [[How can I help|how can i help]]?",
+     "vi": "Chào anh. Tôi có thể giúp gì cho anh?"
+    },
+    {
+     "s": "B",
+     "t": "Hi. I've been feeling a bit [[under the weather|under the weather]] since Monday. I was hoping you could recommend something.",
+     "vi": "Chào chị. Tôi thấy hơi mệt trong người từ thứ Hai. Tôi mong chị có thể gợi ý thuốc gì đó."
+    },
+    {
+     "s": "A",
+     "t": "[[I'm sorry to hear that|i'm sorry to hear that]]. What symptoms do you have?",
+     "vi": "Tôi rất tiếc khi nghe vậy. Anh có những triệu chứng gì?"
+    },
+    {
+     "s": "B",
+     "t": "Mainly a sore throat and a runny nose. I also feel tired all the time.",
+     "vi": "Chủ yếu là đau họng và sổ mũi. Tôi cũng thấy mệt suốt."
+    },
+    {
+     "s": "A",
+     "t": "Do you have a temperature?",
+     "vi": "Anh có bị sốt không?"
+    },
+    {
+     "s": "B",
+     "t": "I don't think so. I checked this morning, and it was normal.",
+     "vi": "Tôi nghĩ là không. Sáng nay tôi đo thì bình thường."
+    },
+    {
+     "s": "A",
+     "t": "OK. [[It sounds like|it sounds like]] a common cold. These lozenges will help with your throat, and this nasal spray should clear your nose.",
+     "vi": "Được rồi. Nghe có vẻ là cảm thông thường. Viên ngậm này sẽ giúp đỡ đau họng, còn thuốc xịt mũi này sẽ làm thông mũi."
+    },
+    {
+     "s": "B",
+     "t": "Great. How often should I use them?",
+     "vi": "Tốt quá. Tôi nên dùng bao lâu một lần?"
+    },
+    {
+     "s": "A",
+     "t": "One lozenge every three hours, and the spray twice a day. [[Make sure you|make sure you]] drink plenty of water and get some rest, too.",
+     "vi": "Ba tiếng ngậm một viên, xịt mũi ngày hai lần. Nhớ uống nhiều nước và nghỉ ngơi nữa nhé."
+    },
+    {
+     "s": "B",
+     "t": "Will do. Is there anything I should avoid?",
+     "vi": "Tôi sẽ làm vậy. Có gì tôi nên tránh không?"
+    },
+    {
+     "s": "A",
+     "t": "Try not to use the spray for more than a week. And [[if it doesn't get better|if it doesn't get better]] in a few days, you should see a doctor.",
+     "vi": "Đừng dùng thuốc xịt quá một tuần. Và nếu vài ngày nữa không đỡ thì anh nên đi khám bác sĩ."
+    },
+    {
+     "s": "B",
+     "t": "Understood. [[I'll take|i'll take]] both, then.",
+     "vi": "Tôi hiểu rồi. Vậy tôi lấy cả hai."
+    },
+    {
+     "s": "A",
+     "t": "That's eleven dollars altogether. [[I hope you feel better soon|i hope you feel better soon]]!",
+     "vi": "Tổng cộng là 11 đô. Chúc anh mau khỏe!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "how can i help",
+     "phrase": "How can I help (you)?",
+     "vi": "Tôi có thể giúp gì cho bạn?",
+     "use": "Nhân viên cửa hàng, quầy dịch vụ chào và hỏi khách.",
+     "register": "neutral",
+     "alternatives": [
+      "What can I do for you?",
+      "How may I help you?"
+     ]
+    },
+    {
+     "key": "under the weather",
+     "phrase": "under the weather",
+     "vi": "hơi mệt, không được khỏe",
+     "use": "Nói mình hơi ốm, không khỏe (không nghiêm trọng).",
+     "register": "informal",
+     "alternatives": [
+      "not feeling well",
+      "a bit unwell"
+     ]
+    },
+    {
+     "key": "i'm sorry to hear that",
+     "phrase": "I'm sorry to hear that.",
+     "vi": "Tôi rất tiếc khi nghe vậy.",
+     "use": "Bày tỏ sự cảm thông khi ai đó kể tin không vui.",
+     "register": "neutral",
+     "alternatives": [
+      "That's a shame.",
+      "Oh no, that's terrible."
+     ]
+    },
+    {
+     "key": "it sounds like",
+     "phrase": "It sounds like…",
+     "vi": "Nghe có vẻ như…",
+     "use": "Đưa ra nhận định dựa trên điều vừa nghe.",
+     "register": "neutral",
+     "alternatives": [
+      "It seems like…",
+      "That sounds like…"
+     ]
+    },
+    {
+     "key": "make sure you",
+     "phrase": "Make sure you…",
+     "vi": "Nhớ (phải)…",
+     "use": "Nhắc nhở ai đó nhớ làm một việc quan trọng.",
+     "register": "neutral",
+     "alternatives": [
+      "Don't forget to…",
+      "Be sure to…"
+     ]
+    },
+    {
+     "key": "if it doesn't get better",
+     "phrase": "If it doesn't get better,…",
+     "vi": "Nếu không đỡ thì…",
+     "use": "Đưa ra lời khuyên dự phòng khi tình hình không cải thiện.",
+     "register": "neutral",
+     "alternatives": [
+      "If it gets worse,…",
+      "If things don't improve,…"
+     ]
+    },
+    {
+     "key": "i'll take",
+     "phrase": "I'll take…",
+     "vi": "Tôi lấy…",
+     "use": "Quyết định mua một món đồ trong cửa hàng.",
+     "register": "neutral",
+     "alternatives": [
+      "I'll have…",
+      "I'll go with…"
+     ]
+    },
+    {
+     "key": "i hope you feel better soon",
+     "phrase": "I hope you feel better soon!",
+     "vi": "Chúc bạn mau khỏe!",
+     "use": "Chúc người đang ốm mau khỏi bệnh.",
+     "register": "neutral",
+     "alternatives": [
+      "Get well soon!",
+      "Feel better!"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "Your friend tells you she has lost her job. You say:",
+     "o": [
+      "I'm sorry to hear that.",
+      "I'm sorry for hearing it.",
+      "Sorry to listen that.",
+      "That's sorry."
+     ],
+     "a": 0,
+     "e": "Cụm cố định: 'I'm sorry to hear that.'"
+    },
+    {
+     "q": "You feel slightly ill, but it's not serious. A natural way to say this:",
+     "o": [
+      "I'm feeling below the sky.",
+      "I'm feeling a bit under the weather.",
+      "I'm under the rain.",
+      "I'm feeling on the weather."
+     ],
+     "a": 1,
+     "e": "'under the weather' = hơi mệt, không khỏe."
+    },
+    {
+     "q": "A colleague is going home because he is sick. What do you say?",
+     "o": [
+      "Be healthy!",
+      "Good sickness!",
+      "Have a nice ill!",
+      "Hope you feel better soon!"
+     ],
+     "a": 3,
+     "e": "Chúc người ốm: 'Hope you feel better soon!' hoặc 'Get well soon!'"
+    }
+   ],
+   "fill": [
+    {
+     "s": "____ you bring your passport. You can't board the plane without it.",
+     "phrase": "make sure you",
+     "a": [
+      "make sure"
+     ],
+     "e": "'Make sure (that) you…' = nhớ phải…"
+    },
+    {
+     "s": "From what you're describing, it ____ a problem with the battery.",
+     "phrase": "it sounds like",
+     "a": [
+      "sounds like"
+     ],
+     "e": "'It sounds like + danh từ' = nghe có vẻ là…"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-5",
+   "title": "A Problem at Hotel Check-in",
+   "field": "Travel",
+   "length": "long",
+   "level": "B2",
+   "setting": "Minh checks in at a hotel and finds out that his request for a river-view room was not saved.",
+   "settingVi": "Minh nhận phòng khách sạn và phát hiện yêu cầu phòng hướng sông của mình không được lưu lại.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Grace",
+     "role": "receptionist",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Minh",
+     "role": "hotel guest",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Good evening, and welcome to the Riverside Hotel. How may I help you?",
+     "vi": "Chào buổi tối, chào mừng anh đến khách sạn Riverside. Tôi có thể giúp gì cho anh?"
+    },
+    {
+     "s": "B",
+     "t": "Hi, [[I have a reservation under|i have a reservation under]] the name Tran. Minh Tran.",
+     "vi": "Chào chị, tôi có đặt phòng dưới tên Tran. Minh Tran."
+    },
+    {
+     "s": "A",
+     "t": "Let me check. [[Could you spell that|could you spell that]] for me, please?",
+     "vi": "Để tôi kiểm tra. Anh đánh vần giúp tôi được không?"
+    },
+    {
+     "s": "B",
+     "t": "Sure. T-R-A-N.",
+     "vi": "Được. T-R-A-N."
+    },
+    {
+     "s": "A",
+     "t": "Thank you. Yes, here it is: a double room for three nights, with breakfast included. May I see your passport, please?",
+     "vi": "Cảm ơn anh. Vâng, đây rồi: phòng đôi ba đêm, có kèm bữa sáng. Cho tôi xem hộ chiếu của anh được không?"
+    },
+    {
+     "s": "B",
+     "t": "Here you are.",
+     "vi": "Đây ạ."
+    },
+    {
+     "s": "A",
+     "t": "Thank you, Mr Tran. You're in room 714 on the seventh floor. The lifts are just behind you, on the left.",
+     "vi": "Cảm ơn anh Tran. Phòng của anh là 714 ở tầng bảy. Thang máy ngay sau lưng anh, phía bên trái."
+    },
+    {
+     "s": "B",
+     "t": "Great, thanks. Oh, and I booked a room with a view of the river. Is 714 on that side of the building?",
+     "vi": "Tuyệt, cảm ơn chị. À, tôi đã đặt phòng nhìn ra sông. Phòng 714 có ở phía đó không?"
+    },
+    {
+     "s": "A",
+     "t": "Let me have a look… [[I'm afraid|i'm afraid]] 714 faces the street. It looks like the booking system didn't save your request.",
+     "vi": "Để tôi xem… Tôi e là phòng 714 nhìn ra đường. Có vẻ hệ thống đặt phòng đã không lưu yêu cầu của anh."
+    },
+    {
+     "s": "B",
+     "t": "Oh, that's a shame. The river view was one of the main reasons I chose this hotel.",
+     "vi": "Ồ, tiếc quá. Cảnh nhìn ra sông là một trong những lý do chính tôi chọn khách sạn này."
+    },
+    {
+     "s": "A",
+     "t": "[[I'm sorry for the inconvenience|i'm sorry for the inconvenience]]. [[Let me see what I can do|let me see what i can do]].",
+     "vi": "Tôi xin lỗi vì sự bất tiện này. Để tôi xem có thể làm gì."
+    },
+    {
+     "s": "B",
+     "t": "Thank you.",
+     "vi": "Cảm ơn chị."
+    },
+    {
+     "s": "A",
+     "t": "We have a river-view room available from tomorrow, but not tonight. [[Would you mind|would you mind]] staying in 714 for one night and moving tomorrow morning?",
+     "vi": "Chúng tôi có phòng hướng sông trống từ ngày mai, nhưng tối nay thì không. Anh có phiền ở phòng 714 một đêm rồi sáng mai chuyển phòng không?"
+    },
+    {
+     "s": "B",
+     "t": "Hmm, [[I'd rather|i'd rather]] not move with all my luggage. Is there any other option?",
+     "vi": "Hừm, tôi không muốn chuyển phòng với cả đống hành lý. Có lựa chọn nào khác không?"
+    },
+    {
+     "s": "A",
+     "t": "Let me check the suites… Actually, our junior suite on the ninth floor is free for all three nights. It has a river view and a small balcony.",
+     "vi": "Để tôi kiểm tra các phòng suite… À, phòng junior suite ở tầng chín còn trống cả ba đêm. Phòng có view sông và một ban công nhỏ."
+    },
+    {
+     "s": "B",
+     "t": "That sounds lovely, but how much more would it cost?",
+     "vi": "Nghe tuyệt quá, nhưng sẽ đắt hơn bao nhiêu?"
+    },
+    {
+     "s": "A",
+     "t": "Since the mistake was ours, we'll upgrade you at no extra charge.",
+     "vi": "Vì lỗi là của chúng tôi nên chúng tôi sẽ nâng hạng phòng cho anh miễn phí."
+    },
+    {
+     "s": "B",
+     "t": "Really? That's very kind of you. [[I really appreciate it|i really appreciate it]].",
+     "vi": "Thật sao? Chị tốt quá. Tôi thật sự cảm kích."
+    },
+    {
+     "s": "A",
+     "t": "It's our pleasure. Here's your key card for room 902. Breakfast is served from six thirty to ten on the second floor.",
+     "vi": "Đó là niềm vinh hạnh của chúng tôi. Đây là thẻ phòng 902 của anh. Bữa sáng phục vụ từ 6 giờ 30 đến 10 giờ ở tầng hai."
+    },
+    {
+     "s": "B",
+     "t": "Perfect. And what time is check-out on Saturday?",
+     "vi": "Tuyệt. Thế thứ Bảy mấy giờ phải trả phòng?"
+    },
+    {
+     "s": "A",
+     "t": "Check-out is at noon. [[Is there anything else I can help you with|is there anything else i can help you with]]?",
+     "vi": "Trả phòng lúc 12 giờ trưa. Anh còn cần tôi giúp gì nữa không?"
+    },
+    {
+     "s": "B",
+     "t": "No, that's everything. Thanks again.",
+     "vi": "Không, vậy là đủ rồi. Cảm ơn chị lần nữa."
+    },
+    {
+     "s": "A",
+     "t": "You're welcome, Mr Tran. [[Enjoy your stay|enjoy your stay]]!",
+     "vi": "Không có gì, anh Tran. Chúc anh có kỳ nghỉ vui vẻ!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "i have a reservation under",
+     "phrase": "I have a reservation under (the name)…",
+     "vi": "Tôi có đặt chỗ dưới tên…",
+     "use": "Khi nhận phòng khách sạn, đến nhà hàng đã đặt bàn.",
+     "register": "neutral",
+     "alternatives": [
+      "I booked a room under…",
+      "I've got a booking for…"
+     ]
+    },
+    {
+     "key": "could you spell that",
+     "phrase": "Could you spell that, please?",
+     "vi": "Bạn đánh vần giúp được không?",
+     "use": "Nhờ người khác đánh vần tên hoặc từ khó.",
+     "register": "neutral",
+     "alternatives": [
+      "How do you spell that?",
+      "Can you spell it for me?"
+     ]
+    },
+    {
+     "key": "i'm afraid",
+     "phrase": "I'm afraid…",
+     "vi": "Tôi e là…",
+     "use": "Báo tin không vui một cách lịch sự.",
+     "register": "neutral",
+     "alternatives": [
+      "Unfortunately,…",
+      "I'm sorry, but…"
+     ]
+    },
+    {
+     "key": "i'm sorry for the inconvenience",
+     "phrase": "I'm sorry for the inconvenience.",
+     "vi": "Xin lỗi vì sự bất tiện này.",
+     "use": "Nhân viên xin lỗi khách khi có sự cố.",
+     "register": "formal",
+     "alternatives": [
+      "I apologise for the trouble.",
+      "Sorry about that."
+     ]
+    },
+    {
+     "key": "let me see what i can do",
+     "phrase": "Let me see what I can do.",
+     "vi": "Để tôi xem có thể làm gì.",
+     "use": "Hứa sẽ cố gắng giải quyết vấn đề cho người khác.",
+     "register": "neutral",
+     "alternatives": [
+      "I'll see what I can do.",
+      "Leave it with me."
+     ]
+    },
+    {
+     "key": "would you mind",
+     "phrase": "Would you mind + V-ing?",
+     "vi": "Bạn có phiền… không?",
+     "use": "Nhờ vả rất lịch sự. Trả lời đồng ý: 'Not at all.' / 'No, of course not.'",
+     "register": "formal",
+     "alternatives": [
+      "Could you…?",
+      "Is it OK if…?"
+     ]
+    },
+    {
+     "key": "i'd rather",
+     "phrase": "I'd rather (not) + V",
+     "vi": "Tôi thích… hơn / Tôi không muốn…",
+     "use": "Nói nhẹ nhàng điều mình muốn hoặc không muốn.",
+     "register": "neutral",
+     "alternatives": [
+      "I'd prefer (not) to…",
+      "I'd sooner…"
+     ]
+    },
+    {
+     "key": "i really appreciate it",
+     "phrase": "I really appreciate it.",
+     "vi": "Tôi thật sự cảm kích.",
+     "use": "Cảm ơn chân thành khi ai đó giúp mình nhiều.",
+     "register": "neutral",
+     "alternatives": [
+      "Thanks a lot.",
+      "That's really kind of you."
+     ]
+    },
+    {
+     "key": "is there anything else i can help you with",
+     "phrase": "Is there anything else I can help you with?",
+     "vi": "Bạn còn cần tôi giúp gì nữa không?",
+     "use": "Nhân viên hỏi khách trước khi kết thúc cuộc trò chuyện.",
+     "register": "formal",
+     "alternatives": [
+      "Anything else I can do for you?",
+      "Will that be all?"
+     ]
+    },
+    {
+     "key": "enjoy your stay",
+     "phrase": "Enjoy your stay!",
+     "vi": "Chúc bạn có kỳ nghỉ vui vẻ!",
+     "use": "Lời chúc của nhân viên khách sạn khi khách nhận phòng.",
+     "register": "neutral",
+     "alternatives": [
+      "Have a pleasant stay!",
+      "Have a great time!"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You arrive at a hotel. You booked under the name 'Le'. You say:",
+     "o": [
+      "I have a reservation under the name Le.",
+      "I have a booking on the name Le.",
+      "My name reserved is Le.",
+      "I reserved under of Le."
+     ],
+     "a": 0,
+     "e": "Cụm đúng: 'I have a reservation under the name…'"
+    },
+    {
+     "q": "You need to give bad news politely to a customer. Which is best?",
+     "o": [
+      "Sorry, no tables, go.",
+      "We don't have tables, of course.",
+      "I'm afraid we don't have any tables left.",
+      "Unfortunately for you, no table."
+     ],
+     "a": 2,
+     "e": "'I'm afraid…' giúp báo tin xấu một cách lịch sự."
+    },
+    {
+     "q": "You want to politely ask a stranger to watch your bag for a minute:",
+     "o": [
+      "Would you mind to watch my bag?",
+      "Would you mind watching my bag for a minute?",
+      "Do you mind watch my bag?",
+      "Watch my bag, would you mind?"
+     ],
+     "a": 1,
+     "e": "Would you mind + V-ing (watching)."
+    }
+   ],
+   "fill": [
+    {
+     "s": "I'd ____ stay at home tonight. I'm really tired.",
+     "phrase": "i'd rather",
+     "a": [
+      "rather"
+     ],
+     "e": "'I'd rather + động từ nguyên mẫu' = tôi thích… hơn."
+    },
+    {
+     "s": "Thank you so much for helping me move. I really ____ it.",
+     "phrase": "i really appreciate it",
+     "a": [
+      "appreciate"
+     ],
+     "e": "'I really appreciate it.' = tôi thật sự cảm kích."
+    }
+   ]
+  }
+ ]
+}

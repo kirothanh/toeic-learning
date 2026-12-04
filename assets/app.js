@@ -41,11 +41,13 @@
   const NAV = [
     ['index.html', '🗺️ Lộ trình'],
     ['vocab.html', '📚 Từ vựng'],
-    ['grammar.html', '✏️ Ngữ pháp P5'],
+    ['grammar.html', '✏️ Ngữ pháp'],
     ['reading.html', '📖 Part 6 & 7'],
     ['stories.html', '📰 Đọc mở rộng'],
-    ['writing.html', '📝 Writing'],
-    ['test.html', '⏱️ Mini Test & Sổ lỗi sai']
+    ['daily-writing.html', '🖊️ Viết mỗi ngày'],
+    ['speaking.html', '🗣️ Speaking'],
+    ['writing.html', '📝 Writing TOEIC'],
+    ['test.html', '⏱️ Mini Test']
   ];
   function renderNav() {
     const here = (location.pathname.split('/').pop() || 'index.html');

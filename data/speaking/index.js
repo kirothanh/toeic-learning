@@ -1,0 +1,62 @@
+window.SPEAKING_INDEX=[
+ {
+  "date": "2026-12-04",
+  "dialogues": [
+   {
+    "id": "2026-12-04-1",
+    "title": "Ordering at a Coffee Shop",
+    "field": "Restaurant & Food",
+    "fieldVi": "Nhà hàng – Ẩm thực",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Linh gọi đồ uống và bánh ở một quán cà phê đông khách trước giờ làm.",
+    "lines": 8,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-04-2",
+    "title": "Running into an Old Friend",
+    "field": "Socialising",
+    "fieldVi": "Giao tiếp xã giao",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Nam tình cờ gặp lại bạn học cũ Sarah ở trung tâm thương mại.",
+    "lines": 8,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-04-3",
+    "title": "Asking for More Time on a Report",
+    "field": "Workplace",
+    "fieldVi": "Công sở",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Hoa, nhân viên phân tích mới, xin trưởng nhóm David thêm thời gian hoàn thành báo cáo.",
+    "lines": 14,
+    "phrases": 8
+   },
+   {
+    "id": "2026-12-04-4",
+    "title": "At the Pharmacy",
+    "field": "Health",
+    "fieldVi": "Sức khỏe",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Kevin bị cảm và hỏi dược sĩ nên dùng thuốc gì.",
+    "lines": 13,
+    "phrases": 8
+   },
+   {
+    "id": "2026-12-04-5",
+    "title": "A Problem at Hotel Check-in",
+    "field": "Travel",
+    "fieldVi": "Du lịch",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Minh nhận phòng khách sạn và phát hiện yêu cầu phòng hướng sông của mình không được lưu lại.",
+    "lines": 23,
+    "phrases": 10
+   }
+  ]
+ }
+];

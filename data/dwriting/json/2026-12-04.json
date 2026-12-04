@@ -1,0 +1,695 @@
+{
+ "date": "2026-12-04",
+ "pieces": [
+  {
+   "id": "2026-12-04-1",
+   "title": "Asking Your Manager for More Time",
+   "type": "Email",
+   "topic": "Workplace: deadline extension",
+   "level": "B2",
+   "summaryVi": "Email xin quản lý lùi hạn nộp báo cáo: nêu mục đích, giải thích nguyên nhân – kết quả, đề xuất giải pháp và kết thư lịch sự.",
+   "context": "You are a sales assistant. Write an email to your manager asking to move the deadline of a report from Wednesday to Friday. Explain why and suggest what you will do in the meantime.",
+   "paragraphs": [
+    "Dear Ms Taylor,",
+    "I am writing to ask whether the deadline for the Q4 sales report could be moved from Wednesday to Friday. [[Although|although]] I have finished most of the analysis, I am still waiting for the final figures from two of our regional offices.",
+    "[[The main reason for the delay is that|the main reason is that]] the Da Nang office changed its accounting software last month. [[As a result,|as a result]] its November data will not be ready until Tuesday afternoon. [[This means that|this means that]] I would have less than a day to check the numbers, which is not enough time to do the job properly.",
+    "[[In the meantime,|in the meantime]] I will complete every other section of the report, [[including|including]] the charts and the summary of key trends. [[In addition,|in addition]] I can share a draft with you on Wednesday morning so that you can review the structure before the final version is ready.",
+    "[[I would be grateful if|i would be grateful if]] you could let me know whether this new deadline is acceptable. [[However,|however]] if Friday is too late for the board meeting, I could send you the figures for the other regions first and add the missing data as soon as it arrives.",
+    "[[Thank you in advance for|thank you in advance for]] your understanding.",
+    "Kind regards, Minh Anh"
+   ],
+   "structure": [
+    "Lời chào trang trọng: 'Dear + Ms/Mr + họ' khi viết cho cấp trên.",
+    "Mở bài: nêu ngay mục đích email (xin lùi hạn), rồi dùng 'Although' để cho thấy công việc đã gần xong, tạo thiện cảm.",
+    "Giải thích lý do theo chuỗi nguyên nhân → kết quả: 'The main reason… is that' → 'As a result,' → 'This means that' ('This' tóm lại toàn bộ ý trước, giúp câu nối liền mạch).",
+    "Đề xuất giải pháp: 'In the meantime' cho thấy bạn vẫn làm việc trong lúc chờ; 'including' liệt kê chi tiết; 'In addition' thêm một đề xuất nữa.",
+    "Lời đề nghị lịch sự 'I would be grateful if…' và phương án dự phòng với 'However', cho thấy bạn linh hoạt.",
+    "Câu cảm ơn trước khi kết thư, rất hay dùng trong email công việc.",
+    "Lời chào cuối thư và tên người viết."
+   ],
+   "linkers": [
+    {
+     "key": "although",
+     "phrase": "Although",
+     "func": "contrast",
+     "vi": "mặc dù",
+     "usage": "Although + S + V, S + V. Mệnh đề 'although' có thể đứng đầu (có dấu phẩy) hoặc cuối câu. Không dùng 'but' trong cùng câu.",
+     "alternatives": [
+      "Even though",
+      "Though",
+      "While"
+     ]
+    },
+    {
+     "key": "the main reason is that",
+     "phrase": "The main reason (for X) is that…",
+     "func": "cause",
+     "vi": "lý do chính (của X) là…",
+     "usage": "Mở đầu phần giải thích nguyên nhân; theo sau là một mệnh đề đầy đủ (S + V).",
+     "alternatives": [
+      "This is mainly because…",
+      "The reason why… is that…"
+     ]
+    },
+    {
+     "key": "as a result",
+     "phrase": "As a result,",
+     "func": "cause",
+     "vi": "do đó, kết quả là",
+     "usage": "Đứng đầu câu thứ hai (sau dấu chấm) hoặc sau dấu chấm phẩy, theo sau là dấu phẩy. Câu sau là KẾT QUẢ của câu trước.",
+     "alternatives": [
+      "Consequently,",
+      "Therefore,",
+      "As a consequence,"
+     ]
+    },
+    {
+     "key": "this means that",
+     "phrase": "This means that…",
+     "func": "reference",
+     "vi": "điều này có nghĩa là…",
+     "usage": "'This' nhắc lại cả ý vừa nói ở câu trước, sau đó giải thích hệ quả. Tránh phải lặp lại cả câu.",
+     "alternatives": [
+      "This suggests that…",
+      "In practice, this means…"
+     ]
+    },
+    {
+     "key": "in the meantime",
+     "phrase": "In the meantime,",
+     "func": "sequence",
+     "vi": "trong lúc chờ đợi, trong khi đó",
+     "usage": "Nói về việc làm trong khoảng thời gian chờ một sự việc khác. Thường đứng đầu câu, có dấu phẩy.",
+     "alternatives": [
+      "Meanwhile,",
+      "Until then,"
+     ]
+    },
+    {
+     "key": "including",
+     "phrase": "including",
+     "func": "example",
+     "vi": "bao gồm",
+     "usage": "Đứng giữa câu, theo sau là danh từ/cụm danh từ để liệt kê một vài ví dụ, không phải tất cả.",
+     "alternatives": [
+      "such as",
+      "for example"
+     ]
+    },
+    {
+     "key": "in addition",
+     "phrase": "In addition,",
+     "func": "addition",
+     "vi": "ngoài ra, thêm vào đó",
+     "usage": "Đứng đầu câu + dấu phẩy để thêm một ý cùng hướng. 'In addition to + N/V-ing' dùng giữa câu.",
+     "alternatives": [
+      "Moreover,",
+      "Furthermore,",
+      "Also,"
+     ]
+    },
+    {
+     "key": "i would be grateful if",
+     "phrase": "I would be grateful if you could…",
+     "func": "emphasis",
+     "vi": "tôi rất biết ơn nếu anh/chị có thể…",
+     "usage": "Cách đề nghị rất lịch sự trong email trang trọng. Sau 'if you could' là động từ nguyên mẫu.",
+     "alternatives": [
+      "I would appreciate it if you could…",
+      "Could you please…"
+     ]
+    },
+    {
+     "key": "however",
+     "phrase": "However,",
+     "func": "contrast",
+     "vi": "tuy nhiên",
+     "usage": "Đứng đầu câu sau dấu chấm (hoặc sau dấu chấm phẩy) + dấu phẩy. Không dùng 'however' để nối hai mệnh đề chỉ bằng dấu phẩy.",
+     "alternatives": [
+      "Nevertheless,",
+      "That said,",
+      "On the other hand,"
+     ]
+    },
+    {
+     "key": "thank you in advance for",
+     "phrase": "Thank you in advance for…",
+     "func": "conclusion",
+     "vi": "cảm ơn trước vì…",
+     "usage": "Câu kết lịch sự khi bạn đang nhờ người nhận làm gì đó. Theo sau là danh từ hoặc V-ing.",
+     "alternatives": [
+      "Thank you for your understanding.",
+      "Many thanks for…"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "The printer was broken. ____, we could not print the handouts for the meeting.",
+     "o": [
+      "Although",
+      "In the meantime",
+      "Including",
+      "As a result"
+     ],
+     "a": 3,
+     "e": "Câu sau là kết quả của câu trước (máy in hỏng → không in được) → As a result,"
+    },
+    {
+     "q": "____ the hotel was expensive, we decided to stay there because of its location.",
+     "o": [
+      "However",
+      "Although",
+      "As a result",
+      "In addition"
+     ],
+     "a": 1,
+     "e": "Although + mệnh đề, mệnh đề. 'However' không thể nối hai mệnh đề trong cùng một câu theo cách này."
+    },
+    {
+     "q": "The technician will arrive at 3 p.m. ____, please do not use the lift.",
+     "o": [
+      "Although",
+      "In the meantime",
+      "Including",
+      "Thank you in advance"
+     ],
+     "a": 1,
+     "e": "Việc cần làm trong lúc chờ kỹ thuật viên đến → In the meantime,"
+    },
+    {
+     "q": "The package contains everything you need, ____ a charger and a user guide.",
+     "o": [
+      "however",
+      "as a result",
+      "including",
+      "although"
+     ],
+     "a": 2,
+     "e": "including + danh từ để liệt kê ví dụ trong gói hàng."
+    }
+   ],
+   "combine": [
+    {
+     "a": "The meeting room was already booked.",
+     "b": "We held the meeting in the café.",
+     "use": "As a result",
+     "answers": [
+      "The meeting room was already booked. As a result, we held the meeting in the café.",
+      "The meeting room was already booked; as a result, we held the meeting in the café."
+     ],
+     "e": "'As a result,' đứng đầu câu thứ hai (sau dấu chấm hoặc dấu chấm phẩy) và có dấu phẩy theo sau."
+    },
+    {
+     "a": "I have finished the slides.",
+     "b": "I still need to practise my presentation.",
+     "use": "Although",
+     "answers": [
+      "Although I have finished the slides, I still need to practise my presentation.",
+      "I still need to practise my presentation, although I have finished the slides."
+     ],
+     "e": "Although + mệnh đề 1, mệnh đề 2. Không thêm 'but' vào câu."
+    }
+   ],
+   "task": {
+    "prompt": "Write an email to a client explaining that their order will arrive three days late. Give the reason, explain what you are doing in the meantime, and offer something to apologise.",
+    "promptVi": "Viết email cho khách hàng thông báo đơn hàng sẽ giao trễ 3 ngày: nêu lý do, cho biết bạn đang làm gì trong lúc chờ và đề nghị một điều gì đó để xin lỗi.",
+    "words": [
+     150,
+     220
+    ],
+    "targets": [
+     "The main reason ... is that",
+     "As a result,",
+     "This means that",
+     "In the meantime,",
+     "I would be grateful if",
+     "Thank you in advance for"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-04-2",
+   "title": "Working from Home: Freedom or Isolation?",
+   "type": "Opinion essay",
+   "topic": "Remote work",
+   "level": "B2",
+   "summaryVi": "Bài nêu quan điểm về làm việc tại nhà: lợi ích, bất lợi và kết luận ủng hộ mô hình kết hợp (hybrid).",
+   "context": "Some people believe that working from home is better than working in an office. To what extent do you agree?",
+   "paragraphs": [
+    "Over the past few years, millions of employees have started working from home for at least part of the week. [[Some people argue that|some people argue that]] this is the future of work, [[while|while]] others believe that offices are still essential. [[In my opinion,|in my opinion]] working from home offers clear benefits, but it works best when it is combined with some time in the office.",
+    "[[On the one hand,|on the one hand]] remote work gives people more control over their time. Employees no longer spend an hour or more commuting each day, and they can organise their work around their most productive hours. [[For example,|for example]] a parent can start early, take a break to collect the children from school, and finish later in the evening. [[Not only|not only ... but also]] does this reduce stress, [[but it also|not only ... but also]] saves money on transport and lunches.",
+    "[[On the other hand,|on the other hand]] working alone at home can be isolating. Many people miss the informal conversations that happen in a shared workplace, [[such as|such as]] chatting by the coffee machine or asking a colleague a quick question. [[These|these]] small moments may seem unimportant, yet they help teams build trust and share ideas. [[Furthermore,|furthermore]] some employees find it hard to switch off when their home is also their office, so they end up working longer hours.",
+    "[[All things considered,|all things considered]] I believe the best solution is a hybrid model. Working from home two or three days a week allows people to enjoy flexibility, while regular days in the office keep teams connected. [[In this way,|in this way]] companies can enjoy the advantages of both systems without the main drawbacks."
+   ],
+   "structure": [
+    "Mở bài: giới thiệu bối cảnh → nêu hai luồng ý kiến ('Some people argue that…, while others…') → nêu rõ quan điểm của mình ('In my opinion,').",
+    "Thân bài 1 (lợi ích): 'On the one hand,' mở ý → câu chủ đề → ví dụ cụ thể với 'For example,' → thêm lợi ích bằng cấu trúc đảo 'Not only does…, but it also…'.",
+    "Thân bài 2 (bất lợi): 'On the other hand,' chuyển sang mặt trái → 'such as' minh họa → 'These + danh từ' nhắc lại ý trước → 'Furthermore,' thêm một bất lợi nữa.",
+    "Kết bài: 'All things considered,' tóm lại và khẳng định giải pháp → 'In this way,' chỉ ra kết quả của giải pháp."
+   ],
+   "linkers": [
+    {
+     "key": "some people argue that",
+     "phrase": "Some people argue that…",
+     "func": "emphasis",
+     "vi": "một số người cho rằng…",
+     "usage": "Dùng để giới thiệu quan điểm của người khác (thường ở mở bài), sau đó bạn đưa ra ý kiến của mình.",
+     "alternatives": [
+      "It is often said that…",
+      "Many people believe that…"
+     ]
+    },
+    {
+     "key": "while",
+     "phrase": "while",
+     "func": "contrast",
+     "vi": "trong khi (đó)",
+     "usage": "Nối hai mệnh đề đối lập trong cùng một câu: 'Some…, while others…'. Thường có dấu phẩy trước 'while'.",
+     "alternatives": [
+      "whereas",
+      "but"
+     ]
+    },
+    {
+     "key": "in my opinion",
+     "phrase": "In my opinion,",
+     "func": "emphasis",
+     "vi": "theo tôi, theo ý kiến của tôi",
+     "usage": "Nêu quan điểm cá nhân, đứng đầu câu + dấu phẩy. Không nói 'In my opinion, I think…' (lặp ý).",
+     "alternatives": [
+      "In my view,",
+      "Personally, I believe…",
+      "I would argue that…"
+     ]
+    },
+    {
+     "key": "on the one hand",
+     "phrase": "On the one hand,",
+     "func": "contrast",
+     "vi": "một mặt",
+     "usage": "Mở ra mặt thứ nhất của vấn đề; nên đi cặp với 'On the other hand,' ở đoạn/câu sau.",
+     "alternatives": [
+      "Firstly,",
+      "To begin with,"
+     ]
+    },
+    {
+     "key": "for example",
+     "phrase": "For example,",
+     "func": "example",
+     "vi": "ví dụ",
+     "usage": "Đứng đầu câu + dấu phẩy, theo sau là một mệnh đề đầy đủ. Khác 'such as' (đứng giữa câu, theo sau là danh từ).",
+     "alternatives": [
+      "For instance,",
+      "To illustrate,"
+     ]
+    },
+    {
+     "key": "not only ... but also",
+     "phrase": "Not only… but (it) also…",
+     "func": "addition",
+     "vi": "không những… mà còn…",
+     "usage": "Đứng đầu câu thì phải đảo ngữ: 'Not only does this reduce…, but it also saves…'. Đứng giữa câu: 'It is not only cheap but also healthy.'",
+     "alternatives": [
+      "as well as",
+      "both… and…"
+     ]
+    },
+    {
+     "key": "on the other hand",
+     "phrase": "On the other hand,",
+     "func": "contrast",
+     "vi": "mặt khác",
+     "usage": "Đưa ra mặt đối lập với ý trước, đứng đầu câu + dấu phẩy. Không nhầm với 'In contrast' hay 'On the contrary'.",
+     "alternatives": [
+      "However,",
+      "In contrast,"
+     ]
+    },
+    {
+     "key": "such as",
+     "phrase": "such as",
+     "func": "example",
+     "vi": "chẳng hạn như",
+     "usage": "Đứng giữa câu, theo sau là danh từ hoặc V-ing để đưa ví dụ. Thường có dấu phẩy trước 'such as'.",
+     "alternatives": [
+      "like",
+      "including"
+     ]
+    },
+    {
+     "key": "these",
+     "phrase": "These + noun",
+     "func": "reference",
+     "vi": "những (điều) này",
+     "usage": "'These/This + danh từ' nhắc lại điều vừa nói ở câu trước, giúp hai câu nối với nhau mà không lặp lại cả cụm.",
+     "alternatives": [
+      "Such + noun",
+      "Those + noun"
+     ]
+    },
+    {
+     "key": "furthermore",
+     "phrase": "Furthermore,",
+     "func": "addition",
+     "vi": "hơn nữa",
+     "usage": "Thêm một ý cùng hướng (thường mạnh hơn), đứng đầu câu + dấu phẩy. Hợp với văn viết trang trọng.",
+     "alternatives": [
+      "Moreover,",
+      "In addition,",
+      "What is more,"
+     ]
+    },
+    {
+     "key": "all things considered",
+     "phrase": "All things considered,",
+     "func": "conclusion",
+     "vi": "xét cho cùng, cân nhắc mọi mặt",
+     "usage": "Mở đầu kết luận sau khi đã bàn cả hai mặt. Đứng đầu câu + dấu phẩy.",
+     "alternatives": [
+      "To conclude,",
+      "Overall,",
+      "On balance,"
+     ]
+    },
+    {
+     "key": "in this way",
+     "phrase": "In this way,",
+     "func": "reference",
+     "vi": "bằng cách này",
+     "usage": "Nhắc lại phương pháp/giải pháp vừa nêu và chỉ ra kết quả của nó.",
+     "alternatives": [
+      "By doing this,",
+      "This way,"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "The new software is fast. ____, it is very easy to use.",
+     "o": [
+      "Furthermore",
+      "On the other hand",
+      "Such as",
+      "While"
+     ],
+     "a": 0,
+     "e": "Hai ý cùng hướng tích cực (nhanh + dễ dùng) → Furthermore,"
+    },
+    {
+     "q": "Living in a big city is exciting. ____, it can be noisy and expensive.",
+     "o": [
+      "For example",
+      "Furthermore",
+      "On the other hand",
+      "In this way"
+     ],
+     "a": 2,
+     "e": "Ý sau đối lập với ý trước (thú vị ↔ ồn ào, đắt đỏ) → On the other hand,"
+    },
+    {
+     "q": "Many fruits, ____ oranges and kiwis, are rich in vitamin C.",
+     "o": [
+      "for example",
+      "such as",
+      "furthermore",
+      "while"
+     ],
+     "a": 1,
+     "e": "such as + danh từ, đứng giữa câu. 'For example' thường đứng đầu câu và theo sau là mệnh đề."
+    },
+    {
+     "q": "____, I think the benefits of the plan are greater than the risks.",
+     "o": [
+      "Such as",
+      "While",
+      "These",
+      "All things considered"
+     ],
+     "a": 3,
+     "e": "Câu kết luận sau khi cân nhắc → All things considered,"
+    }
+   ],
+   "combine": [
+    {
+     "a": "Cycling to work is cheap.",
+     "b": "Cycling to work is good for your health.",
+     "use": "Not only ... but ... also",
+     "answers": [
+      "Cycling to work is not only cheap but also good for your health.",
+      "Not only is cycling to work cheap, but it is also good for your health."
+     ],
+     "e": "Giữa câu: 'not only + adj + but also + adj'. Đầu câu phải đảo ngữ: 'Not only is…, but it is also…'."
+    },
+    {
+     "a": "Some people love open-plan offices.",
+     "b": "Others find them noisy and distracting.",
+     "use": "while",
+     "answers": [
+      "Some people love open-plan offices, while others find them noisy and distracting.",
+      "While some people love open-plan offices, others find them noisy and distracting."
+     ],
+     "e": "'while' nối hai mệnh đề đối lập; nhớ dấu phẩy giữa hai mệnh đề."
+    }
+   ],
+   "task": {
+    "prompt": "Some people think that students should be allowed to use their phones at school. To what extent do you agree or disagree? Give reasons and examples.",
+    "promptVi": "Có ý kiến cho rằng học sinh nên được dùng điện thoại ở trường. Bạn đồng ý hay phản đối đến mức nào? Đưa ra lý do và ví dụ.",
+    "words": [
+     180,
+     260
+    ],
+    "targets": [
+     "In my opinion,",
+     "On the one hand,",
+     "On the other hand,",
+     "For example,",
+     "Not only ... but also",
+     "Furthermore,",
+     "All things considered,"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-04-3",
+   "title": "Lost in Tokyo, Found by Kindness",
+   "type": "Narrative",
+   "topic": "Travel: help from a stranger",
+   "level": "B2",
+   "summaryVi": "Câu chuyện bị lạc ở Tokyo dưới mưa và được một bà cụ xa lạ dẫn đường – luyện các cụm chỉ trình tự thời gian khi kể chuyện.",
+   "context": "Write a short story about a time when a stranger helped you.",
+   "paragraphs": [
+    "[[It all started when|it all started when]] I arrived in Tokyo for a three-day business trip. My phone battery was almost dead, but I was confident that I could find my hotel. [[After all,|after all]] I had studied the map carefully on the plane.",
+    "[[As soon as|as soon as]] I left the station, I realised that nothing looked familiar. There were exits in every direction, and most of the signs were in Japanese. [[To make matters worse,|to make matters worse]] it started to rain heavily, and my phone finally switched itself off.",
+    "[[Just as|just as]] I was beginning to panic, an elderly woman with a bright yellow umbrella stopped next to me. She did not speak much English, and I did not speak any Japanese. [[Instead of|instead of]] trying to explain, I showed her the hotel name on a crumpled piece of paper. She studied it for a moment, smiled, and gestured for me to follow her.",
+    "We walked together for nearly fifteen minutes, sharing her umbrella. [[Along the way,|along the way]] she pointed at shops and buildings and named them in Japanese, as if she were giving me a guided tour. [[Eventually,|eventually]] we turned a corner, and there was my hotel.",
+    "I tried to give her a small gift to thank her, but she politely refused, bowed, and disappeared into the crowd. [[Looking back,|looking back]] I hardly remember the meetings I attended on that trip. [[What I do remember is|what i do remember is]] the kindness of a stranger who went out of her way to help someone she would never see again."
+   ],
+   "structure": [
+    "Mở đầu câu chuyện: 'It all started when…' đưa người đọc vào bối cảnh; 'After all,' giải thích vì sao nhân vật tự tin.",
+    "Vấn đề xuất hiện: 'As soon as' nối hai hành động liên tiếp; 'To make matters worse,' thêm một rắc rối để tăng kịch tính.",
+    "Bước ngoặt: 'Just as…' cho thấy người giúp xuất hiện đúng lúc; 'Instead of + V-ing' chỉ cách nhân vật xử lý khác đi.",
+    "Diễn biến: 'Along the way,' kể chuyện xảy ra trên đường đi; 'Eventually,' dẫn đến kết quả sau một thời gian.",
+    "Kết thúc và bài học: 'Looking back,' nhìn lại sự việc; câu chẻ 'What I do remember is…' nhấn mạnh điều quan trọng nhất."
+   ],
+   "linkers": [
+    {
+     "key": "it all started when",
+     "phrase": "It all started when…",
+     "func": "sequence",
+     "vi": "mọi chuyện bắt đầu khi…",
+     "usage": "Câu mở đầu quen thuộc khi kể chuyện, theo sau là mệnh đề ở thì quá khứ đơn.",
+     "alternatives": [
+      "It was the day when…",
+      "The story begins when…"
+     ]
+    },
+    {
+     "key": "after all",
+     "phrase": "After all,",
+     "func": "cause",
+     "vi": "dù sao thì, suy cho cùng (vì)…",
+     "usage": "Đưa ra một lý do để giải thích/biện minh cho ý trước. Đứng đầu câu + dấu phẩy.",
+     "alternatives": [
+      "Because",
+      "Since"
+     ]
+    },
+    {
+     "key": "as soon as",
+     "phrase": "as soon as",
+     "func": "sequence",
+     "vi": "ngay khi",
+     "usage": "Nối hai hành động xảy ra liên tiếp: 'As soon as + S + V, S + V'. Đứng đầu câu thì có dấu phẩy.",
+     "alternatives": [
+      "the moment",
+      "once"
+     ]
+    },
+    {
+     "key": "to make matters worse",
+     "phrase": "To make matters worse,",
+     "func": "addition",
+     "vi": "tệ hơn nữa là",
+     "usage": "Thêm một sự việc xấu vào tình huống vốn đã tệ. Đứng đầu câu + dấu phẩy.",
+     "alternatives": [
+      "What was worse,",
+      "On top of that,"
+     ]
+    },
+    {
+     "key": "just as",
+     "phrase": "Just as…",
+     "func": "sequence",
+     "vi": "đúng lúc (khi)…",
+     "usage": "Diễn tả hai việc xảy ra cùng một thời điểm, thường là một việc bất ngờ: 'Just as I was leaving, the phone rang.'",
+     "alternatives": [
+      "At the very moment (that)…",
+      "Right when…"
+     ]
+    },
+    {
+     "key": "instead of",
+     "phrase": "Instead of + V-ing / noun",
+     "func": "contrast",
+     "vi": "thay vì",
+     "usage": "Theo sau là V-ing hoặc danh từ, chỉ việc làm khác thay cho việc được nhắc đến. Khác 'Instead,' (đứng đầu câu, có dấu phẩy).",
+     "alternatives": [
+      "Rather than",
+      "In place of"
+     ]
+    },
+    {
+     "key": "along the way",
+     "phrase": "Along the way,",
+     "func": "sequence",
+     "vi": "trên đường đi, trong quá trình",
+     "usage": "Kể chuyện xảy ra trong lúc đang di chuyển hoặc trong một quá trình.",
+     "alternatives": [
+      "On the way,",
+      "During the journey,"
+     ]
+    },
+    {
+     "key": "eventually",
+     "phrase": "Eventually,",
+     "func": "sequence",
+     "vi": "cuối cùng (sau một thời gian dài)",
+     "usage": "Chỉ kết quả đến sau một khoảng thời gian hoặc nhiều khó khăn. Khác 'Finally,' dùng cho bước cuối của một danh sách.",
+     "alternatives": [
+      "In the end,",
+      "Finally,",
+      "At last,"
+     ]
+    },
+    {
+     "key": "looking back",
+     "phrase": "Looking back,",
+     "func": "conclusion",
+     "vi": "nhìn lại",
+     "usage": "Mở đầu suy nghĩ khi nhìn lại một sự việc trong quá khứ; hay dùng ở cuối câu chuyện.",
+     "alternatives": [
+      "In hindsight,",
+      "When I think back,"
+     ]
+    },
+    {
+     "key": "what i do remember is",
+     "phrase": "What I (do) remember is…",
+     "func": "emphasis",
+     "vi": "điều tôi nhớ (rõ) là…",
+     "usage": "Câu chẻ 'What + S + V + is…' để nhấn mạnh; thêm 'do' trước động từ để nhấn mạnh hơn nữa.",
+     "alternatives": [
+      "The thing I remember most is…",
+      "What stays with me is…"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "____ the film ended, everyone stood up and clapped.",
+     "o": [
+      "As soon as",
+      "Instead of",
+      "After all",
+      "Looking back"
+     ],
+     "a": 0,
+     "e": "Hai hành động liên tiếp ngay sau nhau → As soon as."
+    },
+    {
+     "q": "We missed the last bus. ____, it started to snow.",
+     "o": [
+      "Eventually",
+      "To make matters worse",
+      "Instead of",
+      "After all"
+     ],
+     "a": 1,
+     "e": "Thêm một việc xấu nữa (lỡ xe buýt + tuyết rơi) → To make matters worse,"
+    },
+    {
+     "q": "____ calling me, he sent a long text message.",
+     "o": [
+      "As soon as",
+      "Just as",
+      "Instead of",
+      "To make matters worse"
+     ],
+     "a": 2,
+     "e": "Instead of + V-ing (calling) = thay vì gọi điện."
+    },
+    {
+     "q": "We waited for hours, and ____ the doctor called our name.",
+     "o": [
+      "instead of",
+      "as soon as",
+      "after all",
+      "eventually"
+     ],
+     "a": 3,
+     "e": "Kết quả sau một thời gian chờ đợi lâu → eventually."
+    }
+   ],
+   "combine": [
+    {
+     "a": "I opened the door.",
+     "b": "The cat ran outside.",
+     "use": "As soon as",
+     "answers": [
+      "As soon as I opened the door, the cat ran outside.",
+      "The cat ran outside as soon as I opened the door."
+     ],
+     "e": "'As soon as' đứng đầu câu thì cần dấu phẩy giữa hai mệnh đề; đứng giữa câu thì không cần."
+    },
+    {
+     "a": "I was about to leave the office.",
+     "b": "The phone rang.",
+     "use": "Just as",
+     "answers": [
+      "Just as I was about to leave the office, the phone rang.",
+      "The phone rang just as I was about to leave the office."
+     ],
+     "e": "'Just as' + hành động đang diễn ra, mệnh đề còn lại là việc bất ngờ xen vào."
+    }
+   ],
+   "task": {
+    "prompt": "Write a short story about a day when everything went wrong, but it ended well. Describe what happened, how you felt, and what you learned.",
+    "promptVi": "Viết một câu chuyện ngắn về một ngày mọi thứ đều trục trặc nhưng kết thúc tốt đẹp: chuyện gì đã xảy ra, bạn cảm thấy thế nào và rút ra điều gì.",
+    "words": [
+     180,
+     260
+    ],
+    "targets": [
+     "It all started when",
+     "As soon as",
+     "To make matters worse,",
+     "Just as",
+     "Eventually,",
+     "Looking back,"
+    ]
+   }
+  }
+ ]
+}

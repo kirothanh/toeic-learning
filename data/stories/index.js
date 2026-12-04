@@ -32,7 +32,7 @@ window.STORY_INDEX=[
     "genre": "Biography",
     "level": "B2",
     "summaryVi": "Câu chuyện về Abebe Bikila, người Ethiopia chạy chân trần giành huy chương vàng marathon Olympic và không bỏ cuộc trước nghịch cảnh.",
-    "words": 442,
+    "words": 443,
     "vocab": 9
    },
    {

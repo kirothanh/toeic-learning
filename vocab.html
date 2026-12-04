@@ -96,6 +96,12 @@
   VOCAB_SETS.forEach(s => s.words.forEach((w, i) => ALL.push({
     set: s.id, idx: i, key: SRS.key(s.id, i), w: w[0], pos: w[1], vi: w[2], ex: w[3], note: w[4] || ''
   })));
+  // Words added from the "Đọc mở rộng" stories (stored when the learner clicks "Thêm vào SRS")
+  const CUSTOM = Store.get('customVocab', {});
+  Object.keys(CUSTOM).forEach((k, i) => {
+    const c = CUSTOM[k];
+    ALL.push({ set: 'S', idx: i, key: k, w: c.w, pos: c.pos, vi: c.vi, ex: c.ex, note: c.note || '' });
+  });
   const byKey = Object.fromEntries(ALL.map(x => [x.key, x]));
 
   function findWord(w, ex) {
@@ -190,7 +196,7 @@
       ? `<div class="meaning">${esc(item.vi)}</div><div class="pos">${esc(item.pos)}</div>${cz ? `<div class="example">${cz.html}</div>` : ''}<p class="muted small">Nghĩ ra từ tiếng Anh rồi lật thẻ</p>`
       : `<div class="word">${esc(item.w)} <button class="speak" data-say>🔊</button></div><div class="pos">${esc(item.pos)}</div><p class="muted small" style="margin-top:20px">Nghĩ nghĩa của từ rồi lật thẻ</p>`;
     area.innerHTML = `<div class="flash-wrap">
-      <p class="small muted" style="text-align:center">Còn ${queue.length} thẻ · Bộ ${item.set}</p>
+      <p class="small muted" style="text-align:center">Còn ${queue.length} thẻ · ${item.set === 'S' ? '📰 Từ bài đọc' : 'Bộ ' + item.set}</p>
       <div class="flash" id="flash">${front}<div id="back"></div></div>
       <div id="controls" style="margin-top:14px;text-align:center"><button class="btn primary" id="flipBtn">Lật thẻ (Space)</button></div>
     </div>`;
@@ -314,6 +320,7 @@
     const learnedCount = Object.keys(d).length;
     sel.innerHTML = `<option value="learned">Tất cả từ đã học (${learnedCount})</option>
       <option value="weak">Từ hay quên (đã quên ≥ 1 lần)</option>
+      <option value="story">📰 Từ bài đọc (${ALL.filter(x => x.set === 'S').length})</option>
       ${VOCAB_SETS.map(s => `<option value="set:${s.id}">Bộ ${s.id}: ${esc(s.topic)}</option>`).join('')}
       <option value="all">Toàn bộ 480 từ</option>`;
     if (cur) sel.value = cur;
@@ -331,7 +338,8 @@
     const d = SRS.load();
     if (source === 'learned') return ALL.filter(x => d[x.key]);
     if (source === 'weak') return ALL.filter(x => d[x.key] && d[x.key].l > 0);
-    if (source === 'all') return ALL.slice();
+    if (source === 'all') return ALL.filter(x => x.set !== 'S');
+    if (source === 'story') return ALL.filter(x => x.set === 'S');
     if (source.startsWith('set:')) return ALL.filter(x => x.set === +source.slice(4));
     return [];
   }

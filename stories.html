@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đọc mở rộng</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .story-body p { font-family: Georgia, "Times New Roman", serif; font-size: 1.12rem; line-height: 1.85; margin: 0 0 1em; }
+  .vw { font: inherit; font-weight: 700; color: var(--primary); background: var(--primary-soft); border: none; border-radius: 4px; padding: 0 3px; cursor: pointer; }
+  .vw:hover, .vw.on { background: var(--primary); color: #fff; }
+  #pop { position: absolute; z-index: 50; max-width: 340px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; box-shadow: 0 8px 28px rgba(0,0,0,.18); font-size: .95rem; }
+  #pop .pw { font-weight: 800; font-size: 1.1rem; }
+  .gloss { display: grid; gap: 10px; }
+  .gl { border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; background: var(--surface); }
+  .gl .head { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+  .gl .w { font-weight: 800; font-size: 1.1rem; }
+  .gl .ipa { color: var(--muted); font-family: "Lucida Sans Unicode", "Segoe UI", sans-serif; }
+  .gl .def { margin: 4px 0 2px; }
+  .gl .vi { color: var(--primary); font-weight: 600; }
+  .gl .ex { font-family: Georgia, serif; color: var(--muted); font-size: .95rem; margin-top: 4px; }
+  .syn { display: inline-block; font-size: .8rem; padding: 1px 8px; border-radius: 99px; background: var(--ok-soft); color: var(--ok); margin: 2px 2px 0 0; }
+  .fill-item { margin-bottom: 12px; }
+  .fill-item input { min-width: 160px; }
+  .fill-item .ok { border-color: var(--ok); background: var(--ok-soft); }
+  .fill-item .bad { border-color: var(--bad); background: var(--bad-soft); }
+  .day-cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+  .scard { text-align: left; cursor: pointer; font: inherit; color: var(--text); }
+  .scard:hover { border-color: var(--primary); }
+  .scard h3 { margin: 6px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1 class="page-title">📰 Đọc mở rộng</h1>
+  <p class="subtitle">Mỗi ngày 5 bài đọc mới ở nhiều lĩnh vực · bấm vào <span class="vw" style="cursor:default">từ in đậm</span> để xem nghĩa · làm bài tập cuối bài · đưa từ mới vào SRS.</p>
+  <div class="layout-side">
+    <div>
+      <div class="row" style="margin-bottom:8px">
+        <select id="fieldFilter" style="flex:1"></select>
+        <label class="small"><input type="checkbox" id="unreadOnly"> Chưa đọc</label>
+      </div>
+      <div class="side-list" id="list"></div>
+    </div>
+    <div id="detail"></div>
+  </div>
+</main>
+<div id="pop" hidden></div>
+<script src="assets/app.js"></script>
+<script src="data/stories/index.js"></script>
+<script>
+(function () {
+  const { Store, esc, shuffle, SRS } = App;
+  const INDEX = window.STORY_INDEX || [];
+  const META = [];
+  INDEX.forEach(d => d.stories.forEach(s => META.push(Object.assign({ date: d.date }, s))));
+  const MARK = /\[\[([^\[\]|]+)(?:\|([^\[\]]+))?\]\]/g;
+  let current = location.hash.slice(1) || null;
+  let story = null;
+
+  /* ---------- data loading (works on file:// and GitHub Pages) ---------- */
+  window.STORY_DATA = window.STORY_DATA || {};
+  const loading = {};
+  function loadDay(date) {
+    if (window.STORY_DATA[date]) return Promise.resolve(window.STORY_DATA[date]);
+    if (!loading[date]) loading[date] = new Promise((resolve, reject) => {
+      const s = document.createElement('script');
+      s.src = `data/stories/${date}.js`;
+      s.onload = () => resolve(window.STORY_DATA[date]);
+      s.onerror = () => { delete loading[date]; reject(new Error('load failed')); };
+      document.head.appendChild(s);
+    });
+    return loading[date];
+  }
+
+  const readMap = () => Store.get('storyRead', {});
+  function markRead(id, patch) {
+    const r = readMap();
+    r[id] = Object.assign(r[id] || {}, patch, { at: Date.now() });
+    Store.set('storyRead', r);
+    renderList();
+  }
+
+  /* ---------- side list ---------- */
+  const ff = document.getElementById('fieldFilter');
+  const fields = [...new Set(META.map(m => m.field))].sort();
+  ff.innerHTML = `<option value="">Tất cả lĩnh vực</option>` + fields.map(f => {
+    const vi = (META.find(m => m.field === f) || {}).fieldVi || f;
+    return `<option value="${esc(f)}">${esc(vi)}</option>`;
+  }).join('');
+  ff.value = Store.get('storyField', '');
+  const uo = document.getElementById('unreadOnly');
+  uo.checked = Store.get('storyUnread', false);
+  ff.onchange = () => { Store.set('storyField', ff.value); renderList(); };
+  uo.onchange = () => { Store.set('storyUnread', uo.checked); renderList(); };
+
+  function renderList() {
+    const r = readMap();
+    const list = document.getElementById('list');
+    if (!META.length) { list.innerHTML = '<div class="small muted">Chưa có bài nào.</div>'; return; }
+    let html = `<button class="side-item ${!current ? 'active' : ''}" data-id=""><span>🗓️ Bài hôm nay</span></button>`;
+    INDEX.forEach(d => {
+      const items = d.stories.filter(s => (!ff.value || s.field === ff.value) && (!uo.checked || !r[s.id]));
+      if (!items.length) return;
+      html += `<div class="small muted" style="margin:8px 4px 2px"><b>${fmtDate(d.date)}</b></div>`;
+      html += items.map(s => `<button class="side-item ${s.id === current ? 'active' : ''}" data-id="${s.id}">
+        <span>${esc(s.title)}<br><span class="small muted">${esc(s.fieldVi)} · ${s.level}</span></span>
+        ${r[s.id] ? `<span class="badge ok">✔${r[s.id].score != null ? ' ' + r[s.id].score + '%' : ''}</span>` : ''}</button>`).join('');
+    });
+    list.innerHTML = html;
+    list.querySelectorAll('[data-id]').forEach(b => b.onclick = () => go(b.dataset.id || null));
+    App.revealActive(list);
+  }
+  function fmtDate(d) {
+    const [y, m, dd] = d.split('-');
+    return `${dd}/${m}/${y}`;
+  }
+  function go(id) {
+    current = id;
+    history.replaceState(null, '', id ? '#' + id : location.pathname);
+    stopSpeech();
+    renderList();
+    render();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  /* ---------- overview of the latest day ---------- */
+  function renderOverview() {
+    const el = document.getElementById('detail');
+    if (!INDEX.length) {
+      el.innerHTML = `<div class="card">Chưa có bài đọc nào. Bài mới được tạo tự động lúc 0h mỗi đêm.</div>`;
+      return;
+    }
+    const r = readMap();
+    const d = INDEX[0];
+    const totalRead = META.filter(m => r[m.id]).length;
+    el.innerHTML = `<div class="card row"><div><h2 style="margin:0">Bài ngày ${fmtDate(d.date)}</h2>
+        <span class="small muted">Đã đọc ${d.stories.filter(s => r[s.id]).length}/5 hôm nay · tổng ${totalRead}/${META.length} bài</span></div></div>
+      <div class="day-cards">${d.stories.map(s => `<button class="card scard" data-go="${s.id}">
+        <div class="row"><span class="badge pri">${esc(s.fieldVi)}</span><span class="badge">${s.level}</span>${r[s.id] ? '<span class="badge ok">✔ Đã đọc</span>' : ''}</div>
+        <h3>${esc(s.title)}</h3>
+        <p class="small muted" style="margin:0">${esc(s.summaryVi)}</p>
+        <p class="small muted" style="margin:6px 0 0">${esc(s.genre)} · ${s.words} chữ · ~${Math.max(1, Math.round(s.words / 180))} phút · ${s.vocab} từ mới</p>
+      </button>`).join('')}</div>
+      <div class="card small">
+        <b>💡 Cách đọc hiệu quả</b>
+        <ol style="margin-bottom:0">
+          <li>Đọc lướt cả bài một lần, <b>không bấm từ</b>, đoán nghĩa từ in đậm qua ngữ cảnh.</li>
+          <li>Đọc lại kỹ, bấm vào từ để kiểm tra mình đoán đúng không.</li>
+          <li>Làm bài tập, rồi bấm <b>"Thêm từ mới vào SRS"</b> để ôn theo lịch.</li>
+          <li>Bấm 🔊 nghe lại cả bài và đọc nhẩm theo.</li>
+        </ol>
+      </div>`;
+    el.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
+  }
+
+  /* ---------- single story ---------- */
+  function render() {
+    hidePop();
+    if (!current) { renderOverview(); return; }
+    const meta = META.find(m => m.id === current);
+    const el = document.getElementById('detail');
+    if (!meta) { current = null; renderOverview(); return; }
+    el.innerHTML = '<div class="card muted">Đang tải bài…</div>';
+    loadDay(meta.date).then(day => {
+      story = day.stories.find(s => s.id === current);
+      if (story) renderStory(meta, story);
+    }).catch(() => { el.innerHTML = '<div class="card">Không tải được bài này.</div>'; });
+  }
+
+  function lemmaOf(m) { return (m[2] || m[1]).trim().toLowerCase(); }
+
+  function renderStory(meta, s) {
+    const el = document.getElementById('detail');
+    const vocab = {};
+    s.vocab.forEach(v => vocab[v.word.toLowerCase()] = v);
+    const body = s.paragraphs.map(p => '<p>' + esc(p).replace(MARK, (all, text, lemma) =>
+      `<button class="vw" data-w="${esc((lemma || text).trim().toLowerCase())}">${text}</button>`) + '</p>').join('');
+    const custom = Store.get('customVocab', {});
+    const srs = SRS.load();
+    const inSrs = s.vocab.filter(v => srs['st:' + v.word.toLowerCase()]).length;
+    const idx = META.findIndex(m => m.id === s.id);
+    const prev = META[idx + 1], next = META[idx - 1];
+
+    el.innerHTML = `
+      <div class="card">
+        <div class="row"><span class="badge pri">${esc(meta.fieldVi)}</span><span class="badge">${s.level}</span><span class="badge">${esc(s.genre)}</span>
+          <span class="small muted">${meta.words} chữ · ~${Math.max(1, Math.round(meta.words / 180))} phút</span></div>
+        <h2 style="margin:10px 0 6px">${esc(s.title)}</h2>
+        <div class="row">
+          <button class="btn sm" id="play">🔊 Nghe cả bài</button>
+          <button class="btn sm" id="stop">⏹ Dừng</button>
+          <button class="btn sm" id="sum">🇻🇳 Xem tóm tắt</button>
+          <button class="btn sm" id="hideBold">👁️ Ẩn tô màu từ mới</button>
+        </div>
+        <div id="sumBox" class="note" hidden>${esc(s.summaryVi)}</div>
+      </div>
+      <div class="card story-body" id="storyBody">${body}</div>
+
+      <div class="card">
+        <div class="row"><h2 style="margin:0">📚 Từ mới (${s.vocab.length})</h2><div class="spacer"></div>
+          <button class="btn primary sm" id="addSrs">${inSrs === s.vocab.length ? '✔ Đã có trong SRS' : `➕ Thêm ${s.vocab.length - inSrs} từ mới vào SRS`}</button></div>
+        <p class="small muted">Định nghĩa tiếng Anh viết theo phong cách từ điển Cambridge cho người học. Bấm 🔗 để xem mục từ gốc trên Cambridge.</p>
+        <div class="gloss">${s.vocab.map(v => `
+          <div class="gl" id="gl-${esc(v.word.toLowerCase().replace(/\s+/g, '-'))}">
+            <div class="head"><span class="w">${esc(v.word)}</span><span class="ipa">${esc(v.ipa)}</span>
+              <span class="small muted"><i>${esc(v.pos)}</i></span><span class="badge">${esc(v.cefr)}</span>
+              <button class="speak" data-say="${esc(v.word)}" style="width:28px;height:28px;font-size:.8rem">🔊</button>
+              <a class="small" href="https://dictionary.cambridge.org/dictionary/english/${encodeURIComponent(v.word.toLowerCase().replace(/\s+/g, '-'))}" target="_blank" rel="noopener">🔗 Cambridge</a></div>
+            <div class="def">${esc(v.def)}</div>
+            <div class="vi">🇻🇳 ${esc(v.vi)}</div>
+            ${v.synonyms && v.synonyms.length ? `<div class="small">≈ ${v.synonyms.map(x => `<span class="syn">${esc(x)}</span>`).join('')}</div>` : ''}
+            <div class="ex">“${esc(v.example)}”</div>
+          </div>`).join('')}</div>
+      </div>
+
+      <h2 style="margin-top:22px">📝 Đọc hiểu</h2>
+      <div id="mcq"></div>
+
+      <h2 style="margin-top:22px">✍️ Điền từ</h2>
+      <div class="card">
+        <p class="small muted">Gõ từ phù hợp vào chỗ trống, có thể phải đổi dạng từ (thêm -s, -ed, -ing…). Bấm từ trong ngân hàng từ để điền nhanh vào ô đang chọn.</p>
+        <div class="scramble-chips" id="bank"></div>
+        <div id="fill"></div>
+        <div class="row"><button class="btn primary" id="checkFill">Kiểm tra</button><button class="btn" id="showFill">Xem đáp án</button><span id="fillRes"></span></div>
+      </div>
+
+      <div class="row" style="margin-top:14px">
+        ${prev ? `<button class="btn" data-nav="${prev.id}">← ${esc(prev.title)}</button>` : ''}<div class="spacer"></div>
+        ${next ? `<button class="btn primary" data-nav="${next.id}">${esc(next.title)} →</button>` : ''}
+      </div>`;
+
+    // word popover
+    el.querySelectorAll('.vw').forEach(b => b.onclick = e => { e.stopPropagation(); showPop(b, vocab[b.dataset.w]); });
+    el.querySelectorAll('[data-say]').forEach(b => b.onclick = () => App.speak(b.dataset.say));
+    el.querySelectorAll('[data-nav]').forEach(b => b.onclick = () => go(b.dataset.nav));
+    document.getElementById('sum').onclick = () => { const x = document.getElementById('sumBox'); x.hidden = !x.hidden; };
+    let plain = false;
+    document.getElementById('hideBold').onclick = e => {
+      plain = !plain;
+      el.querySelectorAll('#storyBody .vw').forEach(b => { b.style.background = plain ? 'transparent' : ''; b.style.color = plain ? 'inherit' : ''; b.style.fontWeight = plain ? 'inherit' : ''; });
+      e.target.textContent = plain ? '👁️ Hiện tô màu từ mới' : '👁️ Ẩn tô màu từ mới';
+    };
+    document.getElementById('play').onclick = () => speakStory(s);
+    document.getElementById('stop').onclick = stopSpeech;
+
+    // add to SRS
+    document.getElementById('addSrs').onclick = e => {
+      const cv = Store.get('customVocab', {});
+      const data = SRS.load();
+      const now = Date.now();
+      let added = 0;
+      s.vocab.forEach(v => {
+        const key = 'st:' + v.word.toLowerCase();
+        cv[key] = { w: v.word, pos: v.pos, vi: v.vi, ex: v.example,
+          note: [v.def, v.synonyms && v.synonyms.length ? '≈ ' + v.synonyms.join(', ') : ''].filter(Boolean).join(' · '),
+          src: s.id };
+        if (!data[key]) { data[key] = { i: 0, e: 2.5, r: 0, l: 0, d: now, added: now }; added++; }
+      });
+      Store.set('customVocab', cv);
+      SRS.save(data);
+      e.target.textContent = added ? `✔ Đã thêm ${added} từ – ôn ở tab Từ vựng` : '✔ Đã có trong SRS';
+    };
+
+    // MCQ
+    let mcqScore = null, fillScore = null;
+    // renderQuiz inserts text as HTML, so escape it; the seeded shuffle keeps answers from clustering on one letter
+    const mcqQs = s.mcq.map((q, i) => {
+      const sq = App.shuffleOptions({ id: `${s.id}-m${i}`, q: esc(q.q), o: q.o.map(esc), a: q.a, e: esc(q.e) });
+      delete sq.id; // story questions are not tracked in the wrong-answer notebook
+      return sq;
+    });
+    App.renderQuiz(document.getElementById('mcq'), mcqQs, {
+      instant: true, scoreKey: 'story:' + s.id,
+      onFinish: (c, t) => { mcqScore = [c, t]; maybeFinish(); }
+    });
+
+    // Fill
+    const fillEl = document.getElementById('fill');
+    fillEl.innerHTML = s.fill.map((f, i) => {
+      const parts = esc(f.s).split('____');
+      return `<div class="fill-item"><b>${i + 1}.</b> ${parts[0]}<input type="text" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false">${parts[1]}<div class="small" data-r="${i}"></div></div>`;
+    }).join('');
+    const inputs = [...fillEl.querySelectorAll('input')];
+    let focused = inputs[0];
+    inputs.forEach(inp => inp.onfocus = () => focused = inp);
+    const bankWords = shuffle([...new Set([...s.fill.map(f => f.word), ...shuffle(s.vocab.map(v => v.word)).slice(0, 3)])]);
+    const bank = document.getElementById('bank');
+    bank.innerHTML = bankWords.map(w => `<button class="chip">${esc(w)}</button>`).join('');
+    bank.querySelectorAll('.chip').forEach(c => c.onclick = () => {
+      const target = (focused && !focused.value) ? focused : inputs.find(x => !x.value) || focused;
+      if (target) { target.value = c.textContent; target.focus(); }
+    });
+    const norm = x => x.toLowerCase().replace(/[’']/g, "'").replace(/\s+/g, ' ').trim();
+    function checkFill(reveal) {
+      let c = 0;
+      s.fill.forEach((f, i) => {
+        const inp = inputs[i], res = fillEl.querySelector(`[data-r="${i}"]`);
+        const ok = f.a.some(a => norm(a) === norm(inp.value));
+        if (ok) c++;
+        inp.classList.toggle('ok', ok);
+        inp.classList.toggle('bad', !ok && (!!inp.value || reveal));
+        res.innerHTML = ok ? `✔ ${esc(f.e)}` : (reveal || inp.value) ? `✘ Đáp án: <b>${esc(f.a[0])}</b> – ${esc(f.e)}` : '';
+        if (inp.value || reveal) App.recordResult(null, ok);
+      });
+      document.getElementById('fillRes').innerHTML = `<b>${c}/${s.fill.length}</b>`;
+      fillScore = [c, s.fill.length];
+      maybeFinish();
+    }
+    document.getElementById('checkFill').onclick = () => checkFill(false);
+    document.getElementById('showFill').onclick = () => checkFill(true);
+    inputs.forEach((inp, i) => inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (inputs[i + 1] || document.getElementById('checkFill')).focus(); } });
+
+    function maybeFinish() {
+      if (!mcqScore || !fillScore) return;
+      const score = Math.round((mcqScore[0] + fillScore[0]) / (mcqScore[1] + fillScore[1]) * 100);
+      markRead(s.id, { score });
+    }
+  }
+
+  /* ---------- popover ---------- */
+  const pop = document.getElementById('pop');
+  function showPop(btn, v) {
+    document.querySelectorAll('.vw.on').forEach(x => x.classList.remove('on'));
+    if (!v) return;
+    btn.classList.add('on');
+    pop.innerHTML = `<div class="row" style="gap:6px"><span class="pw">${esc(v.word)}</span><span class="small muted">${esc(v.ipa)} · <i>${esc(v.pos)}</i></span>
+        <button class="speak" style="width:28px;height:28px;font-size:.8rem" id="popSay">🔊</button></div>
+      <div style="margin-top:4px">${esc(v.def)}</div>
+      <div style="color:var(--primary);font-weight:600;margin-top:2px">🇻🇳 ${esc(v.vi)}</div>
+      ${v.synonyms && v.synonyms.length ? `<div class="small" style="margin-top:4px">≈ ${v.synonyms.map(x => `<span class="syn">${esc(x)}</span>`).join('')}</div>` : ''}`;
+    pop.hidden = false;
+    const r = btn.getBoundingClientRect();
+    const w = Math.min(340, window.innerWidth - 24);
+    pop.style.maxWidth = w + 'px';
+    let left = r.left + window.scrollX;
+    left = Math.max(12, Math.min(left, window.scrollX + window.innerWidth - w - 12));
+    pop.style.left = left + 'px';
+    pop.style.top = (r.bottom + window.scrollY + 6) + 'px';
+    document.getElementById('popSay').onclick = e => { e.stopPropagation(); App.speak(v.word); };
+    App.speak(v.word);
+  }
+  function hidePop() { pop.hidden = true; document.querySelectorAll('.vw.on').forEach(x => x.classList.remove('on')); }
+  document.addEventListener('click', e => { if (!pop.contains(e.target)) hidePop(); });
+  window.addEventListener('resize', hidePop);
+
+  /* ---------- read the whole story aloud (sentence queue avoids browser cut-offs) ---------- */
+  let speaking = false;
+  function speakStory(s) {
+    if (!('speechSynthesis' in window)) { alert('Trình duyệt không hỗ trợ đọc văn bản.'); return; }
+    stopSpeech();
+    const text = [s.title + '.', ...s.paragraphs.map(p => p.replace(MARK, (a, t) => t))].join(' ');
+    const sentences = text.match(/[^.!?]+[.!?]+["”’)]*|\S[^.!?]*$/g) || [text];
+    const voices = speechSynthesis.getVoices();
+    const voice = voices.find(v => /en[-_]US/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang));
+    speaking = true;
+    let i = 0;
+    const nextSentence = () => {
+      if (!speaking || i >= sentences.length) { speaking = false; return; }
+      const u = new SpeechSynthesisUtterance(sentences[i++].trim());
+      u.lang = 'en-US'; u.rate = 0.95; if (voice) u.voice = voice;
+      u.onend = nextSentence; u.onerror = () => { speaking = false; };
+      speechSynthesis.speak(u);
+    };
+    nextSentence();
+  }
+  function stopSpeech() { speaking = false; try { speechSynthesis.cancel(); } catch (e) {} }
+
+  renderList();
+  render();
+})();
+</script>
+</body>
+</html>

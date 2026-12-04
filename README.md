@@ -16,6 +16,7 @@ Tiến độ được lưu trong trình duyệt (localStorage). Muốn chuyển 
 | `vocab.html` | **480 từ / 24 chủ đề** TOEIC: flashcard SRS (thuật toán SM-2 rút gọn), phát âm 🔊, 4 dạng luyện tập: *Gõ từ*, *Điền từ vào câu*, *Việt → Anh*, *Anh → Việt* |
 | `grammar.html` | **14 chủ đề ngữ pháp Part 5**, lý thuyết ngắn + **229 câu** có giải thích tiếng Việt |
 | `reading.html` | Chiến thuật & phân bổ thời gian, **6 đoạn Part 6** + **12 bài Part 7** (đơn, chuỗi tin nhắn, chat, đoạn đôi, đoạn ba), có bấm giờ |
+| `stories.html` | **Đọc mở rộng**: mỗi ngày 5 bài đọc mới ở nhiều lĩnh vực (4 bài B2 + 1 bài C1), từ mới in đậm bấm để xem nghĩa, bảng từ (IPA, định nghĩa kiểu Cambridge, nghĩa Việt, từ đồng nghĩa), 4 câu đọc hiểu + 4 câu điền từ, nút đưa từ vào SRS. Bài mới được tạo tự động lúc 0h mỗi đêm |
 | `writing.html` | Lý thuyết TOEIC Writing, 30 câu sắp xếp, 20 câu viết theo từ khóa, 24 câu sửa lỗi, 6 email, 6 essay (có bài mẫu/dàn ý), nhật ký từ vựng, nút **"Copy để nhờ AI chấm"** |
 | `test.html` | Mini Test ngẫu nhiên (P5 + P6 + P7, bấm giờ, ước lượng điểm), Part 5 tốc độ (30 câu / 10 phút), **Sổ lỗi sai** tự động, lịch sử điểm |
 
@@ -29,6 +30,9 @@ data/grammar.js    lý thuyết + bài tập Part 5
 data/reading.js    Part 6, Part 7, chiến thuật
 data/writing.js    bài tập Writing
 data/plan.js       lộ trình 30 ngày
+data/stories/      bài Đọc mở rộng (json/NGÀY.json là bản gốc; NGÀY.js và index.js do script tạo ra)
+scripts/stories.py kiểm tra + đóng gói bài đọc (context | validate FILE | build)
+scripts/STORY_GUIDE.md  hướng dẫn cho tác vụ tự động tạo 5 bài mỗi ngày
 ```
 
 Muốn thêm câu hỏi hoặc từ mới thì chỉ cần sửa các file trong `data/` theo đúng định dạng đang có.

@@ -43,6 +43,7 @@
     ['vocab.html', '📚 Từ vựng'],
     ['grammar.html', '✏️ Ngữ pháp P5'],
     ['reading.html', '📖 Part 6 & 7'],
+    ['stories.html', '📰 Đọc mở rộng'],
     ['writing.html', '📝 Writing'],
     ['test.html', '⏱️ Mini Test & Sổ lỗi sai']
   ];

@@ -6,8 +6,9 @@ wants to read widely beyond TOEIC and grow vocabulary that lasts.
 
 ## Steps (do them in order)
 
-1. Today's date is the **Vietnam date**: `TZ=Asia/Ho_Chi_Minh date +%F`. Call it `DATE`.
-   If `data/stories/json/DATE.json` already exists, stop: today is done.
+1. `DATE` is the **Vietnam date**: `TZ=Asia/Ho_Chi_Minh date +%F`. If the Vietnam time is already 22:00 or
+   later, use tomorrow's date instead (`TZ=Asia/Ho_Chi_Minh date -d tomorrow +%F`): the run fired early.
+   If `data/stories/json/DATE.json` already exists, stop: that day is done.
 2. Run `python3 scripts/stories.py context`. It prints the fields used in the last 7 days and **every word
    already taught**. Never reuse those words.
 3. Write `data/stories/json/DATE.json` following the format below.

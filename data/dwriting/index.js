@@ -1,5 +1,43 @@
 window.DWRITING_INDEX=[
  {
+  "date": "2026-12-05",
+  "pieces": [
+   {
+    "id": "2026-12-05-1",
+    "title": "A Small Restaurant Worth the Wait",
+    "type": "Review",
+    "typeVi": "Bài đánh giá",
+    "topic": "Food: restaurant review",
+    "level": "B2",
+    "summaryVi": "Bài đánh giá một nhà hàng nhỏ: giới thiệu, nhận xét món ăn, dịch vụ, nhược điểm và chấm điểm chung – luyện các cụm nhượng bộ và nhấn mạnh.",
+    "words": 209,
+    "linkers": 8
+   },
+   {
+    "id": "2026-12-05-2",
+    "title": "Cycling in the City Centre: Findings and Recommendations",
+    "type": "Report",
+    "typeVi": "Báo cáo ngắn",
+    "topic": "City life: cycling facilities",
+    "level": "B2",
+    "summaryVi": "Báo cáo ngắn về điều kiện đi xe đạp ở trung tâm thành phố: mục đích, số liệu khảo sát, vấn đề, so sánh và kiến nghị.",
+    "words": 186,
+    "linkers": 10
+   },
+   {
+    "id": "2026-12-05-3",
+    "title": "Don't Give Up on Your English",
+    "type": "Advice letter",
+    "typeVi": "Thư khuyên nhủ",
+    "topic": "Study: learning English",
+    "level": "B2",
+    "summaryVi": "Thư khuyên một người em đang nản khi học tiếng Anh: lời khuyên theo thứ tự, thêm ý, cảnh báo và tóm tắt.",
+    "words": 201,
+    "linkers": 9
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "pieces": [
    {

@@ -1,0 +1,631 @@
+{
+ "date": "2026-12-05",
+ "pieces": [
+  {
+   "id": "2026-12-05-1",
+   "title": "A Small Restaurant Worth the Wait",
+   "type": "Review",
+   "topic": "Food: restaurant review",
+   "level": "B2",
+   "summaryVi": "Bài đánh giá một nhà hàng nhỏ: giới thiệu, nhận xét món ăn, dịch vụ, nhược điểm và chấm điểm chung – luyện các cụm nhượng bộ và nhấn mạnh.",
+   "context": "You recently visited a restaurant. Write a review for a food website, describing the food, the service and the atmosphere, and say whether you would recommend it.",
+   "paragraphs": [
+    "Last weekend, I finally tried Lotus Kitchen, a small family restaurant near the river that my colleagues have been recommending for months. [[First of all,|first of all]] I should say that it is not easy to find a table: the place has only twelve seats, and people often queue outside for half an hour.",
+    "[[Despite|despite]] the long wait, the atmosphere inside was warm and relaxed. The owner greeted every customer personally, and the menu offered both traditional and modern dishes. We ordered a grilled fish and a vegetable curry. [[The former|the former ... the latter]] was cooked perfectly and served with a delicious lemon sauce, but [[the latter|the former ... the latter]] was a little too salty for my taste.",
+    "[[What impressed me most was|what impressed me most was]] the service. The staff explained each dish patiently, [[in particular|in particular]] the spicy ones, and they brought extra water without being asked. [[Admittedly,|admittedly]] the prices are slightly higher than at nearby cafés, but the portions are generous and the ingredients are clearly fresh. [[That is why|that is why]] most customers leave happy, and many book a table for their next visit before they go.",
+    "[[Overall,|overall]] I would give Lotus Kitchen four stars out of five. If you are looking for a quiet dinner with friendly service, I would strongly recommend it, but remember to book ahead."
+   ],
+   "structure": [
+    "Mở bài: giới thiệu nhà hàng và nêu điểm bất tiện đầu tiên; 'First of all,' mở đầu chuỗi nhận xét.",
+    "Thân bài 1: 'Despite + danh từ' cho thấy bầu không khí tốt dù phải chờ; 'The former… the latter' nhắc lại hai món ăn mà không lặp tên món.",
+    "Thân bài 2: 'What impressed me most was' nhấn mạnh điểm mạnh nhất; 'in particular' nêu chi tiết; 'Admittedly,' thừa nhận nhược điểm; 'That is why' nêu kết quả.",
+    "Kết bài: 'Overall,' đưa ra điểm số và lời khuyên cuối cùng."
+   ],
+   "linkers": [
+    {
+     "key": "first of all",
+     "phrase": "First of all,",
+     "func": "sequence",
+     "vi": "trước hết",
+     "usage": "Mở đầu một chuỗi ý hoặc nhận xét; đứng đầu câu + dấu phẩy. Thường theo sau là 'Secondly,' hoặc 'Finally,'.",
+     "alternatives": [
+      "To begin with,",
+      "Firstly,"
+     ]
+    },
+    {
+     "key": "despite",
+     "phrase": "Despite + noun / V-ing",
+     "func": "contrast",
+     "vi": "mặc dù, bất chấp",
+     "usage": "Theo sau là danh từ hoặc V-ing, KHÔNG phải một mệnh đề đầy đủ. Muốn dùng mệnh đề thì nói 'Despite the fact that…'. Không viết 'Despite of'.",
+     "alternatives": [
+      "In spite of",
+      "Despite the fact that…"
+     ]
+    },
+    {
+     "key": "the former ... the latter",
+     "phrase": "The former… the latter…",
+     "func": "reference",
+     "vi": "cái trước… cái sau",
+     "usage": "Chỉ dùng khi nhắc đến đúng HAI thứ: 'the former' là thứ nêu trước, 'the latter' là thứ nêu sau. Giúp tránh lặp lại danh từ.",
+     "alternatives": [
+      "The first… the second…",
+      "The one… the other…"
+     ]
+    },
+    {
+     "key": "what impressed me most was",
+     "phrase": "What impressed me most was…",
+     "func": "emphasis",
+     "vi": "điều gây ấn tượng nhất với tôi là…",
+     "usage": "Câu chẻ để nhấn mạnh; theo sau 'was' là danh từ hoặc mệnh đề 'that…'. Hay dùng trong bài đánh giá và bài viết kể trải nghiệm.",
+     "alternatives": [
+      "What I liked best was…",
+      "The thing that stood out was…"
+     ]
+    },
+    {
+     "key": "in particular",
+     "phrase": "in particular",
+     "func": "example",
+     "vi": "đặc biệt là",
+     "usage": "Đặt sau một ý chung để chỉ ra phần cụ thể quan trọng nhất. Thường có dấu phẩy trước và sau khi đứng giữa câu.",
+     "alternatives": [
+      "especially",
+      "notably"
+     ]
+    },
+    {
+     "key": "admittedly",
+     "phrase": "Admittedly,",
+     "func": "contrast",
+     "vi": "phải thừa nhận rằng",
+     "usage": "Thừa nhận một điểm bất lợi trước khi đưa ra ý chính (thường bắt đầu bằng 'but'). Đứng đầu câu + dấu phẩy.",
+     "alternatives": [
+      "It is true that…",
+      "Granted,"
+     ]
+    },
+    {
+     "key": "that is why",
+     "phrase": "That is why…",
+     "func": "cause",
+     "vi": "đó là lý do (vì sao)…",
+     "usage": "'That' nhắc lại cả ý ở câu trước (nguyên nhân), sau đó là mệnh đề chỉ kết quả. Không dùng 'because' ngay sau đó.",
+     "alternatives": [
+      "This is why…",
+      "For this reason,"
+     ]
+    },
+    {
+     "key": "overall",
+     "phrase": "Overall,",
+     "func": "conclusion",
+     "vi": "nhìn chung",
+     "usage": "Mở đầu nhận xét tổng kết ở cuối bài, đứng đầu câu + dấu phẩy.",
+     "alternatives": [
+      "On the whole,",
+      "All in all,"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "____ the hotel is far from the centre, but the rooms are spotless and cheap.",
+     "o": [
+      "Admittedly,",
+      "That is why",
+      "Despite",
+      "The former"
+     ],
+     "a": 0,
+     "e": "Thừa nhận một nhược điểm rồi nêu ưu điểm bằng 'but' → Admittedly,"
+    },
+    {
+     "q": "____ the heavy rain, the match went ahead as planned.",
+     "o": [
+      "That is why",
+      "Overall,",
+      "Despite",
+      "In particular"
+     ],
+     "a": 2,
+     "e": "Despite + cụm danh từ (the heavy rain) = mặc dù trời mưa to."
+    },
+    {
+     "q": "The service was slow and the food was cold. ____ we will not go back.",
+     "o": [
+      "Despite",
+      "That is why",
+      "Admittedly,",
+      "The former"
+     ],
+     "a": 1,
+     "e": "Câu sau là kết quả của lý do ở câu trước → That is why…"
+    },
+    {
+     "q": "I have two brothers, a doctor and a teacher. ____ lives in Hue, and the latter works in Hanoi.",
+     "o": [
+      "What impressed me most was",
+      "Despite",
+      "That is why",
+      "The former"
+     ],
+     "a": 3,
+     "e": "'the former' chỉ người được nhắc đầu tiên (the doctor), đi cặp với 'the latter'."
+    }
+   ],
+   "combine": [
+    {
+     "a": "The restaurant was crowded.",
+     "b": "We found a table quickly.",
+     "use": "Despite",
+     "answers": [
+      "Despite the restaurant being crowded, we found a table quickly.",
+      "We found a table quickly despite the restaurant being crowded.",
+      "Despite the fact that the restaurant was crowded, we found a table quickly."
+     ],
+     "e": "'Despite' + V-ing/danh từ, hoặc 'Despite the fact that' + mệnh đề. Đứng đầu câu thì có dấu phẩy sau cụm."
+    },
+    {
+     "a": "The soup was too salty.",
+     "b": "I did not finish it.",
+     "use": "That is why",
+     "answers": [
+      "The soup was too salty. That is why I did not finish it.",
+      "The soup was too salty; that is why I did not finish it."
+     ],
+     "e": "'That is why' đứng đầu câu thứ hai hoặc sau dấu chấm phẩy; không cần dấu phẩy phía sau."
+    }
+   ],
+   "task": {
+    "prompt": "Write a review of a café, hotel or shop that you visited recently. Describe what was good, mention one disadvantage, and say whether you would recommend it.",
+    "promptVi": "Viết bài đánh giá một quán cà phê, khách sạn hoặc cửa hàng bạn vừa ghé thăm: nêu điểm tốt, một điểm chưa tốt và cho biết bạn có giới thiệu nơi đó không.",
+    "words": [
+     150,
+     220
+    ],
+    "targets": [
+     "First of all,",
+     "Despite",
+     "What impressed me most was",
+     "Admittedly,",
+     "That is why",
+     "Overall,"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-05-2",
+   "title": "Cycling in the City Centre: Findings and Recommendations",
+   "type": "Report",
+   "topic": "City life: cycling facilities",
+   "level": "B2",
+   "summaryVi": "Báo cáo ngắn về điều kiện đi xe đạp ở trung tâm thành phố: mục đích, số liệu khảo sát, vấn đề, so sánh và kiến nghị.",
+   "context": "You work for the city council. Write a short report on cycling facilities in the city centre, describing the main problems and recommending improvements.",
+   "paragraphs": [
+    "[[The purpose of this report is to|the purpose of this report is to]] examine how safe and convenient cycling is in the city centre and to suggest improvements. The findings are based on a survey of 200 residents and on traffic data collected over three months.",
+    "[[According to|according to]] the survey, 68 per cent of respondents would like to cycle to work. [[However,|however]] only 15 per cent do so regularly. [[Due to|due to]] the lack of protected lanes, many cyclists feel unsafe, [[especially|especially]] on Station Road, where cars travel at high speed.",
+    "[[As far as|as far as ... is concerned]] bike parking [[is concerned,|as far as ... is concerned]] the situation is no better. There are only forty racks near the main station, and they are full by eight o'clock every morning. [[Consequently,|consequently]] many people lock their bikes to fences, which blocks the pavement for pedestrians.",
+    "[[In contrast,|in contrast]] cities that have invested in cycling networks have seen a clear rise in the number of cyclists. [[It is therefore recommended that|it is therefore recommended that]] the council build protected lanes on the three busiest roads and double the number of parking racks near the station. [[Such|such]] measures would encourage more people to cycle and reduce traffic in the centre."
+   ],
+   "structure": [
+    "Mở đầu báo cáo: 'The purpose of this report is to' nêu mục đích; sau đó nói nguồn dữ liệu.",
+    "Kết quả khảo sát: 'According to' dẫn nguồn số liệu; 'However,' chỉ ra khoảng cách giữa mong muốn và thực tế; 'Due to' giải thích nguyên nhân; 'especially' nhấn mạnh vị trí cụ thể.",
+    "Vấn đề thứ hai: 'As far as… is concerned' chuyển sang chủ đề mới (bãi đỗ xe); 'Consequently,' nêu hệ quả.",
+    "Kiến nghị: 'In contrast,' so sánh với thành phố khác; 'It is therefore recommended that' đưa ra đề xuất; 'Such + danh từ' nhắc lại các biện pháp vừa nêu."
+   ],
+   "linkers": [
+    {
+     "key": "the purpose of this report is to",
+     "phrase": "The purpose of this report is to…",
+     "func": "sequence",
+     "vi": "mục đích của báo cáo này là…",
+     "usage": "Câu mở đầu quen thuộc của báo cáo; theo sau là động từ nguyên mẫu (examine, describe, recommend).",
+     "alternatives": [
+      "This report aims to…",
+      "The aim of this report is to…"
+     ]
+    },
+    {
+     "key": "according to",
+     "phrase": "According to + source",
+     "func": "reference",
+     "vi": "theo (nguồn nào đó)",
+     "usage": "Theo sau là nguồn thông tin (the survey, the manager). Không dùng để nói ý kiến của chính mình: không viết 'According to me'.",
+     "alternatives": [
+      "As stated in…",
+      "Based on…"
+     ]
+    },
+    {
+     "key": "however",
+     "phrase": "However,",
+     "func": "contrast",
+     "vi": "tuy nhiên",
+     "usage": "Đứng đầu câu sau dấu chấm + dấu phẩy, nêu ý đối lập với câu trước.",
+     "alternatives": [
+      "Nevertheless,",
+      "Yet,"
+     ]
+    },
+    {
+     "key": "due to",
+     "phrase": "Due to + noun",
+     "func": "cause",
+     "vi": "do, bởi vì",
+     "usage": "Theo sau là danh từ/cụm danh từ, không phải mệnh đề. Muốn dùng mệnh đề thì dùng 'because'.",
+     "alternatives": [
+      "Because of",
+      "Owing to"
+     ]
+    },
+    {
+     "key": "especially",
+     "phrase": "especially",
+     "func": "emphasis",
+     "vi": "đặc biệt là",
+     "usage": "Nhấn mạnh một trường hợp tiêu biểu trong ý chung; đặt sau dấu phẩy ở giữa câu, trước danh từ hoặc cụm giới từ.",
+     "alternatives": [
+      "in particular",
+      "particularly"
+     ]
+    },
+    {
+     "key": "as far as ... is concerned",
+     "phrase": "As far as X is concerned,",
+     "func": "reference",
+     "vi": "về phần X thì…",
+     "usage": "Đặt chủ đề mới vào giữa 'as far as' và 'is concerned', rồi dấu phẩy và mệnh đề chính. Dùng để chuyển sang một khía cạnh khác.",
+     "alternatives": [
+      "Regarding X,",
+      "When it comes to X,"
+     ]
+    },
+    {
+     "key": "consequently",
+     "phrase": "Consequently,",
+     "func": "cause",
+     "vi": "do đó, hậu quả là",
+     "usage": "Đứng đầu câu + dấu phẩy, câu sau là kết quả của câu trước. Trang trọng hơn 'so'.",
+     "alternatives": [
+      "Therefore,",
+      "As a result,"
+     ]
+    },
+    {
+     "key": "in contrast",
+     "phrase": "In contrast,",
+     "func": "contrast",
+     "vi": "ngược lại, trái lại",
+     "usage": "So sánh hai đối tượng khác nhau (thành phố A với thành phố B). Đứng đầu câu + dấu phẩy.",
+     "alternatives": [
+      "By contrast,",
+      "Whereas…"
+     ]
+    },
+    {
+     "key": "it is therefore recommended that",
+     "phrase": "It is therefore recommended that…",
+     "func": "conclusion",
+     "vi": "vì vậy kiến nghị rằng…",
+     "usage": "Dùng trong phần kiến nghị của báo cáo; sau 'that' thường là động từ nguyên mẫu không 'to' (the council build…) hoặc 'should + V'.",
+     "alternatives": [
+      "I would therefore recommend that…",
+      "We recommend that…"
+     ]
+    },
+    {
+     "key": "such",
+     "phrase": "Such + noun",
+     "func": "reference",
+     "vi": "những… như vậy",
+     "usage": "'Such + danh từ' nhắc lại điều vừa nêu ở câu trước (Such measures = các biện pháp vừa đề xuất). Không viết 'such a measures'.",
+     "alternatives": [
+      "These + noun",
+      "This kind of + noun"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "____ the weather forecast, it will rain all weekend.",
+     "o": [
+      "According to",
+      "Due to",
+      "As far as",
+      "In contrast,"
+     ],
+     "a": 0,
+     "e": "According to + nguồn thông tin (the weather forecast)."
+    },
+    {
+     "q": "The bus service was cancelled ____ the strike.",
+     "o": [
+      "due to",
+      "according to",
+      "consequently",
+      "in contrast"
+     ],
+     "a": 0,
+     "e": "due to + danh từ (the strike) chỉ nguyên nhân."
+    },
+    {
+     "q": "The company lost its biggest client. ____, it had to reduce the number of staff.",
+     "o": [
+      "Consequently",
+      "In contrast",
+      "According to",
+      "Such"
+     ],
+     "a": 0,
+     "e": "Việc cắt giảm nhân viên là hậu quả của việc mất khách hàng → Consequently,"
+    },
+    {
+     "q": "Online sales grew by 20 per cent last year. ____, sales in shops fell by 5 per cent.",
+     "o": [
+      "Consequently",
+      "In contrast",
+      "Due to",
+      "The purpose of this report is to"
+     ],
+     "a": 1,
+     "e": "Hai xu hướng trái ngược (tăng ↔ giảm) → In contrast,"
+    }
+   ],
+   "combine": [
+    {
+     "a": "The car park is always full.",
+     "b": "The council builds a new one.",
+     "use": "It is therefore recommended that",
+     "answers": [
+      "The car park is always full. It is therefore recommended that the council build a new one.",
+      "The car park is always full; it is therefore recommended that the council build a new one."
+     ],
+     "e": "Sau 'recommended that' dùng động từ nguyên mẫu không 'to' (build), kể cả khi chủ ngữ là số ít."
+    },
+    {
+     "a": "There was a power cut.",
+     "b": "The meeting was postponed.",
+     "use": "Due to",
+     "answers": [
+      "Due to a power cut, the meeting was postponed.",
+      "The meeting was postponed due to a power cut."
+     ],
+     "e": "'Due to' + danh từ (a power cut), không thêm mệnh đề có động từ. Đứng đầu câu thì có dấu phẩy."
+    }
+   ],
+   "task": {
+    "prompt": "Write a short report for your manager about staff satisfaction with the office canteen. State the purpose of the report, present the main findings and make recommendations.",
+    "promptVi": "Viết báo cáo ngắn gửi quản lý về mức độ hài lòng của nhân viên với căng-tin văn phòng: nêu mục đích, trình bày kết quả chính và đưa ra kiến nghị.",
+    "words": [
+     150,
+     220
+    ],
+    "targets": [
+     "The purpose of this report is to",
+     "According to",
+     "Due to",
+     "Consequently,",
+     "In contrast,",
+     "It is therefore recommended that",
+     "Such"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-05-3",
+   "title": "Don't Give Up on Your English",
+   "type": "Advice letter",
+   "topic": "Study: learning English",
+   "level": "B2",
+   "summaryVi": "Thư khuyên một người em đang nản khi học tiếng Anh: lời khuyên theo thứ tự, thêm ý, cảnh báo và tóm tắt.",
+   "context": "Your younger cousin is finding English classes difficult and is thinking of giving up. Write a letter giving advice.",
+   "paragraphs": [
+    "Dear Linh,",
+    "Thank you for your message. I am sorry to hear that you are finding it hard to keep up with your English classes. I had the same problem at your age, so I would like to share a few ideas. [[If I were you,|if i were you]] I would not worry too much, because real progress takes time.",
+    "[[To begin with,|to begin with]] set a small daily goal, like learning five new words. [[The best way to|the best way to ... is to]] remember them [[is to|the best way to ... is to]] use them in your own sentences, so write down one or two examples every day. [[What is more,|what is more]] short study sessions are easier to fit into a busy schedule, and you are less likely to feel tired or bored.",
+    "[[Another thing to bear in mind is|another thing to bear in mind is]] that mistakes are completely normal. [[As long as|as long as]] you keep practising, you will gradually improve. [[Otherwise,|otherwise]] you may lose confidence and stop too early, which would be a real shame after all your effort.",
+    "[[In short,|in short]] be patient, study a little every day and use English in real situations. [[That way,|that way]] learning will feel less like a duty and more like a habit. Write to me again soon and tell me how it goes.",
+    "Best wishes, Hoa"
+   ],
+   "structure": [
+    "Lời chào thân mật: 'Dear + tên'.",
+    "Mở thư: cảm ơn và thể hiện sự đồng cảm; 'If I were you,' mở đầu lời khuyên đầu tiên.",
+    "Lời khuyên cụ thể: 'To begin with,' mở đầu; 'The best way to… is to…' chỉ cách làm hiệu quả; 'What is more,' thêm lý do nữa.",
+    "Lưu ý thêm: 'Another thing to bear in mind is' thêm ý quan trọng; 'As long as' nêu điều kiện; 'Otherwise,' cảnh báo hậu quả nếu không làm.",
+    "Kết thư: 'In short,' tóm tắt; 'That way,' nhắc lại phương pháp và nêu lợi ích.",
+    "Lời chào cuối thư và tên người viết."
+   ],
+   "linkers": [
+    {
+     "key": "if i were you",
+     "phrase": "If I were you, I would…",
+     "func": "emphasis",
+     "vi": "nếu tôi là bạn, tôi sẽ…",
+     "usage": "Cách đưa lời khuyên mềm mỏng. Dùng 'were' cho mọi ngôi; mệnh đề chính dùng 'would + V'.",
+     "alternatives": [
+      "In your position, I would…",
+      "I would advise you to…"
+     ]
+    },
+    {
+     "key": "to begin with",
+     "phrase": "To begin with,",
+     "func": "sequence",
+     "vi": "trước tiên, để bắt đầu",
+     "usage": "Mở đầu danh sách các lời khuyên hoặc ý; đứng đầu câu + dấu phẩy. Thường đi trước 'Then,' hoặc 'After that,'.",
+     "alternatives": [
+      "First of all,",
+      "Firstly,"
+     ]
+    },
+    {
+     "key": "the best way to ... is to",
+     "phrase": "The best way to + V is to + V",
+     "func": "emphasis",
+     "vi": "cách tốt nhất để… là…",
+     "usage": "Cấu trúc 'The best way to + động từ + is to + động từ'. Cả hai chỗ đều dùng động từ nguyên mẫu; không viết 'is using'.",
+     "alternatives": [
+      "The most effective way to… is to…",
+      "One good way to… is to…"
+     ]
+    },
+    {
+     "key": "what is more",
+     "phrase": "What is more,",
+     "func": "addition",
+     "vi": "hơn nữa",
+     "usage": "Thêm một ý mạnh hơn hoặc quan trọng hơn ý trước. Đứng đầu câu + dấu phẩy.",
+     "alternatives": [
+      "Moreover,",
+      "On top of that,"
+     ]
+    },
+    {
+     "key": "another thing to bear in mind is",
+     "phrase": "Another thing to bear in mind is that…",
+     "func": "addition",
+     "vi": "một điều nữa cần nhớ là…",
+     "usage": "Thêm một lưu ý quan trọng trong thư khuyên nhủ; theo sau là 'that' + mệnh đề đầy đủ.",
+     "alternatives": [
+      "It is also worth remembering that…",
+      "Don't forget that…"
+     ]
+    },
+    {
+     "key": "as long as",
+     "phrase": "as long as",
+     "func": "cause",
+     "vi": "miễn là, với điều kiện là",
+     "usage": "Nối điều kiện với kết quả: 'As long as + S + V (hiện tại), S + will + V'. Không dùng 'will' sau 'as long as' trong mệnh đề điều kiện.",
+     "alternatives": [
+      "provided that",
+      "so long as"
+     ]
+    },
+    {
+     "key": "otherwise",
+     "phrase": "Otherwise,",
+     "func": "contrast",
+     "vi": "nếu không thì",
+     "usage": "Nêu hậu quả nếu điều ở câu trước không xảy ra. Đứng đầu câu (sau dấu chấm hoặc dấu chấm phẩy) + dấu phẩy.",
+     "alternatives": [
+      "If not,",
+      "or else"
+     ]
+    },
+    {
+     "key": "in short",
+     "phrase": "In short,",
+     "func": "conclusion",
+     "vi": "tóm lại",
+     "usage": "Mở đầu câu tóm tắt ngắn gọn các ý đã nêu, thường ở cuối đoạn hoặc cuối thư.",
+     "alternatives": [
+      "In brief,",
+      "To sum up,"
+     ]
+    },
+    {
+     "key": "that way",
+     "phrase": "That way,",
+     "func": "reference",
+     "vi": "như vậy thì, bằng cách đó",
+     "usage": "'That' nhắc lại cách làm vừa được đề nghị, rồi nêu kết quả tốt. Thân mật hơn 'In this way,'.",
+     "alternatives": [
+      "In this way,",
+      "By doing so,"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "____ you keep a regular schedule, you will make steady progress.",
+     "o": [
+      "As long as",
+      "Otherwise",
+      "In short",
+      "What is more"
+     ],
+     "a": 0,
+     "e": "Điều kiện → kết quả: As long as + mệnh đề, mệnh đề."
+    },
+    {
+     "q": "Leave now. ____, you will miss the last train.",
+     "o": [
+      "As long as",
+      "To begin with",
+      "Otherwise",
+      "The best way to"
+     ],
+     "a": 2,
+     "e": "Nêu hậu quả nếu không làm điều ở câu trước → Otherwise,"
+    },
+    {
+     "q": "The flat is cheap and close to work. ____, it has a lovely garden.",
+     "o": [
+      "Otherwise",
+      "What is more",
+      "If I were you",
+      "As long as"
+     ],
+     "a": 1,
+     "e": "Thêm một ưu điểm nữa, cùng hướng → What is more,"
+    },
+    {
+     "q": "____ I would accept the job offer, because it is a great opportunity.",
+     "o": [
+      "Otherwise,",
+      "What is more,",
+      "As long as,",
+      "If I were you,"
+     ],
+     "a": 3,
+     "e": "Đưa lời khuyên: If I were you, I would… 'As long as' cần một mệnh đề điều kiện."
+    }
+   ],
+   "combine": [
+    {
+     "a": "You practise every day.",
+     "b": "You will see results.",
+     "use": "As long as",
+     "answers": [
+      "As long as you practise every day, you will see results.",
+      "You will see results as long as you practise every day."
+     ],
+     "e": "Mệnh đề điều kiện dùng hiện tại đơn (practise), mệnh đề kết quả dùng will. Đứng đầu câu thì có dấu phẩy."
+    },
+    {
+     "a": "You should leave early.",
+     "b": "You will be late.",
+     "use": "Otherwise",
+     "answers": [
+      "You should leave early. Otherwise, you will be late.",
+      "You should leave early; otherwise, you will be late."
+     ],
+     "e": "'Otherwise' không nối hai câu bằng dấu phẩy: dùng dấu chấm hoặc dấu chấm phẩy, và có dấu phẩy sau 'otherwise'."
+    }
+   ],
+   "task": {
+    "prompt": "Your friend wants to save money but spends too much every month. Write a letter giving advice. Suggest what to do first, explain why it works and warn what may happen if the habit does not change.",
+    "promptVi": "Bạn của bạn muốn tiết kiệm tiền nhưng tháng nào cũng tiêu quá nhiều. Viết thư khuyên bạn ấy: nên làm gì trước, vì sao cách đó hiệu quả và cảnh báo điều gì có thể xảy ra nếu không thay đổi.",
+    "words": [
+     150,
+     220
+    ],
+    "targets": [
+     "If I were you,",
+     "To begin with,",
+     "The best way to ... is to",
+     "What is more,",
+     "Another thing to bear in mind is",
+     "As long as",
+     "Otherwise,",
+     "In short,"
+    ]
+   }
+  }
+ ]
+}

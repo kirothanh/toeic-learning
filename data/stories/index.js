@@ -1,5 +1,65 @@
 window.STORY_INDEX=[
  {
+  "date": "2026-12-05",
+  "stories": [
+   {
+    "id": "2026-12-05-1",
+    "title": "The Blue Dot: How Your Phone Finds You",
+    "field": "Technology",
+    "fieldVi": "Công nghệ",
+    "genre": "Explainer",
+    "level": "B2",
+    "summaryVi": "Giải thích cách GPS và các cảm biến khác giúp điện thoại xác định vị trí của bạn chỉ trong vài mét.",
+    "words": 476,
+    "vocab": 9
+   },
+   {
+    "id": "2026-12-05-2",
+    "title": "The Starter",
+    "field": "Food",
+    "fieldVi": "Ẩm thực",
+    "genre": "Short story",
+    "level": "B2",
+    "summaryVi": "Một cô kế toán trở về thừa kế tiệm bánh của bà và học được rằng bí quyết làm bánh mì nằm ở sự kiên nhẫn chứ không phải công thức.",
+    "words": 444,
+    "vocab": 9
+   },
+   {
+    "id": "2026-12-05-3",
+    "title": "The Man Who Ran Barefoot to History",
+    "field": "Sports",
+    "fieldVi": "Thể thao",
+    "genre": "Biography",
+    "level": "B2",
+    "summaryVi": "Câu chuyện về Abebe Bikila, người Ethiopia chạy chân trần giành huy chương vàng marathon Olympic và không bỏ cuộc trước nghịch cảnh.",
+    "words": 442,
+    "vocab": 9
+   },
+   {
+    "id": "2026-12-05-4",
+    "title": "Stop Collecting Cities",
+    "field": "Travel & Geography",
+    "fieldVi": "Du lịch – Địa lý",
+    "genre": "Opinion",
+    "level": "B2",
+    "summaryVi": "Một bài bình luận cho rằng đi chậm và ở lâu một nơi mang lại trải nghiệm du lịch phong phú hơn là chạy qua mười thành phố trong hai tuần.",
+    "words": 434,
+    "vocab": 10
+   },
+   {
+    "id": "2026-12-05-5",
+    "title": "Gold in the Cracks: The Philosophy of Kintsugi",
+    "field": "Culture & Arts",
+    "fieldVi": "Văn hóa – Nghệ thuật",
+    "genre": "Explainer",
+    "level": "C1",
+    "summaryVi": "Giải thích nghệ thuật kintsugi của Nhật Bản, nơi vết nứt trên đồ gốm được sơn vàng và trở thành một phần vẻ đẹp của món đồ.",
+    "words": 464,
+    "vocab": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "stories": [
    {

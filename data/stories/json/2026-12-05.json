@@ -1,0 +1,1105 @@
+{
+  "date": "2026-12-05",
+  "stories": [
+    {
+      "id": "2026-12-05-1",
+      "title": "The Blue Dot: How Your Phone Finds You",
+      "field": "Technology",
+      "genre": "Explainer",
+      "level": "B2",
+      "summaryVi": "Giải thích cách GPS và các cảm biến khác giúp điện thoại xác định vị trí của bạn chỉ trong vài mét.",
+      "paragraphs": [
+        "Open a map app in an unfamiliar city and a small blue dot appears on the screen, [[pinpointing|pinpoint]] your position to within a few metres. It feels like magic, but the dot is the result of a remarkable chain of engineering that began decades ago, when the United States military built the Global Positioning System, better known as GPS.",
+        "GPS depends on a network of about thirty satellites that [[orbit]] the Earth at a height of roughly 20,000 kilometres. Each satellite carries an extremely precise atomic clock and constantly broadcasts a signal containing its own position and the exact time the signal was sent. Your phone does not have a clock of that quality, but it does not need one. It simply measures how long each signal took to arrive.",
+        "Because radio waves travel at the speed of light, even a tiny delay means a very large distance. A signal that takes about seventy milliseconds to arrive has travelled more than twenty thousand kilometres. Knowing the distance to one satellite tells your phone that you are somewhere on a huge imaginary sphere. A second satellite reduces the possibilities to a circle, and a third leaves just two points, one of which is usually far out in space. In practice, a fourth satellite is needed to [[compensate]] for the small errors in your phone's cheap clock, and that is why a phone often needs a clear view of at least four satellites to [[narrow down|narrow down]] your location.",
+        "Satellites are not always enough. Between tall buildings, signals bounce off walls and become [[distorted|distort]], and inside a shopping centre they may disappear completely. A modern phone therefore combines GPS with other clues: nearby Wi-Fi networks whose positions are stored in huge databases, mobile-phone towers, and motion sensors that notice your steps and turns. This blending of information is often called sensor fusion, and it is the reason the blue dot keeps moving smoothly even when you walk into a tunnel.",
+        "Accuracy also depends on physics. According to Einstein's theory of relativity, time passes very slightly faster for a clock high above the Earth, where gravity is weaker, than for one on the ground. The difference is tiny, only a few tens of millionths of a second each day, but it is far from [[negligible]]. Without a correction built into the system, the errors would [[accumulate|accumulate]] at about ten kilometres every day, and the blue dot would soon drift out of town.",
+        "Satellite navigation is now so [[sophisticated]] that its uses go far beyond maps. Banks use its time signal to stamp financial transactions, mobile networks use it to [[synchronise]] their equipment, and farmers use it to steer tractors along perfectly straight lines. The next time your phone says you have arrived, remember that a fleet of clocks in space, and a little help from Einstein, brought you there."
+      ],
+      "vocab": [
+        {
+          "word": "pinpoint",
+          "ipa": "/ˈpɪn.pɔɪnt/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to find or show the exact position of something",
+          "vi": "xác định chính xác",
+          "synonyms": [
+            "locate",
+            "identify"
+          ],
+          "example": "Open a map app in an unfamiliar city and a small blue dot appears on the screen, pinpointing your position to within a few metres."
+        },
+        {
+          "word": "orbit",
+          "ipa": "/ˈɔː.bɪt/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to travel in a curved path around a planet or star",
+          "vi": "quay quanh quỹ đạo",
+          "synonyms": [
+            "circle"
+          ],
+          "example": "GPS depends on a network of about thirty satellites that orbit the Earth at a height of roughly 20,000 kilometres."
+        },
+        {
+          "word": "compensate",
+          "ipa": "/ˈkɒm.pen.seɪt/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to remove or reduce the bad effect of something",
+          "vi": "bù đắp, điều chỉnh",
+          "synonyms": [
+            "make up for",
+            "offset"
+          ],
+          "example": "In practice, a fourth satellite is needed to compensate for the small errors in your phone's cheap clock, and that is why a phone often needs a clear view of at least four satellites to narrow down your location."
+        },
+        {
+          "word": "narrow down",
+          "ipa": "/ˌnær.əʊ ˈdaʊn/",
+          "pos": "phrasal verb",
+          "cefr": "B2",
+          "def": "to reduce the number of possibilities",
+          "vi": "thu hẹp phạm vi",
+          "synonyms": [
+            "reduce",
+            "limit"
+          ],
+          "example": "In practice, a fourth satellite is needed to compensate for the small errors in your phone's cheap clock, and that is why a phone often needs a clear view of at least four satellites to narrow down your location."
+        },
+        {
+          "word": "distort",
+          "ipa": "/dɪˈstɔːt/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to change the shape or sound of something so it is not natural or clear",
+          "vi": "làm méo, làm sai lệch",
+          "synonyms": [
+            "twist",
+            "warp"
+          ],
+          "example": "Between tall buildings, signals bounce off walls and become distorted, and inside a shopping centre they may disappear completely."
+        },
+        {
+          "word": "negligible",
+          "ipa": "/ˈneɡ.lɪ.dʒə.bəl/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "so small that it is not important",
+          "vi": "không đáng kể",
+          "synonyms": [
+            "tiny",
+            "insignificant"
+          ],
+          "example": "The difference is tiny, only a few tens of millionths of a second each day, but it is far from negligible."
+        },
+        {
+          "word": "accumulate",
+          "ipa": "/əˈkjuː.mjə.leɪt/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to slowly increase in number or amount over time",
+          "vi": "tích tụ, dồn lại",
+          "synonyms": [
+            "build up",
+            "gather"
+          ],
+          "example": "Without a correction built into the system, the errors would accumulate at about ten kilometres every day, and the blue dot would soon drift out of town."
+        },
+        {
+          "word": "sophisticated",
+          "ipa": "/səˈfɪs.tɪ.keɪ.tɪd/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "very modern and advanced in design or method",
+          "vi": "tinh vi, hiện đại",
+          "synonyms": [
+            "advanced",
+            "complex"
+          ],
+          "example": "Satellite navigation is now so sophisticated that its uses go far beyond maps."
+        },
+        {
+          "word": "synchronise",
+          "ipa": "/ˈsɪŋ.krə.naɪz/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to make things happen at exactly the same time or speed",
+          "vi": "đồng bộ hóa",
+          "synonyms": [
+            "coordinate",
+            "match up"
+          ],
+          "example": "Banks use its time signal to stamp financial transactions, mobile networks use it to synchronise their equipment, and farmers use it to steer tractors along perfectly straight lines."
+        }
+      ],
+      "mcq": [
+        {
+          "q": "What is the main idea of the text?",
+          "o": [
+            "GPS satellites are now too old to be reliable",
+            "A phone finds its position by combining satellite signals with other information",
+            "Einstein invented the Global Positioning System",
+            "Wi-Fi networks are better than satellites for navigation"
+          ],
+          "a": 1,
+          "e": "Bài giải thích GPS đo thời gian tín hiệu, rồi kết hợp thêm Wi-Fi, trạm phát sóng và cảm biến chuyển động."
+        },
+        {
+          "q": "Why does a phone usually need a fourth satellite?",
+          "o": [
+            "To make the signal travel faster",
+            "To receive the time from Einstein's theory",
+            "To correct the error in its own clock",
+            "To connect to mobile-phone towers"
+          ],
+          "a": 2,
+          "e": "Đoạn 3: vệ tinh thứ tư dùng để bù sai số của chiếc đồng hồ rẻ tiền trong điện thoại."
+        },
+        {
+          "q": "What can be inferred about the blue dot inside a tunnel?",
+          "o": [
+            "It disappears at once",
+            "It keeps moving because other sensors help estimate movement",
+            "It only works with Wi-Fi",
+            "It shows the position of the satellites"
+          ],
+          "a": 1,
+          "e": "Đoạn 4: nhờ cảm biến chuyển động (sensor fusion), chấm xanh vẫn di chuyển mượt khi vào đường hầm."
+        },
+        {
+          "q": "In paragraph 5, the word 'negligible' is closest in meaning to…",
+          "o": [
+            "very dangerous",
+            "extremely small and unimportant",
+            "impossible to measure",
+            "easy to correct"
+          ],
+          "a": 1,
+          "e": "'far from negligible' nghĩa là không hề nhỏ; negligible = quá nhỏ để quan tâm."
+        }
+      ],
+      "fill": [
+        {
+          "s": "A small amount of rain is ____ for a farmer who has already stored plenty of water.",
+          "word": "negligible",
+          "a": [
+            "negligible"
+          ],
+          "e": "negligible = không đáng kể; hợp nghĩa 'lượng nhỏ, không quan trọng'."
+        },
+        {
+          "s": "Engineers must ____ the machines in the two factories so that they start at the same moment.",
+          "word": "synchronise",
+          "a": [
+            "synchronise",
+            "synchronize"
+          ],
+          "e": "synchronise = đồng bộ hóa; động từ nguyên mẫu sau 'must'."
+        },
+        {
+          "s": "The mountain rescue team used a drone to ____ the climber's position in the fog.",
+          "word": "pinpoint",
+          "a": [
+            "pinpoint"
+          ],
+          "e": "pinpoint = xác định chính xác vị trí; động từ nguyên mẫu sau 'to'."
+        },
+        {
+          "s": "Small debts can ____ quickly if you do not pay them every month.",
+          "word": "accumulate",
+          "a": [
+            "accumulate"
+          ],
+          "e": "accumulate = tích tụ dần; động từ nguyên mẫu sau 'can'."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-2",
+      "title": "The Starter",
+      "field": "Food",
+      "genre": "Short story",
+      "level": "B2",
+      "summaryVi": "Một cô kế toán trở về thừa kế tiệm bánh của bà và học được rằng bí quyết làm bánh mì nằm ở sự kiên nhẫn chứ không phải công thức.",
+      "paragraphs": [
+        "Every morning at four o'clock, Lucia Ferrante climbed down the narrow stairs to her bakery and lifted the lid of a stone jar. Inside was the starter, a bubbling paste of flour and water that her grandmother had [[nurtured|nurture]] for forty years. It smelled sharp, slightly sweet and strangely alive. Lucia treated this small [[ritual]] with the same respect that other people give to a church service.",
+        "She had never planned to be a baker. She had studied accounting in Milan and worked in an office with glass walls and no windows. When her grandmother died, Lucia came back to the little town only to sort out the paperwork, but she [[ended up|end up]] staying. The shop was too full of memories to sell, and the starter was too precious to throw away.",
+        "The first months were a disaster. Her loaves came out flat, [[dense]] and sour, and the few customers who tried them were polite but never came back. Lucia followed every recipe exactly, yet the bread refused to rise properly. \"Dough is [[temperamental]],\" said Mr Bellini, a retired mechanic who bought a plain roll every day. \"You cannot argue with it. You can only listen.\"",
+        "The advice annoyed her, but it also stayed in her mind. The next morning she put away the kitchen timer and began to [[gauge|gauge]] the dough with her hands. She noticed how it felt when the room was cold, how the surface changed when it was ready, and how the smell turned from flour to something warm and slightly fruity. Slowly, the loaves improved.",
+        "Then winter arrived with a freezing week that no one had expected. The starter became [[sluggish]], with hardly a bubble on its surface, and Lucia feared that it might be [[dormant]] for good, or even dead. She carried the jar upstairs and placed it near the stove. For three days she fed it twice a day and spoke to it quietly, feeling slightly ridiculous. On the fourth morning, a ring of bubbles appeared around the edge of the paste.",
+        "That week she baked the best bread of her life. The crust crackled, the inside was soft and open, and the queue outside the door reached the corner of the street. Lucia finally understood that her grandmother's secret had never been a recipe. It was [[devotion]], the habit of paying attention every single day.",
+        "Now Lucia teaches a baking class every Saturday. At the end of each lesson she gives every student a spoonful of the starter in a small glass jar. \"Feed it, watch it and be patient,\" she tells them. Somewhere in the town, forty kitchens now smell sharp, slightly sweet and alive."
+      ],
+      "vocab": [
+        {
+          "word": "nurture",
+          "ipa": "/ˈnɜː.tʃə/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to take care of something and help it to grow",
+          "vi": "chăm sóc, nuôi dưỡng",
+          "synonyms": [
+            "look after",
+            "tend"
+          ],
+          "example": "Inside was the starter, a bubbling paste of flour and water that her grandmother had nurtured for forty years."
+        },
+        {
+          "word": "ritual",
+          "ipa": "/ˈrɪtʃ.u.əl/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a set of actions that you always do in the same way",
+          "vi": "nghi thức, thói quen cố định",
+          "synonyms": [
+            "routine",
+            "ceremony"
+          ],
+          "example": "Lucia treated this small ritual with the same respect that other people give to a church service."
+        },
+        {
+          "word": "end up",
+          "ipa": "/end ˈʌp/",
+          "pos": "phrasal verb",
+          "cefr": "B2",
+          "def": "to be in a place or situation that you did not plan",
+          "vi": "rốt cuộc lại, cuối cùng lại",
+          "synonyms": [
+            "finish up"
+          ],
+          "example": "When her grandmother died, Lucia came back to the little town only to sort out the paperwork, but she ended up staying."
+        },
+        {
+          "word": "dense",
+          "ipa": "/dens/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "thick and heavy, with a lot of material close together",
+          "vi": "đặc, nặng, chắc",
+          "synonyms": [
+            "thick",
+            "heavy"
+          ],
+          "example": "Her loaves came out flat, dense and sour, and the few customers who tried them were polite but never came back."
+        },
+        {
+          "word": "temperamental",
+          "ipa": "/ˌtem.prəˈmen.təl/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "likely to change suddenly in the way it behaves",
+          "vi": "thất thường, khó chiều",
+          "synonyms": [
+            "unpredictable",
+            "moody"
+          ],
+          "example": "\"Dough is temperamental,\""
+        },
+        {
+          "word": "gauge",
+          "ipa": "/ɡeɪdʒ/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to judge or measure something carefully",
+          "vi": "đánh giá, đo lường",
+          "synonyms": [
+            "judge",
+            "assess"
+          ],
+          "example": "The next morning she put away the kitchen timer and began to gauge the dough with her hands."
+        },
+        {
+          "word": "sluggish",
+          "ipa": "/ˈslʌɡ.ɪʃ/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "slow and without energy or activity",
+          "vi": "chậm chạp, uể oải",
+          "synonyms": [
+            "slow",
+            "inactive"
+          ],
+          "example": "The starter became sluggish, with hardly a bubble on its surface, and Lucia feared that it might be dormant for good, or even dead."
+        },
+        {
+          "word": "dormant",
+          "ipa": "/ˈdɔː.mənt/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "not active or growing now, but able to become active later",
+          "vi": "ngủ đông, tạm không hoạt động",
+          "synonyms": [
+            "inactive",
+            "sleeping"
+          ],
+          "example": "The starter became sluggish, with hardly a bubble on its surface, and Lucia feared that it might be dormant for good, or even dead."
+        },
+        {
+          "word": "devotion",
+          "ipa": "/dɪˈvəʊ.ʃən/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "great care and love shown towards a person or activity",
+          "vi": "sự tận tâm, cống hiến",
+          "synonyms": [
+            "dedication",
+            "commitment"
+          ],
+          "example": "It was devotion, the habit of paying attention every single day."
+        }
+      ],
+      "mcq": [
+        {
+          "q": "What is the main idea of the story?",
+          "o": [
+            "Old starters are better than new ones",
+            "Lucia's accounting skills saved the bakery",
+            "Good bread comes from careful attention more than from recipes",
+            "Bakers should never work in winter"
+          ],
+          "a": 2,
+          "e": "Kết truyện: bí quyết của bà không phải công thức mà là sự tận tâm, chú ý mỗi ngày."
+        },
+        {
+          "q": "Why did Lucia's customers stop returning at first?",
+          "o": [
+            "The shop was too expensive",
+            "Her loaves were flat, dense and sour",
+            "Mr Bellini told them to stay away",
+            "The bakery opened too late"
+          ],
+          "a": 1,
+          "e": "Đoạn 3: bánh dẹt, đặc và chua nên khách lịch sự nhưng không quay lại."
+        },
+        {
+          "q": "What can be inferred about Mr Bellini's advice?",
+          "o": [
+            "It was helpful even though Lucia was annoyed at first",
+            "It made the bread worse",
+            "It was about buying new machines",
+            "It came from a recipe book"
+          ],
+          "a": 0,
+          "e": "Đoạn 4: lời khuyên làm cô khó chịu nhưng cô vẫn nghe theo và bánh cải thiện."
+        },
+        {
+          "q": "In paragraph 5, 'dormant' most nearly means…",
+          "o": [
+            "fully dead",
+            "temporarily inactive",
+            "too hot",
+            "very large"
+          ],
+          "a": 1,
+          "e": "Cô sợ nó 'dormant for good, or even dead' — tức chỉ ngưng hoạt động tạm thời, không phải chết hẳn."
+        }
+      ],
+      "fill": [
+        {
+          "s": "The factory was ____ after the holiday, and production stayed low for a week.",
+          "word": "sluggish",
+          "a": [
+            "sluggish"
+          ],
+          "e": "sluggish = chậm chạp; tính từ sau 'was'."
+        },
+        {
+          "s": "It is hard to ____ how customers will react until the product is on sale.",
+          "word": "gauge",
+          "a": [
+            "gauge"
+          ],
+          "e": "gauge = đánh giá; động từ nguyên mẫu sau 'to'."
+        },
+        {
+          "s": "Her morning coffee is a daily ____ that she never skips.",
+          "word": "ritual",
+          "a": [
+            "ritual"
+          ],
+          "e": "ritual = thói quen cố định; danh từ sau 'a daily'."
+        },
+        {
+          "s": "A good manager will ____ young employees so that they can grow in confidence.",
+          "word": "nurture",
+          "a": [
+            "nurture"
+          ],
+          "e": "nurture = nuôi dưỡng, giúp phát triển; động từ nguyên mẫu sau 'will'."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-3",
+      "title": "The Man Who Ran Barefoot to History",
+      "field": "Sports",
+      "genre": "Biography",
+      "level": "B2",
+      "summaryVi": "Câu chuyện về Abebe Bikila, người Ethiopia chạy chân trần giành huy chương vàng marathon Olympic và không bỏ cuộc trước nghịch cảnh.",
+      "paragraphs": [
+        "On the evening of 10 September 1960, thousands of Romans lined the streets of their city to watch the Olympic marathon. Few of them had heard of the thin Ethiopian runner who stood at the start without shoes. His name was Abebe Bikila, and by the end of that night the whole world would know it.",
+        "Bikila was born in 1932 in a small village in Ethiopia and later served as a soldier in the Imperial Bodyguard. He had never expected to go to Rome. He was only a [[substitute]], chosen at the last moment when a team-mate was injured. The sports company had brought running shoes for the team, but none of them fitted him comfortably. Bikila decided to do what he had done in training at home and run in bare feet.",
+        "For most of the race he stayed behind the leaders, calmly watching and saving his energy. In the final kilometres, as the course passed the ancient Axum obelisk that Italian soldiers had taken from Ethiopia in 1937, he moved ahead and simply kept going. He crossed the finish line at the Arch of Constantine in a world-best time of 2 hours 15 minutes 16 seconds. He became the first African to win an Olympic gold medal, a moment of great [[triumph]] for his country, and a victory that was almost [[unprecedented|unprecedented]] in the history of the Games.",
+        "Many people believed this had been a lucky accident. Bikila answered his critics four years later at the 1964 Tokyo Olympics. Only forty days before the race, he had needed an operation to remove his appendix, and few experts expected him to compete. This time he wore shoes, and he ran away from the field to [[shatter|shatter]] his own record. He became the first man to win two Olympic marathons in a row, and his [[endurance]] amazed the crowds.",
+        "Sport can be cruel, however. In 1969 a car accident left Bikila unable to walk. For an athlete whose whole life had been movement, this was a terrible [[setback]]. Yet he refused to give up. He took up archery and table tennis, and he competed in sporting events for disabled athletes, saying that he had accepted the test that fate had given him. His calm attitude seemed to [[defy|defy]] the very idea of defeat.",
+        "Bikila died in 1973 at the age of forty-one. Ethiopia held a national funeral, and the stadium in the capital, Addis Ababa, now carries his name as a lasting [[tribute]]. Today, every long-distance runner who feels tired after a few kilometres can think of the man with the steady [[stride]] who needed no shoes to reach the top."
+      ],
+      "vocab": [
+        {
+          "word": "substitute",
+          "ipa": "/ˈsʌb.stɪ.tʃuːt/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a person who takes the place of another person",
+          "vi": "người thay thế, dự bị",
+          "synonyms": [
+            "replacement",
+            "reserve"
+          ],
+          "example": "He was only a substitute, chosen at the last moment when a team-mate was injured."
+        },
+        {
+          "word": "triumph",
+          "ipa": "/ˈtraɪ.əmf/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a great success or victory",
+          "vi": "chiến thắng vang dội",
+          "synonyms": [
+            "victory",
+            "success"
+          ],
+          "example": "He became the first African to win an Olympic gold medal, a moment of great triumph for his country, and a victory that was almost unprecedented in the history of the Games."
+        },
+        {
+          "word": "unprecedented",
+          "ipa": "/ʌnˈpres.ɪ.den.tɪd/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "never having happened or existed before",
+          "vi": "chưa từng có",
+          "synonyms": [
+            "unheard-of",
+            "extraordinary"
+          ],
+          "example": "He became the first African to win an Olympic gold medal, a moment of great triumph for his country, and a victory that was almost unprecedented in the history of the Games."
+        },
+        {
+          "word": "shatter",
+          "ipa": "/ˈʃæt.ə/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to completely destroy a record or a hope",
+          "vi": "phá vỡ hoàn toàn",
+          "synonyms": [
+            "smash",
+            "destroy"
+          ],
+          "example": "This time he wore shoes, and he ran away from the field to shatter his own record."
+        },
+        {
+          "word": "endurance",
+          "ipa": "/ɪnˈdjʊə.rəns/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "the ability to continue doing something difficult for a long time",
+          "vi": "sức bền",
+          "synonyms": [
+            "stamina",
+            "staying power"
+          ],
+          "example": "He became the first man to win two Olympic marathons in a row, and his endurance amazed the crowds."
+        },
+        {
+          "word": "setback",
+          "ipa": "/ˈset.bæk/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a problem that makes progress slower or worse",
+          "vi": "trở ngại, thất bại tạm thời",
+          "synonyms": [
+            "difficulty",
+            "delay"
+          ],
+          "example": "For an athlete whose whole life had been movement, this was a terrible setback."
+        },
+        {
+          "word": "defy",
+          "ipa": "/dɪˈfaɪ/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to refuse to obey or accept something; to seem to go against a rule",
+          "vi": "thách thức, bất chấp",
+          "synonyms": [
+            "resist",
+            "challenge"
+          ],
+          "example": "His calm attitude seemed to defy the very idea of defeat."
+        },
+        {
+          "word": "tribute",
+          "ipa": "/ˈtrɪb.juːt/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "something you say or do to show respect or admiration",
+          "vi": "lời tri ân, sự tưởng nhớ",
+          "synonyms": [
+            "honour",
+            "praise"
+          ],
+          "example": "Ethiopia held a national funeral, and the stadium in the capital, Addis Ababa, now carries his name as a lasting tribute."
+        },
+        {
+          "word": "stride",
+          "ipa": "/straɪd/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a long step, or the way someone's legs move when running",
+          "vi": "sải chân, bước chạy",
+          "synonyms": [
+            "step",
+            "pace"
+          ],
+          "example": "Today, every long-distance runner who feels tired after a few kilometres can think of the man with the steady stride who needed no shoes to reach the top."
+        }
+      ],
+      "mcq": [
+        {
+          "q": "What is the main idea of the text?",
+          "o": [
+            "Shoes make runners slower",
+            "Abebe Bikila won marathon gold and kept his spirit after misfortune",
+            "Rome was the best city to hold the Olympics",
+            "Ethiopia has the best soldiers in Africa"
+          ],
+          "a": 1,
+          "e": "Bài kể về chiến thắng ở Rome, Tokyo và thái độ không bỏ cuộc sau tai nạn."
+        },
+        {
+          "q": "Why did Bikila run barefoot in Rome?",
+          "o": [
+            "It was a rule of the race",
+            "He wanted to copy his team-mate",
+            "The shoes provided did not fit him comfortably",
+            "He was too poor to buy shoes"
+          ],
+          "a": 2,
+          "e": "Đoạn 2: không đôi giày nào vừa chân nên anh chạy chân trần như khi luyện tập."
+        },
+        {
+          "q": "What can be inferred about the 1964 victory?",
+          "o": [
+            "It proved Rome was not an accident",
+            "It was easy because he was healthy",
+            "It happened in the same city as 1960",
+            "It was won in bare feet"
+          ],
+          "a": 0,
+          "e": "Đoạn 4: nhiều người nghĩ là may mắn; thắng lần hai (dù vừa mổ) đã đáp trả những lời nghi ngờ."
+        },
+        {
+          "q": "In paragraph 5, 'setback' means…",
+          "o": [
+            "a prize",
+            "a difficulty that stops progress",
+            "a long journey",
+            "a rule change"
+          ],
+          "a": 1,
+          "e": "Tai nạn là một trở ngại lớn với vận động viên, nhưng anh không bỏ cuộc."
+        }
+      ],
+      "fill": [
+        {
+          "s": "The company suffered a serious ____ when its main factory closed.",
+          "word": "setback",
+          "a": [
+            "setback"
+          ],
+          "e": "setback = trở ngại; danh từ sau 'a serious'."
+        },
+        {
+          "s": "Marathon runners need great ____ to keep going for more than two hours.",
+          "word": "endurance",
+          "a": [
+            "endurance"
+          ],
+          "e": "endurance = sức bền; danh từ không đếm được."
+        },
+        {
+          "s": "The young player scored in the final minute, and the team celebrated a sweet ____.",
+          "word": "triumph",
+          "a": [
+            "triumph"
+          ],
+          "e": "triumph = chiến thắng; danh từ sau 'a sweet'."
+        },
+        {
+          "s": "She hopes to ____ the national record at next year's championships.",
+          "word": "shatter",
+          "a": [
+            "shatter"
+          ],
+          "e": "shatter a record = phá vỡ kỷ lục; động từ nguyên mẫu sau 'to'."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-4",
+      "title": "Stop Collecting Cities",
+      "field": "Travel & Geography",
+      "genre": "Opinion",
+      "level": "B2",
+      "summaryVi": "Một bài bình luận cho rằng đi chậm và ở lâu một nơi mang lại trải nghiệm du lịch phong phú hơn là chạy qua mười thành phố trong hai tuần.",
+      "paragraphs": [
+        "Every summer, friends send me photographs from their European holidays. In one, they are standing in front of a famous tower. In another, they are in front of a famous bridge in a different country. When I ask what the people were like, or what the food tasted like, they smile and say, \"We didn't really have time.\" I believe we have turned travel into a collection game, and I think it is time to stop.",
+        "The problem begins with the [[itinerary]]. A traveller with only two weeks can easily fill a schedule with seven or eight cities, a train every other morning and a list of landmarks to tick off. It looks efficient on paper, but it produces a [[superficial]] kind of knowledge. You learn what a place looks like from the outside, but not how it feels to live there on an ordinary Tuesday.",
+        "Slow travel offers a different idea. You choose one region, or even one neighbourhood, and stay long enough to become a familiar face. You buy bread from the same bakery twice, and on the second visit the owner nods at you. You learn three words of the local language and use them badly, and people kindly help you. This is how you start to [[immerse|immerse]] yourself in a place rather than simply pass through it.",
+        "Some of my best memories come from changes of plan. A few years ago, a missed bus forced me to spend an extra afternoon in a small town that no guidebook recommended. I [[stumbled upon|stumble upon]] a street market where an old man was selling honey from his own hives, and he spent half an hour explaining how the weather changes the flavour. No famous monument has ever taught me so much. Places that are [[off the beaten track]] reward curiosity far more than the crowded centre does.",
+        "Of course, the popular sights are popular for a reason, and I am not saying that you should avoid them. Seeing a world-famous painting in person can be unforgettable. But it is easy to find that a landmark is [[overrated|overrated]] when you have to push through a [[bustle|bustle]] of other visitors and see it over a forest of phones held in the air. Often a quiet courtyard nearby gives a more [[authentic]] experience for free.",
+        "My advice is simple. Next time, [[swap]] one city for three more days somewhere else. Allow yourself one [[detour]] with no purpose. Ask a local where they eat on Sunday. You may return home with fewer photographs, but you will have something much more valuable: stories that belong only to you."
+      ],
+      "vocab": [
+        {
+          "word": "itinerary",
+          "ipa": "/aɪˈtɪn.ər.ər.i/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a plan of a journey that shows the places you will visit",
+          "vi": "lịch trình",
+          "synonyms": [
+            "route",
+            "schedule"
+          ],
+          "example": "The problem begins with the itinerary."
+        },
+        {
+          "word": "superficial",
+          "ipa": "/ˌsuː.pəˈfɪʃ.əl/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "not deep or complete; including only the most obvious things",
+          "vi": "hời hợt, bề ngoài",
+          "synonyms": [
+            "shallow",
+            "surface-level"
+          ],
+          "example": "It looks efficient on paper, but it produces a superficial kind of knowledge."
+        },
+        {
+          "word": "immerse",
+          "ipa": "/ɪˈmɜːs/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to become completely involved in an activity or place",
+          "vi": "đắm mình, hòa mình",
+          "synonyms": [
+            "absorb",
+            "involve"
+          ],
+          "example": "This is how you start to immerse yourself in a place rather than simply pass through it."
+        },
+        {
+          "word": "stumble upon",
+          "ipa": "/ˈstʌm.bəl əˌpɒn/",
+          "pos": "phrasal verb",
+          "cefr": "C1",
+          "def": "to find something by chance",
+          "vi": "tình cờ bắt gặp",
+          "synonyms": [
+            "come across",
+            "chance upon"
+          ],
+          "example": "I stumbled upon a street market where an old man was selling honey from his own hives, and he spent half an hour explaining how the weather changes the flavour."
+        },
+        {
+          "word": "off the beaten track",
+          "ipa": "/ˌɒf ðə ˌbiː.tən ˈtræk/",
+          "pos": "idiom",
+          "cefr": "B2",
+          "def": "in a place far from where most people go",
+          "vi": "hẻo lánh, ít người tới",
+          "synonyms": [
+            "remote",
+            "out of the way"
+          ],
+          "example": "Places that are off the beaten track reward curiosity far more than the crowded centre does."
+        },
+        {
+          "word": "overrated",
+          "ipa": "/ˌəʊ.vəˈreɪ.tɪd/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "thought to be better than it really is",
+          "vi": "được đánh giá quá cao",
+          "synonyms": [
+            "overhyped"
+          ],
+          "example": "But it is easy to find that a landmark is overrated when you have to push through a bustle of other visitors and see it over a forest of phones held in the air."
+        },
+        {
+          "word": "bustle",
+          "ipa": "/ˈbʌs.əl/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "busy and noisy activity of many people in one place",
+          "vi": "sự nhộn nhịp, ồn ào",
+          "synonyms": [
+            "activity",
+            "commotion"
+          ],
+          "example": "But it is easy to find that a landmark is overrated when you have to push through a bustle of other visitors and see it over a forest of phones held in the air."
+        },
+        {
+          "word": "authentic",
+          "ipa": "/ɔːˈθen.tɪk/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "real and true, not copied or false",
+          "vi": "chân thực, đích thực",
+          "synonyms": [
+            "genuine",
+            "real"
+          ],
+          "example": "Often a quiet courtyard nearby gives a more authentic experience for free."
+        },
+        {
+          "word": "swap",
+          "ipa": "/swɒp/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to give something and receive something else instead",
+          "vi": "đổi, hoán đổi",
+          "synonyms": [
+            "exchange",
+            "trade"
+          ],
+          "example": "Next time, swap one city for three more days somewhere else."
+        },
+        {
+          "word": "detour",
+          "ipa": "/ˈdiː.tʊə/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a longer or different route that you take on purpose or by need",
+          "vi": "đường vòng, chuyến rẽ",
+          "synonyms": [
+            "diversion",
+            "side trip"
+          ],
+          "example": "Allow yourself one detour with no purpose."
+        }
+      ],
+      "mcq": [
+        {
+          "q": "What is the writer's main argument?",
+          "o": [
+            "Travellers should avoid all famous sights",
+            "Staying longer in fewer places gives richer travel experiences",
+            "Trains are better than buses",
+            "Guidebooks always give bad advice"
+          ],
+          "a": 1,
+          "e": "Tác giả ủng hộ 'slow travel': ở lâu hơn ở ít nơi để trải nghiệm sâu hơn."
+        },
+        {
+          "q": "Why did the writer meet the honey seller?",
+          "o": [
+            "A guidebook recommended him",
+            "The writer planned a visit to his hives",
+            "A friend introduced them",
+            "A missed bus left the writer in a small town for the afternoon"
+          ],
+          "a": 3,
+          "e": "Đoạn 4: lỡ xe buýt nên phải ở lại một thị trấn nhỏ thêm một buổi chiều."
+        },
+        {
+          "q": "What can be inferred about the writer's view of famous landmarks?",
+          "o": [
+            "They can be wonderful but are not the only valuable experience",
+            "They are never worth seeing",
+            "They are always free",
+            "They should be closed to visitors"
+          ],
+          "a": 0,
+          "e": "Đoạn 5: tác giả nói không cần tránh chúng nhưng nơi yên tĩnh cũng cho trải nghiệm tốt."
+        },
+        {
+          "q": "In paragraph 2, 'superficial' means…",
+          "o": [
+            "very expensive",
+            "extremely quick",
+            "only on the surface, not deep",
+            "well organised"
+          ],
+          "a": 2,
+          "e": "Biết một nơi chỉ từ bên ngoài, không biết cuộc sống thường ngày — tức hời hợt."
+        }
+      ],
+      "fill": [
+        {
+          "s": "A good guide can lead you to quiet villages that are ____, far from the tourist crowds.",
+          "word": "off the beaten track",
+          "a": [
+            "off the beaten track"
+          ],
+          "e": "Cụm 'off the beaten track' = nơi ít người đến; ở đây dùng sau 'are'."
+        },
+        {
+          "s": "Reading only the headlines gives you a ____ understanding of the news.",
+          "word": "superficial",
+          "a": [
+            "superficial"
+          ],
+          "e": "superficial = hời hợt; tính từ trước 'understanding'."
+        },
+        {
+          "s": "We took a ____ through the mountains because the main road was closed.",
+          "word": "detour",
+          "a": [
+            "detour"
+          ],
+          "e": "detour = đường vòng; danh từ sau 'a'."
+        },
+        {
+          "s": "Would you like to ____ seats with me so that I can sit next to the window?",
+          "word": "swap",
+          "a": [
+            "swap"
+          ],
+          "e": "swap seats = đổi chỗ; động từ nguyên mẫu sau 'to'."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-5",
+      "title": "Gold in the Cracks: The Philosophy of Kintsugi",
+      "field": "Culture & Arts",
+      "genre": "Explainer",
+      "level": "C1",
+      "summaryVi": "Giải thích nghệ thuật kintsugi của Nhật Bản, nơi vết nứt trên đồ gốm được sơn vàng và trở thành một phần vẻ đẹp của món đồ.",
+      "paragraphs": [
+        "When a treasured bowl [[fractures|fracture]], most people feel a small pang of regret and reach for the rubbish bin. In Japan, however, there is a centuries-old tradition that treats the accident as the beginning of a second life for the object. This craft is called kintsugi, which means \"golden joinery\", and it turns broken pottery into something arguably more beautiful than it was before.",
+        "The method is slow and demanding. A craftsperson glues the pieces back together using a natural [[lacquer]] made from tree sap. Fine powdered gold, or sometimes silver, is then dusted over the seams while the lacquer is still sticky. Instead of trying to [[conceal]] the damage, the repair draws attention to it, and every crack becomes a bright line that records the object's history. A popular account traces the practice to the fifteenth century, when a shogun is said to have sent a broken tea bowl to China for repair and received it back held together with ugly metal staples. Whatever the truth of the story, it suggests that Japanese craftspeople looked for a more graceful solution.",
+        "Kintsugi cannot be separated from the wider [[aesthetic]] of wabi-sabi, a Japanese way of seeing that finds beauty in objects that are simple, worn or imperfect. This outlook is [[steeped in]] Buddhist ideas, especially the awareness of [[transience]], the understanding that nothing lasts forever. Seen through this lens, a flawless, factory-perfect cup is not the ideal. A cup that has been used, dropped and carefully mended shows that it was valued enough to be saved.",
+        "This is why kintsugi bowls are often [[venerated|venerate]] in the tea ceremony, where the host chooses utensils with great care. Such a bowl is [[ostensibly]] a humble container for green tea, yet it quietly tells guests a story about patience and respect. Collectors today may pay large sums for old repaired pieces, and some modern artists deliberately break new ceramics in order to repair them in gold.",
+        "The idea has travelled far beyond the pottery studio. Therapists, writers and designers often use kintsugi as a metaphor for recovering from failure or loss. The comparison is appealing, but it is worth being careful. A bowl is not a person, and not every injury becomes golden. Even so, the image offers a useful correction to a culture that celebrates only success. A life [[devoid of]] mistakes would also be devoid of character, in the same way that a perfectly smooth surface gives the eye nothing to rest on.",
+        "To [[juxtapose]] the dull ceramic with the shining seam is to see the whole philosophy in a single object. The damage is not erased and the beauty is not denied. Instead, the two are held together, and the golden line is proof that something once broke and was still considered worth keeping."
+      ],
+      "vocab": [
+        {
+          "word": "fracture",
+          "ipa": "/ˈfræk.tʃə/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to break something, or to be broken, especially a hard material",
+          "vi": "gãy, nứt vỡ",
+          "synonyms": [
+            "crack",
+            "break"
+          ],
+          "example": "When a treasured bowl fractures, most people feel a small pang of regret and reach for the rubbish bin."
+        },
+        {
+          "word": "lacquer",
+          "ipa": "/ˈlæk.ə/",
+          "pos": "noun",
+          "cefr": "C2",
+          "def": "a hard, shiny liquid painted on wood or other materials to protect them",
+          "vi": "sơn mài, sơn bóng",
+          "synonyms": [
+            "varnish"
+          ],
+          "example": "A craftsperson glues the pieces back together using a natural lacquer made from tree sap."
+        },
+        {
+          "word": "conceal",
+          "ipa": "/kənˈsiːl/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to hide something so that it cannot be seen or known",
+          "vi": "che giấu",
+          "synonyms": [
+            "hide",
+            "cover up"
+          ],
+          "example": "Instead of trying to conceal the damage, the repair draws attention to it, and every crack becomes a bright line that records the object's history."
+        },
+        {
+          "word": "aesthetic",
+          "ipa": "/iːsˈθet.ɪk/",
+          "pos": "noun",
+          "cefr": "C2",
+          "def": "a set of ideas about what is beautiful",
+          "vi": "quan điểm thẩm mỹ",
+          "synonyms": [
+            "style",
+            "taste"
+          ],
+          "example": "Kintsugi cannot be separated from the wider aesthetic of wabi-sabi, a Japanese way of seeing that finds beauty in objects that are simple, worn or imperfect."
+        },
+        {
+          "word": "steeped in",
+          "ipa": "/ˈstiːpt ɪn/",
+          "pos": "idiom",
+          "cefr": "C1",
+          "def": "having a lot of a particular quality or history",
+          "vi": "thấm đẫm, đậm chất",
+          "synonyms": [
+            "full of",
+            "rich in"
+          ],
+          "example": "This outlook is steeped in Buddhist ideas, especially the awareness of transience, the understanding that nothing lasts forever."
+        },
+        {
+          "word": "transience",
+          "ipa": "/ˈtræn.zi.əns/",
+          "pos": "noun",
+          "cefr": "C2",
+          "def": "the quality of lasting only a short time",
+          "vi": "tính vô thường, ngắn ngủi",
+          "synonyms": [
+            "impermanence",
+            "brevity"
+          ],
+          "example": "This outlook is steeped in Buddhist ideas, especially the awareness of transience, the understanding that nothing lasts forever."
+        },
+        {
+          "word": "venerate",
+          "ipa": "/ˈven.ər.eɪt/",
+          "pos": "verb",
+          "cefr": "C2",
+          "def": "to respect someone or something very much",
+          "vi": "tôn kính, trân trọng",
+          "synonyms": [
+            "revere",
+            "honour"
+          ],
+          "example": "This is why kintsugi bowls are often venerated in the tea ceremony, where the host chooses utensils with great care."
+        },
+        {
+          "word": "ostensibly",
+          "ipa": "/ɒˈsten.sɪ.bli/",
+          "pos": "adverb",
+          "cefr": "C2",
+          "def": "seeming to be true or real, but perhaps not",
+          "vi": "bề ngoài, nhìn bề ngoài thì",
+          "synonyms": [
+            "apparently",
+            "supposedly"
+          ],
+          "example": "Such a bowl is ostensibly a humble container for green tea, yet it quietly tells guests a story about patience and respect."
+        },
+        {
+          "word": "devoid of",
+          "ipa": "/dɪˈvɔɪd əv/",
+          "pos": "phrase",
+          "cefr": "C2",
+          "def": "completely lacking something",
+          "vi": "hoàn toàn không có",
+          "synonyms": [
+            "lacking",
+            "empty of"
+          ],
+          "example": "A life devoid of mistakes would also be devoid of character, in the same way that a perfectly smooth surface gives the eye nothing to rest on."
+        },
+        {
+          "word": "juxtapose",
+          "ipa": "/ˌdʒʌk.stəˈpəʊz/",
+          "pos": "verb",
+          "cefr": "C2",
+          "def": "to put two different things together to show how they differ",
+          "vi": "đặt cạnh nhau để đối chiếu",
+          "synonyms": [
+            "contrast",
+            "compare"
+          ],
+          "example": "To juxtapose the dull ceramic with the shining seam is to see the whole philosophy in a single object."
+        }
+      ],
+      "mcq": [
+        {
+          "q": "What is the main idea of the passage?",
+          "o": [
+            "Kintsugi is an easy way to repair cheap dishes",
+            "Kintsugi presents repaired damage as part of an object's beauty and history",
+            "Gold is stronger than lacquer",
+            "Tea bowls should never be used"
+          ],
+          "a": 1,
+          "e": "Bài giải thích kintsugi biến vết nứt thành đường vàng, phản ánh triết lý wabi-sabi."
+        },
+        {
+          "q": "How does kintsugi differ from ordinary repair?",
+          "o": [
+            "It uses fewer materials",
+            "It hides the cracks completely",
+            "It draws attention to the repaired lines",
+            "It avoids using lacquer"
+          ],
+          "a": 2,
+          "e": "Đoạn 2: thay vì che giấu, nó làm nổi bật vết nứt bằng vàng."
+        },
+        {
+          "q": "What does the writer imply in paragraph 5 about the kintsugi metaphor?",
+          "o": [
+            "It is useful but should not be taken too literally",
+            "It is false and harmful",
+            "It only applies to artists",
+            "It was invented by therapists"
+          ],
+          "a": 0,
+          "e": "Tác giả nói phép ẩn dụ hấp dẫn nhưng 'a bowl is not a person' — cần thận trọng."
+        },
+        {
+          "q": "In paragraph 4, 'ostensibly' suggests that the bowl…",
+          "o": [
+            "is made of gold",
+            "appears to be only a simple container",
+            "is extremely old",
+            "cannot be used"
+          ],
+          "a": 1,
+          "e": "'ostensibly a humble container' = bề ngoài chỉ là vật chứa khiêm tốn, nhưng thật ra kể một câu chuyện."
+        }
+      ],
+      "fill": [
+        {
+          "s": "The report was ____ of any useful details, so the committee asked for a new one.",
+          "word": "devoid of",
+          "a": [
+            "devoid"
+          ],
+          "e": "devoid of = hoàn toàn thiếu; tính từ sau 'was'."
+        },
+        {
+          "s": "The old monk is ____ by the villagers for his wisdom and kindness.",
+          "word": "venerate",
+          "a": [
+            "venerated",
+            "revered"
+          ],
+          "e": "venerated = được tôn kính; dạng bị động sau 'is'."
+        },
+        {
+          "s": "The scientist tried not to ____ the problems in her results.",
+          "word": "conceal",
+          "a": [
+            "conceal"
+          ],
+          "e": "conceal = che giấu; động từ nguyên mẫu sau 'not to'."
+        },
+        {
+          "s": "Cherry blossoms are loved in Japan partly because they remind people of the ____ of life.",
+          "word": "transience",
+          "a": [
+            "transience"
+          ],
+          "e": "transience = tính vô thường; danh từ sau 'the'."
+        }
+      ]
+    }
+  ]
+}

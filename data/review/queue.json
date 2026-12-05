@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:41:36.310Z",
+ "updated": "2026-12-05T16:50:28.714Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -127,6 +127,97 @@
    "vi": "Cứ giữ tiền thừa nhé.",
    "def": "Khi trả dư và muốn để lại tiền thừa làm tiền boa. · ≈ You can keep the change.",
    "ex": "Here's ten. Keep the change."
+  },
+  "sp:long time no see": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796489413048,
+   "t": 1796489413048,
+   "fresh": 1,
+   "w": "Long time no see!",
+   "pos": "Thân mật",
+   "vi": "Lâu quá không gặp!",
+   "def": "Chào một người quen lâu ngày mới gặp lại (thân mật). · ≈ It's been ages!, It's been a while!",
+   "ex": "Wow, long time no see!"
+  },
+  "sp:what have you been up to": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796489413048,
+   "t": 1796489413048,
+   "fresh": 1,
+   "w": "What have you been up to?",
+   "pos": "Thân mật",
+   "vi": "Dạo này bạn làm gì?",
+   "def": "Hỏi thăm ai đó đã làm gì trong thời gian gần đây. · ≈ What's new with you?, What are you up to these days?",
+   "ex": "I've been good, thanks. What have you been up to?"
+  },
+  "sp:this and that": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796489413048,
+   "t": 1796489413048,
+   "fresh": 1,
+   "w": "This and that.",
+   "pos": "Thân mật",
+   "vi": "Đủ thứ linh tinh.",
+   "def": "Trả lời chung chung khi không muốn kể chi tiết. · ≈ Not much., The usual.",
+   "ex": "Oh, this and that."
+  },
+  "sp:good for you": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796489413048,
+   "t": 1796489413048,
+   "fresh": 1,
+   "w": "Good for you!",
+   "pos": "Thân mật",
+   "vi": "Tốt quá! / Mừng cho bạn!",
+   "def": "Khen, chúc mừng khi ai đó kể tin vui hoặc thành tích. · ≈ That's great!, Congratulations!, Well done!",
+   "ex": "Really? Good for you!"
+  },
+  "sp:we should catch up": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796489413048,
+   "t": 1796489413048,
+   "fresh": 1,
+   "w": "We should catch up (sometime).",
+   "pos": "Thân mật",
+   "vi": "Hôm nào mình gặp nhau nói chuyện nhé.",
+   "def": "Gợi ý gặp lại để trò chuyện lâu hơn, hay dùng khi chia tay. · ≈ Let's get together sometime., We should grab a coffee.",
+   "ex": "Listen, I'm in a bit of a hurry right now, but we should catch up properly sometime."
+  },
+  "sp:let me grab your number": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796489413048,
+   "t": 1796489413048,
+   "fresh": 1,
+   "w": "Let me grab your number.",
+   "pos": "Thân mật",
+   "vi": "Cho mình xin số điện thoại.",
+   "def": "Xin số điện thoại một cách tự nhiên, thân mật. · ≈ Can I get your number?, What's your number?",
+   "ex": "Definitely. Let me grab your number and I'll message you this weekend."
+  },
+  "sp:take care": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796489413048,
+   "t": 1796489413048,
+   "fresh": 1,
+   "w": "Take care!",
+   "pos": "Thân mật",
+   "vi": "Giữ gìn sức khỏe nhé! / Bảo trọng!",
+   "def": "Lời chào tạm biệt thân thiện. · ≈ See you!, Look after yourself!",
+   "ex": "It was so good to see you! Take care!"
   }
  },
  "gone": {},

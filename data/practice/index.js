@@ -1,5 +1,34 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-06",
+  "sections": [
+   {
+    "id": "2026-12-06-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-06-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Memo: Chương trình tái chế mới của công ty",
+     "Bài báo: Tiệm bánh mở cửa hàng thứ hai"
+    ]
+   },
+   {
+    "id": "2026-12-06-3",
+    "part": 7,
+    "n": 13,
+    "titles": [
+     "Chat nhóm: Chuẩn bị tham gia triển lãm thương mại",
+     "Trang web: Gói thành viên xe đạp cho doanh nghiệp",
+     "Lịch trình + e-mail: Hội nghị ngành khách sạn"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-05",
   "sections": [
    {

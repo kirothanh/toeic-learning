@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:34:48.251Z",
+ "updated": "2026-12-05T14:23:50.181Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -38,5 +38,30 @@
    "ex": "New employees are on probation for three months."
   }
  },
- "gone": {}
+ "gone": {},
+ "mistakes": {
+  "pr:2026-12-05:5:0": {
+   "topic": "wordform",
+   "part": 5,
+   "q": "The new software allows employees to complete their reports more ____.",
+   "o": [
+    "efficient",
+    "efficiency",
+    "efficiently",
+    "efficiencies"
+   ],
+   "a": 2,
+   "chosen": 0,
+   "src": "2026-12-05-1",
+   "t": 1796480614465
+  }
+ },
+ "stats": {
+  "o8ikik77": {
+   "wordform": {
+    "c": 0,
+    "t": 1
+   }
+  }
+ }
 }

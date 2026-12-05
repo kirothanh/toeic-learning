@@ -110,6 +110,20 @@
   });
   const SRC_LABEL = { st: '📰 Từ bài đọc', wp: '🖊️ Cụm liên kết (Viết)', sp: '🗣️ Cụm giao tiếp (Speaking)', lk: '🔎 Từ tra thêm', pr: '🎯 Từ vựng Luyện đề' };
   const byKey = Object.fromEntries(ALL.map(x => [x.key, x]));
+  // one-time: words forgotten before the review list existed (SRS keeps a lapse count per card)
+  if (!Store.get('reviewSeeded', false)) {
+    const d = SRS.load(), words = App.Review.list(), gone = App.Review.gone();
+    let n = 0;
+    Object.keys(d).forEach(k => {
+      const it = byKey[k];
+      if (!it || !d[k].l || words[k] || gone[k]) return;
+      words[k] = Object.assign({ lapses: d[k].l, hard: 0, good: 0, added: Date.now(), t: Date.now() },
+        { w: it.w, pos: it.pos || '', vi: it.vi || '', def: it.note || '', ex: it.ex || '' });
+      n++;
+    });
+    if (n) App.Review._save(words, gone);
+    Store.set('reviewSeeded', true);
+  }
 
   function findWord(w, ex) {
     const lw = w.toLowerCase();

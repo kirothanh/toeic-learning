@@ -1,0 +1,775 @@
+{
+ "date": "2026-12-06",
+ "stories": [
+  {
+   "id": "2026-12-06-1",
+   "title": "Coffee, Cake and an Old Friend",
+   "genre": "Short story",
+   "summaryVi": "Linh đang thử việc, đi mua đồ dùng văn phòng thì tình cờ gặp lại bạn cũ trong quán cà phê, cùng gọi món, trò chuyện và hẹn gặp lại.",
+   "paragraphs": [
+    "Linh had been working at Harbor Logistics for only six weeks, and she was still on [[probation|2:17]]. Her manager, Mr. Grant, watched everything she did, so she wanted to make a good impression. On Friday he gave her a simple job: buy new office [[supplies|1:9]] before the weekend. She needed paper, pens, folders and ink for the printer. She finished the list in less than an hour, which left her with time for a coffee at the small café next to the stationery shop.",
+    "The café was busy, and Linh joined the line behind a tall man in a gray jacket. When he turned around, he stared at her and then laughed. \"Linh? [[Long time no see!|sp:long time no see]]\" It was Tuan, her classmate from university. They had not spoken since graduation four years earlier. \"[[What have you been up to?|sp:what have you been up to]]\" he asked. Linh shrugged and smiled. \"Oh, [[this and that.|sp:this and that]] I started a new job, but I am on probation, so I am trying very hard. What about you?\"",
+    "Tuan told her that he had just passed a difficult accounting exam. \"I finally have a professional [[qualification|2:2]],\" he said proudly. \"I studied every night for a year.\" Linh remembered how often he used to fall asleep in the library, and she was truly happy for him. \"[[Good for you!|sp:good for you]] You deserve it.\" Before they could say more, the barista called the next customer.",
+    "\"[[What can I get for you?|sp:what can i get for you]]\" the young woman behind the counter asked. \"[[Can I get a large latte, please?|sp:can i get]]\" said Linh. \"[[For here or to go?|sp:for here or to go]]\" \"For here,\" Linh answered, looking at the glass cabinet beside the till. \"[[Anything else?|sp:anything else]]\" Tuan pointed at a golden slice of lemon cake. \"You have to try that. It is the best in town.\" Linh hesitated for a second. \"[[Go on then.|sp:go on then]]\" The barista typed the order into the machine. \"[[That'll be seven fifty.|sp:that'll be]]\" Linh handed her a ten-pound note and said, \"[[Keep the change.|sp:keep the change]]\"",
+    "They found a table by the window and talked for almost an hour. Tuan described his plans to work for an audit firm, and Linh explained how nervous she felt on probation. \"Everyone is watching me,\" she admitted. \"Even when I buy pens and paper, I worry that I will forget something.\" Tuan smiled kindly. \"You are doing fine. A person who cares that much will pass easily.\" The words made her feel much calmer than any coffee could.",
+    "At last Linh looked at her watch and jumped up. \"I must take these supplies back to the office before four o'clock!\" She picked up her bags. \"[[We should catch up sometime.|sp:we should catch up]] Properly, with more time.\" \"Definitely,\" said Tuan. \"[[Let me grab your number.|sp:let me grab your number]] I will message you this weekend.\" They exchanged phone numbers quickly, and Tuan held the door open for her. \"[[Take care!|sp:take care]]\" he called as she hurried down the street. Linh arrived at the office with ten minutes to spare, and Mr. Grant never knew about the cake."
+   ],
+   "words": [
+    {
+     "key": "2:17",
+     "w": "probation",
+     "pos": "n.",
+     "ipa": "/prəˈbeɪ.ʃən/",
+     "def": "a period at the start of a new job when your employer checks whether you are suitable",
+     "vi": "thời gian thử việc"
+    },
+    {
+     "key": "1:9",
+     "w": "supplies",
+     "pos": "n.",
+     "ipa": "/səˈplaɪz/",
+     "def": "things such as paper and pens that are needed for work or daily use",
+     "vi": "đồ dùng, vật tư"
+    },
+    {
+     "key": "2:2",
+     "w": "qualification",
+     "pos": "n.",
+     "ipa": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+     "def": "an exam you have passed or a course you have finished, which shows you can do a job",
+     "vi": "bằng cấp, năng lực"
+    },
+    {
+     "key": "sp:long time no see",
+     "w": "Long time no see!",
+     "pos": "Thân mật",
+     "def": "something friendly you say to someone you have not met for a long time",
+     "vi": "Lâu quá không gặp!"
+    },
+    {
+     "key": "sp:what have you been up to",
+     "w": "What have you been up to?",
+     "pos": "Thân mật",
+     "def": "a question asking what someone has been doing recently",
+     "vi": "Dạo này bạn làm gì?"
+    },
+    {
+     "key": "sp:this and that",
+     "w": "This and that.",
+     "pos": "Thân mật",
+     "def": "a vague answer meaning various small things, without giving details",
+     "vi": "Đủ thứ linh tinh."
+    },
+    {
+     "key": "sp:good for you",
+     "w": "Good for you!",
+     "pos": "Thân mật",
+     "def": "something you say to show you are pleased about someone's success",
+     "vi": "Tốt quá! / Mừng cho bạn!"
+    },
+    {
+     "key": "sp:we should catch up",
+     "w": "We should catch up (sometime).",
+     "pos": "Thân mật",
+     "def": "a way of suggesting that two friends meet and talk soon",
+     "vi": "Hôm nào mình gặp nhau nói chuyện nhé."
+    },
+    {
+     "key": "sp:let me grab your number",
+     "w": "Let me grab your number.",
+     "pos": "Thân mật",
+     "def": "a casual way of asking for someone's phone number",
+     "vi": "Cho mình xin số điện thoại."
+    },
+    {
+     "key": "sp:take care",
+     "w": "Take care!",
+     "pos": "Thân mật",
+     "def": "a friendly way of saying goodbye",
+     "vi": "Giữ gìn sức khỏe nhé! / Bảo trọng!"
+    },
+    {
+     "key": "sp:what can i get for you",
+     "w": "What can I get for you?",
+     "pos": "Trung tính",
+     "def": "what a worker in a café asks a customer who is ready to order",
+     "vi": "Bạn muốn dùng gì?"
+    },
+    {
+     "key": "sp:can i get",
+     "w": "Can I get…, please?",
+     "pos": "Thân mật",
+     "def": "a natural way to order food or drink in a café or shop",
+     "vi": "Cho tôi…"
+    },
+    {
+     "key": "sp:for here or to go",
+     "w": "For here or to go?",
+     "pos": "Trung tính",
+     "def": "a question asking whether you will eat in the café or take the food away",
+     "vi": "Dùng ở đây hay mang đi?"
+    },
+    {
+     "key": "sp:anything else",
+     "w": "Anything else?",
+     "pos": "Trung tính",
+     "def": "a question from a worker asking if you want to order more",
+     "vi": "Còn gì nữa không?"
+    },
+    {
+     "key": "sp:go on then",
+     "w": "Go on then.",
+     "pos": "Thân mật",
+     "def": "a cheerful way of agreeing after someone has offered or suggested something",
+     "vi": "Thôi được, chiều bạn vậy."
+    },
+    {
+     "key": "sp:that'll be",
+     "w": "That'll be + số tiền",
+     "pos": "Trung tính",
+     "def": "what a worker says to tell you the total amount you must pay",
+     "vi": "Của bạn hết…"
+    },
+    {
+     "key": "sp:keep the change",
+     "w": "Keep the change.",
+     "pos": "Thân mật",
+     "def": "what you say when you give more money than the price and let the seller keep the extra",
+     "vi": "Cứ giữ tiền thừa nhé."
+    }
+   ],
+   "fill": [
+    {
+     "s": "New employees must pass a three-month ____ before they receive a permanent contract.",
+     "key": "2:17",
+     "a": [
+      "probation"
+     ],
+     "e": "probation = thời gian thử việc; a three-month probation."
+    },
+    {
+     "s": "Please order more printer paper, because our office ____ are running low.",
+     "key": "1:9",
+     "a": [
+      "supplies"
+     ],
+     "e": "office supplies = đồ dùng văn phòng (luôn dùng số nhiều)."
+    },
+    {
+     "s": "A university degree is the minimum ____ for this engineering position.",
+     "key": "2:2",
+     "a": [
+      "qualification"
+     ],
+     "e": "qualification = bằng cấp, năng lực cần có cho công việc."
+    },
+    {
+     "s": "Here is twenty dollars for the taxi. ____ the change.",
+     "key": "sp:keep the change",
+     "a": [
+      "Keep",
+      "Keep the"
+     ],
+     "e": "Keep the change = cứ giữ tiền thừa."
+    },
+    {
+     "s": "Hi, Maria! Long time no ____!",
+     "key": "sp:long time no see",
+     "a": [
+      "see"
+     ],
+     "e": "Long time no see! = lâu quá không gặp."
+    }
+   ]
+  }
+ ],
+ "drill": {
+  "cutoff": 1796485927924,
+  "mistakes": [
+   {
+    "key": "pr:2026-12-05:5:0",
+    "topic": "wordform",
+    "part": 5,
+    "q": "The new software allows employees to complete their reports more ____.",
+    "o": [
+     "efficient",
+     "efficiency",
+     "efficiently",
+     "efficiencies"
+    ],
+    "a": 2,
+    "chosen": 0
+   },
+   {
+    "key": "pr:2026-12-05:5:14",
+    "topic": "preposition",
+    "part": 5,
+    "q": "Applications must be submitted ____ the end of the month.",
+    "o": [
+     "until",
+     "at",
+     "on",
+     "by"
+    ],
+    "a": 3,
+    "chosen": 1
+   },
+   {
+    "key": "pr:2026-12-05:5:19",
+    "topic": "vocabulary",
+    "part": 5,
+    "q": "Ms. Torres will ____ the meeting in the director's absence.",
+    "o": [
+     "sit",
+     "take place",
+     "lead up",
+     "chair"
+    ],
+    "a": 3,
+    "chosen": 1
+   },
+   {
+    "key": "pr:2026-12-05:5:22",
+    "topic": "preposition",
+    "part": 5,
+    "q": "The keynote speech will be delivered by Dr. Hassan, a leading expert ____ renewable energy.",
+    "o": [
+     "on",
+     "at",
+     "with",
+     "of"
+    ],
+    "a": 0,
+    "chosen": 3
+   },
+   {
+    "key": "pr:2026-12-05:5:23",
+    "topic": "vocabulary",
+    "part": 5,
+    "q": "Our technicians are available ____ the clock to assist with urgent repairs.",
+    "o": [
+     "around",
+     "over",
+     "during",
+     "across"
+    ],
+    "a": 0,
+    "chosen": 2
+   },
+   {
+    "key": "pr:2026-12-05:5:24",
+    "topic": "verbform",
+    "part": 5,
+    "q": "The manager suggested ____ the product launch until the design issues were resolved.",
+    "o": [
+     "postpone",
+     "to postpone",
+     "postponing",
+     "postponed"
+    ],
+    "a": 2,
+    "chosen": 1
+   },
+   {
+    "key": "pr:2026-12-05:5:29",
+    "topic": "vocabulary",
+    "part": 5,
+    "q": "Please keep your receipt as ____ of purchase in case you need to return the item.",
+    "o": [
+     "evidence",
+     "sign",
+     "record",
+     "proof"
+    ],
+    "a": 3,
+    "chosen": 0
+   },
+   {
+    "key": "pr:2026-12-05:6:0:2",
+    "topic": "vocabulary",
+    "part": 6,
+    "q": "We apologize for any inconvenience and appreciate your ____ during the work.",
+    "o": [
+     "attention",
+     "absence",
+     "patience",
+     "permission"
+    ],
+    "a": 2,
+    "chosen": 0
+   },
+   {
+    "key": "pr:2026-12-05:6:1:2",
+    "topic": "conjunction",
+    "part": 6,
+    "q": "____, every customer is assigned a personal account manager who can answer questions at any time.",
+    "o": [
+     "Instead",
+     "However",
+     "Otherwise",
+     "In addition"
+    ],
+    "a": 3,
+    "chosen": 1
+   },
+   {
+    "key": "pr:2026-12-05:6:1:3",
+    "topic": "verbform",
+    "part": 6,
+    "q": "We look forward ____ with you.",
+    "o": [
+     "working",
+     "work",
+     "to work",
+     "to working"
+    ],
+    "a": 3,
+    "chosen": 2
+   }
+  ],
+  "tips": [
+   {
+    "topic": "wordform",
+    "text": "Bổ nghĩa cho động từ, hoặc đứng trước tính từ/trạng từ khác (more ____, highly ____) → trạng từ -ly. Trước danh từ → tính từ; sau a/the/your → danh từ. Dấu hiệu: vị trí của chỗ trống trong câu."
+   },
+   {
+    "topic": "preposition",
+    "text": "by = muộn nhất là mốc đó (hạn chót); until = kéo dài đến mốc đó. Cụm cố định: expert/authority on, responsible for, promoted to, interest in, since + mốc quá khứ. Học theo cụm, đừng dịch từng chữ."
+   },
+   {
+    "topic": "verbform",
+    "text": "look forward to / be committed to / be interested in / avoid / suggest / recommend + V-ing. Decide / remember (việc cần làm) / plan / agree + to V. Sau giới từ \"to\" trong cụm cố định luôn là V-ing."
+   },
+   {
+    "topic": "vocabulary",
+    "text": "Học từ theo cụm: chair a meeting/committee (chủ trì), around the clock (24/7), proof of purchase (bằng chứng mua hàng), appreciate your patience (cảm ơn sự kiên nhẫn), meet a deadline, take effect, take place (không bị động)."
+   },
+   {
+    "topic": "conjunction",
+    "text": "Từ nối đầu câu (In addition, However, Otherwise, As a result) cần hợp ý nghĩa với câu trước: bổ sung / đối lập / nếu không / kết quả. Despite + cụm danh từ; although + mệnh đề. Đọc câu trước để chọn quan hệ."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ms. Reyes was asked to ____ the committee until a permanent director is found.",
+    "o": [
+     "chair",
+     "sit",
+     "rule",
+     "hold"
+    ],
+    "a": 0,
+    "topic": "vocabulary",
+    "e": "chair = làm chủ tọa, điều hành (chair a committee/meeting). sit là nội động từ, không đi với tân ngữ này; rule và hold không đi với committee theo nghĩa này."
+   },
+   {
+    "q": "The security desk is staffed ____ the clock, so visitors can enter at any hour.",
+    "o": [
+     "through",
+     "around",
+     "during",
+     "along"
+    ],
+    "a": 1,
+    "topic": "vocabulary",
+    "e": "around the clock = suốt 24 giờ; cụm cố định. through/during/along không tạo cụm này."
+   },
+   {
+    "q": "Please keep your boarding pass as ____ of travel when you apply for reimbursement.",
+    "o": [
+     "trace",
+     "symbol",
+     "hint",
+     "proof"
+    ],
+    "a": 3,
+    "topic": "vocabulary",
+    "e": "proof of travel = bằng chứng đã đi lại; proof đi với of + danh từ (proof of purchase/payment). trace, symbol, hint không có nghĩa là bằng chứng."
+   },
+   {
+    "q": "We ask for your ____ as the renovation work may cause some delays.",
+    "o": [
+     "attention",
+     "permission",
+     "patience",
+     "absence"
+    ],
+    "a": 2,
+    "topic": "vocabulary",
+    "e": "ask for your patience = mong quý khách kiên nhẫn khi có chậm trễ. attention (sự chú ý) hay permission (sự cho phép) không hợp với ý chờ đợi."
+   },
+   {
+    "q": "The awards ceremony will ____ in the main auditorium on June 12.",
+    "o": [
+     "hold",
+     "make",
+     "take place",
+     "set"
+    ],
+    "a": 2,
+    "topic": "vocabulary",
+    "e": "take place = diễn ra (nội động từ, không dùng bị động). hold cần tân ngữ (hold a ceremony) nên không đứng ở đây."
+   },
+   {
+    "q": "The design team worked overtime to ____ the deadline for the client's proposal.",
+    "o": [
+     "meet",
+     "reach",
+     "catch",
+     "fit"
+    ],
+    "a": 0,
+    "topic": "vocabulary",
+    "e": "meet a deadline = kịp hạn chót, là collocation cố định. reach/catch/fit không đi với deadline."
+   },
+   {
+    "q": "The new overtime policy will ____ effect on January 1.",
+    "o": [
+     "become",
+     "take",
+     "make",
+     "go"
+    ],
+    "a": 1,
+    "topic": "vocabulary",
+    "e": "take effect = có hiệu lực (collocation cố định). become/make/go không tạo cụm này với effect."
+   },
+   {
+    "q": "The contract must be signed ____ noon tomorrow, or the offer will expire.",
+    "o": [
+     "until",
+     "on",
+     "during",
+     "by"
+    ],
+    "a": 3,
+    "topic": "preposition",
+    "e": "by + mốc thời gian = chậm nhất là lúc đó (hạn chót). until nghĩa là kéo dài liên tục đến mốc đó nên không hợp với hành động ký một lần."
+   },
+   {
+    "q": "Ms. Alvarez is a leading authority ____ international tax law.",
+    "o": [
+     "of",
+     "at",
+     "with",
+     "on"
+    ],
+    "a": 3,
+    "topic": "preposition",
+    "e": "authority/expert on + chủ đề = chuyên gia về. of/at/with không dùng cho nghĩa này, giống expert on."
+   },
+   {
+    "q": "The warehouse has been closed ____ Monday because of the safety inspection.",
+    "o": [
+     "for",
+     "during",
+     "since",
+     "until"
+    ],
+    "a": 2,
+    "topic": "preposition",
+    "e": "since + mốc bắt đầu trong quá khứ, đi với thì hiện tại hoàn thành (has been closed). for cần khoảng thời gian; until không hợp thì hiện tại hoàn thành."
+   },
+   {
+    "q": "Ms. Lee was promoted ____ regional director after the successful product launch.",
+    "o": [
+     "for",
+     "to",
+     "as",
+     "into"
+    ],
+    "a": 1,
+    "topic": "preposition",
+    "e": "be promoted to + chức vụ = được thăng chức lên. for/as/into không dùng sau promoted theo nghĩa này."
+   },
+   {
+    "q": "Customers can pay for their orders ____ credit card or bank transfer.",
+    "o": [
+     "with",
+     "in",
+     "on",
+     "by"
+    ],
+    "a": 3,
+    "topic": "preposition",
+    "e": "by + phương tiện thanh toán không mạo từ (by credit card, by bank transfer). in/on/with không tạo cụm này."
+   },
+   {
+    "q": "Mr. Kim is responsible ____ training all new sales staff.",
+    "o": [
+     "for",
+     "of",
+     "to",
+     "with"
+    ],
+    "a": 0,
+    "topic": "preposition",
+    "e": "be responsible for + V-ing/danh từ = chịu trách nhiệm về. of/to/with sai cụm cố định."
+   },
+   {
+    "q": "Thank you for your interest ____ our company and for sending your résumé.",
+    "o": [
+     "at",
+     "on",
+     "in",
+     "for"
+    ],
+    "a": 2,
+    "topic": "preposition",
+    "e": "interest in = sự quan tâm đến. at/on/for không đi với interest theo cụm này."
+   },
+   {
+    "q": "We are looking forward to ____ our new partners at the trade fair.",
+    "o": [
+     "meet",
+     "to meet",
+     "meeting",
+     "met"
+    ],
+    "a": 2,
+    "topic": "verbform",
+    "e": "look forward to + V-ing, vì to ở đây là giới từ. meet và to meet sai vì sau giới từ không dùng động từ nguyên mẫu."
+   },
+   {
+    "q": "The committee recommended ____ the training budget next year.",
+    "o": [
+     "to increase",
+     "increasing",
+     "increase",
+     "increased"
+    ],
+    "a": 1,
+    "topic": "verbform",
+    "e": "recommend + V-ing. recommend không đi với to V trực tiếp như decide hay want nên to increase sai."
+   },
+   {
+    "q": "Our company is committed to ____ customers with reliable service.",
+    "o": [
+     "provide",
+     "provided",
+     "providing",
+     "to provide"
+    ],
+    "a": 2,
+    "topic": "verbform",
+    "e": "be committed to + V-ing vì to là giới từ. to provide hay provide sai vì sau giới từ cần V-ing."
+   },
+   {
+    "q": "Mr. Davis decided ____ the job offer after reviewing the contract carefully.",
+    "o": [
+     "to accept",
+     "accepting",
+     "accepted",
+     "accept"
+    ],
+    "a": 0,
+    "topic": "verbform",
+    "e": "decide + to V. Khác với suggest hay avoid đi với V-ing, nên accepting sai."
+   },
+   {
+    "q": "Please remember ____ the lights before you leave the office tonight.",
+    "o": [
+     "turning off",
+     "to turn off",
+     "turn off",
+     "turned off"
+    ],
+    "a": 1,
+    "topic": "verbform",
+    "e": "remember + to V = nhớ phải làm việc gì (chưa làm, còn trước khi rời đi). turning off nghĩa là nhớ lại việc đã làm nên không hợp."
+   },
+   {
+    "q": "The company avoided ____ employees despite the sharp decline in sales.",
+    "o": [
+     "laying off",
+     "to lay off",
+     "lay off",
+     "laid off"
+    ],
+    "a": 0,
+    "topic": "verbform",
+    "e": "avoid + V-ing. Không dùng to V sau avoid, nên to lay off sai."
+   },
+   {
+    "q": "Employees who are interested in ____ for the position should contact Human Resources.",
+    "o": [
+     "to apply",
+     "apply",
+     "applied",
+     "applying"
+    ],
+    "a": 3,
+    "topic": "verbform",
+    "e": "be interested in + V-ing vì sau giới từ in cần V-ing. to apply và apply sai."
+   },
+   {
+    "q": "The new scanner processes documents much more ____ than the old one.",
+    "o": [
+     "quick",
+     "quickly",
+     "quickness",
+     "quicken"
+    ],
+    "a": 1,
+    "topic": "wordform",
+    "e": "more ____ bổ nghĩa cho động từ processes → trạng từ quickly. Tính từ quick không bổ nghĩa cho động từ."
+   },
+   {
+    "q": "The marketing team presented the results ____ to the board of directors.",
+    "o": [
+     "clearly",
+     "clear",
+     "clarity",
+     "clarify"
+    ],
+    "a": 0,
+    "topic": "wordform",
+    "e": "Bổ nghĩa cho động từ presented, đã có tân ngữ results → trạng từ clearly. Tính từ clear không đứng sau tân ngữ để bổ nghĩa cho động từ."
+   },
+   {
+    "q": "Mr. Chen is a highly ____ accountant who rarely makes errors.",
+    "o": [
+     "reliably",
+     "rely",
+     "reliable",
+     "reliance"
+    ],
+    "a": 2,
+    "topic": "wordform",
+    "e": "highly là trạng từ bổ nghĩa cho tính từ; chỗ trống đứng trước danh từ accountant nên cần tính từ reliable. reliably là trạng từ nên sai."
+   },
+   {
+    "q": "The ____ of the new payroll system has saved the company a great deal of time.",
+    "o": [
+     "implement",
+     "implementation",
+     "implementable",
+     "implemented"
+    ],
+    "a": 1,
+    "topic": "wordform",
+    "e": "Sau mạo từ The và trước of cần danh từ: implementation. Các dạng còn lại là động từ hoặc tính từ."
+   },
+   {
+    "q": "Sales have increased ____ since the new advertising campaign began.",
+    "o": [
+     "significant",
+     "significance",
+     "significantly",
+     "signify"
+    ],
+    "a": 2,
+    "topic": "wordform",
+    "e": "Bổ nghĩa cho động từ have increased → trạng từ significantly. Tính từ significant không bổ nghĩa cho động từ."
+   },
+   {
+    "q": "All visitors must wear ____ identification at all times inside the building.",
+    "o": [
+     "visible",
+     "visibly",
+     "vision",
+     "visibility"
+    ],
+    "a": 0,
+    "topic": "wordform",
+    "e": "Trước danh từ identification cần tính từ visible. visibly là trạng từ nên không đứng trước danh từ."
+   },
+   {
+    "q": "Ms. Park responded ____ to the customer's complaint and offered a full refund.",
+    "o": [
+     "prompt",
+     "promptness",
+     "prompted",
+     "promptly"
+    ],
+    "a": 3,
+    "topic": "wordform",
+    "e": "Bổ nghĩa cho động từ responded → trạng từ promptly. prompt là tính từ nên không bổ nghĩa cho động từ."
+   },
+   {
+    "q": "The seminar includes a lunch buffet. ____, all participants will receive a printed workbook.",
+    "o": [
+     "However",
+     "In addition",
+     "Otherwise",
+     "Instead"
+    ],
+    "a": 1,
+    "topic": "conjunction",
+    "e": "Hai câu cùng thêm lợi ích → In addition (ngoài ra). However chỉ đối lập, nên không hợp ý bổ sung."
+   },
+   {
+    "q": "____ the heavy rain, the outdoor concert went ahead as planned.",
+    "o": [
+     "Despite",
+     "Although",
+     "However",
+     "Because"
+    ],
+    "a": 0,
+    "topic": "conjunction",
+    "e": "Sau chỗ trống là cụm danh từ the heavy rain nên dùng Despite (bất chấp). Although cần mệnh đề; Because sai nghĩa; However là trạng từ nối."
+   },
+   {
+    "q": "Please arrive early. ____, you may miss the safety briefing at the start.",
+    "o": [
+     "Moreover",
+     "Otherwise",
+     "Instead",
+     "Meanwhile"
+    ],
+    "a": 1,
+    "topic": "conjunction",
+    "e": "Otherwise = nếu không thì (hậu quả của việc không đến sớm). Moreover chỉ bổ sung nên sai nghĩa."
+   },
+   {
+    "q": "____ the flight was delayed, we reached the meeting on time.",
+    "o": [
+     "Because",
+     "Unless",
+     "So",
+     "Although"
+    ],
+    "a": 3,
+    "topic": "conjunction",
+    "e": "Hai vế đối lập (trễ chuyến bay nhưng vẫn đến đúng giờ) và sau chỗ trống là mệnh đề → Although. Because sai nghĩa; So không đứng đầu câu kiểu này."
+   },
+   {
+    "q": "Employees may work from home ____ their manager approves the request.",
+    "o": [
+     "although",
+     "whereas",
+     "provided that",
+     "unless"
+    ],
+    "a": 2,
+    "topic": "conjunction",
+    "e": "provided that = miễn là, với điều kiện. unless nghĩa là trừ khi nên đảo ngược ý; although và whereas chỉ đối lập."
+   },
+   {
+    "q": "The first quarter was profitable. ____, the second quarter produced a loss.",
+    "o": [
+     "In contrast",
+     "Moreover",
+     "For example",
+     "As a result"
+    ],
+    "a": 0,
+    "topic": "conjunction",
+    "e": "Hai quý có kết quả ngược nhau → In contrast. Moreover chỉ bổ sung cùng hướng; As a result chỉ kết quả."
+   },
+   {
+    "q": "The printer jammed twice this morning. ____, the report was not ready by noon.",
+    "o": [
+     "However",
+     "Instead",
+     "Besides",
+     "As a result"
+    ],
+    "a": 3,
+    "topic": "conjunction",
+    "e": "Máy in kẹt là nguyên nhân khiến báo cáo trễ → As a result (kết quả). However chỉ sự đối lập nên sai."
+   }
+  ]
+ }
+}

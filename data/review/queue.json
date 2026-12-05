@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:29:32.909Z",
+ "updated": "2026-12-05T14:30:15.336Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -84,6 +84,21 @@
    "chosen": 1,
    "src": "2026-12-05-1",
    "t": 1796480921990
+  },
+  "pr:2026-12-05:5:22": {
+   "topic": "preposition",
+   "part": 5,
+   "q": "The keynote speech will be delivered by Dr. Hassan, a leading expert ____ renewable energy.",
+   "o": [
+    "on",
+    "at",
+    "with",
+    "of"
+   ],
+   "a": 0,
+   "chosen": 3,
+   "src": "2026-12-05-1",
+   "t": 1796480999621
   }
  },
  "stats": {
@@ -102,7 +117,7 @@
    },
    "preposition": {
     "c": 1,
-    "t": 2
+    "t": 3
    },
    "conjunction": {
     "c": 2,

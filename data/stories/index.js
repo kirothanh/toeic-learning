@@ -1,5 +1,43 @@
 window.STORY_INDEX=[
  {
+  "date": "2026-12-06",
+  "stories": [
+   {
+    "id": "2026-12-06-1",
+    "title": "Why the Moon Never Turns Its Back",
+    "field": "Space",
+    "fieldVi": "Vũ trụ",
+    "genre": "Explainer",
+    "level": "B2",
+    "summaryVi": "Vì sao chúng ta luôn nhìn thấy cùng một mặt của Mặt Trăng: lực hấp dẫn của Trái Đất đã làm nó quay chậm lại cho đến khi khớp với quỹ đạo.",
+    "words": 478,
+    "vocab": 10
+   },
+   {
+    "id": "2026-12-06-2",
+    "title": "The Notebook of Small Fears",
+    "field": "Psychology",
+    "fieldVi": "Tâm lý học",
+    "genre": "Short story",
+    "level": "B2",
+    "summaryVi": "Một cô sinh viên sợ thuyết trình học được từ ông nội cách ghi lại nỗi sợ và đối chiếu với điều thật sự đã xảy ra.",
+    "words": 407,
+    "vocab": 9
+   },
+   {
+    "id": "2026-12-06-3",
+    "title": "Let Our Rivers Breathe",
+    "field": "Environment",
+    "fieldVi": "Môi trường",
+    "genre": "Opinion",
+    "level": "C1",
+    "summaryVi": "Bài luận cho rằng các thành phố nên trả lại không gian cho sông thay vì bó chúng trong bê tông để giảm lũ.",
+    "words": 452,
+    "vocab": 11
+   }
+  ]
+ },
+ {
   "date": "2026-12-05",
   "stories": [
    {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:50:55.878Z",
+ "updated": "2026-12-05T15:52:23.634Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -159,6 +159,36 @@
    "chosen": 0,
    "src": "2026-12-05-2",
    "t": 1796485796426
+  },
+  "pr:2026-12-05:6:1:2": {
+   "topic": "conjunction",
+   "part": 6,
+   "q": "____, every customer is assigned a personal account manager who can answer questions at any time.",
+   "o": [
+    "Instead",
+    "However",
+    "Otherwise",
+    "In addition"
+   ],
+   "a": 3,
+   "chosen": 1,
+   "src": "2026-12-05-2",
+   "t": 1796485916307
+  },
+  "pr:2026-12-05:6:1:3": {
+   "topic": "verbform",
+   "part": 6,
+   "q": "We look forward ____ with you.",
+   "o": [
+    "working",
+    "work",
+    "to work",
+    "to working"
+   ],
+   "a": 3,
+   "chosen": 2,
+   "src": "2026-12-05-2",
+   "t": 1796485927924
   }
  },
  "stats": {
@@ -181,7 +211,7 @@
    },
    "conjunction": {
     "c": 3,
-    "t": 3
+    "t": 4
    },
    "pronoun": {
     "c": 1,
@@ -197,7 +227,7 @@
    },
    "verbform": {
     "c": 2,
-    "t": 3
+    "t": 4
    }
   }
  }

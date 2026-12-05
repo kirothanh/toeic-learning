@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:30:15.336Z",
+ "updated": "2026-12-05T14:31:10.867Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -99,6 +99,36 @@
    "chosen": 3,
    "src": "2026-12-05-1",
    "t": 1796480999621
+  },
+  "pr:2026-12-05:5:23": {
+   "topic": "vocabulary",
+   "part": 5,
+   "q": "Our technicians are available ____ the clock to assist with urgent repairs.",
+   "o": [
+    "around",
+    "over",
+    "during",
+    "across"
+   ],
+   "a": 0,
+   "chosen": 2,
+   "src": "2026-12-05-1",
+   "t": 1796481042201
+  },
+  "pr:2026-12-05:5:24": {
+   "topic": "verbform",
+   "part": 5,
+   "q": "The manager suggested ____ the product launch until the design issues were resolved.",
+   "o": [
+    "postpone",
+    "to postpone",
+    "postponing",
+    "postponed"
+   ],
+   "a": 2,
+   "chosen": 1,
+   "src": "2026-12-05-1",
+   "t": 1796481055200
   }
  },
  "stats": {
@@ -109,7 +139,7 @@
    },
    "vocabulary": {
     "c": 4,
-    "t": 5
+    "t": 6
    },
    "verb": {
     "c": 3,
@@ -133,6 +163,10 @@
    },
    "comparison": {
     "c": 1,
+    "t": 1
+   },
+   "verbform": {
+    "c": 0,
     "t": 1
    }
   }

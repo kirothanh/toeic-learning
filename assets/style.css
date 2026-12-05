@@ -88,15 +88,15 @@ ul, ol { padding-left: 1.3em; margin: 0 0 .8em; }
 .brand span { color: var(--primary); }
 .nav { display: flex; gap: 2px; flex-wrap: wrap; flex: 1; }
 .nav a {
-  text-decoration: none; color: var(--muted); padding: 6px 7px; border-radius: 8px;
+  text-decoration: none; color: var(--muted); padding: 6px 5px; border-radius: 8px;
   font-size: .87rem; white-space: nowrap;
 }
 .nav a:hover { background: var(--surface-2); color: var(--text); }
 .nav a.active { background: var(--primary-soft); color: var(--primary); font-weight: 600; }
 .theme-btn { border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 8px; padding: 4px 10px; cursor: pointer; }
 .menu-btn, .nav-current { display: none; }
-@media (min-width: 1181px) { .nav .ni { display: none; } }
-@media (max-width: 1180px) {   /* 11 menu items only fit on one line from ~1180px */
+@media (min-width: 1221px) { .nav .ni { display: none; } }
+@media (max-width: 1220px) {   /* 12 menu items only fit on one line from ~1220px */
   .topbar-inner { gap: 8px; }
   .nav-current { display: block; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .9rem; color: var(--muted); }
   .menu-btn { display: block; border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 8px; width: 40px; height: 36px; font-size: 1.15rem; cursor: pointer; }

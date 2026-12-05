@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hôm nay – việc cần làm</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#3b5bdb">
+<link rel="icon" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TOEIC 800+">
+<style>
+  .todo { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid var(--border); border-radius: 12px;
+          background: var(--surface); text-decoration: none; color: inherit; margin-bottom: 8px; }
+  a.todo:hover { border-color: var(--primary); }
+  .todo .ic { font-size: 1.35rem; width: 32px; text-align: center; flex: none; }
+  .todo .tx { flex: 1; min-width: 0; }
+  .todo .tt { font-weight: 600; }
+  .todo .st { flex: none; font-size: .85rem; }
+  .todo .go { flex: none; color: var(--primary); font-weight: 600; }
+  .todo.done { background: var(--ok-soft); border-color: transparent; }
+  .todo.done .tt { text-decoration: line-through; text-decoration-color: var(--ok); }
+  .todo.done .go { color: var(--ok); }
+  .todo.next { border: 2px solid var(--primary); }
+  .plan-row { display: flex; align-items: flex-start; gap: 10px; padding: 7px 0; border-top: 1px solid var(--border); }
+  .plan-row:first-child { border-top: none; }
+  .plan-row input { margin-top: 4px; width: 18px; height: 18px; flex: none; }
+  .plan-row.done .lbl { color: var(--muted); text-decoration: line-through; }
+  .big-prog { height: 12px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
+  .big-prog > div { height: 100%; background: var(--ok); border-radius: 99px; transition: width .3s; }
+</style>
+</head>
+<body>
+<main>
+  <h1 class="page-title">✅ Hôm nay</h1>
+  <p class="subtitle" id="sub"></p>
+
+  <div class="card" id="head"></div>
+
+  <h3 style="margin:18px 0 8px">🎯 Việc chính <span class="small muted">· làm theo thứ tự, bấm để mở đúng chỗ</span></h3>
+  <div id="core"></div>
+
+  <div class="card" id="planCard" style="margin-top:18px"></div>
+
+  <h3 style="margin:18px 0 8px">➕ Thêm nếu còn thời gian</h3>
+  <div id="extra"></div>
+</main>
+<script src="assets/app.js"></script>
+<script src="data/vocab.js"></script>
+<script src="data/grammar.js"></script>
+<script src="data/reading.js"></script>
+<script src="data/plan.js"></script>
+<script src="data/practice/index.js"></script>
+<script src="data/review/index.js"></script>
+<script src="data/stories/index.js"></script>
+<script src="data/dwriting/index.js"></script>
+<script src="data/speaking/index.js"></script>
+<script>
+(function () {
+  const { Store, esc, SRS, todayStr } = App;
+  const DAY = 86400000;
+
+  // the newest day that is not in the future (tonight's task may not have run yet)
+  const dayOf = (idx, today) => (idx || []).find(d => d.date <= today) || null;
+  const short = d => d.slice(8) + '/' + d.slice(5, 7);
+
+  function dueCount() {
+    const keys = new Set();
+    (window.VOCAB_SETS || []).forEach(s => s.words.forEach((_, i) => keys.add(SRS.key(s.id, i))));
+    Object.keys(Store.get('customVocab', {})).forEach(k => keys.add(k));
+    const d = SRS.load(), now = Date.now();
+    return Object.keys(d).filter(k => keys.has(k) && d[k].d <= now).length;
+  }
+
+  function planDay() {
+    const all = [];
+    (window.PLAN || []).forEach(w => w.days.forEach(d => all.push(d)));
+    const s = new Date(Store.get('startDate', todayStr()) + 'T00:00:00');
+    const t = new Date(todayStr() + 'T00:00:00');
+    const n = Math.min(all.length, Math.max(1, Math.floor((t - s) / DAY) + 1));
+    return { n, day: all[n - 1], total: all.length };
+  }
+
+  function render() {
+    const today = todayStr();
+    document.getElementById('sub').textContent = `${Daily_fmt(today)} · làm hết "Việc chính" là đủ cho một ngày; phần thêm làm khi còn thời gian.`;
+    const core = [], extra = [];
+
+    // 1. SRS
+    const due = dueCount();
+    core.push({ ic: '🔁', t: 'Ôn từ đến hạn (SRS)', d: due ? `${due} từ đang chờ ôn · khoảng ${Math.max(1, Math.round(due * 10 / 60))} phút` : 'Không còn từ nào đến hạn', href: 'vocab.html#review', done: due === 0, st: due ? `${due} từ` : '✔' });
+
+    // 2. drill on weak Part 5/6 types + review story
+    const rv = dayOf(window.REVIEW_INDEX, today), rvDone = Store.get('rvDone', {});
+    if (rv && rv.date === today && rv.drill) {
+      core.push({ ic: '🎯', t: `Luyện ${rv.drill.topics.length} dạng Part 5/6 bạn hay sai`, d: `${rv.drill.n} câu: ${rv.drill.topics.join(' · ')}`, href: `review.html#${rv.drill.id}`, done: !!rvDone[rv.drill.id] });
+    }
+
+    // 3. Luyện đề
+    const pr = dayOf(window.PRACTICE_INDEX, today), sc = Store.get('prScores', {});
+    if (pr) {
+      const old = pr.date !== today ? ` (bộ ngày ${short(pr.date)})` : '';
+      const sec = n => pr.sections.find(s => s.part === n) || { id: `${pr.date}-${n - 4}` };
+      const item = (n, label, d) => { const id = sec(n).id, s = sc[id]; return { ic: n === 5 ? '✏️' : '📄', t: label + old, d, href: `practice.html#${id}`, done: !!s, st: s ? `${s.last}%` : '' }; };
+      core.push(item(5, 'Luyện đề Part 5', '30 câu ngữ pháp & từ vựng · mục tiêu ~11 phút'));
+      core.push(item(6, 'Luyện đề Part 6', '2 đoạn văn, 8 câu · ~5 phút'));
+      core.push(item(7, 'Luyện đề Part 7', 'Đọc hiểu, có đoạn đôi/ba · ~12 phút'));
+    }
+
+    // 4. review story (hard words in context)
+    if (rv && rv.date === today && rv.stories.length) {
+      const s = rv.stories[0];
+      core.push({ ic: '📖', t: 'Bài đọc ôn từ hay quên', d: `${s.title} · ${s.n} từ ôn`, href: `review.html#${s.id}`, done: !!rvDone[s.id] });
+    }
+
+    // 5. one extended reading
+    const st = dayOf(window.STORY_INDEX, today), read = Store.get('storyRead', {});
+    if (st) {
+      const n = st.stories.filter(s => read[s.id]).length, next = st.stories.find(s => !read[s.id]) || st.stories[0];
+      core.push({ ic: '📰', t: 'Đọc mở rộng: ít nhất 1 bài', d: n ? `Đã đọc ${n}/${st.stories.length} bài hôm nay${next && !read[next.id] ? ` · bài tiếp: ${next.title}` : ''}` : `Gợi ý: ${next.title}`, href: `stories.html#${next.id}`, done: n > 0, st: `${n}/${st.stories.length}` });
+    }
+
+    // extras: writing, speaking
+    const dw = dayOf(window.DWRITING_INDEX, today), drafts = Store.get('dwDrafts', {});
+    if (dw) {
+      const n = dw.pieces.filter(p => drafts[p.id] && drafts[p.id].done).length, next = dw.pieces.find(p => !(drafts[p.id] && drafts[p.id].done)) || dw.pieces[0];
+      extra.push({ ic: '🖊️', t: 'Viết mỗi ngày: 1 bài', d: `Đọc bài mẫu, học cụm nối câu rồi tự viết · ${next.title}`, href: `daily-writing.html#${next.id}`, done: n > 0, st: `${n}/${dw.pieces.length}` });
+    }
+    const sp = dayOf(window.SPEAKING_INDEX, today), spDone = Store.get('spDone', {});
+    if (sp) {
+      const list = sp.dialogues || [];
+      const n = list.filter(x => spDone[x.id]).length, next = list.find(x => !spDone[x.id]) || list[0];
+      if (next) extra.push({ ic: '🗣️', t: 'Speaking: 2 đoạn hội thoại', d: `Nhập vai hoặc shadowing · ${next.title}`, href: `speaking.html#${next.id}`, done: n >= 2, st: `${n}/${list.length}` });
+    }
+
+    // progress + streak (a day counts when every main task is done)
+    const nDone = core.filter(x => x.done).length, all = core.length && nDone === core.length;
+    const log = Store.get('todayLog', {});
+    if (all && !log[today]) { log[today] = Date.now(); Store.set('todayLog', log); }
+    let streak = 0;
+    for (let d = new Date(today + 'T12:00:00'); ; d = new Date(d - DAY)) {
+      const k = todayStr(d);
+      if (log[k]) streak++;
+      else if (k !== today) break;
+      if (streak > 400) break;
+    }
+    const pct = core.length ? Math.round(nDone / core.length * 100) : 0;
+    const next = core.find(x => !x.done);
+    document.getElementById('head').innerHTML = `
+      <div class="row" style="align-items:baseline"><h2 style="margin:0">${nDone}/${core.length} việc chính</h2><div class="spacer"></div>
+        <span>${streak ? `🔥 <b>${streak}</b> ngày liên tiếp làm đủ` : '🔥 Làm đủ việc chính hôm nay để bắt đầu chuỗi ngày'}</span></div>
+      <div class="big-prog" style="margin:10px 0 8px"><div style="width:${pct}%"></div></div>
+      ${all ? '<p style="margin:0">🎉 Xong hết việc chính hôm nay! Còn thời gian thì làm thêm phần bên dưới.</p>'
+        : `<p style="margin:0">👉 Việc tiếp theo: <a href="${next.href}"><b>${esc(next.t)}</b></a></p>`}`;
+
+    const row = (x, isNext) => `<a class="todo ${x.done ? 'done' : ''} ${isNext ? 'next' : ''}" href="${x.href}">
+      <span class="ic">${x.done ? '✅' : x.ic}</span>
+      <span class="tx"><span class="tt">${esc(x.t)}</span><br><span class="small muted">${esc(x.d)}</span></span>
+      ${x.st ? `<span class="st badge ${x.done ? 'ok' : ''}">${esc(x.st)}</span>` : ''}<span class="go">${x.done ? '' : '›'}</span></a>`;
+    document.getElementById('core').innerHTML = core.map(x => row(x, x === next)).join('') || '<div class="card muted">Chưa có nội dung.</div>';
+    document.getElementById('extra').innerHTML = extra.map(x => row(x, false)).join('');
+
+    // Lộ trình: today's tasks, same checkboxes as the home page (the SRS task is already above)
+    const { n, day, total } = planDay();
+    const checks = Store.get('planChecks', {});
+    const tasks = day ? day.tasks.map((t, j) => ({ t, j })).filter(x => x.t[1] !== 'vocab.html#review') : [];
+    document.getElementById('planCard').innerHTML = day ? `
+      <div class="row" style="align-items:baseline"><h3 style="margin:0">🗓️ Lộ trình · Ngày ${n}/${total}: ${esc(day.title)}</h3><div class="spacer"></div><a class="small" href="index.html">Xem cả lộ trình ›</a></div>
+      <p class="small muted" style="margin:4px 0 6px">Bài học lý thuyết của ngày (tick khi xong, đồng bộ với trang Lộ trình).</p>
+      ${tasks.map(({ t, j }) => { const k = (n - 1) + ':' + j, ok = !!checks[k];
+        return `<label class="plan-row ${ok ? 'done' : ''}"><input type="checkbox" data-k="${k}" ${ok ? 'checked' : ''}>
+          <span class="lbl">${t[1] ? `<a href="${t[1]}">${esc(t[0])}</a>` : esc(t[0])}</span></label>`; }).join('')}` : '';
+    document.querySelectorAll('#planCard [data-k]').forEach(cb => cb.onchange = () => {
+      const c = Store.get('planChecks', {});
+      if (cb.checked) c[cb.dataset.k] = true; else delete c[cb.dataset.k];
+      Store.set('planChecks', c);
+      render();
+    });
+  }
+
+  function Daily_fmt(d) {
+    const dt = new Date(d + 'T00:00:00');
+    return ['Chủ nhật', 'Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7'][dt.getDay()] + ', ' + short(d) + '/' + d.slice(0, 4);
+  }
+
+  render();
+  // coming back from another tab/page: refresh the ticks
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') render(); });
+  window.addEventListener('pageshow', e => { if (e.persisted) render(); });
+})();
+</script>
+</body>
+</html>

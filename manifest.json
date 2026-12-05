@@ -3,19 +3,70 @@
   "short_name": "TOEIC 800+",
   "description": "Lộ trình TOEIC 600 → 800+: từ vựng SRS, ngữ pháp, luyện đề Part 5/6/7, đọc mở rộng, viết và speaking mỗi ngày.",
   "lang": "vi",
-  "start_url": "./index.html",
+  "start_url": "./today.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f6f7fb",
   "theme_color": "#3b5bdb",
   "icons": [
-    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
-    { "name": "Luyện đề", "url": "./practice.html", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Từ vựng", "url": "./vocab.html", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Đọc mở rộng", "url": "./stories.html", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] }
+    {
+      "name": "Hôm nay",
+      "short_name": "Hôm nay",
+      "url": "./today.html",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Luyện đề",
+      "url": "./practice.html",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Từ vựng",
+      "url": "./vocab.html",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Đọc mở rộng",
+      "url": "./stories.html",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
   ]
 }

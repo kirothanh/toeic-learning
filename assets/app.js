@@ -39,6 +39,7 @@
 
   /* ---------- Nav ---------- */
   const NAV = [
+    ['today.html', '✅ Hôm nay'],
     ['index.html', '🗺️ Lộ trình'],
     ['vocab.html', '📚 Từ vựng'],
     ['review.html', '🔁 Ôn tập'],

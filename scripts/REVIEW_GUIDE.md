@@ -1,7 +1,13 @@
-# Daily review story — generation guide
+# Daily review page — generation guide
 
-This file is the full brief for the scheduled task that writes **one reading text per day** for the
-"🔁 Ôn từ" tab (`review.html`). The text re-uses the words the learner keeps forgetting (rated *Quên* or
+This file is the full brief for the scheduled task that writes the daily content of the "🔁 Ôn tập" tab
+(`review.html`). A day can have two parts, each written only when there is material for it:
+
+- **Story**: one reading text with the learner's hard words (5+ words in the list).
+- **Drill**: 7 Part 5-style questions on the question types the learner got wrong in Part 5/6 since the
+  last drill (1+ new mistakes). No mistakes (the learner didn't practise, or got everything right) = no drill.
+
+The story The text re-uses the words the learner keeps forgetting (rated *Quên* or
 *Khó* on flashcards) and words they just added to SRS from a reading. Meeting a forgotten word again in
 a fresh, memorable context is the point: make every review word's meaning obvious from its sentence.
 The learner is Vietnamese, TOEIC ~600 aiming for 800+.
@@ -13,12 +19,18 @@ The learner is Vietnamese, TOEIC ~600 aiming for 800+.
    If `data/review/json/DATE.json` already exists, stop: that day is done.
 2. Run `python3 scripts/review.py context`. It prints **today's review words** (up to 25, one JSON per line:
    `key`, `w` word, `pos`, `vi` the learner's Vietnamese meaning, `def`, `ex`, and why it is on the list),
-   and the recent review stories. If it lists **fewer than 5 words, stop without changes**: no story today.
-3. Write `data/review/json/DATE.json` (format below) using **every listed word, and only those**.
+   the **new Part 5/6 mistakes** (sentence, options, correct answer, what the learner chose), the suggested
+   topics for the drill, the learner's accuracy per question type, and the recent days.
+3. Run `python3 scripts/review.py start`. It creates `data/review/json/DATE.json` with an empty story (only
+   if 5+ words) and the drill base (`cutoff` and `mistakes`, only if there are new mistakes; never edit
+   those two fields). If it says there is nothing to write, stop without changes.
+   Fill in the story using **every listed word, and only those**, and the drill (see "The drill" below).
 4. Run `python3 scripts/review.py validate data/review/json/DATE.json`. Fix every ERROR until it prints `OK`.
 5. Run `python3 scripts/review.py build` (it must exit 0).
 6. Re-read as an editor: each review word used in the sense given by its `vi`, natural English, the meaning
-   guessable from context, fill-in answers correct, Vietnamese natural.
+   guessable from context, fill-in answers correct, Vietnamese natural. **Solve the 7 drill questions
+   yourself as a strict test-taker** without looking at `a`: exactly one option correct, the other three
+   clearly wrong, explanation matching.
 7. Commit only `data/review/json/DATE.json`, `data/review/DATE.js` and `data/review/index.js` (never
    `queue.json`) with the message `Add review story DATE` and push to `main`. If the push is rejected
    because the remote moved, `git pull --rebase` and push again.
@@ -46,6 +58,25 @@ For each word in `words`:
 most (top of the list). `s` has exactly one `____`, `key` = the word tested, `a` = accepted answers (exact
 form the sentence needs, plus other correct forms), `e` = short Vietnamese explanation.
 
+## The drill (only when `start` added a `drill`)
+
+The goal: the learner masters the Part 5 question types they keep missing (Part 6 blanks of the same kind
+count too). Look at *why* each mistake happened (e.g. chose a noun where an adverb was needed, used "to V"
+after "look forward to") and test exactly that trap again in new sentences.
+
+- `questions`: exactly **7** Part 5-style questions in **new TOEIC business sentences** (never reuse a
+  sentence from `mistakes`). Each: `q` with exactly one `____`, `o` = 4 options, `a` = index of the correct
+  option (0-3; spread answers, at most 3 on the same letter), `topic` (one of the topics in `mistakes`:
+  `wordform`, `verb`, `verbform`, `preposition`, `conjunction`, `pronoun`, `relative`, `comparison`,
+  `vocabulary`), `e` = short Vietnamese explanation: the clue in the sentence, the rule, and why the
+  learner's kind of wrong choice fails. Never refer to option letters (options are shuffled).
+- Use only topics that appear in `mistakes`, give every one of them at least one question, and follow the
+  suggested split from `context` (more questions for the topics missed most).
+- Make the distractors the same kind of trap the learner fell for (other word forms of the same root,
+  to V vs V-ing, similar prepositions…), so the drill trains the exact weakness.
+- `tips`: one short rule per topic used (`topic`, `text` in Vietnamese, 20-450 characters): the rule plus
+  the signal words to spot it, like a flash card. Keep it short and concrete.
+
 ## JSON format
 
 ```json
@@ -65,6 +96,19 @@ form the sentence needs, plus other correct forms), `e` = short Vietnamese expla
         { "s": "We worked all weekend to meet the ____.", "key": "1:2", "a": ["deadline"], "e": "meet the deadline = kịp hạn chót." }
       ]
     }
-  ]
+  ],
+  "drill": {
+    "cutoff": 1765000000000,
+    "mistakes": ["... written by `start`, do not edit ..."],
+    "tips": [
+      { "topic": "wordform", "text": "Trước danh từ cần tính từ; bổ nghĩa cho động từ hoặc cả câu cần trạng từ (-ly). Dấu hiệu: a/the/your + ____ + danh từ → tính từ." }
+    ],
+    "questions": [
+      { "q": "The new software allows staff to process invoices more ____ than before.",
+        "o": ["efficient", "efficiently", "efficiency", "efficiencies"], "a": 1, "topic": "wordform",
+        "e": "Bổ nghĩa cho động từ process → trạng từ; more + trạng từ = so sánh hơn → efficiently." }
+    ]
+  }
 }
 ```
+A day without enough review words has `"stories": []`; a day without new mistakes has no `drill`.

@@ -393,7 +393,8 @@
               ],
               "a": 0,
               "kind": "grammar",
-              "e": "Sau động từ khuyết thiếu “will” cần động từ nguyên mẫu → replace."
+              "e": "Sau động từ khuyết thiếu “will” cần động từ nguyên mẫu → replace.",
+              "topic": "verbform"
             },
             {
               "o": [
@@ -415,7 +416,8 @@
               ],
               "a": 2,
               "kind": "vocabulary",
-              "e": "appreciate your patience = cảm ơn sự kiên nhẫn của bạn, cụm rất hay gặp trong thư xin lỗi vì sự bất tiện."
+              "e": "appreciate your patience = cảm ơn sự kiên nhẫn của bạn, cụm rất hay gặp trong thư xin lỗi vì sự bất tiện.",
+              "topic": "vocabulary"
             },
             {
               "o": [
@@ -426,7 +428,8 @@
               ],
               "a": 3,
               "kind": "word",
-              "e": "do not hesitate + to V nguyên mẫu → to contact."
+              "e": "do not hesitate + to V nguyên mẫu → to contact.",
+              "topic": "verbform"
             }
           ]
         },
@@ -450,7 +453,8 @@
               ],
               "a": 1,
               "kind": "word",
-              "e": "Song song với tính từ “fast” và đứng trước danh từ “services” → tính từ reliable (đáng tin cậy)."
+              "e": "Song song với tính từ “fast” và đứng trước danh từ “services” → tính từ reliable (đáng tin cậy).",
+              "topic": "wordform"
             },
             {
               "o": [
@@ -472,7 +476,8 @@
               ],
               "a": 3,
               "kind": "vocabulary",
-              "e": "Câu sau bổ sung thêm một lợi ích nữa cho khách hàng → In addition (ngoài ra). However = tuy nhiên (đối lập), Otherwise = nếu không thì, Instead = thay vào đó."
+              "e": "Câu sau bổ sung thêm một lợi ích nữa cho khách hàng → In addition (ngoài ra). However = tuy nhiên (đối lập), Otherwise = nếu không thì, Instead = thay vào đó.",
+              "topic": "conjunction"
             },
             {
               "o": [
@@ -483,7 +488,8 @@
               ],
               "a": 3,
               "kind": "grammar",
-              "e": "look forward to + V-ing (“to” ở đây là giới từ) → to working."
+              "e": "look forward to + V-ing (“to” ở đây là giới từ) → to working.",
+              "topic": "verbform"
             }
           ]
         }

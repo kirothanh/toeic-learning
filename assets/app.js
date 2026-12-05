@@ -41,7 +41,7 @@
   const NAV = [
     ['index.html', '🗺️ Lộ trình'],
     ['vocab.html', '📚 Từ vựng'],
-    ['review.html', '🔁 Ôn từ'],
+    ['review.html', '🔁 Ôn tập'],
     ['grammar.html', '✏️ Ngữ pháp'],
     ['reading.html', '📖 Part 6 & 7'],
     ['practice.html', '🎯 Luyện đề'],
@@ -191,7 +191,7 @@
         const ok = st.chosen === q.a;
         if (ok) correctCount++;
         recordResult(q.id, ok);
-        if (opts.onAnswer) opts.onAnswer(q, ok);
+        if (opts.onAnswer) opts.onAnswer(q, ok, st.chosen);
         buttons.forEach((b, j) => {
           b.disabled = true;
           b.classList.remove('selected');
@@ -365,6 +365,26 @@
       });
       if (n) Review._save(words, gone);
     },
+    /* Part 5 / Part 6 answers (Luyện đề and the review drill). Wrong ones become material for the next
+       night's 7-question drill on the learner's weak question types. rec: {key, topic, part, q, o, a, chosen, e} */
+    answer(rec, ok) {
+      if (!rec || !rec.topic) return;
+      const stats = Store.get('topicStats', {});
+      const s = stats[rec.topic] = stats[rec.topic] || { c: 0, t: 0 };
+      s.t++; if (ok) s.c++;
+      Store.set('topicStats', stats);
+      if (!ok) {
+        const m = Store.get('drillMistakes', {});
+        m[rec.key] = { topic: rec.topic, part: rec.part, q: rec.q, o: rec.o, a: rec.a, chosen: rec.chosen, src: rec.src || '', t: Date.now() };
+        Store.set('drillMistakes', m);
+      }
+      Review._save(Review.list());
+    },
+    deviceId() {
+      let id = Store.get('deviceId', '');
+      if (!id) { id = Math.random().toString(36).slice(2, 10); Store.set('deviceId', id); }
+      return id;
+    },
     token() { try { return localStorage.getItem(TOKEN_KEY) || ''; } catch (e) { return ''; } },
     setToken(t) { try { t ? localStorage.setItem(TOKEN_KEY, t.trim()) : localStorage.removeItem(TOKEN_KEY); } catch (e) { /* ignore */ } },
     status() { return Store.get('reviewSync', null); },
@@ -378,7 +398,7 @@
       const run = async (attempt) => {
         const r = await fetch(api + '?ref=main&t=' + Date.now(), { headers, cache: 'no-store' });
         if (r.status === 401 || r.status === 403) throw new Error('Token không hợp lệ hoặc thiếu quyền (cần Contents: Read and write cho repo toeic-learning).');
-        let remote = { words: {}, gone: {} }, sha;
+        let remote = { words: {}, gone: {}, mistakes: {}, stats: {} }, sha;
         if (r.ok) {
           const j = await r.json();
           sha = j.sha;
@@ -395,9 +415,19 @@
         });
         Store.set('reviewWords', words);
         Store.set('reviewGone', gone);
-        const same = JSON.stringify({ words: rw, gone: rg }) === JSON.stringify({ words, gone });
+        // wrong Part 5/6 answers: union, newest per question, last 45 days
+        const mistakes = {}, cutM = Date.now() - 45 * 86400000;
+        [remote.mistakes || {}, Store.get('drillMistakes', {})].forEach(src => Object.entries(src).forEach(([k, m]) => {
+          if (m.t > cutM && (!mistakes[k] || mistakes[k].t < m.t)) mistakes[k] = m;
+        }));
+        Store.set('drillMistakes', mistakes);
+        // per-topic right/total, one entry per device (the nightly task adds them up)
+        const stats = Object.assign({}, remote.stats || {});
+        const mine = Store.get('topicStats', {});
+        if (Object.keys(mine).length) stats[Review.deviceId()] = mine;
+        const same = JSON.stringify({ words: rw, gone: rg, mistakes: remote.mistakes || {}, stats: remote.stats || {} }) === JSON.stringify({ words, gone, mistakes, stats });
         if (!same) {
-          const text = JSON.stringify({ updated: new Date().toISOString(), words, gone }, null, 1);
+          const text = JSON.stringify({ updated: new Date().toISOString(), words, gone, mistakes, stats }, null, 1);
           const bytes = new TextEncoder().encode(text);
           let bin = '';
           for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));

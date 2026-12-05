@@ -130,6 +130,8 @@ class Practice(Kind):
                 if q.get("kind") not in P6_KINDS:
                     E(f"{P} q{j}: kind must be one of {sorted(P6_KINDS)}")
                 kinds.append(q.get("kind"))
+                if q.get("kind") != "sentence" and q.get("topic") not in TOPICS:
+                    E(f"{P} q{j}: blanks other than 'sentence' need a topic from {sorted(TOPICS)}")
             if kinds.count("sentence") != 1:
                 E(f"{P}: exactly one question must be kind 'sentence' (choose the sentence that fits)")
 

@@ -100,6 +100,9 @@ class Kind:
     def context(self):
         raise NotImplementedError
 
+    def index_extra(self, data):  # extra fields for a day's index entry
+        return {}
+
     # --- shared ---
     def check_header(self, data, path_name, E):
         date = data.get("date", "")
@@ -160,7 +163,9 @@ class Kind:
                 json.dumps(self.dir), json.dumps(self.dir), json.dumps(data["date"]),
                 json.dumps(data, ensure_ascii=False, separators=(",", ":")))
             (self.out_dir / f"{data['date']}.js").write_text(js, encoding="utf-8")
-            index.append({"date": data["date"], self.list_key: [self.summary(it) for it in data[self.list_key]]})
+            entry = {"date": data["date"], self.list_key: [self.summary(it) for it in data[self.list_key]]}
+            entry.update(self.index_extra(data))
+            index.append(entry)
         index.sort(key=lambda d: d["date"], reverse=True)
         (self.out_dir / "index.js").write_text(
             "window.%s=%s;\n" % (self.js_index, json.dumps(index, ensure_ascii=False, indent=1)), encoding="utf-8")

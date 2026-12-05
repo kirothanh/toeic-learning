@@ -44,7 +44,8 @@ same traps. Explanations are in Vietnamese and teach *why*, so the learner can s
 - Each passage 110–200 words: e-mail, letter, memo, notice, advertisement, article or instructions.
 - Blanks `[1]`–`[4]` appear once each, in order, in the paragraphs. Questions have no `q` (the page shows
   "Chỗ trống [n]"); each has `kind`: `word` (word form), `grammar` (tense, preposition, pronoun…),
-  `vocabulary` (meaning, linking adverb) or `sentence`.
+  `vocabulary` (meaning, linking adverb) or `sentence`. Every non-`sentence` question also has a Part 5
+  `topic` (same list as Part 5: `wordform`, `verb`, `verbform`, …): the learner's weak-topic drill uses it.
 - Exactly **one `sentence` question per passage**: 4 full sentences; the correct one must connect to the
   sentences before *and* after the blank (pronoun, topic, logic). The wrong ones should be on-topic enough
   to be tempting but break the logic.
@@ -84,7 +85,7 @@ meaning in context, `ex` = the sentence from the text).
     { "id": "2026-12-05-2", "part": 6, "passages": [
       { "title": "E-mail: Phòng gym đóng cửa để cải tạo", "label": "E-mail",
         "paragraphs": ["To: All staff\nFrom: Laura Becker", "Workers will [1] the old treadmills. ..."],
-        "questions": [ { "o": ["replace", "replaced", "replacement", "replacing"], "a": 0, "kind": "grammar", "e": "..." } ] }
+        "questions": [ { "o": ["replace", "replaced", "replacement", "replacing"], "a": 0, "kind": "grammar", "topic": "verbform", "e": "..." } ] }
     ]},
     { "id": "2026-12-05-3", "part": 7, "passages": [
       { "title": "Tin nhắn: Dời giờ họp", "type": "single",

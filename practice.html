@@ -95,7 +95,7 @@
 
   function p5Questions(day, sec) {
     return sec.questions.map((q, i) => ({
-      id: `pr:${day.date}:5:${i}`, num: i + 1, topic: q.topic, link: `${day.date}-1`,
+      id: `pr:${day.date}:5:${i}`, num: i + 1, part: 5, topic: q.topic, raw: q, link: `${day.date}-1`,
       // the topic is shown only after answering: spotting the question type yourself is part of the skill
       q: esc(q.q).replace('____', '<span class="gap">&nbsp;</span>'), o: q.o.map(esc), a: q.a,
       e: `<span class="badge">${esc(day.topics[q.topic])}</span> ${esc(q.e)}`, wrongPre: `${day.topics[q.topic]} · Luyện đề ${short(day.date)}`
@@ -106,12 +106,25 @@
       id: `pr:${day.date}:${part}:${j}:${k}`, part, link: `${day.date}-${part - 4}`, title: p.title,
       num: part === 6 ? `[${k + 1}]` : k + 1,
       q: part === 6 ? (q.kind === 'sentence' ? `Chọn câu phù hợp nhất cho chỗ trống [${k + 1}]` : `Chỗ trống [${k + 1}]`) : esc(q.q),
-      o: q.o.map(esc), a: q.a, e: esc(q.e)
+      o: q.o.map(esc), a: q.a,
+      e: (part === 6 && q.topic && day.topics[q.topic] ? `<span class="badge">${esc(day.topics[q.topic])}</span> ` : '') + esc(q.e),
+      // Part 6 blanks that work like Part 5 (word form, grammar, vocabulary) count towards the weak-topic drill
+      topic: part === 6 && q.kind !== 'sentence' ? (q.topic || P6_TOPIC[q.kind]) : undefined,
+      raw: part === 6 ? Object.assign({ q: blankSentence(p, k + 1) }, q) : null
     }));
+  }
+  const P6_TOPIC = { word: 'wordform', vocabulary: 'vocabulary' };
+  // the sentence around blank [n], with the blank as ____ and other blanks as "..."
+  function blankSentence(p, n) {
+    const text = p.paragraphs.join(' ');
+    const sents = text.split(/(?<=[.!?])\s+/);
+    const s = sents.find(x => x.includes(`[${n}]`)) || '';
+    return s.replace(`[${n}]`, '____').replace(/\[\d\]/g, '...').trim();
   }
 
   // every answer: Part 5 topic stats + a snapshot of wrong questions for the wrong-answer notebook (test.html)
-  function onAnswer(q, ok) {
+  function onAnswer(q, ok, chosen) {
+    if (q.topic && q.raw) App.Review.answer({ key: q.id, topic: q.topic, part: q.part, q: q.raw.q, o: q.raw.o, a: q.raw.a, chosen, src: q.link }, ok);
     if (q.topic) {
       const t = Store.get('p5topics', {});
       t[q.topic] = t[q.topic] || { c: 0, t: 0 };
@@ -119,7 +132,7 @@
       Store.set('p5topics', t);
     }
     const w = Store.get('wrongQ', {});
-    if (!ok) w[q.id] = q.topic
+    if (!ok) w[q.id] = q.part === 5
       ? { kind: 'p5', q: q.q, o: q.o, a: q.a, e: q.e, pre: q.wrongPre, link: q.link }
       : { kind: 'pass', title: q.title, part: q.part, link: q.link };
     Store.set('wrongQ', w);
@@ -194,9 +207,9 @@
     const t = Store.get('p5topics', {});
     const names = (INDEX.length && window.DAILY_DATA && DAILY_DATA.practice && Object.values(DAILY_DATA.practice)[0].topics) || {};
     const rows = Object.entries(t).filter(([, v]) => v.t).map(([k, v]) => ({ k, v, pct: Math.round(v.c / v.t * 100) })).sort((a, b) => a.pct - b.pct);
-    if (!rows.length) return `<div class="card"><h3 style="margin:0 0 6px">📊 Dạng Part 5 bạn hay sai</h3><p class="small muted" style="margin:0">Làm Part 5 vài ngày, bảng này sẽ cho biết dạng nào cần ôn lại lý thuyết ở tab Ngữ pháp.</p></div>`;
+    if (!rows.length) return `<div class="card"><h3 style="margin:0 0 6px">📊 Dạng Part 5 & 6 bạn hay sai</h3><p class="small muted" style="margin:0">Làm Part 5 vài ngày, bảng này sẽ cho biết dạng nào cần ôn lại lý thuyết ở tab Ngữ pháp.</p></div>`;
     const weak = rows.filter(r => r.v.t >= 5 && r.pct < 70);
-    return `<div class="card"><h3 style="margin:0 0 8px">📊 Dạng Part 5 bạn hay sai <span class="small muted">(mọi ngày cộng lại)</span></h3>
+    return `<div class="card"><h3 style="margin:0 0 8px">📊 Dạng Part 5 & 6 bạn hay sai <span class="small muted">(mọi ngày cộng lại)</span></h3>
       ${rows.map(r => `<div class="topic-row"><span>${esc(names[r.k] || r.k)}</span>
         <div class="bar"><div style="width:${r.pct}%;background:${r.pct >= 85 ? 'var(--ok)' : r.pct >= 70 ? 'var(--primary)' : 'var(--bad)'}"></div></div>
         <span class="small"><b>${r.pct}%</b> · ${r.v.c}/${r.v.t}</span></div>`).join('')}

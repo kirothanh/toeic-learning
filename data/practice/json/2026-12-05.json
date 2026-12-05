@@ -1,0 +1,755 @@
+{
+  "date": "2026-12-05",
+  "sections": [
+    {
+      "id": "2026-12-05-1",
+      "part": 5,
+      "questions": [
+        {
+          "q": "The new software allows employees to complete their reports more ____.",
+          "o": [
+            "efficient",
+            "efficiency",
+            "efficiently",
+            "efficiencies"
+          ],
+          "a": 2,
+          "e": "Bổ nghĩa cho động từ “complete” → cần trạng từ; “more + trạng từ” là so sánh hơn → efficiently.",
+          "topic": "wordform"
+        },
+        {
+          "q": "Ms. Patel was praised for her ____ to the success of the product launch.",
+          "o": [
+            "contribute",
+            "contributed",
+            "contribution",
+            "contributive"
+          ],
+          "a": 2,
+          "e": "Sau tính từ sở hữu “her” cần danh từ → contribution (sự đóng góp). Cấu trúc: contribution to something.",
+          "topic": "wordform"
+        },
+        {
+          "q": "All visitors must ____ at the front desk before entering the laboratory.",
+          "o": [
+            "register",
+            "inform",
+            "attend",
+            "apply"
+          ],
+          "a": 0,
+          "e": "register at the front desk = đăng ký tại quầy lễ tân. “inform” cần tân ngữ chỉ người, “attend” cần tân ngữ (attend a meeting), “apply” đi với for/to.",
+          "topic": "vocabulary"
+        },
+        {
+          "q": "By the time the director arrives, the team ____ the presentation slides.",
+          "o": [
+            "finish",
+            "has finished",
+            "will have finished",
+            "finishing"
+          ],
+          "a": 2,
+          "e": "“By the time + hiện tại đơn” → mệnh đề chính dùng tương lai hoàn thành: will have finished (sẽ xong trước lúc đó).",
+          "topic": "verb"
+        },
+        {
+          "q": "The conference room is unavailable ____ 2 P.M. and 4 P.M. on Friday.",
+          "o": [
+            "among",
+            "between",
+            "within",
+            "from"
+          ],
+          "a": 1,
+          "e": "Cấu trúc between … and … (giữa hai mốc). “from” phải đi với “to”.",
+          "topic": "preposition"
+        },
+        {
+          "q": "____ the weather was poor, the outdoor concert went ahead as planned.",
+          "o": [
+            "Despite",
+            "Although",
+            "Because",
+            "However"
+          ],
+          "a": 1,
+          "e": "Sau chỗ trống là mệnh đề và hai vế trái ngược → Although. “Despite” + danh từ/V-ing; “However” không nối hai mệnh đề trong một câu như thế này.",
+          "topic": "conjunction"
+        },
+        {
+          "q": "The hotel's rooftop restaurant offers ____ views of the harbor.",
+          "o": [
+            "impress",
+            "impression",
+            "impressive",
+            "impressively"
+          ],
+          "a": 2,
+          "e": "Đứng trước danh từ “views” cần tính từ → impressive (ấn tượng).",
+          "topic": "wordform"
+        },
+        {
+          "q": "Please ____ the attached form and return it to Human Resources by Friday.",
+          "o": [
+            "comply",
+            "consist",
+            "conduct",
+            "complete"
+          ],
+          "a": 3,
+          "e": "complete a form = điền (đầy đủ) mẫu đơn. comply with (tuân thủ), consist of (bao gồm), conduct a survey (tiến hành khảo sát).",
+          "topic": "vocabulary"
+        },
+        {
+          "q": "Mr. Chen asked the interns to check the figures ____ before submitting the report.",
+          "o": [
+            "they",
+            "their",
+            "them",
+            "themselves"
+          ],
+          "a": 3,
+          "e": "Nhấn mạnh chính các thực tập sinh tự kiểm tra → đại từ phản thân themselves.",
+          "topic": "pronoun"
+        },
+        {
+          "q": "Customer satisfaction has increased ____ since the company extended its opening hours.",
+          "o": [
+            "significant",
+            "significance",
+            "significantly",
+            "signify"
+          ],
+          "a": 2,
+          "e": "Bổ nghĩa cho động từ “has increased” → trạng từ significantly (đáng kể).",
+          "topic": "wordform"
+        },
+        {
+          "q": "The marketing team is confident that the new campaign will ____ younger customers.",
+          "o": [
+            "appeal",
+            "consist",
+            "result",
+            "attract"
+          ],
+          "a": 3,
+          "e": "attract + tân ngữ = thu hút. “appeal” phải có “to” (appeal to), “consist of”, “result in” → thiếu giới từ.",
+          "topic": "vocabulary"
+        },
+        {
+          "q": "The quarterly sales report ____ to all department heads yesterday afternoon.",
+          "o": [
+            "sent",
+            "was sent",
+            "has sent",
+            "is sending"
+          ],
+          "a": 1,
+          "e": "Báo cáo “được gửi” → bị động; có “yesterday” → quá khứ đơn bị động was sent.",
+          "topic": "verb"
+        },
+        {
+          "q": "Employees ____ wish to attend the training session should sign up by Wednesday.",
+          "o": [
+            "who",
+            "which",
+            "whose",
+            "whom"
+          ],
+          "a": 0,
+          "e": "Thay cho danh từ chỉ người và làm chủ ngữ của “wish” → who. “whom” làm tân ngữ, “whose” + danh từ.",
+          "topic": "relative"
+        },
+        {
+          "q": "The ____ of the new branch office has been postponed until next spring.",
+          "o": [
+            "open",
+            "opened",
+            "opening",
+            "opener"
+          ],
+          "a": 2,
+          "e": "Sau “The” và trước “of” cần danh từ → opening (lễ/việc khai trương).",
+          "topic": "wordform"
+        },
+        {
+          "q": "Applications must be submitted ____ the end of the month.",
+          "o": [
+            "until",
+            "at",
+            "on",
+            "by"
+          ],
+          "a": 3,
+          "e": "Hạn chót “trước/chậm nhất là” → by. “until” dùng cho hành động kéo dài liên tục đến một mốc.",
+          "topic": "preposition"
+        },
+        {
+          "q": "The restaurant has received ____ reviews from food critics since it opened in May.",
+          "o": [
+            "favorable",
+            "accurate",
+            "eager",
+            "convenient"
+          ],
+          "a": 0,
+          "e": "favorable reviews = những đánh giá tích cực. accurate (chính xác), eager (háo hức), convenient (tiện lợi) không hợp nghĩa.",
+          "topic": "vocabulary"
+        },
+        {
+          "q": "Please call the help desk ____ you have any trouble logging in to the system.",
+          "o": [
+            "if",
+            "unless",
+            "so that",
+            "whereas"
+          ],
+          "a": 0,
+          "e": "“Nếu gặp trục trặc thì hãy gọi” → if. unless = trừ khi; so that = để mà; whereas = trong khi (đối lập).",
+          "topic": "conjunction"
+        },
+        {
+          "q": "Mr. Alvarez is ____ for organizing the annual company picnic.",
+          "o": [
+            "response",
+            "responsible",
+            "responsibly",
+            "responsibility"
+          ],
+          "a": 1,
+          "e": "Sau “is” cần tính từ; be responsible for = chịu trách nhiệm về.",
+          "topic": "wordform"
+        },
+        {
+          "q": "Ms. Kim ____ for the company for over ten years before she started her own business.",
+          "o": [
+            "works",
+            "has worked",
+            "had worked",
+            "is working"
+          ],
+          "a": 2,
+          "e": "Hành động xảy ra (và kéo dài) trước một hành động khác trong quá khứ (started) → quá khứ hoàn thành had worked.",
+          "topic": "verb"
+        },
+        {
+          "q": "Ms. Torres will ____ the meeting in the director's absence.",
+          "o": [
+            "sit",
+            "take place",
+            "lead up",
+            "chair"
+          ],
+          "a": 3,
+          "e": "chair a meeting = chủ trì cuộc họp. “take place” là nội động từ (không có tân ngữ); “sit”, “lead up” không đúng nghĩa.",
+          "topic": "vocabulary"
+        },
+        {
+          "q": "This year's sales figures are ____ than last year's, thanks to the new online store.",
+          "o": [
+            "high",
+            "higher",
+            "highest",
+            "the highest"
+          ],
+          "a": 1,
+          "e": "Có “than” → so sánh hơn higher.",
+          "topic": "comparison"
+        },
+        {
+          "q": "The training manual explains the safety procedures ____ and clearly.",
+          "o": [
+            "simple",
+            "simply",
+            "simplicity",
+            "simplify"
+          ],
+          "a": 1,
+          "e": "Song song với trạng từ “clearly”, cùng bổ nghĩa cho “explains” → trạng từ simply.",
+          "topic": "wordform"
+        },
+        {
+          "q": "The keynote speech will be delivered by Dr. Hassan, a leading expert ____ renewable energy.",
+          "o": [
+            "on",
+            "at",
+            "with",
+            "of"
+          ],
+          "a": 0,
+          "e": "an expert on/in a subject = chuyên gia về lĩnh vực nào đó; trong 4 lựa chọn chỉ có “on” đúng.",
+          "topic": "preposition"
+        },
+        {
+          "q": "Our technicians are available ____ the clock to assist with urgent repairs.",
+          "o": [
+            "around",
+            "over",
+            "during",
+            "across"
+          ],
+          "a": 0,
+          "e": "around the clock = suốt ngày đêm, 24/7 (cụm cố định).",
+          "topic": "vocabulary"
+        },
+        {
+          "q": "The manager suggested ____ the product launch until the design issues were resolved.",
+          "o": [
+            "postpone",
+            "to postpone",
+            "postponing",
+            "postponed"
+          ],
+          "a": 2,
+          "e": "suggest + V-ing → postponing. (Không dùng suggest to V.)",
+          "topic": "verbform"
+        },
+        {
+          "q": "The package was sent by express mail ____ it would arrive before the weekend.",
+          "o": [
+            "so that",
+            "even though",
+            "as if",
+            "unless"
+          ],
+          "a": 0,
+          "e": "Chỉ mục đích “để mà” → so that (thường đi với would/could).",
+          "topic": "conjunction"
+        },
+        {
+          "q": "Due to the ____ of several key staff members, the meeting was rescheduled.",
+          "o": [
+            "absent",
+            "absence",
+            "absently",
+            "absented"
+          ],
+          "a": 1,
+          "e": "Sau “the” và trước “of” cần danh từ → absence (sự vắng mặt).",
+          "topic": "wordform"
+        },
+        {
+          "q": "The new parking policy ____ effect on the first of next month.",
+          "o": [
+            "take",
+            "will take",
+            "took",
+            "has taken"
+          ],
+          "a": 1,
+          "e": "Mốc thời gian tương lai (next month) và chủ ngữ số ít → will take. take effect = có hiệu lực.",
+          "topic": "verb"
+        },
+        {
+          "q": "Ms. Nguyen was ____ to the position of regional sales manager last week.",
+          "o": [
+            "advanced",
+            "raised",
+            "lifted",
+            "promoted"
+          ],
+          "a": 3,
+          "e": "be promoted to + chức vụ = được thăng chức lên.",
+          "topic": "vocabulary"
+        },
+        {
+          "q": "Please keep your receipt as ____ of purchase in case you need to return the item.",
+          "o": [
+            "evidence",
+            "sign",
+            "record",
+            "proof"
+          ],
+          "a": 3,
+          "e": "proof of purchase = bằng chứng mua hàng (cụm cố định trên hóa đơn, chính sách đổi trả).",
+          "topic": "vocabulary"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-2",
+      "part": 6,
+      "passages": [
+        {
+          "title": "E-mail: Phòng gym công ty đóng cửa để cải tạo",
+          "label": "E-mail",
+          "paragraphs": [
+            "To: All staff\nFrom: Laura Becker, Facilities Manager\nDate: March 3\nSubject: Fitness center renovation",
+            "Dear colleagues,",
+            "I am writing to let you know that the employee fitness center on the ground floor will be closed for renovation from March 17 to April 4. During this period, workers will [1] the old treadmills and install new air-conditioning units.",
+            "While the center is closed, staff members may use the Greenfield Sports Club on Ash Road free of charge. [2] Simply show your employee ID card at the reception desk.",
+            "We expect the renovated center to reopen on Monday, April 7. It will feature a larger exercise area and new changing rooms. We apologize for any inconvenience and appreciate your [3] during the work.",
+            "If you have any questions, please do not hesitate to [4] me at extension 214.",
+            "Best regards,\nLaura Becker"
+          ],
+          "questions": [
+            {
+              "o": [
+                "replace",
+                "replaced",
+                "replacement",
+                "replacing"
+              ],
+              "a": 0,
+              "kind": "grammar",
+              "e": "Sau động từ khuyết thiếu “will” cần động từ nguyên mẫu → replace."
+            },
+            {
+              "o": [
+                "Our company was founded more than twenty years ago.",
+                "The club has agreed to welcome our employees until the renovation is complete.",
+                "The new treadmills were more expensive than expected.",
+                "Please return your ID card to Human Resources."
+              ],
+              "a": 1,
+              "kind": "sentence",
+              "e": "Câu trước: nhân viên được dùng câu lạc bộ miễn phí; câu sau: chỉ cần xuất trình thẻ nhân viên → câu nói câu lạc bộ đồng ý tiếp nhận nhân viên nối mạch hợp lý nhất."
+            },
+            {
+              "o": [
+                "attention",
+                "absence",
+                "patience",
+                "permission"
+              ],
+              "a": 2,
+              "kind": "vocabulary",
+              "e": "appreciate your patience = cảm ơn sự kiên nhẫn của bạn, cụm rất hay gặp trong thư xin lỗi vì sự bất tiện."
+            },
+            {
+              "o": [
+                "contacting",
+                "contacted",
+                "contacts",
+                "contact"
+              ],
+              "a": 3,
+              "kind": "word",
+              "e": "do not hesitate + to V nguyên mẫu → to contact."
+            }
+          ]
+        },
+        {
+          "title": "Quảng cáo: Dịch vụ giặt ủi cho doanh nghiệp",
+          "label": "Advertisement",
+          "paragraphs": [
+            "FreshPress Business Laundry",
+            "Are your employees too busy to take care of their uniforms? FreshPress offers fast and [1] laundry services for hotels, restaurants and offices throughout the Denton area.",
+            "Our drivers collect your items in the morning and return them clean and pressed the next day. [2] For larger orders, same-day service is also available at a small additional cost.",
+            "New business customers who sign a six-month contract before June 30 will receive a 20 percent discount on their first three months of service. [3], every customer is assigned a personal account manager who can answer questions at any time.",
+            "To request a free price estimate, visit www.freshpress.com or call 555-0198. We look forward [4] with you."
+          ],
+          "questions": [
+            {
+              "o": [
+                "rely",
+                "reliable",
+                "reliably",
+                "reliability"
+              ],
+              "a": 1,
+              "kind": "word",
+              "e": "Song song với tính từ “fast” và đứng trước danh từ “services” → tính từ reliable (đáng tin cậy)."
+            },
+            {
+              "o": [
+                "Our company recently moved to a new location.",
+                "Uniforms must be worn at all times.",
+                "Delivery is free for all orders over $50.",
+                "The hotel has 120 guest rooms."
+              ],
+              "a": 2,
+              "kind": "sentence",
+              "e": "Đoạn văn đang nói về việc thu gom và giao trả đồ; câu sau nói về đơn lớn được giao trong ngày với phụ phí → câu về phí giao hàng nối mạch hợp lý."
+            },
+            {
+              "o": [
+                "Instead",
+                "However",
+                "Otherwise",
+                "In addition"
+              ],
+              "a": 3,
+              "kind": "vocabulary",
+              "e": "Câu sau bổ sung thêm một lợi ích nữa cho khách hàng → In addition (ngoài ra). However = tuy nhiên (đối lập), Otherwise = nếu không thì, Instead = thay vào đó."
+            },
+            {
+              "o": [
+                "working",
+                "work",
+                "to work",
+                "to working"
+              ],
+              "a": 3,
+              "kind": "grammar",
+              "e": "look forward to + V-ing (“to” ở đây là giới từ) → to working."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-3",
+      "part": 7,
+      "passages": [
+        {
+          "title": "Tin nhắn: Dời giờ họp với khách hàng",
+          "type": "single",
+          "texts": [
+            {
+              "label": "Text-message chain",
+              "paragraphs": [
+                "Daniel Ortiz (9:12 A.M.)\nHi Mei, the client from Halston Foods just called. Their flight was delayed, so they can't make our 11 o'clock meeting.",
+                "Mei Tanaka (9:14 A.M.)\nThat's a shame. Did they suggest another time?",
+                "Daniel Ortiz (9:15 A.M.)\nThey'll land around noon. They asked if we could meet at 3 P.M. instead.",
+                "Mei Tanaka (9:17 A.M.)\nI have a training session until 2:30, but I can be there by 3. Should I book the large conference room again?",
+                "Daniel Ortiz (9:18 A.M.)\nYes, please. And could you ask the catering team to move the lunch order to the afternoon? Coffee and some snacks would be enough.",
+                "Mei Tanaka (9:20 A.M.)\nNo problem. I'm on it."
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why will the meeting be rescheduled?",
+              "o": [
+                "The conference room is not available.",
+                "A client's flight is late.",
+                "Ms. Tanaka has a training session.",
+                "The catering order was canceled."
+              ],
+              "a": 1,
+              "e": "“Their flight was delayed, so they can't make our 11 o'clock meeting” → chuyến bay của khách bị trễ."
+            },
+            {
+              "q": "What time will the meeting most likely start?",
+              "o": [
+                "At 11:00 A.M.",
+                "At noon",
+                "At 2:30 P.M.",
+                "At 3:00 P.M."
+              ],
+              "a": 3,
+              "e": "Khách đề nghị gặp lúc 3 P.M. và Mei xác nhận “I can be there by 3”."
+            },
+            {
+              "q": "At 9:20 A.M., what does Ms. Tanaka most likely mean when she writes, \"I'm on it\"?",
+              "o": [
+                "She will take care of the requests.",
+                "She is already in the conference room.",
+                "She is waiting for a phone call.",
+                "She has finished her training."
+              ],
+              "a": 0,
+              "e": "“I'm on it” = tôi sẽ lo ngay việc đó, tức là đặt phòng họp và đổi giờ đặt đồ ăn như Daniel nhờ."
+            }
+          ]
+        },
+        {
+          "title": "Thông báo: Hội chợ việc làm ở thư viện",
+          "type": "single",
+          "texts": [
+            {
+              "label": "Announcement",
+              "paragraphs": [
+                "Riverside Public Library — Career Fair",
+                "On Saturday, May 10, from 10 A.M. to 4 P.M., the Riverside Public Library will host its annual Career Fair in the main hall. More than 30 local employers, including Brightline Bank, Corvis Engineering and Lakeview Hospital, will be on hand to discuss job openings and internship programs.",
+                "In addition to meeting employers, visitors can attend free workshops on writing résumés and preparing for interviews. Workshops will begin every hour on the hour in Room B and are limited to 25 participants each. Registration for workshops is required and can be completed at the information desk or on the library's Web site.",
+                "Attendance at the fair itself is free and open to the public; no registration is necessary. Visitors are encouraged to bring several printed copies of their résumé. Parking is available behind the library, but space is limited, so visitors are advised to use public transportation if possible."
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is the purpose of the announcement?",
+              "o": [
+                "To advertise a job opening at the library",
+                "To promote an event for job seekers",
+                "To announce new library opening hours",
+                "To recruit volunteers for a workshop"
+              ],
+              "a": 1,
+              "e": "Cả bài giới thiệu hội chợ việc làm (Career Fair): nhà tuyển dụng, workshop viết CV → sự kiện cho người tìm việc."
+            },
+            {
+              "q": "What is indicated about the workshops?",
+              "o": [
+                "They are held in the main hall.",
+                "They cost a small fee.",
+                "They are led by hospital staff.",
+                "They have a limited number of places."
+              ],
+              "a": 3,
+              "e": "“limited to 25 participants each” → số chỗ có hạn. Workshop ở Room B (không phải main hall) và miễn phí (free workshops)."
+            },
+            {
+              "q": "What are visitors advised to do?",
+              "o": [
+                "Register for the fair online",
+                "Arrive before 10 A.M.",
+                "Take public transportation",
+                "Bring a letter of recommendation"
+              ],
+              "a": 2,
+              "e": "“visitors are advised to use public transportation if possible”. Bẫy: hội chợ không cần đăng ký (no registration is necessary), chỉ workshop mới cần."
+            },
+            {
+              "q": "The phrase \"on hand\" in paragraph 2 is closest in meaning to",
+              "o": [
+                "present",
+                "skilled",
+                "busy",
+                "paid"
+              ],
+              "a": 0,
+              "e": "be on hand = có mặt (để hỗ trợ) → present."
+            }
+          ]
+        },
+        {
+          "title": "Hóa đơn + e-mail: Sai sót trong đơn văn phòng phẩm",
+          "type": "double",
+          "texts": [
+            {
+              "label": "Invoice",
+              "paragraphs": [
+                "OfficeHub Supplies — Invoice #48213\nCustomer: Pinewood Dental Clinic, 22 Maple Avenue\nOrder date: October 6 — Delivery date: October 9",
+                "Printer paper (box of 5 reams): 4 × $32.00 = $128.00\nBlack ink cartridges: 6 × $18.50 = $111.00\nAppointment cards (pack of 500): 2 × $24.00 = $48.00\nDesk organizers: 3 × $15.00 = $45.00",
+                "Subtotal: $332.00\nDelivery: free for orders over $300\nAmount due: $332.00\nPayment is due within 30 days of delivery."
+              ]
+            },
+            {
+              "label": "E-mail",
+              "paragraphs": [
+                "To: billing@officehub.com\nFrom: Rachel Simmons\nDate: October 10\nSubject: Invoice #48213",
+                "Dear OfficeHub team,",
+                "Thank you for delivering our order so promptly. Unfortunately, there is a problem with the invoice. We ordered and received only two desk organizers, but we have been charged for three. Also, the appointment cards we received have our old telephone number printed on them, even though I sent the new number when placing the order.",
+                "Could you please send a corrected invoice and arrange for the cards to be reprinted? We will need them before the end of the month, when we start using our new booking system. I will pay the invoice as soon as I receive the corrected version.",
+                "Kind regards,\nRachel Simmons\nOffice Manager, Pinewood Dental Clinic"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is indicated about the order on the invoice?",
+              "o": [
+                "It was delivered on October 6.",
+                "It did not include a delivery charge.",
+                "It must be paid before delivery.",
+                "It was placed by a printing company."
+              ],
+              "a": 1,
+              "e": "“Delivery: free for orders over $300” và đơn $332 → không tính phí giao hàng. Ngày 6/10 là ngày đặt, không phải ngày giao."
+            },
+            {
+              "q": "Why did Ms. Simmons write the e-mail?",
+              "o": [
+                "To place a new order",
+                "To cancel a delivery",
+                "To ask about a discount",
+                "To report errors related to an order"
+              ],
+              "a": 3,
+              "e": "Cô ấy báo bị tính tiền thừa một desk organizer và thẻ hẹn in sai số điện thoại → báo lỗi liên quan đến đơn hàng."
+            },
+            {
+              "q": "What will most likely be the total on the corrected invoice?",
+              "o": [
+                "$287.00",
+                "$317.00",
+                "$332.00",
+                "$347.00"
+              ],
+              "a": 1,
+              "e": "Câu kết hợp 2 văn bản: bị tính 3 desk organizers ($15/cái) nhưng chỉ nhận 2 → trừ $15: 332 − 15 = $317 (vẫn trên $300 nên vẫn miễn phí giao hàng)."
+            },
+            {
+              "q": "What problem does Ms. Simmons mention about the appointment cards?",
+              "o": [
+                "They show incorrect contact information.",
+                "They arrived late.",
+                "The wrong quantity was sent.",
+                "They were more expensive than expected."
+              ],
+              "a": 0,
+              "e": "“have our old telephone number printed on them” → in sai thông tin liên lạc (paraphrase: telephone number → contact information)."
+            },
+            {
+              "q": "What will Ms. Simmons most likely do after she receives a corrected invoice?",
+              "o": [
+                "Order more printer paper",
+                "Visit the OfficeHub store",
+                "Make a payment",
+                "Change the clinic's telephone number"
+              ],
+              "a": 2,
+              "e": "“I will pay the invoice as soon as I receive the corrected version.” → thanh toán."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "renovation",
+      "pos": "noun",
+      "vi": "sự cải tạo, sửa sang",
+      "ex": "The employee fitness center will be closed for renovation from March 17 to April 4."
+    },
+    {
+      "word": "free of charge",
+      "pos": "phrase",
+      "vi": "miễn phí",
+      "ex": "Staff members may use the Greenfield Sports Club on Ash Road free of charge."
+    },
+    {
+      "word": "inconvenience",
+      "pos": "noun",
+      "vi": "sự bất tiện",
+      "ex": "We apologize for any inconvenience."
+    },
+    {
+      "word": "assign",
+      "pos": "verb",
+      "vi": "giao, phân công",
+      "ex": "Every customer is assigned a personal account manager."
+    },
+    {
+      "word": "estimate",
+      "pos": "noun",
+      "vi": "bản ước tính, báo giá",
+      "ex": "To request a free price estimate, visit our Web site."
+    },
+    {
+      "word": "host",
+      "pos": "verb",
+      "vi": "tổ chức, đăng cai",
+      "ex": "The library will host its annual Career Fair in the main hall."
+    },
+    {
+      "word": "internship",
+      "pos": "noun",
+      "vi": "kỳ thực tập",
+      "ex": "Employers will discuss job openings and internship programs."
+    },
+    {
+      "word": "participant",
+      "pos": "noun",
+      "vi": "người tham gia",
+      "ex": "Workshops are limited to 25 participants each."
+    },
+    {
+      "word": "promptly",
+      "pos": "adverb",
+      "vi": "nhanh chóng, kịp thời",
+      "ex": "Thank you for delivering our order so promptly."
+    },
+    {
+      "word": "amount due",
+      "pos": "phrase",
+      "vi": "số tiền phải trả",
+      "ex": "Amount due: $332.00"
+    }
+  ]
+}

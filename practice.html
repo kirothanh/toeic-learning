@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luyện đề mỗi ngày</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .gap { display: inline-block; min-width: 90px; border-bottom: 2px solid var(--primary); }
+  .sec-cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+  .sec-card { text-align: left; cursor: pointer; font: inherit; color: var(--text); display: flex; flex-direction: column; justify-content: flex-start; }
+  .sec-card:hover { border-color: var(--primary); }
+  .sec-card h3 { margin: 4px 0 6px; }
+  .examhead { position: sticky; top: 52px; z-index: 15; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px; margin-bottom: 14px; box-shadow: 0 4px 14px rgba(0,0,0,.06); }
+  #exam .sb-submit, #exam .sb-retry { display: none; }
+  .part-title { margin: 22px 0 10px; }
+  .topic-row { display: grid; grid-template-columns: 150px 1fr 70px; gap: 10px; align-items: center; margin: 6px 0; font-size: .93rem; }
+  .topic-row .bar { height: 10px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
+  .topic-row .bar > div { height: 100%; border-radius: 99px; }
+  @media (max-width: 520px) { .topic-row { grid-template-columns: 110px 1fr 56px; } }
+  .vocab-list { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+  .vocab-list > div { border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1 class="page-title">🎯 Luyện đề mỗi ngày</h1>
+  <p class="subtitle">Mỗi ngày một bộ đúng format TOEIC: 30 câu Part 5 · 2 đoạn Part 6 · 3 bài Part 7. Luyện từng phần (xem đáp án ngay) hoặc làm cả bộ bấm giờ như thi thật. Câu sai tự vào Sổ lỗi sai.</p>
+  <div class="layout-side">
+    <div>
+      <div id="dayPick"></div>
+      <div class="side-list" id="list"></div>
+    </div>
+    <div id="detail"></div>
+  </div>
+</main>
+<script src="assets/app.js"></script>
+<script src="assets/daily.js"></script>
+<script src="data/practice/index.js"></script>
+<script>
+(function () {
+  const { Store, esc } = App;
+  const INDEX = window.PRACTICE_INDEX || [];
+  const PART_ICON = { 5: '✏️', 6: '📄', 7: '📖' };
+  const PART_NAME = { 5: 'Điền câu', 6: 'Điền đoạn văn', 7: 'Đọc hiểu' };
+  // target pace: Part 5 ~22 s/question, Part 6 ~35 s, Part 7 ~1 min (the pace needed to finish a real test)
+  const PACE = { 5: 22, 6: 35, 7: 60 };
+  let current = location.hash.slice(1) || null;
+  let picker = null, timerId = null;
+  const dayIndex = () => picker && picker.get() ? INDEX.filter(x => x.date === picker.get()) : INDEX;
+  const selectedDay = () => INDEX.find(x => picker && x.date === picker.get()) || INDEX[0];
+  const scores = () => Store.get('prScores', {});
+  const fmtTime = s => String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+
+  /* ---------- side list ---------- */
+  function badge(id) {
+    const s = scores()[id];
+    return s ? `<span class="badge ${s.best >= 85 ? 'ok' : s.best >= 70 ? 'pri' : 'bad'}">${s.best}%</span>` : '';
+  }
+  function renderList() {
+    Daily.renderSide({
+      el: document.getElementById('list'), index: dayIndex(), listKey: 'sections', current: current && !current.endsWith('-exam') ? current : null,
+      overviewLabel: '🗓️ Tổng quan & thi thử',
+      label: s => `${PART_ICON[s.part]} Part ${s.part} · ${s.n} câu${s.titles ? `<br><span class="small muted">${s.titles.map(esc).join(' · ')}</span>` : ''}`,
+      isDone: badge,
+      onGo: go
+    });
+  }
+  function go(id) {
+    if (id && picker && picker.get() && !id.startsWith(picker.get())) picker.set(id.slice(0, 10));
+    current = id;
+    history.replaceState(null, '', id ? '#' + id : location.pathname);
+    renderList();
+    render();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  /* ---------- building blocks ---------- */
+  function para(text, part) {
+    let h = esc(text).replace(/\n/g, '<br>');
+    h = h.replace(/\[(\d)\]/g, part === 6 ? '<span class="blank">[$1]</span>' : '<span class="slot">[$1]</span>');
+    return `<p>${h}</p>`;
+  }
+  function passageHtml(texts, part) {
+    return texts.map(t => `<div class="passage"><div class="p-label">${esc(t.label)}</div>${t.paragraphs.map(p => para(p, part)).join('')}</div>`).join('');
+  }
+  const short = d => d.slice(8, 10) + '/' + d.slice(5, 7);
+
+  function p5Questions(day, sec) {
+    return sec.questions.map((q, i) => ({
+      id: `pr:${day.date}:5:${i}`, num: i + 1, topic: q.topic, link: `${day.date}-1`,
+      // the topic is shown only after answering: spotting the question type yourself is part of the skill
+      q: esc(q.q).replace('____', '<span class="gap">&nbsp;</span>'), o: q.o.map(esc), a: q.a,
+      e: `<span class="badge">${esc(day.topics[q.topic])}</span> ${esc(q.e)}`, wrongPre: `${day.topics[q.topic]} · Luyện đề ${short(day.date)}`
+    }));
+  }
+  function passQuestions(day, part, j, p) {
+    return p.questions.map((q, k) => ({
+      id: `pr:${day.date}:${part}:${j}:${k}`, part, link: `${day.date}-${part - 4}`, title: p.title,
+      num: part === 6 ? `[${k + 1}]` : k + 1,
+      q: part === 6 ? (q.kind === 'sentence' ? `Chọn câu phù hợp nhất cho chỗ trống [${k + 1}]` : `Chỗ trống [${k + 1}]`) : esc(q.q),
+      o: q.o.map(esc), a: q.a, e: esc(q.e)
+    }));
+  }
+
+  // every answer: Part 5 topic stats + a snapshot of wrong questions for the wrong-answer notebook (test.html)
+  function onAnswer(q, ok) {
+    if (q.topic) {
+      const t = Store.get('p5topics', {});
+      t[q.topic] = t[q.topic] || { c: 0, t: 0 };
+      t[q.topic].t++; if (ok) t[q.topic].c++;
+      Store.set('p5topics', t);
+    }
+    const w = Store.get('wrongQ', {});
+    if (!ok) w[q.id] = q.topic
+      ? { kind: 'p5', q: q.q, o: q.o, a: q.a, e: q.e, pre: q.wrongPre, link: q.link }
+      : { kind: 'pass', title: q.title, part: q.part, link: q.link };
+    Store.set('wrongQ', w);
+  }
+  function saveScore(id, c, t) {
+    const all = scores(), pct = Math.round(c / t * 100), prev = all[id];
+    all[id] = { c, t, best: Math.max(pct, prev ? prev.best : 0), last: pct, at: Date.now() };
+    Store.set('prScores', all);
+    if (picker) picker.refresh();
+    renderList();
+  }
+
+  /* ---------- render ---------- */
+  function render() {
+    clearInterval(timerId);
+    const el = document.getElementById('detail');
+    if (!INDEX.length) { el.innerHTML = '<div class="card">Chưa có bộ đề nào. Bộ mới được tạo tự động lúc 0h mỗi đêm.</div>'; return; }
+    const date = current ? current.slice(0, 10) : selectedDay().date;
+    if (!INDEX.find(x => x.date === date)) { current = null; return render(); }
+    el.innerHTML = '<div class="card muted">Đang tải…</div>';
+    Daily.loadDay('practice', date).then(day => {
+      if (!current) renderOverview(day);
+      else if (current.endsWith('-exam')) renderExam(day);
+      else renderSection(day, day.sections.find(s => s.id === current));
+    }).catch(() => { el.innerHTML = '<div class="card">Không tải được bộ đề này.</div>'; });
+  }
+
+  function countQ(sec) { return sec.part === 5 ? sec.questions.length : sec.passages.reduce((n, p) => n + p.questions.length, 0); }
+  function targetSec(sec) { return countQ(sec) * PACE[sec.part]; }
+
+  function renderOverview(day) {
+    const el = document.getElementById('detail');
+    const total = day.sections.reduce((n, s) => n + countQ(s), 0);
+    const mins = Math.round(day.sections.reduce((n, s) => n + targetSec(s), 0) / 60);
+    const hist = Store.get('prHistory', []).filter(h => h.date === day.date);
+    const last = hist[hist.length - 1];
+    const keys = day.vocab.map(v => 'pr:' + v.word.toLowerCase());
+    const have = Daily.inSrs(keys);
+    el.innerHTML = `
+      <div class="card">
+        <h2 style="margin:0">Bộ đề ngày ${Daily.fmtDay(day.date)}</h2>
+        <p class="small muted" style="margin:4px 0 12px">${total} câu · mục tiêu ${mins} phút (đúng tốc độ cần để làm kịp đề thật)</p>
+        <div class="row"><button class="btn primary" id="startExam">⏱️ Làm cả bộ như thi (${mins} phút)</button>
+          ${last ? `<span class="small">Lần gần nhất: <b>${last.c}/${last.t}</b> (${Math.round(last.c / last.t * 100)}%) trong ${fmtTime(last.sec)}</span>` : ''}</div>
+      </div>
+      <div class="sec-cards">${day.sections.map(s => `
+        <button class="card sec-card" data-go="${s.id}">
+          <div class="row"><span class="badge pri">Part ${s.part}</span>${badge(s.id)}</div>
+          <h3>${PART_ICON[s.part]} ${PART_NAME[s.part]} · ${countQ(s)} câu</h3>
+          <div class="small muted">${s.part === 5 ? 'Từ loại, thì, giới từ, liên từ, từ vựng…' : s.passages.map(p => esc(p.title)).join('<br>')}</div>
+          <div class="small" style="margin-top:6px">⏱ mục tiêu ~${Math.max(1, Math.round(targetSec(s) / 60))} phút · luyện có đáp án ngay</div>
+        </button>`).join('')}</div>
+      ${statsHtml()}
+      <div class="card">
+        <div class="row"><h3 style="margin:0">📚 Từ vựng TOEIC trong bộ đề (${day.vocab.length})</h3><div class="spacer"></div>
+          <button class="btn sm ${have === keys.length ? '' : 'primary'}" id="addSrs" ${have === keys.length ? 'disabled' : ''}>${have === keys.length ? '✔ Đã có trong SRS' : `➕ Thêm ${keys.length - have} từ vào SRS`}</button></div>
+        <div class="vocab-list" style="margin-top:10px">${day.vocab.map(v => `<div><b>${esc(v.word)}</b> <span class="small muted"><i>${esc(v.pos)}</i></span>
+          <button class="speak" data-say="${esc(v.word)}" style="width:26px;height:26px;font-size:.75rem">🔊</button><br>
+          <span style="color:var(--primary)">${esc(v.vi)}</span><div class="small muted">${esc(v.ex)}</div></div>`).join('')}</div>
+      </div>`;
+    el.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
+    el.querySelectorAll('[data-say]').forEach(b => b.onclick = () => App.speak(b.dataset.say));
+    document.getElementById('startExam').onclick = () => go(day.date + '-exam');
+    const add = document.getElementById('addSrs');
+    if (!add.disabled) add.onclick = () => {
+      const n = Daily.addToSrs(day.vocab.map(v => ({ key: 'pr:' + v.word.toLowerCase(), w: v.word, pos: v.pos, vi: v.vi, ex: v.ex })), day.date);
+      add.textContent = `✔ Đã thêm ${n} từ – ôn ở tab Từ vựng`; add.disabled = true; add.classList.remove('primary');
+    };
+  }
+
+  function statsHtml() {
+    const t = Store.get('p5topics', {});
+    const names = (INDEX.length && window.DAILY_DATA && DAILY_DATA.practice && Object.values(DAILY_DATA.practice)[0].topics) || {};
+    const rows = Object.entries(t).filter(([, v]) => v.t).map(([k, v]) => ({ k, v, pct: Math.round(v.c / v.t * 100) })).sort((a, b) => a.pct - b.pct);
+    if (!rows.length) return `<div class="card"><h3 style="margin:0 0 6px">📊 Dạng Part 5 bạn hay sai</h3><p class="small muted" style="margin:0">Làm Part 5 vài ngày, bảng này sẽ cho biết dạng nào cần ôn lại lý thuyết ở tab Ngữ pháp.</p></div>`;
+    const weak = rows.filter(r => r.v.t >= 5 && r.pct < 70);
+    return `<div class="card"><h3 style="margin:0 0 8px">📊 Dạng Part 5 bạn hay sai <span class="small muted">(mọi ngày cộng lại)</span></h3>
+      ${rows.map(r => `<div class="topic-row"><span>${esc(names[r.k] || r.k)}</span>
+        <div class="bar"><div style="width:${r.pct}%;background:${r.pct >= 85 ? 'var(--ok)' : r.pct >= 70 ? 'var(--primary)' : 'var(--bad)'}"></div></div>
+        <span class="small"><b>${r.pct}%</b> · ${r.v.c}/${r.v.t}</span></div>`).join('')}
+      ${weak.length ? `<div class="note" style="margin-top:10px">👉 Nên ôn lại: ${weak.map(r => `<b>${esc(names[r.k] || r.k)}</b>`).join(', ')} ở <a href="grammar.html">tab Ngữ pháp</a>.</div>` : ''}</div>`;
+  }
+
+  /* ---------- practice one section (instant feedback) ---------- */
+  function renderSection(day, sec) {
+    const el = document.getElementById('detail');
+    if (!sec) { current = null; return renderOverview(day); }
+    const target = targetSec(sec);
+    const i = day.sections.indexOf(sec), next = day.sections[i + 1], prev = day.sections[i - 1];
+    el.innerHTML = `
+      <div class="card row">
+        <div><b>${PART_ICON[sec.part]} Part ${sec.part} · ${PART_NAME[sec.part]}</b><br><span class="small muted">${Daily.fmtDay(day.date)} · ${countQ(sec)} câu</span></div>
+        <div class="spacer"></div>
+        <div style="text-align:right"><span class="timer" id="timer">00:00</span><br><span class="small muted">mục tiêu ${fmtTime(target)}</span></div>
+        <button class="btn sm" id="resetTimer" title="Bấm giờ lại">↺</button>
+      </div>
+      <div id="blocks"></div>
+      <div class="row" style="margin-top:12px">
+        ${prev ? `<button class="btn" data-go="${prev.id}">← Part ${prev.part}</button>` : `<button class="btn" data-go="">← Tổng quan</button>`}<div class="spacer"></div>
+        ${next ? `<button class="btn primary" data-go="${next.id}">Part ${next.part} →</button>` : `<button class="btn primary" data-go="">Xong · về tổng quan</button>`}
+      </div>`;
+    let secs = 0;
+    const tEl = document.getElementById('timer');
+    const tick = () => { secs++; tEl.textContent = fmtTime(secs); tEl.classList.toggle('low', secs > target); };
+    timerId = setInterval(tick, 1000);
+    document.getElementById('resetTimer').onclick = () => { secs = -1; tick(); };
+    el.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go || null));
+
+    const blocks = document.getElementById('blocks');
+    const groups = sec.part === 5 ? [{ qs: p5Questions(day, sec) }]
+      : sec.passages.map((p, j) => ({ p, qs: passQuestions(day, sec.part, j, p) }));
+    const res = groups.map(() => null);
+    groups.forEach((g, j) => {
+      const box = document.createElement('div');
+      if (g.p) {
+        box.innerHTML = `<h3 class="part-title">${esc(g.p.title)}${g.p.type && g.p.type !== 'single' ? ` <span class="badge">${g.p.type === 'double' ? 'Đoạn đôi' : 'Đoạn ba'}</span>` : ''}</h3>
+          <div class="reading-layout"><div class="passage-col">${passageHtml(g.p.texts || [{ label: g.p.label, paragraphs: g.p.paragraphs }], sec.part)}</div><div class="quiz"></div></div>`;
+      } else box.innerHTML = '<div class="quiz"></div>';
+      blocks.appendChild(box);
+      App.renderQuiz(box.querySelector('.quiz'), g.qs, {
+        instant: true, onAnswer,
+        onFinish: (c, t) => {
+          res[j] = [c, t];
+          if (res.every(Boolean)) { clearInterval(timerId); saveScore(sec.id, res.reduce((a, r) => a + r[0], 0), res.reduce((a, r) => a + r[1], 0)); }
+        }
+      });
+    });
+  }
+
+  /* ---------- the whole set as a timed test ---------- */
+  function renderExam(day) {
+    const el = document.getElementById('detail');
+    const total = day.sections.reduce((n, s) => n + targetSec(s), 0);
+    el.innerHTML = `
+      <div class="examhead"><b>⏱️ Thi thử ${short(day.date)}</b><span class="timer" id="timer">${fmtTime(total)}</span>
+        <span class="small muted" id="examInfo">Part 5 → 6 → 7, không xem đáp án đến khi nộp</span><div class="spacer"></div>
+        <button class="btn" id="quitExam">Thoát</button><button class="btn primary" id="submitExam">Nộp bài</button></div>
+      <div id="result"></div>
+      <div id="exam"></div>`;
+    const exam = document.getElementById('exam');
+    const submits = [], results = {};
+    let groupsLeft = 0;
+    day.sections.forEach(sec => {
+      const h = document.createElement('h2');
+      h.className = 'part-title';
+      h.textContent = `${PART_ICON[sec.part]} Part ${sec.part} · ${PART_NAME[sec.part]}`;
+      exam.appendChild(h);
+      const groups = sec.part === 5 ? [{ qs: p5Questions(day, sec) }]
+        : sec.passages.map((p, j) => ({ p, qs: passQuestions(day, sec.part, j, p) }));
+      results[sec.part] = [0, 0];
+      groups.forEach(g => {
+        groupsLeft++;
+        const box = document.createElement('div');
+        box.innerHTML = g.p ? `<div class="reading-layout" style="margin-bottom:16px"><div class="passage-col">${passageHtml(g.p.texts || [{ label: g.p.label, paragraphs: g.p.paragraphs }], sec.part)}</div><div class="quiz"></div></div>` : '<div class="quiz"></div>';
+        exam.appendChild(box);
+        App.renderQuiz(box.querySelector('.quiz'), g.qs, {
+          instant: false, onAnswer,
+          registerSubmit: f => submits.push(f),
+          onFinish: (c, t) => { results[sec.part][0] += c; results[sec.part][1] += t; if (--groupsLeft === 0) done(); }
+        });
+      });
+    });
+    let left = total, used = 0, submitted = false;
+    const tEl = document.getElementById('timer');
+    timerId = setInterval(() => {
+      left--; used++;
+      tEl.textContent = left >= 0 ? fmtTime(left) : '-' + fmtTime(-left);
+      tEl.classList.toggle('low', left < 60);
+      if (left === 0) document.getElementById('examInfo').innerHTML = '<b style="color:var(--bad)">Hết giờ mục tiêu!</b> Làm nốt rồi nộp (thời gian vượt sẽ được ghi lại).';
+    }, 1000);
+    document.getElementById('submitExam').onclick = () => {
+      if (submitted) return;
+      if (!confirm('Nộp bài và xem kết quả?')) return;
+      submitted = true;
+      clearInterval(timerId);
+      submits.forEach(f => f());
+    };
+    document.getElementById('quitExam').onclick = () => { if (submitted || confirm('Thoát bài thi? Bài làm sẽ không được lưu.')) go(null); };
+
+    function done() {
+      document.getElementById('submitExam').disabled = true;
+      let c = 0, t = 0;
+      Object.values(results).forEach(([a, b]) => { c += a; t += b; });
+      const pct = Math.round(c / t * 100);
+      day.sections.forEach(s => saveScore(s.id, results[s.part][0], results[s.part][1]));
+      const h = Store.get('prHistory', []);
+      h.push({ date: day.date, at: Date.now(), c, t, sec: used, parts: results });
+      Store.set('prHistory', h);
+      const over = used > total;
+      document.getElementById('result').innerHTML = `<div class="card">
+        <h2 style="margin:0 0 6px">Kết quả: ${c}/${t} (${pct}%)</h2>
+        <p style="margin:0 0 6px">${[5, 6, 7].map(p => `Part ${p}: <b>${results[p][0]}/${results[p][1]}</b>`).join(' · ')}</p>
+        <p style="margin:0 0 6px">Thời gian: <b>${fmtTime(used)}</b> / mục tiêu ${fmtTime(total)} ${over ? '⚠️ <span style="color:var(--bad)">chậm hơn tốc độ cần cho đề thật – luyện thêm đọc nhanh Part 7</span>' : '✅ kịp tốc độ đề thật'}</p>
+        <p class="small muted" style="margin:0">Ước lượng Reading nếu giữ phong độ này ở đề thật (rất thô): <b>${estimate(pct)}</b>. Cuộn xuống xem giải thích từng câu; câu sai đã vào <a href="test.html#wrong">Sổ lỗi sai</a>.</p>
+        <div class="row" style="margin-top:10px"><button class="btn" id="again">Làm lại</button><button class="btn primary" id="back">Về tổng quan</button></div></div>`;
+      document.getElementById('again').onclick = () => render();
+      document.getElementById('back').onclick = () => go(null);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }
+  function estimate(pct) {
+    return pct >= 95 ? '470–495' : pct >= 88 ? '430–470' : pct >= 80 ? '395–430' : pct >= 70 ? '345–395'
+      : pct >= 60 ? '295–345' : pct >= 50 ? '250–295' : '< 250';
+  }
+
+  /* ---------- start ---------- */
+  const startDate = current ? current.slice(0, 10) : undefined;
+  picker = INDEX.length ? Daily.dayPicker({
+    el: document.getElementById('dayPick'), dates: INDEX.map(x => x.date), storeKey: 'prDay',
+    initial: startDate && INDEX.find(x => x.date === startDate) ? startDate : undefined,
+    progress: date => { const s = scores(); const d = INDEX.find(x => x.date === date); return d ? d.sections.filter(x => s[x.id]).length + '/3' : ''; },
+    onChange: () => go(null)
+  }) : null;
+  renderList();
+  render();
+})();
+</script>
+</body>
+</html>

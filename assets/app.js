@@ -43,6 +43,7 @@
     ['vocab.html', '📚 Từ vựng'],
     ['grammar.html', '✏️ Ngữ pháp'],
     ['reading.html', '📖 Part 6 & 7'],
+    ['practice.html', '🎯 Luyện đề'],
     ['stories.html', '📰 Đọc mở rộng'],
     ['daily-writing.html', '🖊️ Viết mỗi ngày'],
     ['speaking.html', '🗣️ Speaking'],
@@ -57,8 +58,10 @@
     header.innerHTML = `<div class="topbar-inner">
       <a class="brand" href="index.html">TOEIC <span>800+</span></a>
       <span class="nav-current">${cur ? cur[1] : ''}</span>
-      <nav class="nav" id="mainNav">${NAV.map(([href, label]) =>
-        `<a href="${href}" class="${href === here ? 'active' : ''}">${label}</a>`).join('')}</nav>
+      <nav class="nav" id="mainNav">${NAV.map(([href, label]) => {
+        const sp = label.indexOf(' ');   // "📚 Từ vựng" -> icon + text, so the icon can be hidden on medium screens
+        return `<a href="${href}" class="${href === here ? 'active' : ''}"><span class="ni">${label.slice(0, sp)} </span>${label.slice(sp + 1)}</a>`;
+      }).join('')}</nav>
       <button class="theme-btn" title="Đổi giao diện sáng/tối" id="themeBtn">🌓</button>
       <button class="menu-btn" id="menuBtn" aria-label="Mở menu" aria-expanded="false" aria-controls="mainNav">☰</button>
     </div>`;

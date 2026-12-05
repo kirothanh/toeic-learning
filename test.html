@@ -124,12 +124,20 @@
   function wrong() {
     const w = Store.get('wrong', {});
     const ids = Object.keys(w);
-    const gq = P5.filter(q => w[q.id]).sort((a, b) => (w[b.id].n || 1) - (w[a.id].n || 1));
+    // questions from the daily practice sets (practice.html) are stored as snapshots in wrongQ
+    const snap = Store.get('wrongQ', {});
+    Object.keys(snap).forEach(id => { if (!w[id]) delete snap[id]; });
+    Store.set('wrongQ', snap);
+    const dq = Object.entries(snap).filter(([, s]) => s.kind === 'p5').map(([id, s]) => ({ id, q: s.q, o: s.o, a: s.a, e: s.e, topic: s.pre }));
+    const gq = P5.filter(q => w[q.id]).concat(dq).sort((a, b) => (w[b.id].n || 1) - (w[a.id].n || 1));
     const byPassage = PASS.map(p => ({ p, n: p.questions.filter(q => w[q.id]).length })).filter(x => x.n);
+    const dp = {};
+    Object.values(snap).filter(s => s.kind === 'pass').forEach(s => { const k = s.link + '|' + s.title; dp[k] = dp[k] || { s, n: 0 }; dp[k].n++; });
+    Object.values(dp).forEach(({ s, n }) => byPassage.push({ p: { id: s.link, title: `🎯 Part ${s.part}: ${s.title}`, href: 'practice.html#' + s.link }, n }));
     content.innerHTML = `<div class="card">
       <p>Câu làm sai ở mọi trang sẽ vào đây. Một câu được <b>gỡ khỏi sổ khi bạn làm đúng 2 lần liên tiếp</b>. Hãy làm sổ này 2–3 lần/tuần.</p>
       <div class="row"><span class="badge bad">${ids.length} câu</span><div class="spacer"></div><button class="btn sm" id="clear">Xóa sổ</button></div></div>
-      ${byPassage.length ? `<div class="card"><h3>📖 Part 6/7 cần làm lại</h3><ul>${byPassage.map(x => `<li><a href="reading.html#${x.p.id}">${esc(x.p.title)}</a> – sai ${x.n} câu</li>`).join('')}</ul></div>` : ''}
+      ${byPassage.length ? `<div class="card"><h3>📖 Part 6/7 cần làm lại</h3><ul>${byPassage.map(x => `<li><a href="${x.p.href || 'reading.html#' + x.p.id}">${esc(x.p.title)}</a> – sai ${x.n} câu</li>`).join('')}</ul></div>` : ''}
       ${gq.length ? `<h3>✏️ Part 5 (${gq.length} câu – câu sai nhiều lần ở trên)</h3><div id="wq"></div>` : ''}
       ${!ids.length ? '<div class="card">🎉 Sổ lỗi sai đang trống. Làm thêm bài tập nhé!</div>' : ''}`;
     if (gq.length) App.renderQuiz(document.getElementById('wq'), gq.map(q => Object.assign({}, q, { pre: `${esc(q.topic)} · sai ${w[q.id].n || 1} lần` })), { instant: true });

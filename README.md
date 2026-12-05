@@ -17,6 +17,7 @@ Tiến độ được lưu trong trình duyệt (localStorage). Muốn chuyển 
 | `grammar.html` | **14 chủ đề ngữ pháp Part 5**, lý thuyết ngắn + **229 câu** có giải thích tiếng Việt |
 | `reading.html` | Chiến thuật & phân bổ thời gian, **6 đoạn Part 6** + **12 bài Part 7** (đơn, chuỗi tin nhắn, chat, đoạn đôi, đoạn ba), có bấm giờ |
 | `stories.html` | **Đọc mở rộng**: mỗi ngày 5 bài đọc mới ở nhiều lĩnh vực (4 bài B2 + 1 bài C1), từ mới in đậm bấm để xem nghĩa, bảng từ (IPA, định nghĩa kiểu Cambridge, nghĩa Việt, từ đồng nghĩa), 4 câu đọc hiểu + 4 câu điền từ, nút đưa từ vào SRS. Bài mới được tạo tự động lúc 0h mỗi đêm |
+| `practice.html` | **Luyện đề mỗi ngày**: mỗi đêm một bộ đúng format TOEIC (30 câu Part 5, 2 đoạn Part 6, 3 bài Part 7 có đoạn đôi/ba), luyện từng phần có đáp án ngay hoặc thi thử bấm giờ, thống kê dạng Part 5 hay sai, câu sai vào Sổ lỗi sai |
 | `daily-writing.html` | **Viết mỗi ngày**: 3 bài viết mẫu mỗi ngày (email, nghị luận, kể chuyện…), cụm liên kết tô màu theo chức năng kèm cách dùng và dấu câu, phần "vì sao bài mạch lạc", bài tập chọn từ nối và nối câu, ô tự viết có tự tích cụm đã dùng và nút nhờ AI chấm |
 | `speaking.html` | **Speaking**: 5 hội thoại mỗi ngày (2 ngắn, 2 vừa, 1 dài), cụm giao tiếp hay dùng in đậm, nghe hai giọng, shadowing, nhập vai có nhận diện giọng nói, Việt → Anh, ghi âm, bài tập tình huống |
 | `writing.html` | Lý thuyết TOEIC Writing, 30 câu sắp xếp, 20 câu viết theo từ khóa, 24 câu sửa lỗi, 6 email, 6 essay (có bài mẫu/dàn ý), nhật ký từ vựng, nút **"Copy để nhờ AI chấm"** |

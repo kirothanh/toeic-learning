@@ -27,7 +27,7 @@
 <body>
 <main>
   <h1 class="page-title">🔁 Ôn tập: từ hay quên & dạng câu hay sai</h1>
-  <p class="subtitle">Mỗi đêm một bài đọc dùng lại đúng những từ bạn bấm <b>Quên/Khó</b> khi lật thẻ và từ vừa thêm vào SRS từ các bài đọc (tối đa 25 từ, từ quên nhiều nhất trước). Đọc xong chấm lại từng từ, kết quả tính luôn vào SRS.<br>🎯 Hôm nào bạn làm <a href="practice.html">Luyện đề</a> có câu Part 5/6 sai, đêm đó có thêm <b>7 câu luyện đúng dạng bạn hay sai</b>.</p>
+  <p class="subtitle">Mỗi đêm một bài đọc dùng lại đúng những từ bạn bấm <b>Quên/Khó</b> khi lật thẻ và từ vừa thêm vào SRS từ các bài đọc (tối đa 25 từ, từ quên nhiều nhất trước). Đọc xong chấm lại từng từ, kết quả tính luôn vào SRS.<br>🎯 Hôm nào bạn làm <a href="practice.html">Luyện đề</a> có câu Part 5/6 sai, đêm đó có thêm <b>7 câu luyện cho mỗi dạng ngữ pháp bạn làm sai</b>.</p>
   <div class="layout-side">
     <div>
       <div id="dayPick"></div>
@@ -72,7 +72,7 @@
       el: document.getElementById('list'), index: dayIndex(), listKey: 'items', current,
       overviewLabel: '📋 Tổng quan · từ cần ôn',
       label: s => s.type === 'drill'
-        ? `🎯 ${s.n} câu luyện dạng hay sai<br><span class="small muted">${esc(s.topics.join(' · '))}</span>`
+        ? `🎯 Luyện ${s.topics.length} dạng hay sai (${s.n} câu)<br><span class="small muted">${esc(s.topics.join(' · '))}</span>`
         : `📖 ${esc(s.title)}<br><span class="small muted">${s.n} từ ôn · ${esc(s.genre)}</span>`,
       isDone: id => m[id] ? `<span class="badge ok">✔</span>` : '',
       onGo: go
@@ -108,7 +108,7 @@
       pronoun: 'Đại từ', relative: 'Mệnh đề quan hệ', comparison: 'So sánh', vocabulary: 'Từ vựng & collocation' };
     const rows = Object.entries(ts).filter(([, s]) => s.t).map(([k, s]) => ({ k, c: s.c, t: s.t, p: Math.round(s.c / s.t * 100) })).sort((a, b) => a.p - b.p);
     const statsCard = `<div class="card"><h3 style="margin:0 0 6px">🎯 Dạng Part 5 & 6 bạn hay sai</h3>
-      <p class="small" style="margin:0 0 8px">${pending ? `Đã ghi <b>${pending} câu sai mới</b>: đêm nay sẽ có 7 câu luyện đúng các dạng này${R.token() ? '' : ' (cần cài token để gửi lên)'}.`
+      <p class="small" style="margin:0 0 8px">${pending ? `Đã ghi <b>${pending} câu sai mới</b>: đêm nay mỗi dạng sai sẽ có 7 câu luyện${R.token() ? '' : ' (cần cài token để gửi lên)'}.`
         : 'Chưa có câu sai mới kể từ bộ luyện gần nhất. Làm <a href="practice.html">Luyện đề</a> hôm nay; câu nào sai sẽ thành bài luyện đêm nay.'}</p>
       ${rows.length ? rows.map(r => `<div class="row" style="gap:8px;margin:3px 0"><span style="width:170px">${esc(NAMES[r.k] || r.k)}</span>
         <span style="flex:1;height:9px;border-radius:99px;background:var(--surface-2);overflow:hidden"><span style="display:block;height:100%;width:${r.p}%;background:${r.p < 60 ? 'var(--bad)' : r.p < 80 ? 'var(--warn)' : 'var(--ok)'}"></span></span>
@@ -121,10 +121,10 @@
       ${latest ? latestDay.items.map(it => `<button class="card scard" data-go="${it.id}" style="text-align:left;width:100%;cursor:pointer;font:inherit;color:inherit">
         <span class="badge pri">Mới nhất · ${Daily.fmtDay(latestDay.date)}</span>
         ${it.type === 'drill'
-          ? `<h2 style="margin:8px 0 4px">🎯 ${it.n} câu luyện dạng bạn hay sai</h2><span class="small muted">từ ${it.wrong} câu sai · ${esc(it.topics.join(' · '))}`
+          ? `<h2 style="margin:8px 0 4px">🎯 Luyện ${it.topics.length} dạng bạn hay sai · ${it.n} câu</h2><span class="small muted">từ ${it.wrong} câu sai · ${esc(it.topics.join(' · '))}`
           : `<h2 style="margin:8px 0 4px">📖 ${esc(it.title)}</h2><span class="small muted">${it.n} từ ôn · ${esc(it.genre)}`}
         ${doneMap()[it.id] ? ' · ✔ đã làm' : ''}</span></button>`).join('')
-        : `<div class="card">Chưa có bài ôn nào. Bài đọc được tạo lúc 0h khi danh sách có từ 5 từ trở lên; bộ 7 câu được tạo khi hôm trước bạn có câu Part 5/6 sai (cần cài token để đồng bộ).</div>`}
+        : `<div class="card">Chưa có bài ôn nào. Bài đọc được tạo lúc 0h khi danh sách có từ 5 từ trở lên; bộ luyện (7 câu mỗi dạng sai) được tạo khi hôm trước bạn có câu Part 5/6 sai (cần cài token để đồng bộ).</div>`}
       ${statsCard}
       <div class="card">
         <div class="row"><h3 style="margin:0">📋 Từ cần ôn trong máy này (${list.length})</h3><div class="spacer"></div>
@@ -262,39 +262,58 @@
 
   function renderDrill(day) {
     const el = document.getElementById('detail'), d = day.drill, T = day.topics || {};
-    const ms = d.mistakes.map(m => {
+    const name = t => T[t] || t;
+    const order = [];
+    d.questions.forEach(q => { if (!order.includes(q.topic)) order.push(q.topic); });
+    const tipOf = t => (d.tips.find(x => x.topic === t) || {}).text || '';
+    const mistakeHtml = m => {
       const o = m.o || [], ch = typeof m.chosen === 'number' ? o[m.chosen] : null;
-      return `<li style="margin-bottom:6px"><span class="badge">${esc(T[m.topic] || m.topic)}</span> <span class="small muted">Part ${m.part === 6 ? 6 : 5}</span><br>
-        ${esc(m.q).replace('____', '<b>____</b>')}<br><span class="small">${ch != null ? `Bạn chọn <span style="color:var(--bad)">✘ ${esc(ch)}</span> · ` : ''}Đáp án <span style="color:var(--ok)">✔ ${esc(o[m.a] || '')}</span></span></li>`;
-    }).join('');
+      return `<li style="margin-bottom:6px"><span class="small muted">Part ${m.part === 6 ? 6 : 5}</span> ${esc(m.q).replace('____', '<b>____</b>')}<br>
+        <span class="small">${ch != null ? `Bạn chọn <span style="color:var(--bad)">✘ ${esc(ch)}</span> · ` : ''}Đáp án <span style="color:var(--ok)">✔ ${esc(o[m.a] || '')}</span></span></li>`;
+    };
     el.innerHTML = `
       <div class="card">
         <div class="row"><span class="badge pri">🎯 Luyện điểm yếu</span><span class="small muted">${Daily.fmtDay(day.date)}</span></div>
-        <h2 style="margin:10px 0 6px">${d.questions.length} câu luyện đúng dạng bạn hay sai</h2>
-        <details><summary class="small" style="cursor:pointer">📌 Xem lại ${d.mistakes.length} câu bạn đã sai</summary><ol class="small" style="margin:8px 0 0;padding-left:20px">${ms}</ol></details>
+        <h2 style="margin:10px 0 6px">${order.length} dạng bạn làm sai · ${d.questions.length} câu luyện</h2>
+        <p class="small muted" style="margin:0 0 8px">Mỗi dạng: xem lại câu đã sai → đọc quy tắc → làm 7 câu. Câu nào lại sai sẽ quay lại trong bộ luyện ngày mai.</p>
+        <div class="row" style="gap:6px">${order.map((t, i) => `<a class="btn sm" href="#" data-jump="${i}">${esc(name(t))} <span class="small muted" data-prog="${i}">0/${d.questions.filter(q => q.topic === t).length}</span></a>`).join('')}</div>
       </div>
-      <div class="card"><h3 style="margin:0 0 6px">📖 Nhắc nhanh lý thuyết</h3>
-        ${d.tips.map(t => `<p style="margin:0 0 8px"><span class="badge">${esc(T[t.topic] || t.topic)}</span> ${esc(t.text)}</p>`).join('')}
-        <p class="small muted" style="margin:0">Cần ôn kỹ hơn? Xem lý thuyết từng dạng ở <a href="grammar.html">tab Ngữ pháp</a>.</p></div>
-      <div class="card"><div id="drillQ"></div></div>`;
-    const raws = d.questions.map((q, i) => App.shuffleOptions(Object.assign({}, q, { id: `rv:${day.date}:${i}` })));
-    App.renderQuiz(document.getElementById('drillQ'), raws.map((q, i) => ({
-      id: q.id, num: i + 1, raw: q, topic: q.topic,
-      q: esc(q.q).replace('____', '<span class="gap">&nbsp;</span>'), o: q.o.map(esc), a: q.a,
-      e: `<span class="badge">${esc(T[q.topic] || q.topic)}</span> ${esc(q.e)}`
-    })), {
-      instant: true,
-      onAnswer(q, ok, chosen) {
-        // wrong again -> part of tomorrow's drill, and into the wrong-answer notebook
-        App.Review.answer({ key: q.id, topic: q.topic, part: 'drill', q: q.raw.q, o: q.raw.o, a: q.raw.a, chosen }, ok);
-        const w = Store.get('wrongQ', {});
-        if (!ok) { w[q.id] = { kind: 'p5', q: q.q, o: q.o, a: q.a, e: q.e, pre: `${T[q.topic] || q.topic} · Ôn từ ${day.date.slice(8)}/${day.date.slice(5, 7)}` }; Store.set('wrongQ', w); }
-      },
-      onFinish() {
-        const m = doneMap(); m[d.id || day.date + '-drill'] = Date.now(); Store.set('rvDone', m);
-        if (picker) picker.refresh();
-        renderList();
-      }
+      ${order.map((t, i) => {
+        const ms = d.mistakes.filter(m => m.topic === t);
+        return `<div class="card" id="grp${i}">
+          <h3 style="margin:0 0 6px">${i + 1}. ${esc(name(t))}</h3>
+          ${ms.length ? `<details><summary class="small" style="cursor:pointer">📌 Xem lại ${ms.length} câu bạn đã sai ở dạng này</summary><ul class="small" style="margin:8px 0 0;padding-left:20px">${ms.map(mistakeHtml).join('')}</ul></details>` : ''}
+          ${tipOf(t) ? `<div class="note" style="margin:8px 0">📖 ${esc(tipOf(t))}</div>` : ''}
+          <div data-quiz="${i}"></div>
+        </div>`;
+      }).join('')}
+      <p class="small muted">Cần ôn kỹ hơn? Xem lý thuyết từng dạng ở <a href="grammar.html">tab Ngữ pháp</a>.</p>`;
+    el.querySelectorAll('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById('grp' + a.dataset.jump).scrollIntoView({ behavior: 'smooth' }); });
+    let finished = 0;
+    order.forEach((t, gi) => {
+      const qs = d.questions.map((q, i) => ({ q, i })).filter(x => x.q.topic === t);
+      const progEl = el.querySelector(`[data-prog="${gi}"]`);
+      let answered = 0;
+      App.renderQuiz(el.querySelector(`[data-quiz="${gi}"]`), qs.map(({ q, i }, k) => {
+        const r = App.shuffleOptions(Object.assign({}, q, { id: `rv:${day.date}:${i}` }));
+        return { id: r.id, num: k + 1, raw: r, topic: r.topic,
+          q: esc(r.q).replace('____', '<span class="gap">&nbsp;</span>'), o: r.o.map(esc), a: r.a, e: esc(r.e) };
+      }), {
+        instant: true,
+        onAnswer(q, ok, chosen) {
+          progEl.textContent = `${++answered}/${qs.length}`;
+          // wrong again -> part of tomorrow's drill, and into the wrong-answer notebook
+          App.Review.answer({ key: q.id, topic: q.topic, part: 'drill', q: q.raw.q, o: q.raw.o, a: q.raw.a, chosen }, ok);
+          const w = Store.get('wrongQ', {});
+          if (!ok) { w[q.id] = { kind: 'p5', q: q.q, o: q.o, a: q.a, e: q.e, pre: `${name(q.topic)} · Ôn tập ${day.date.slice(8)}/${day.date.slice(5, 7)}` }; Store.set('wrongQ', w); }
+        },
+        onFinish() {
+          if (++finished < order.length) return;
+          const m = doneMap(); m[day.date + '-drill'] = Date.now(); Store.set('rvDone', m);
+          if (picker) picker.refresh();
+          renderList();
+        }
+      });
     });
   }
 

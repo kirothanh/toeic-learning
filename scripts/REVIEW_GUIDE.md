@@ -4,7 +4,7 @@ This file is the full brief for the scheduled task that writes the daily content
 (`review.html`). A day can have two parts, each written only when there is material for it:
 
 - **Story**: one reading text with the learner's hard words (5+ words in the list).
-- **Drill**: 7 Part 5-style questions on the question types the learner got wrong in Part 5/6 since the
+- **Drill**: 7 Part 5-style questions **for each question type** the learner got wrong in Part 5/6 since the
   last drill (1+ new mistakes). No mistakes (the learner didn't practise, or got everything right) = no drill.
 
 The story The text re-uses the words the learner keeps forgetting (rated *Quên* or
@@ -28,7 +28,7 @@ The learner is Vietnamese, TOEIC ~600 aiming for 800+.
 4. Run `python3 scripts/review.py validate data/review/json/DATE.json`. Fix every ERROR until it prints `OK`.
 5. Run `python3 scripts/review.py build` (it must exit 0).
 6. Re-read as an editor: each review word used in the sense given by its `vi`, natural English, the meaning
-   guessable from context, fill-in answers correct, Vietnamese natural. **Solve the 7 drill questions
+   guessable from context, fill-in answers correct, Vietnamese natural. **Solve every drill question
    yourself as a strict test-taker** without looking at `a`: exactly one option correct, the other three
    clearly wrong, explanation matching.
 7. Commit only `data/review/json/DATE.json`, `data/review/DATE.js` and `data/review/index.js` (never
@@ -64,14 +64,15 @@ The goal: the learner masters the Part 5 question types they keep missing (Part 
 count too). Look at *why* each mistake happened (e.g. chose a noun where an adverb was needed, used "to V"
 after "look forward to") and test exactly that trap again in new sentences.
 
-- `questions`: exactly **7** Part 5-style questions in **new TOEIC business sentences** (never reuse a
-  sentence from `mistakes`). Each: `q` with exactly one `____`, `o` = 4 options, `a` = index of the correct
-  option (0-3; spread answers, at most 3 on the same letter), `topic` (one of the topics in `mistakes`:
+- `questions`: exactly **7 questions for every topic in `mistakes`** (3 topics wrong = 21 questions), grouped
+  by topic in the list, Part 5-style, in **new TOEIC business sentences** (never reuse a sentence from
+  `mistakes`). Within a topic, vary the sub-rule and the sentence pattern, starting with the exact trap
+  the learner fell for. Each: `q` with exactly one `____`, `o` = 4 options, `a` = index of the correct
+  option (0-3; within each topic at most 3 of the 7 on the same letter), `topic` (one of the topics in `mistakes`:
   `wordform`, `verb`, `verbform`, `preposition`, `conjunction`, `pronoun`, `relative`, `comparison`,
   `vocabulary`), `e` = short Vietnamese explanation: the clue in the sentence, the rule, and why the
   learner's kind of wrong choice fails. Never refer to option letters (options are shuffled).
-- Use only topics that appear in `mistakes`, give every one of them at least one question, and follow the
-  suggested split from `context` (more questions for the topics missed most).
+- Use only topics that appear in `mistakes`, each with exactly 7 questions (`context` lists them).
 - Make the distractors the same kind of trap the learner fell for (other word forms of the same root,
   to V vs V-ing, similar prepositions…), so the drill trains the exact weakness.
 - `tips`: one short rule per topic used (`topic`, `text` in Vietnamese, 20-450 characters): the rule plus

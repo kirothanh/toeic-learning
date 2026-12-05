@@ -27,7 +27,7 @@ from practice import TOPICS
 QUEUE = ROOT / "data" / "review" / "queue.json"
 MAX_WORDS = 25
 MIN_WORDS = 5
-DRILL_N = 7
+PER_TOPIC = 7   # the learner asked for 7 questions for every question type they got wrong
 GENRES = {"Short story", "News article", "Explainer", "Opinion", "Diary", "Letter"}
 VN = timezone(timedelta(hours=7))
 LETTER_REF = re.compile(r"\(([ABCD])\)|\b(?:đáp án|phương án|câu|option)\s+[ABCD]\b", re.I)
@@ -99,17 +99,9 @@ class Review(Kind):
         return total
 
     def plan(self, mistakes):
-        """Suggested topics for the 7 questions: every mistaken topic gets one, the rest by mistake count,
-        ties broken by the learner's overall error rate."""
+        """7 questions for every topic the learner got wrong, most-missed topics first."""
         cnt = Counter(m["topic"] for m in mistakes)
-        st = self.stats()
-        err = {t: 1 - s["c"] / s["t"] for t, s in st.items() if s["t"]}
-        order = sorted(cnt, key=lambda t: (-cnt[t], -err.get(t, 0)))[:DRILL_N]
-        alloc = {t: 1 for t in order}
-        while sum(alloc.values()) < DRILL_N:
-            t = max(order, key=lambda t: (cnt[t] / alloc[t], err.get(t, 0)))
-            alloc[t] += 1
-        return alloc
+        return {t: PER_TOPIC for t in sorted(cnt, key=lambda t: -cnt[t])}
 
     # ---------- validation ----------
     def check_header(self, data, path_name, E):
@@ -217,10 +209,10 @@ class Review(Kind):
         if not isinstance(d.get("cutoff"), int):
             E(f"{P}: cutoff must be the time (ms) of the newest mistake (use `start`)")
         qs = d.get("questions")
-        if not isinstance(qs, list) or len(qs) != DRILL_N:
-            E(f"{P}: needs exactly {DRILL_N} questions")
+        if not isinstance(qs, list) or not qs:
+            E(f"{P}: questions must be a non-empty list")
             qs = []
-        letters = Counter()
+        letters = {}
         old = {norm(m.get("q", "")) for m in mistakes}
         for i, q in enumerate(qs, 1):
             Q = f"{P} q{i}"
@@ -234,7 +226,7 @@ class Review(Kind):
             if q.get("a") not in (0, 1, 2, 3):
                 E(f"{Q}: a must be 0-3")
             else:
-                letters["ABCD"[q["a"]]] += 1
+                letters.setdefault(q.get("topic"), Counter())["ABCD"[q["a"]]] += 1
             if q.get("topic") not in TOPICS:
                 E(f"{Q}: topic must be one of {sorted(TOPICS)}")
             e = str(q.get("e", ""))
@@ -242,15 +234,16 @@ class Review(Kind):
                 E(f"{Q}: missing e (Vietnamese explanation)")
             if LETTER_REF.search(e):
                 E(f"{Q}: the explanation must not refer to option letters (options are shuffled)")
-        if letters and max(letters.values()) > 3:
-            E(f"{P}: correct answers too often on one letter {dict(letters)}")
+        for t, c in letters.items():
+            if max(c.values()) > 3:
+                E(f"{P} {t}: correct answers too often on one letter {dict(c)} (at most 3 of 7)")
 
         need = {m.get("topic") for m in mistakes if m.get("topic") in TOPICS}
         plan = self.plan([m for m in mistakes if m.get("topic") in TOPICS]) if need else {}
         have = Counter(q.get("topic") for q in qs)
         for t in plan:
-            if not have[t]:
-                E(f"{P}: no question on '{t}' ({TOPICS[t]}), which the learner got wrong")
+            if have[t] != PER_TOPIC:
+                E(f"{P}: '{t}' ({TOPICS[t]}) needs exactly {PER_TOPIC} questions, found {have[t]}")
         for t in have:
             if t in TOPICS and t not in need:
                 E(f"{P}: '{t}' was not among the mistakes; use only these topics: {sorted(need)}")
@@ -313,8 +306,9 @@ class Review(Kind):
             print(f"- [{m['topic']}] Part {m.get('part')}: {m.get('q')} | options: {' / '.join(o)} | "
                   f"correct: {o[m['a']] if 0 <= m.get('a', -1) < len(o) else '?'} | learner chose: {ch}")
         if new:
-            print("\nSuggested topics for the 7 questions: " +
-                  ", ".join(f"{t} ({TOPICS[t]}) x{n}" for t, n in self.plan(new).items()))
+            plan = self.plan(new)
+            print(f"\nDrill: {PER_TOPIC} questions for each topic = {sum(plan.values())} questions: " +
+                  ", ".join(f"{t} ({TOPICS[t]})" for t in plan))
         st = self.stats()
         if st:
             print("\nAll-time accuracy per type (Part 5/6, all devices):")

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:27:17.652Z",
+ "updated": "2026-12-05T14:27:45.171Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -54,13 +54,28 @@
    "chosen": 0,
    "src": "2026-12-05-1",
    "t": 1796480614465
+  },
+  "pr:2026-12-05:5:14": {
+   "topic": "preposition",
+   "part": 5,
+   "q": "Applications must be submitted ____ the end of the month.",
+   "o": [
+    "until",
+    "at",
+    "on",
+    "by"
+   ],
+   "a": 3,
+   "chosen": 1,
+   "src": "2026-12-05-1",
+   "t": 1796480849560
   }
  },
  "stats": {
   "o8ikik77": {
    "wordform": {
-    "c": 3,
-    "t": 4
+    "c": 4,
+    "t": 5
    },
    "vocabulary": {
     "c": 3,
@@ -72,7 +87,7 @@
    },
    "preposition": {
     "c": 1,
-    "t": 1
+    "t": 2
    },
    "conjunction": {
     "c": 1,

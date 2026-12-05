@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:31:10.867Z",
+ "updated": "2026-12-05T14:32:26.549Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -129,29 +129,44 @@
    "chosen": 1,
    "src": "2026-12-05-1",
    "t": 1796481055200
+  },
+  "pr:2026-12-05:5:29": {
+   "topic": "vocabulary",
+   "part": 5,
+   "q": "Please keep your receipt as ____ of purchase in case you need to return the item.",
+   "o": [
+    "evidence",
+    "sign",
+    "record",
+    "proof"
+   ],
+   "a": 3,
+   "chosen": 0,
+   "src": "2026-12-05-1",
+   "t": 1796481130765
   }
  },
  "stats": {
   "o8ikik77": {
    "wordform": {
-    "c": 6,
-    "t": 7
+    "c": 7,
+    "t": 8
    },
    "vocabulary": {
-    "c": 4,
-    "t": 6
+    "c": 5,
+    "t": 8
    },
    "verb": {
-    "c": 3,
-    "t": 3
+    "c": 4,
+    "t": 4
    },
    "preposition": {
     "c": 1,
     "t": 3
    },
    "conjunction": {
-    "c": 2,
-    "t": 2
+    "c": 3,
+    "t": 3
    },
    "pronoun": {
     "c": 1,

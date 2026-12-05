@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-06",
+  "dialogues": [
+   {
+    "id": "2026-12-06-1",
+    "title": "A Dripping Tap",
+    "field": "Housing",
+    "fieldVi": "Nhà ở",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Mai gọi cho chủ nhà vì vòi nước trong bếp bị rỉ.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-06-2",
+    "title": "The Wi-Fi Keeps Dropping",
+    "field": "Technology",
+    "fieldVi": "Công nghệ",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hana nhờ nhân viên IT giúp vì Wi-Fi trong văn phòng liên tục bị mất kết nối.",
+    "lines": 8,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-06-3",
+    "title": "A Saturday at the Lake",
+    "field": "Daily life",
+    "fieldVi": "Đời sống hằng ngày",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Hai người bạn lên kế hoạch đi dã ngoại nướng thịt ở hồ vào thứ Bảy.",
+    "lines": 14,
+    "phrases": 10
+   },
+   {
+    "id": "2026-12-06-4",
+    "title": "Help with a Research Paper",
+    "field": "Education",
+    "fieldVi": "Học tập",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Một sinh viên đến phòng giáo sư vì bị bí khi viết bài nghiên cứu.",
+    "lines": 14,
+    "phrases": 10
+   },
+   {
+    "id": "2026-12-06-5",
+    "title": "Renewing a Supplier Contract",
+    "field": "Negotiation",
+    "fieldVi": "Thương lượng",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Một nhân viên mua hàng và nhà cung cấp bao bì thương lượng giá cho hợp đồng hai năm.",
+    "lines": 24,
+    "phrases": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-05",
   "dialogues": [
    {

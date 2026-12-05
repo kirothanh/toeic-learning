@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-05T13:34:48.251Z",
+ "words": {
+  "1:9": {
+   "lapses": 1,
+   "hard": 0,
+   "good": 0,
+   "added": 1796477687259,
+   "t": 1796477687259,
+   "w": "supplies",
+   "pos": "n.",
+   "vi": "đồ dùng, vật tư",
+   "def": "supply (v) cung cấp; supplier (n)",
+   "ex": "Office supplies are stored in the cabinet next to the printer."
+  },
+  "2:2": {
+   "lapses": 1,
+   "hard": 0,
+   "good": 0,
+   "added": 1796477687259,
+   "t": 1796477687259,
+   "w": "qualification",
+   "pos": "n.",
+   "vi": "bằng cấp, năng lực",
+   "def": "qualified (adj) for; qualify (v)",
+   "ex": "A degree in finance is the minimum qualification for this job."
+  },
+  "2:17": {
+   "lapses": 3,
+   "hard": 0,
+   "good": 0,
+   "added": 1796477687259,
+   "t": 1796477687259,
+   "w": "probation",
+   "pos": "n.",
+   "vi": "thời gian thử việc",
+   "def": "probationary period",
+   "ex": "New employees are on probation for three months."
+  }
+ },
+ "gone": {}
+}

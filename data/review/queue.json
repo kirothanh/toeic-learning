@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:26:03.153Z",
+ "updated": "2026-12-05T14:27:17.652Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -59,22 +59,30 @@
  "stats": {
   "o8ikik77": {
    "wordform": {
-    "c": 2,
-    "t": 3
+    "c": 3,
+    "t": 4
    },
    "vocabulary": {
-    "c": 2,
-    "t": 2
+    "c": 3,
+    "t": 3
    },
    "verb": {
-    "c": 1,
-    "t": 1
+    "c": 2,
+    "t": 2
    },
    "preposition": {
     "c": 1,
     "t": 1
    },
    "conjunction": {
+    "c": 1,
+    "t": 1
+   },
+   "pronoun": {
+    "c": 1,
+    "t": 1
+   },
+   "relative": {
     "c": 1,
     "t": 1
    }

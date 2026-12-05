@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Daily reading stories: validate, build and inspect.
 
-Source of truth:  data/stories/json/YYYY-MM-DD.json   (one file per day, 5 stories)
+Source of truth:  data/stories/json/YYYY-MM-DD.json   (one file per day, 3 stories; days before 2026-12-06 have 5)
 Generated files:  data/stories/YYYY-MM-DD.js           (loaded by stories.html)
                   data/stories/index.js                (list of days + story metadata)
 
@@ -29,6 +29,7 @@ FIELDS = {
 }
 GENRES = {"Short story", "News article", "Explainer", "Opinion", "Biography"}
 LEVELS = {"B1", "B2", "C1", "C2"}
+THREE_FROM = "2026-12-06"
 POS = {"noun", "verb", "adjective", "adverb", "phrasal verb", "idiom", "phrase", "preposition", "conjunction"}
 MARK = re.compile(r"\[\[([^\[\]|]+)(?:\|([^\[\]]+))?\]\]")
 
@@ -70,8 +71,10 @@ def validate(data, path_name="", check_reuse=True):
     if path_name and path_name != date:
         E(f"file name {path_name}.json does not match date {date}")
     stories = data.get("stories")
-    if not isinstance(stories, list) or len(stories) != 5:
-        E("there must be exactly 5 stories")
+    # from 2026-12-06 the learner asked for 3 stories a day (2 B2 + 1 C1); older days keep their 5
+    want = 5 if date < THREE_FROM else 3
+    if not isinstance(stories, list) or len(stories) != want:
+        E(f"there must be exactly {want} stories")
         return errors, warnings
     used = words_before(date) if check_reuse else set()
     today_words = set()
@@ -79,7 +82,10 @@ def validate(data, path_name="", check_reuse=True):
     if len(set(fields)) != len(fields):
         E("each story of the day needs a different field")
     levels = [s.get("level") for s in stories]
-    if levels.count("C1") + levels.count("C2") < 1:
+    if want == 3:
+        if levels[:2] != ["B2", "B2"] or levels[2] not in ("C1", "C2"):
+            E("levels must be: stories 1-2 at B2, story 3 at C1")
+    elif levels.count("C1") + levels.count("C2") < 1:
         W("no C1 'challenge' story today")
 
     for i, s in enumerate(stories, 1):

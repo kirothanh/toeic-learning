@@ -40,7 +40,8 @@
       return `<button class="side-item ${p.id === current ? 'active' : ''}" data-id="${p.id}"><span>${esc(p.title)}${p.type ? `<br><span class="small muted">${esc(p.type)}</span>` : ''}</span>${badge}</button>`;
     };
     document.getElementById('list').innerHTML =
-      `<button class="side-item ${current === 'tips' ? 'active' : ''}" data-id="tips"><span>🧭 Chiến thuật & thời gian</span></button>
+      `<a class="side-item" href="practice.html" style="text-decoration:none;color:inherit"><span>✏️ Part 5 mỗi ngày (30 câu mới)<br><span class="small muted">ở tab 🎯 Luyện đề</span></span></a>
+       <button class="side-item ${current === 'tips' ? 'active' : ''}" data-id="tips"><span>🧭 Chiến thuật & thời gian</span></button>
        <div class="small muted" style="margin:8px 4px 2px"><b>PART 6</b> – Điền vào đoạn văn</div>${PART6.map(item).join('')}
        <div class="small muted" style="margin:8px 4px 2px"><b>PART 7</b> – Đọc hiểu</div>${PART7.map(item).join('')}`;
     document.querySelectorAll('#list [data-id]').forEach(b => b.onclick = () => {
@@ -57,7 +58,8 @@
     renderList();
     const el = document.getElementById('detail');
     if (current === 'tips') {
-      el.innerHTML = `<div class="card">${READING_TIPS}</div>`;
+      el.innerHTML = `<div class="note">✏️ <b>Part 5</b>: lý thuyết + bài tập theo chủ điểm ở <a href="grammar.html">tab Ngữ pháp</a>; mỗi ngày có <b>30 câu Part 5 mới</b> (cùng 8 câu Part 6 và 12 câu Part 7) ở <a href="practice.html">tab 🎯 Luyện đề</a>. Trang này là bộ bài Part 6 & 7 cố định để luyện chiến thuật.</div>
+        <div class="card">${READING_TIPS}</div>`;
       return;
     }
     const p = ALLP.find(x => x.id === current);

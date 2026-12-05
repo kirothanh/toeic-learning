@@ -39,7 +39,7 @@
 <body>
 <main>
   <h1 class="page-title">📰 Đọc mở rộng</h1>
-  <p class="subtitle">Mỗi ngày 5 bài đọc mới ở nhiều lĩnh vực · bấm vào <span class="vw" style="cursor:default">từ in đậm</span> hoặc bất kỳ từ nào để xem nghĩa · làm bài tập cuối bài · đưa từ mới vào SRS.</p>
+  <p class="subtitle">Mỗi ngày 3 bài đọc mới ở nhiều lĩnh vực · bấm vào <span class="vw" style="cursor:default">từ in đậm</span> hoặc bất kỳ từ nào để xem nghĩa · làm bài tập cuối bài · đưa từ mới vào SRS.</p>
   <div class="layout-side">
     <div>
       <div id="dayPick"></div>
@@ -148,7 +148,7 @@
     const d = INDEX.find(x => picker && x.date === picker.get()) || INDEX[0];
     const totalRead = META.filter(m => r[m.id]).length;
     el.innerHTML = `<div class="card row"><div><h2 style="margin:0">Bài ngày ${Daily.fmtDay(d.date)}</h2>
-        <span class="small muted">Đã đọc ${d.stories.filter(s => r[s.id]).length}/5 trong ngày · tổng ${totalRead}/${META.length} bài</span></div></div>
+        <span class="small muted">Đã đọc ${d.stories.filter(s => r[s.id]).length}/${d.stories.length} trong ngày · tổng ${totalRead}/${META.length} bài</span></div></div>
       <div class="day-cards">${d.stories.map(s => `<button class="card scard" data-go="${s.id}">
         <div class="row"><span class="badge pri">${esc(s.fieldVi)}</span><span class="badge">${s.level}</span>${r[s.id] ? '<span class="badge ok">✔ Đã đọc</span>' : ''}</div>
         <h3>${esc(s.title)}</h3>

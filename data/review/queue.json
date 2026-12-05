@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:48:22.629Z",
+ "updated": "2026-12-05T15:50:27.989Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -144,6 +144,21 @@
    "chosen": 0,
    "src": "2026-12-05-1",
    "t": 1796481130765
+  },
+  "pr:2026-12-05:6:0:2": {
+   "topic": "vocabulary",
+   "part": 6,
+   "q": "We apologize for any inconvenience and appreciate your ____ during the work.",
+   "o": [
+    "attention",
+    "absence",
+    "patience",
+    "permission"
+   ],
+   "a": 2,
+   "chosen": 0,
+   "src": "2026-12-05-2",
+   "t": 1796485796426
   }
  },
  "stats": {
@@ -154,7 +169,7 @@
    },
    "vocabulary": {
     "c": 5,
-    "t": 8
+    "t": 9
    },
    "verb": {
     "c": 4,
@@ -181,8 +196,8 @@
     "t": 1
    },
    "verbform": {
-    "c": 1,
-    "t": 2
+    "c": 2,
+    "t": 3
    }
   }
  }

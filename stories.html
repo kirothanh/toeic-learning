@@ -283,6 +283,7 @@
       });
       Store.set('customVocab', cv);
       SRS.save(data);
+      App.Review.addNew(s.vocab.map(v => ({ key: 'st:' + v.word.toLowerCase(), w: v.word, pos: v.pos, vi: v.vi, ex: v.example, note: v.def })));
       e.target.textContent = added ? `✔ Đã thêm ${added} từ – ôn ở tab Từ vựng` : '✔ Đã có trong SRS';
     };
 

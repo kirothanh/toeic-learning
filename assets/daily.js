@@ -79,6 +79,7 @@
     });
     Store.set('customVocab', cv);
     SRS.save(data);
+    App.Review.addNew(items);
     return added;
   }
   function inSrs(keys) { const d = SRS.load(); return keys.filter(k => d[k]).length; }

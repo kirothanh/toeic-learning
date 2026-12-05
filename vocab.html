@@ -235,6 +235,7 @@
     const d = SRS.load();
     d[key] = SRS.next(d[key], r);
     SRS.save(d);
+    App.Review.mark(byKey[key], r);   // Quên/Khó -> word goes into tomorrow's review story
     sessDone++;
     if (r === 0) { sessAgain++; queue.splice(Math.min(queue.length, 5), 0, key); }
     App.recordResult(null, r > 0);

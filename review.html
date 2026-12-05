@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ôn từ qua bài đọc</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .story-body p { font-family: Georgia, "Times New Roman", serif; font-size: 1.12rem; line-height: 1.85; margin: 0 0 1em; }
+  .vw { font: inherit; font-weight: 700; color: var(--bad); background: var(--bad-soft); border: none; border-radius: 4px; padding: 0 3px; cursor: pointer; }
+  .vw:hover, .vw.on { background: var(--bad); color: #fff; }
+  .vw.done { color: var(--ok); background: var(--ok-soft); }
+  .rate-table { width: 100%; border-collapse: collapse; }
+  .rate-table td { padding: 8px 6px; border-top: 1px solid var(--border); vertical-align: middle; }
+  .rate-table .w { font-weight: 700; }
+  .rate-btns { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+  .rate-btns .btn { padding: 4px 9px; font-size: .85rem; }
+  .rate-btns .btn.chosen { outline: 2px solid var(--text); }
+  .fill-item { margin-bottom: 12px; }
+  .fill-item input { min-width: 150px; }
+  .fill-item .ok { border-color: var(--ok); background: var(--ok-soft); }
+  .fill-item .bad { border-color: var(--bad); background: var(--bad-soft); }
+  .qlist { display: grid; gap: 6px; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); margin-top: 8px; }
+  .qlist > div { border: 1px solid var(--border); border-radius: 10px; padding: 6px 10px; font-size: .92rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1 class="page-title">🔁 Ôn từ qua bài đọc</h1>
+  <p class="subtitle">Mỗi đêm một bài đọc dùng lại đúng những từ bạn bấm <b>Quên/Khó</b> khi lật thẻ và từ vừa thêm vào SRS từ các bài đọc (tối đa 25 từ, từ quên nhiều nhất trước). Đọc xong chấm lại từng từ, kết quả tính luôn vào SRS.</p>
+  <div class="layout-side">
+    <div>
+      <div id="dayPick"></div>
+      <div class="side-list" id="list"></div>
+    </div>
+    <div id="detail"></div>
+  </div>
+</main>
+<script src="assets/app.js"></script>
+<script src="assets/daily.js"></script>
+<script src="assets/lookup.js"></script>
+<script src="data/review/index.js"></script>
+<script>
+(function () {
+  const { Store, esc, shuffle, SRS } = App;
+  const R = App.Review;
+  const INDEX = window.REVIEW_INDEX || [];
+  const MARK = /\[\[([^\[\]|]+)(?:\|([^\[\]]+))?\]\]/g;
+  let current = location.hash.slice(1) || null;
+  let picker = null;
+  const dayIndex = () => picker && picker.get() ? INDEX.filter(x => x.date === picker.get()) : INDEX;
+  const doneMap = () => Store.get('rvDone', {});
+  const RATES = [['😵 Quên', 'bad'], ['😐 Khó', ''], ['🙂 Nhớ', 'primary'], ['😎 Dễ', 'ok']];
+
+  // words only added from a reading (never forgotten) are used in one story; once it exists, drop them locally
+  (function pruneUsed() {
+    const words = R.list(), gone = R.gone(); let changed = false;
+    INDEX.forEach(d => d.stories.forEach(s => (s.keys || []).forEach(k => {
+      const e = words[k];
+      if (e && e.fresh && !e.lapses && !e.hard && d.date >= App.todayStr(new Date(e.added))) { delete words[k]; gone[k] = Date.now(); changed = true; }
+    })));
+    if (changed) R._save(words, gone);
+  })();
+
+  function renderList() {
+    const m = doneMap();
+    Daily.renderSide({
+      el: document.getElementById('list'), index: dayIndex(), listKey: 'stories', current,
+      overviewLabel: '📋 Tổng quan · từ cần ôn',
+      label: s => `${esc(s.title)}<br><span class="small muted">${s.n} từ ôn · ${esc(s.genre)}</span>`,
+      isDone: id => m[id] ? `<span class="badge ok">✔</span>` : '',
+      onGo: go
+    });
+  }
+  function go(id) {
+    if (id && picker && picker.get() && !id.startsWith(picker.get())) picker.set(id.slice(0, 10));
+    current = id;
+    history.replaceState(null, '', id ? '#' + id : location.pathname);
+    Daily.hidePop();
+    renderList(); render();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function render() {
+    const el = document.getElementById('detail');
+    if (!current) return renderOverview();
+    const date = current.slice(0, 10);
+    el.innerHTML = '<div class="card muted">Đang tải…</div>';
+    Daily.loadDay('review', date).then(day => renderStory(day, day.stories[0]))
+      .catch(() => { el.innerHTML = '<div class="card">Không tải được bài này.</div>'; });
+  }
+
+  function renderOverview() {
+    const el = document.getElementById('detail');
+    const words = R.list(), st = R.status();
+    const list = Object.entries(words).map(([k, e]) => Object.assign({ key: k }, e))
+      .sort((a, b) => (2 * b.lapses + b.hard) - (2 * a.lapses + a.hard) || b.t - a.t);
+    const latest = INDEX[0] && INDEX[0].stories[0];
+    const sync = !R.token()
+      ? `<div class="warn">⚠ Máy này chưa cài token GitHub nên danh sách từ chưa được gửi lên, tác vụ 0h sẽ không thấy. <a href="index.html#syncCard">Cài token ở trang Lộ trình</a> (2 phút, một lần).</div>`
+      : st && st.ok ? `<p class="small muted">✔ Đã đồng bộ lúc ${new Date(st.at).toLocaleString('vi-VN')} · bài mới tạo lúc 0h từ danh sách trên GitHub.</p>`
+      : `<div class="warn">✘ Đồng bộ lỗi: ${esc(st ? st.err : 'chưa đồng bộ')}. <a href="index.html#syncCard">Kiểm tra token</a>.</div>`;
+    el.innerHTML = `
+      ${latest ? `<button class="card scard" data-go="${latest.id}" style="text-align:left;width:100%;cursor:pointer;font:inherit;color:inherit">
+        <span class="badge pri">Bài mới nhất · ${Daily.fmtDay(INDEX[0].date)}</span>
+        <h2 style="margin:8px 0 4px">${esc(latest.title)}</h2><span class="small muted">${latest.n} từ ôn · ${esc(latest.genre)} ${doneMap()[latest.id] ? '· ✔ đã đọc' : ''}</span></button>`
+        : `<div class="card">Chưa có bài ôn nào. Khi danh sách có từ 5 từ trở lên và đã đồng bộ, bài sẽ được tạo lúc 0h.</div>`}
+      <div class="card">
+        <div class="row"><h3 style="margin:0">📋 Từ cần ôn trong máy này (${list.length})</h3><div class="spacer"></div>
+          ${R.token() ? '<button class="btn sm" id="syncNow">🔄 Đồng bộ ngay</button>' : ''}</div>
+        ${sync}
+        ${list.length ? `<p class="small muted" style="margin:4px 0 0">Bài tối nay lấy tối đa 25 từ: quên nhiều nhất trước, rồi đến từ mới thêm. Từ được gỡ khỏi danh sách khi bạn chấm Nhớ/Dễ 2 lần liên tiếp.</p>
+          <div class="qlist">${list.map(e => `<div><b>${esc(e.w)}</b> <span class="small muted">${esc(e.pos || '')}</span><br>
+            <span style="color:var(--primary)">${esc(e.vi)}</span><br>
+            <span class="small">${e.lapses || e.hard ? `😵 ${e.lapses} · 😐 ${e.hard}` : '🆕 mới thêm từ bài đọc'}</span></div>`).join('')}</div>`
+          : '<p class="small muted">Danh sách trống. Từ sẽ vào đây khi bạn bấm Quên/Khó ở tab Từ vựng hoặc thêm từ vào SRS từ các bài đọc.</p>'}
+      </div>`;
+    el.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
+    const sb = document.getElementById('syncNow');
+    if (sb) sb.onclick = async () => { sb.disabled = true; sb.textContent = 'Đang đồng bộ…'; await R.sync(); renderOverview(); };
+  }
+
+  function renderStory(day, s) {
+    const el = document.getElementById('detail');
+    const byKey = {};
+    s.words.forEach(w => byKey[w.key.toLowerCase()] = w);
+    const local = R.list();
+    const body = s.paragraphs.map(p => {
+      let out = '', last = 0;
+      p.replace(MARK, (all, text, key, off) => {
+        const k = (key || text).trim().toLowerCase();
+        out += Lookup.words(p.slice(last, off)) + `<button class="vw" data-k="${esc(k)}">${esc(text)}</button>`;
+        last = off + all.length;
+        return all;
+      });
+      return '<p>' + out + Lookup.words(p.slice(last)) + '</p>';
+    }).join('');
+    const rated = Store.get('rvRated', {})[s.id] || {};
+    el.innerHTML = `
+      <div class="card">
+        <div class="row"><span class="badge pri">${esc(s.genre)}</span><span class="badge">${s.words.length} từ ôn</span>
+          <span class="small muted">${Daily.fmtDay(day.date)}</span></div>
+        <h2 style="margin:10px 0 6px">${esc(s.title)}</h2>
+        <div class="row"><button class="btn sm" id="sum">🇻🇳 Xem tóm tắt</button><button class="btn sm" id="hide">🙈 Ẩn tô màu (tự nhớ nghĩa)</button></div>
+        <div id="sumBox" class="note" hidden>${esc(s.summaryVi)}</div>
+        <p class="small muted" style="margin:8px 0 0">💡 Đọc và <b>đoán nghĩa từ in đỏ trước</b>, rồi mới bấm để kiểm tra. Bấm từ khác bất kỳ để tra nghĩa.</p>
+      </div>
+      <div class="card story-body" id="storyBody">${body}</div>
+      <div class="card">
+        <h3 style="margin:0 0 6px">✍️ Điền từ</h3>
+        <div class="scramble-chips" id="bank"></div>
+        <div id="fill"></div>
+        <div class="row"><button class="btn primary" id="checkFill">Kiểm tra</button><button class="btn" id="showFill">Xem đáp án</button><span id="fillRes"></span></div>
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 4px">🎯 Chấm lại từng từ</h3>
+        <p class="small muted" style="margin:0 0 6px">Đọc xong bạn còn nhớ từ này không? Kết quả được tính vào lịch ôn SRS như khi lật thẻ.</p>
+        <table class="rate-table">${s.words.map(w => `<tr data-row="${esc(w.key)}">
+          <td><span class="w">${esc(w.w)}</span> <span class="small muted">${esc(w.pos)}</span><br><span class="small" style="color:var(--primary)">${esc(w.vi)}</span>
+            ${local[w.key] && (local[w.key].lapses || local[w.key].hard) ? `<br><span class="small muted">đã quên ${local[w.key].lapses} lần · khó ${local[w.key].hard} lần</span>` : ''}</td>
+          <td><div class="rate-btns">${RATES.map(([l, c], r) => `<button class="btn ${c} ${rated[w.key] === r ? 'chosen' : ''}" data-rate="${r}">${l}</button>`).join('')}</div></td></tr>`).join('')}</table>
+      </div>`;
+
+    document.getElementById('sum').onclick = () => { const b = document.getElementById('sumBox'); b.hidden = !b.hidden; };
+    let plain = false;
+    document.getElementById('hide').onclick = e => {
+      plain = !plain;
+      el.querySelectorAll('#storyBody .vw').forEach(b => { b.style.background = plain ? 'transparent' : ''; b.style.color = plain ? 'inherit' : ''; });
+      e.target.textContent = plain ? '👁️ Hiện tô màu' : '🙈 Ẩn tô màu (tự nhớ nghĩa)';
+    };
+
+    // popover for review words
+    el.querySelectorAll('#storyBody .vw').forEach(b => b.onclick = e => {
+      e.stopPropagation();
+      const w = byKey[b.dataset.k];
+      if (!w) return;
+      const L = R.list()[w.key];
+      Daily.showPop(b, `<div class="row" style="gap:6px;align-items:baseline"><span class="pt">${esc(w.w)}</span>
+          <span class="small muted">${esc(w.ipa || '')} · <i>${esc(w.pos)}</i></span>
+          <button class="speak" data-say="${esc(w.w)}" style="width:28px;height:28px;font-size:.8rem">🔊</button></div>
+        <div style="margin-top:4px">${esc(w.def)}</div>
+        <div style="color:var(--primary);font-weight:600;margin-top:2px">🇻🇳 ${esc(w.vi)}</div>
+        ${L && (L.lapses || L.hard) ? `<div class="small muted" style="margin-top:4px">Bạn đã quên ${L.lapses} lần · thấy khó ${L.hard} lần</div>` : ''}`);
+      b.setAttribute('data-pop', '');
+      App.speak(w.w);
+    });
+    Lookup.attach(document.getElementById('storyBody'), { extra: [], vocab: {}, srcId: s.id, onOpen: Daily.hidePop });
+
+    // rating -> SRS + review list
+    el.querySelectorAll('[data-row]').forEach(row => row.querySelectorAll('[data-rate]').forEach(btn => btn.onclick = () => {
+      const key = row.dataset.row, r = +btn.dataset.rate, w = s.words.find(x => x.key === key);
+      const d = SRS.load();
+      d[key] = SRS.next(d[key], r);
+      SRS.save(d);
+      App.Review.mark({ key, w: w.w, pos: w.pos, vi: w.vi, note: w.def }, r);
+      App.recordResult(null, r > 1);
+      const all = Store.get('rvRated', {});
+      all[s.id] = Object.assign(all[s.id] || {}, { [key]: r });
+      Store.set('rvRated', all);
+      row.querySelectorAll('[data-rate]').forEach(x => x.classList.toggle('chosen', x === btn));
+      const bw = el.querySelector(`#storyBody .vw[data-k="${CSS.escape(key.toLowerCase())}"]`);
+      if (bw && r > 1) bw.classList.add('done');
+      if (Object.keys(all[s.id]).length === s.words.length) {
+        const m = doneMap(); m[s.id] = Date.now(); Store.set('rvDone', m);
+        if (picker) picker.refresh();
+        renderList();
+      }
+    }));
+
+    // fill-in
+    const fillEl = document.getElementById('fill');
+    fillEl.innerHTML = s.fill.map((f, i) => {
+      const parts = esc(f.s).split('____');
+      return `<div class="fill-item"><b>${i + 1}.</b> ${parts[0]}<input type="text" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false">${parts[1]}<div class="small" data-r="${i}"></div></div>`;
+    }).join('');
+    const inputs = [...fillEl.querySelectorAll('input')];
+    let focused = inputs[0];
+    inputs.forEach(inp => inp.onfocus = () => focused = inp);
+    const bank = document.getElementById('bank');
+    bank.innerHTML = shuffle(s.fill.map(f => (s.words.find(w => w.key === f.key) || {}).w).filter(Boolean)).map(w => `<button class="chip">${esc(w)}</button>`).join('');
+    bank.querySelectorAll('.chip').forEach(c => c.onclick = () => {
+      const t = (focused && !focused.value) ? focused : inputs.find(x => !x.value) || focused;
+      if (t) { t.value = c.textContent; t.focus(); }
+    });
+    const norm = x => x.toLowerCase().replace(/[’']/g, "'").replace(/\s+/g, ' ').trim();
+    function check(reveal) {
+      let c = 0;
+      s.fill.forEach((f, i) => {
+        const inp = inputs[i], res = fillEl.querySelector(`[data-r="${i}"]`);
+        const ok = f.a.some(a => norm(a) === norm(inp.value));
+        if (ok) c++;
+        inp.classList.toggle('ok', ok);
+        inp.classList.toggle('bad', !ok && (!!inp.value || reveal));
+        res.innerHTML = ok ? `✔ ${esc(f.e)}` : (reveal || inp.value) ? `✘ Đáp án: <b>${esc(f.a[0])}</b> – ${esc(f.e)}` : '';
+      });
+      document.getElementById('fillRes').innerHTML = `<b>${c}/${s.fill.length}</b>`;
+    }
+    document.getElementById('checkFill').onclick = () => check(false);
+    document.getElementById('showFill').onclick = () => check(true);
+  }
+
+  /* ---------- start ---------- */
+  const startDate = current ? current.slice(0, 10) : undefined;
+  picker = INDEX.length ? Daily.dayPicker({
+    el: document.getElementById('dayPick'), dates: INDEX.map(x => x.date), storeKey: 'rvDay',
+    initial: startDate && INDEX.find(x => x.date === startDate) ? startDate : undefined,
+    progress: date => doneMap()[date + '-1'] ? '✔' : '',
+    onChange: () => go(null)
+  }) : null;
+  document.addEventListener('review-synced', () => { if (!current) renderOverview(); });
+  renderList();
+  render();
+})();
+</script>
+</body>
+</html>

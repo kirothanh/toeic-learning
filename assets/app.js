@@ -41,6 +41,7 @@
   const NAV = [
     ['index.html', '🗺️ Lộ trình'],
     ['vocab.html', '📚 Từ vựng'],
+    ['review.html', '🔁 Ôn từ'],
     ['grammar.html', '✏️ Ngữ pháp'],
     ['reading.html', '📖 Part 6 & 7'],
     ['practice.html', '🎯 Luyện đề'],
@@ -315,7 +316,123 @@
     } catch (e) { /* ignore */ }
   }
 
-  window.App = { revealActive, Store, renderNav, shuffle, esc, speak, recordResult, renderQuiz, SRS, todayStr, shuffleOptions };
+  /* ---------- Words to review in a reading (tab "🔁 Ôn từ") ----------
+     A word joins the list when a flashcard is rated Quên/Khó, or when it is added to SRS from a reading.
+     It leaves after two Nhớ/Dễ in a row. The list is merged with data/review/queue.json on GitHub so the
+     nightly task can write a story with these words (needs a token, see index.html). */
+  const GH = { owner: 'kirothanh', repo: 'toeic-learning', path: 'data/review/queue.json' };
+  const TOKEN_KEY = 'toeic800-gh-token';   // outside the "toeic800:" prefix: never included in backups
+  let syncTimer = null, syncing = null;
+  const Review = {
+    list() { return Store.get('reviewWords', {}); },
+    gone() { return Store.get('reviewGone', {}); },
+    _save(words, gone) {
+      Store.set('reviewWords', words);
+      if (gone) Store.set('reviewGone', gone);
+      Store.set('reviewDirty', true);
+      clearTimeout(syncTimer);
+      syncTimer = setTimeout(() => Review.sync(), 15000);
+    },
+    _entry(it) {
+      return { w: it.w, pos: it.pos || '', vi: it.vi || '', def: it.note || it.def || '', ex: it.ex || '' };
+    },
+    /* rating: 0 Quên, 1 Khó, 2 Nhớ, 3 Dễ */
+    mark(it, rating) {
+      if (!it || !it.key) return;
+      const words = Review.list(), gone = Review.gone(), now = Date.now();
+      let e = words[it.key];
+      if (rating <= 1) {
+        e = Object.assign({ lapses: 0, hard: 0, added: now }, e || {}, Review._entry(it));
+        if (rating === 0) e.lapses++; else e.hard++;
+        e.good = 0; e.t = now;
+        words[it.key] = e;
+        delete gone[it.key];
+      } else if (e) {
+        e.good = (e.good || 0) + 1; e.t = now;
+        if (e.good >= 2) { delete words[it.key]; gone[it.key] = now; }
+      } else return;
+      Review._save(words, gone);
+    },
+    /* words just added to SRS from a reading: use them in the next review story */
+    addNew(items) {
+      const words = Review.list(), gone = Review.gone(), now = Date.now();
+      let n = 0;
+      items.forEach(it => {
+        if (!it.key || words[it.key]) return;
+        words[it.key] = Object.assign({ lapses: 0, hard: 0, good: 0, added: now, t: now, fresh: 1 }, Review._entry(it));
+        delete gone[it.key];
+        n++;
+      });
+      if (n) Review._save(words, gone);
+    },
+    token() { try { return localStorage.getItem(TOKEN_KEY) || ''; } catch (e) { return ''; } },
+    setToken(t) { try { t ? localStorage.setItem(TOKEN_KEY, t.trim()) : localStorage.removeItem(TOKEN_KEY); } catch (e) { /* ignore */ } },
+    status() { return Store.get('reviewSync', null); },
+    /* pull + merge + push. Newest change per word wins; removals are kept as tombstones for 60 days. */
+    sync() {
+      const token = Review.token();
+      if (!token) return Promise.resolve({ skipped: 'no-token' });
+      if (syncing) return syncing;
+      const api = `https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${GH.path}`;
+      const headers = { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' };
+      const run = async (attempt) => {
+        const r = await fetch(api + '?ref=main&t=' + Date.now(), { headers, cache: 'no-store' });
+        if (r.status === 401 || r.status === 403) throw new Error('Token không hợp lệ hoặc thiếu quyền (cần Contents: Read and write cho repo toeic-learning).');
+        let remote = { words: {}, gone: {} }, sha;
+        if (r.ok) {
+          const j = await r.json();
+          sha = j.sha;
+          const bin = atob(j.content.replace(/\n/g, ''));
+          remote = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0))));
+        } else if (r.status !== 404) throw new Error('GitHub trả lỗi ' + r.status);
+        const lw = Review.list(), lg = Review.gone(), rw = remote.words || {}, rg = remote.gone || {};
+        const words = {}, gone = {}, old = Date.now() - 60 * 86400000;
+        new Set([...Object.keys(lw), ...Object.keys(rw), ...Object.keys(lg), ...Object.keys(rg)]).forEach(k => {
+          const cands = [[lw[k], lw[k] && lw[k].t], [rw[k], rw[k] && rw[k].t], [null, lg[k]], [null, rg[k]]].filter(c => c[1]);
+          cands.sort((a, b) => b[1] - a[1]);
+          const [w, t] = cands[0];
+          if (w) words[k] = w; else if (t > old) gone[k] = t;
+        });
+        Store.set('reviewWords', words);
+        Store.set('reviewGone', gone);
+        const same = JSON.stringify({ words: rw, gone: rg }) === JSON.stringify({ words, gone });
+        if (!same) {
+          const text = JSON.stringify({ updated: new Date().toISOString(), words, gone }, null, 1);
+          const bytes = new TextEncoder().encode(text);
+          let bin = '';
+          for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
+          const put = await fetch(api, {
+            method: 'PUT', headers,
+            body: JSON.stringify({ message: 'Sync review words', content: btoa(bin), branch: 'main', sha })
+          });
+          if ((put.status === 409 || put.status === 422) && attempt < 2) return run(attempt + 1);   // file moved meanwhile
+          if (!put.ok) throw new Error('Không ghi được lên GitHub (' + put.status + ')');
+        }
+        Store.set('reviewDirty', false);
+        const st = { at: Date.now(), ok: true, n: Object.keys(words).length, pushed: !same };
+        Store.set('reviewSync', st);
+        document.dispatchEvent(new Event('review-synced'));
+        return st;
+      };
+      syncing = run(0).catch(err => {
+        const st = { at: Date.now(), ok: false, err: String(err.message || err) };
+        Store.set('reviewSync', st);
+        document.dispatchEvent(new Event('review-synced'));
+        return st;
+      }).finally(() => { syncing = null; });
+      return syncing;
+    }
+  };
+  // sync when something changed, or at least every 6 hours to pull changes made on another device
+  window.addEventListener('load', () => {
+    const st = Review.status();
+    if (Review.token() && navigator.onLine !== false && (Store.get('reviewDirty', false) || !st || Date.now() - st.at > 6 * 3600000)) Review.sync();
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden' && Store.get('reviewDirty', false)) Review.sync();
+  });
+
+  window.App = { revealActive, Store, renderNav, shuffle, esc, speak, recordResult, renderQuiz, SRS, todayStr, shuffleOptions, Review };
   document.addEventListener('DOMContentLoaded', renderNav);
 
   /* ---------- PWA: offline cache + install ---------- */

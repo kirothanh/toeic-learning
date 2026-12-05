@@ -84,7 +84,13 @@
   <p class="muted small">Tích vào từng nhiệm vụ khi làm xong. Một ngày được tính hoàn thành khi tích hết các mục.</p>
   <div id="plan"></div>
 
-  <div class="card" id="installCard" style="margin-top:24px">
+  <div class="card" id="syncCard" style="margin-top:24px">
+    <h2>🔁 Đồng bộ từ cần ôn lên GitHub</h2>
+    <p class="small muted">Từ bạn bấm <b>Quên/Khó</b> khi lật thẻ và từ thêm vào SRS từ các bài đọc sẽ được gửi lên repo, để mỗi đêm có <a href="review.html">1 bài đọc ôn lại đúng những từ đó</a>. Cần cài token một lần trên mỗi máy/trình duyệt.</p>
+    <div id="syncBody"></div>
+  </div>
+
+  <div class="card" id="installCard">
     <h2>📲 Cài như app & học offline</h2>
     <div id="installBody"></div>
   </div>
@@ -202,6 +208,43 @@
     document.getElementById('stats').innerHTML = tiles.map(([n, l]) =>
       `<div class="card stat"><div class="num">${n}</div><div class="lbl">${l}</div></div>`).join('');
   }
+
+  // GitHub token for syncing the review-word list
+  function renderSync() {
+    const el = document.getElementById('syncBody');
+    const R = App.Review, st = R.status(), n = Object.keys(R.list()).length;
+    const stHtml = st ? (st.ok
+      ? `<span class="badge ok">✔ Đồng bộ lúc ${new Date(st.at).toLocaleString('vi-VN')}</span> <span class="small muted">${st.n} từ trên GitHub</span>`
+      : `<span class="badge bad">✘ Lỗi lúc ${new Date(st.at).toLocaleString('vi-VN')}</span> <span class="small">${esc(st.err)}</span>`) : '';
+    if (R.token()) {
+      el.innerHTML = `<p>✔ Đã cài token trên máy này · <b>${n}</b> từ cần ôn trong máy.</p><p>${stHtml}</p>
+        <div class="row"><button class="btn primary" id="syncNow">🔄 Đồng bộ ngay</button><button class="btn bad" id="syncOff">Xóa token</button></div>`;
+      document.getElementById('syncNow').onclick = async e => { e.target.disabled = true; e.target.textContent = 'Đang đồng bộ…'; await R.sync(); renderSync(); };
+      document.getElementById('syncOff').onclick = () => { if (confirm('Xóa token khỏi máy này? Danh sách từ sẽ không được gửi lên nữa.')) { R.setToken(''); renderSync(); } };
+      return;
+    }
+    el.innerHTML = `<ol class="small">
+        <li>Mở <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">trang tạo token của GitHub</a> (đăng nhập tài khoản kirothanh).</li>
+        <li><b>Token name</b>: <code>toeic-review</code> · <b>Expiration</b>: chọn 90 ngày hoặc lâu hơn.</li>
+        <li><b>Repository access</b> → <b>Only select repositories</b> → chọn <code>toeic-learning</code>.</li>
+        <li><b>Permissions</b> → <b>Repository permissions</b> → <b>Contents</b> → <b>Read and write</b>. Không cần quyền nào khác.</li>
+        <li>Bấm <b>Generate token</b>, copy chuỗi bắt đầu bằng <code>github_pat_</code> rồi dán vào ô dưới.</li></ol>
+      <div class="row"><input type="password" id="tokIn" placeholder="github_pat_…" style="flex:1;min-width:220px" autocomplete="off">
+        <button class="btn primary" id="tokSave">Lưu & thử đồng bộ</button></div>
+      <p class="small muted" style="margin-top:6px">Token chỉ lưu trong trình duyệt này, không nằm trong file sao lưu và không gửi đi đâu ngoài GitHub. Token chỉ sửa được repo toeic-learning; thu hồi bất cứ lúc nào ở GitHub → Settings → Developer settings.</p>
+      ${stHtml ? `<p>${stHtml}</p>` : ''}`;
+    document.getElementById('tokSave').onclick = async e => {
+      const v = document.getElementById('tokIn').value.trim();
+      if (!v) return;
+      e.target.disabled = true; e.target.textContent = 'Đang thử…';
+      R.setToken(v);
+      const res = await R.sync();
+      if (!res.ok) R.setToken('');
+      renderSync();
+    };
+  }
+  renderSync();
+  document.addEventListener('review-synced', renderSync);
 
   // install as an app (PWA)
   function renderInstall() {

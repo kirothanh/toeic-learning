@@ -4,11 +4,11 @@
    - data/ (lessons, daily content): network first so the nightly content appears immediately;
      the cached copy is used when offline. Any day you have opened once works offline.
    Bump VERSION when the SHELL list changes (e.g. a new page is added). */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = 'toeic-shell-' + VERSION;
 const DATA = 'toeic-data';
 const SHELL_FILES = [
-  './', 'index.html', 'vocab.html', 'grammar.html', 'reading.html', 'practice.html', 'stories.html',
+  './', 'index.html', 'vocab.html', 'grammar.html', 'reading.html', 'practice.html', 'stories.html', 'review.html',
   'daily-writing.html', 'speaking.html', 'writing.html', 'test.html',
   'assets/style.css', 'assets/app.js', 'assets/daily.js', 'assets/lookup.js',
   'manifest.json', 'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'assets/icons/favicon-32.png',
@@ -16,7 +16,7 @@ const SHELL_FILES = [
 ];
 const DATA_FILES = [
   'data/vocab.js', 'data/grammar.js', 'data/reading.js', 'data/writing.js', 'data/plan.js',
-  'data/practice/index.js', 'data/stories/index.js', 'data/dwriting/index.js', 'data/speaking/index.js'
+  'data/practice/index.js', 'data/stories/index.js', 'data/dwriting/index.js', 'data/speaking/index.js', 'data/review/index.js'
 ];
 
 self.addEventListener('install', e => {

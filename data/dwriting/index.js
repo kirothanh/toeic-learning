@@ -1,5 +1,43 @@
 window.DWRITING_INDEX=[
  {
+  "date": "2026-12-06",
+  "pieces": [
+   {
+    "id": "2026-12-06-1",
+    "title": "A New Laptop That Stopped Working",
+    "type": "Complaint letter",
+    "typeVi": "Thư phàn nàn",
+    "topic": "Technology: faulty laptop",
+    "level": "B2",
+    "summaryVi": "Thư khiếu nại về chiếc laptop bị lỗi: nêu vấn đề, kể các bước đã thử, đưa ra điều kiện và yêu cầu rõ ràng, kết thư lịch sự.",
+    "words": 172,
+    "linkers": 10
+   },
+   {
+    "id": "2026-12-06-2",
+    "title": "Renting or Buying a Home?",
+    "type": "Comparison",
+    "typeVi": "Bài so sánh",
+    "topic": "Money: renting versus buying",
+    "level": "B2",
+    "summaryVi": "Bài so sánh thuê nhà và mua nhà: giới thiệu hai lựa chọn, so sánh từng tiêu chí (linh hoạt, chi phí, rủi ro) và rút ra kết luận.",
+    "words": 180,
+    "linkers": 11
+   },
+   {
+    "id": "2026-12-06-3",
+    "title": "How I Fixed My Sleep in Four Weeks",
+    "type": "Blog post",
+    "typeVi": "Bài blog",
+    "topic": "Health: sleep habits",
+    "level": "B2",
+    "summaryVi": "Bài blog cá nhân về việc cải thiện giấc ngủ: kể điều khiến tác giả thay đổi, các bước đã làm theo thứ tự, kết quả và lời khuyên cho độc giả.",
+    "words": 182,
+    "linkers": 12
+   }
+  ]
+ },
+ {
   "date": "2026-12-05",
   "pieces": [
    {

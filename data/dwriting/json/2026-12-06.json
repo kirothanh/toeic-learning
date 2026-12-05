@@ -1,0 +1,531 @@
+{
+ "date": "2026-12-06",
+ "pieces": [
+  {
+   "id": "2026-12-06-1",
+   "title": "A New Laptop That Stopped Working",
+   "type": "Complaint letter",
+   "topic": "Technology: faulty laptop",
+   "level": "B2",
+   "summaryVi": "Thư khiếu nại về chiếc laptop bị lỗi: nêu vấn đề, kể các bước đã thử, đưa ra điều kiện và yêu cầu rõ ràng, kết thư lịch sự.",
+   "context": "You bought a laptop online and it broke within a week. Write a letter to the store explaining the problem and asking for a replacement.",
+   "paragraphs": [
+    "Dear Sir or Madam,",
+    "I am writing to complain about the Nova 14 laptop that I bought from your online store on 3 November. [[Even though|even though]] the website described it as \"fully tested\", the screen started flickering after only five days.",
+    "[[To begin with,|to begin with]] I contacted your support team by chat, and an adviser told me to update the software. I did so, but [[in spite of this,|in spite of this]] the problem got worse. [[What is more,|what is more]] the battery now lasts less than an hour. [[This kind of fault|this + noun]] should never appear in a new device, [[which is why|which is why]] I am asking for a full replacement.",
+    "[[Unless|unless]] I receive a working laptop within ten days, I will ask my bank to cancel the payment. [[In other words,|in other words]] I need a clear answer from you very soon, and I would prefer to solve this matter directly with your company.",
+    "Please send me the replacement [[so that|so that]] I can finish my university project on time. [[I look forward to|i look forward to]] hearing from you.",
+    "Yours faithfully, Linh Tran"
+   ],
+   "structure": [
+    "Lời chào trang trọng khi chưa biết tên người nhận: 'Dear Sir or Madam,'.",
+    "Mở bài: nêu sản phẩm, ngày mua và vấn đề. 'Even though' đối lập lời quảng cáo với thực tế, làm lời khiếu nại có sức nặng.",
+    "Kể diễn biến: 'To begin with' mở đầu các bước đã làm, 'in spite of this' cho thấy cách xử lý không hiệu quả, 'What is more' thêm vấn đề mới, 'This kind of fault' gom các lỗi lại thành một ý, 'which is why' dẫn tới yêu cầu.",
+    "Đưa ra điều kiện và hạn chót: 'Unless' (nếu không…) tạo áp lực lịch sự, 'In other words' diễn đạt lại ngắn gọn để người đọc hiểu rõ.",
+    "Nêu mục đích của yêu cầu bằng 'so that' và kết thư với 'I look forward to hearing from you'.",
+    "Lời chào cuối thư trang trọng 'Yours faithfully' (dùng khi mở đầu bằng 'Dear Sir or Madam') và tên người viết."
+   ],
+   "linkers": [
+    {
+     "key": "even though",
+     "phrase": "Even though",
+     "func": "contrast",
+     "vi": "mặc dù (nhấn mạnh hơn although)",
+     "usage": "Even though + S + V, S + V. Mạnh hơn 'although', thường dùng khi sự thật trái ngược hẳn mong đợi. Không dùng 'but' trong cùng câu.",
+     "alternatives": ["Although", "Though"]
+    },
+    {
+     "key": "to begin with",
+     "phrase": "To begin with,",
+     "func": "sequence",
+     "vi": "trước hết, đầu tiên",
+     "usage": "Đứng đầu câu + dấu phẩy để mở đầu một chuỗi bước hoặc ý.",
+     "alternatives": ["First of all,", "Firstly,"]
+    },
+    {
+     "key": "in spite of this",
+     "phrase": "In spite of this,",
+     "func": "contrast",
+     "vi": "bất chấp điều này",
+     "usage": "'In spite of' + danh từ/V-ing/this. 'this' nhắc lại ý trước. Đứng đầu câu + dấu phẩy, hoặc trước dấu phẩy giữa câu.",
+     "alternatives": ["Despite this,", "Even so,", "Nevertheless,"]
+    },
+    {
+     "key": "what is more",
+     "phrase": "What is more,",
+     "func": "addition",
+     "vi": "hơn nữa",
+     "usage": "Thêm một ý mạnh hơn, thường là vấn đề nặng thêm. Đứng đầu câu + dấu phẩy.",
+     "alternatives": ["Moreover,", "Furthermore,", "On top of that,"]
+    },
+    {
+     "key": "this + noun",
+     "phrase": "This / These + noun",
+     "func": "reference",
+     "vi": "this/these + danh từ (nhắc lại ý đã nói)",
+     "usage": "Dùng danh từ chung (this kind of fault, this problem) để gom ý ở câu trước, tránh lặp lại cả câu.",
+     "alternatives": ["Such a problem", "That kind of fault"]
+    },
+    {
+     "key": "which is why",
+     "phrase": "..., which is why...",
+     "func": "cause",
+     "vi": "đó là lý do tại sao",
+     "usage": "Đứng sau dấu phẩy, nối nguyên nhân (trước) với kết quả (sau). 'Which' chỉ cả mệnh đề đứng trước.",
+     "alternatives": ["That is why", "For this reason,"]
+    },
+    {
+     "key": "unless",
+     "phrase": "Unless",
+     "func": "emphasis",
+     "vi": "trừ khi, nếu không",
+     "usage": "Unless + S + V (hiện tại), S + will + V. Nghĩa là 'if ... not', nên không dùng thêm 'not' trong mệnh đề unless.",
+     "alternatives": ["If ... not", "Otherwise,"]
+    },
+    {
+     "key": "in other words",
+     "phrase": "In other words,",
+     "func": "conclusion",
+     "vi": "nói cách khác",
+     "usage": "Diễn đạt lại ý trước bằng cách đơn giản hơn hoặc trực tiếp hơn. Đứng đầu câu + dấu phẩy.",
+     "alternatives": ["That is to say,", "Put simply,"]
+    },
+    {
+     "key": "so that",
+     "phrase": "so that",
+     "func": "cause",
+     "vi": "để mà, nhằm",
+     "usage": "Đứng giữa câu, theo sau là mệnh đề (S + can/could/will + V) chỉ mục đích. Không có dấu phẩy trước 'so that'.",
+     "alternatives": ["in order that", "so as to + V"]
+    },
+    {
+     "key": "i look forward to",
+     "phrase": "I look forward to + V-ing",
+     "func": "conclusion",
+     "vi": "tôi mong sớm nhận được…",
+     "usage": "Câu kết thư. 'to' ở đây là giới từ nên theo sau là V-ing hoặc danh từ (hearing from you), không dùng động từ nguyên mẫu.",
+     "alternatives": ["I hope to hear from you soon.", "I await your reply."]
+    }
+   ],
+   "choose": [
+    {
+     "q": "I paid extra for express delivery. ____, the parcel arrived two weeks late.",
+     "o": ["In spite of this,", "So that", "In other words,", "Unless"],
+     "a": 0,
+     "e": "Kết quả trái với mong đợi (trả thêm tiền nhưng vẫn trễ) → In spite of this,"
+    },
+    {
+     "q": "____ you reply by Friday, we will take the matter to the consumer office.",
+     "o": ["So that", "Unless", "Even though", "Which is why"],
+     "a": 1,
+     "e": "Unless = if ... not: nếu bạn không trả lời trước thứ Sáu thì chúng tôi sẽ báo cơ quan bảo vệ người tiêu dùng."
+    },
+    {
+     "q": "Please attach a copy of the receipt ____ we can process your refund quickly.",
+     "o": ["unless", "even though", "so that", "in spite of this"],
+     "a": 2,
+     "e": "Chỉ mục đích của việc đính kèm biên lai → so that + mệnh đề."
+    },
+    {
+     "q": "The product is cheap and easy to use. ____, it is available in five colours.",
+     "o": ["What is more,", "In spite of this,", "Unless", "Even though"],
+     "a": 0,
+     "e": "Thêm một ưu điểm nữa cùng hướng với các ý trước → What is more,"
+    }
+   ],
+   "combine": [
+    {
+     "a": "The hotel advertised a sea view.",
+     "b": "My room overlooked a car park.",
+     "use": "Even though",
+     "answers": [
+      "Even though the hotel advertised a sea view, my room overlooked a car park.",
+      "My room overlooked a car park even though the hotel advertised a sea view."
+     ],
+     "e": "Even though + mệnh đề 1, mệnh đề 2. Có dấu phẩy khi mệnh đề 'even though' đứng đầu câu; không dùng 'but'."
+    },
+    {
+     "a": "The old printer kept jamming.",
+     "b": "We decided to buy a new one.",
+     "use": "which is why",
+     "answers": [
+      "The old printer kept jamming, which is why we decided to buy a new one."
+     ],
+     "e": "Nối hai câu bằng dấu phẩy + 'which is why'; nguyên nhân đứng trước, kết quả đứng sau."
+    }
+   ],
+   "task": {
+    "prompt": "Write a complaint letter to a restaurant or a hotel about a bad experience. Describe the problems in order, say what you want the company to do, and set a condition or deadline.",
+    "promptVi": "Viết thư khiếu nại gửi nhà hàng hoặc khách sạn về một trải nghiệm tệ: kể các vấn đề theo thứ tự, nói bạn muốn công ty làm gì, và đặt ra một điều kiện hoặc hạn chót.",
+    "words": [150, 220],
+    "targets": [
+      "Even though",
+      "To begin with,",
+      "What is more,",
+      "which is why",
+      "Unless",
+      "In other words,",
+      "I look forward to"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-06-2",
+   "title": "Renting or Buying a Home?",
+   "type": "Comparison",
+   "topic": "Money: renting versus buying",
+   "level": "B2",
+   "summaryVi": "Bài so sánh thuê nhà và mua nhà: giới thiệu hai lựa chọn, so sánh từng tiêu chí (linh hoạt, chi phí, rủi ro) và rút ra kết luận.",
+   "context": "Compare renting a home with buying one. Which option suits a young professional better?",
+   "paragraphs": [
+    "Many young professionals dream of owning a home, yet renting is often the more realistic choice. Both options have clear advantages, so it is worth comparing them carefully.",
+    "[[Whereas|whereas]] buying a property is a long-term investment, renting offers flexibility. Owners slowly build up the value of their home; tenants, [[by contrast,|by contrast]] can move to another city whenever a better job appears.",
+    "[[As for|as for]] costs, a mortgage usually requires a large deposit, [[not to mention|not to mention]] legal fees and repairs. Renting, [[on the other hand,|on the other hand]] only needs one or two months' rent in advance. [[The latter|the latter]] is therefore much easier for people who have just started working.",
+    "Both choices also involve some risk. Owners may see property prices fall; [[likewise,|likewise]] tenants may face sudden rent increases. [[This difference in risk|this + noun]] depends mostly on the local market, not on the type of contract.",
+    "[[All in all,|all in all]] there is no perfect answer. [[The deciding factor is|the deciding factor is]] how long you plan to stay in one place. If it is more than ten years, buying is probably worth it; [[otherwise,|otherwise]] renting will keep your life simpler."
+   ],
+   "structure": [
+    "Mở bài: giới thiệu chủ đề và cho biết bài sẽ so sánh hai lựa chọn.",
+    "So sánh theo tiêu chí thứ nhất (tính linh hoạt): 'Whereas' đặt hai vế đối lập trong cùng một câu, 'by contrast' làm rõ sự khác biệt ở vế sau.",
+    "So sánh theo tiêu chí thứ hai (chi phí): 'As for' chuyển sang tiêu chí mới, 'not to mention' thêm chi phí phụ, 'on the other hand' chuyển sang phương án còn lại, 'The latter' chỉ phương án nhắc đến sau cùng (thuê nhà).",
+    "So sánh theo tiêu chí thứ ba (rủi ro): 'likewise' nối hai điểm tương đồng, 'This difference in risk' gom ý trước để đưa ra nhận xét.",
+    "Kết luận: 'All in all' tóm tắt, 'The deciding factor is' nêu tiêu chí quyết định, 'otherwise' đưa ra lựa chọn thay thế."
+   ],
+   "linkers": [
+    {
+     "key": "whereas",
+     "phrase": "Whereas",
+     "func": "contrast",
+     "vi": "trong khi (đối lập)",
+     "usage": "Whereas + S + V, S + V. Dùng để đối lập hai đối tượng trong cùng một câu. Có dấu phẩy khi đứng đầu câu.",
+     "alternatives": ["While", "Although"]
+    },
+    {
+     "key": "by contrast",
+     "phrase": "..., by contrast,",
+     "func": "contrast",
+     "vi": "ngược lại",
+     "usage": "Có thể đứng đầu câu hoặc giữa câu, luôn tách bằng dấu phẩy ở cả hai phía khi nằm giữa câu.",
+     "alternatives": ["In contrast,", "On the other hand,"]
+    },
+    {
+     "key": "as for",
+     "phrase": "As for + N,",
+     "func": "reference",
+     "vi": "còn về…, đối với…",
+     "usage": "Đứng đầu câu để chuyển sang một chủ đề mới (as for costs). Theo sau là danh từ và dấu phẩy.",
+     "alternatives": ["Regarding + N,", "When it comes to + N,"]
+    },
+    {
+     "key": "not to mention",
+     "phrase": "..., not to mention + N",
+     "func": "addition",
+     "vi": "chưa kể đến",
+     "usage": "Đứng giữa câu sau dấu phẩy, thêm một ý nữa, thường là ý bổ sung thêm gánh nặng. Theo sau là danh từ.",
+     "alternatives": ["let alone + N", "as well as + N"]
+    },
+    {
+     "key": "on the other hand",
+     "phrase": ", on the other hand,",
+     "func": "contrast",
+     "vi": "mặt khác",
+     "usage": "Giới thiệu mặt đối lập hoặc phương án còn lại. Có thể đứng đầu câu, hoặc giữa câu với dấu phẩy ở hai phía.",
+     "alternatives": ["By contrast,", "Conversely,"]
+    },
+    {
+     "key": "the latter",
+     "phrase": "The latter",
+     "func": "reference",
+     "vi": "cái sau (trong hai thứ vừa nêu)",
+     "usage": "Chỉ phương án được nhắc sau cùng trong hai phương án. Chỉ dùng khi có đúng hai thứ; cái đầu là 'the former'.",
+     "alternatives": ["The second option", "This option"]
+    },
+    {
+     "key": "likewise",
+     "phrase": "likewise,",
+     "func": "addition",
+     "vi": "tương tự như vậy",
+     "usage": "Nối hai ý tương đồng. Thường đứng sau dấu chấm phẩy hoặc đầu câu, theo sau là dấu phẩy.",
+     "alternatives": ["Similarly,", "In the same way,"]
+    },
+    {
+     "key": "this + noun",
+     "phrase": "This / These + noun",
+     "func": "reference",
+     "vi": "this/these + danh từ (nhắc lại ý đã nói)",
+     "usage": "Dùng danh từ chung (this difference in risk) để gom ý ở câu trước, tránh lặp lại cả câu.",
+     "alternatives": ["Such a difference", "That difference"]
+    },
+    {
+     "key": "all in all",
+     "phrase": "All in all,",
+     "func": "conclusion",
+     "vi": "nhìn chung, tóm lại",
+     "usage": "Đứng đầu câu cuối bài, theo sau là dấu phẩy, để tóm tắt toàn bộ quan điểm.",
+     "alternatives": ["To sum up,", "Overall,", "In conclusion,"]
+    },
+    {
+     "key": "the deciding factor is",
+     "phrase": "The deciding factor is...",
+     "func": "emphasis",
+     "vi": "yếu tố quyết định là…",
+     "usage": "Dùng để nhấn mạnh tiêu chí quan trọng nhất. Theo sau là danh từ hoặc 'how/whether + mệnh đề'.",
+     "alternatives": ["The key factor is...", "What matters most is..."]
+    },
+    {
+     "key": "otherwise",
+     "phrase": "otherwise,",
+     "func": "contrast",
+     "vi": "nếu không thì",
+     "usage": "Giới thiệu kết quả hoặc lựa chọn khi điều kiện trước đó không đúng. Đứng sau dấu chấm phẩy + dấu phẩy.",
+     "alternatives": ["if not,", "or else"]
+    }
+   ],
+   "choose": [
+    {
+     "q": "Our old flat was small and noisy. ____ the new one is spacious and quiet.",
+     "o": ["Not to mention", "By contrast,", "As for", "All in all,"],
+     "a": 1,
+     "e": "Hai căn hộ đối lập về chất lượng → By contrast,"
+    },
+    {
+     "q": "____ transport, the city has a cheap and reliable metro system.",
+     "o": ["As for", "Likewise", "Whereas", "Otherwise"],
+     "a": 0,
+     "e": "As for + danh từ dùng để chuyển sang một chủ đề mới (còn về giao thông…)."
+    },
+    {
+     "q": "The course is expensive, ____ the cost of books and exam fees.",
+     "o": ["whereas", "not to mention", "otherwise", "by contrast"],
+     "a": 1,
+     "e": "Thêm chi phí phụ vào chi phí đã nêu → not to mention + danh từ."
+    },
+    {
+     "q": "There are two plans: Plan A is cheaper, and Plan B is faster. ____ is better for urgent orders.",
+     "o": ["The latter", "Likewise", "Whereas", "As for"],
+     "a": 0,
+     "e": "Có hai phương án; Plan B được nhắc sau cùng → The latter."
+    }
+   ],
+   "combine": [
+    {
+     "a": "Trains are fast and expensive.",
+     "b": "Buses are slow and cheap.",
+     "use": "Whereas",
+     "answers": [
+      "Whereas trains are fast and expensive, buses are slow and cheap.",
+      "Trains are fast and expensive, whereas buses are slow and cheap."
+     ],
+     "e": "Whereas + mệnh đề 1, mệnh đề 2. Có dấu phẩy khi 'whereas' đứng đầu câu; đặt dấu phẩy trước 'whereas' khi đứng giữa câu."
+    },
+    {
+     "a": "I must finish this report today.",
+     "b": "I will miss the deadline.",
+     "use": "otherwise",
+     "answers": [
+      "I must finish this report today; otherwise, I will miss the deadline.",
+      "I must finish this report today. Otherwise, I will miss the deadline."
+     ],
+     "e": "'Otherwise,' đứng sau dấu chấm phẩy hoặc dấu chấm, có dấu phẩy theo sau, chỉ hậu quả nếu không làm điều ở vế trước."
+    }
+   ],
+   "task": {
+    "prompt": "Compare living in a big city with living in a small town. Use at least two criteria, such as cost, work opportunities or lifestyle, and finish with your own conclusion.",
+    "promptVi": "So sánh việc sống ở thành phố lớn với sống ở thị trấn nhỏ. Dùng ít nhất hai tiêu chí như chi phí, cơ hội việc làm hoặc lối sống, và kết bài bằng kết luận của riêng bạn.",
+    "words": [150, 220],
+    "targets": [
+      "Whereas",
+      "by contrast,",
+      "As for",
+      "not to mention",
+      "The latter",
+      "All in all,",
+      "The deciding factor is"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-06-3",
+   "title": "How I Fixed My Sleep in Four Weeks",
+   "type": "Blog post",
+   "topic": "Health: sleep habits",
+   "level": "B2",
+   "summaryVi": "Bài blog cá nhân về việc cải thiện giấc ngủ: kể điều khiến tác giả thay đổi, các bước đã làm theo thứ tự, kết quả và lời khuyên cho độc giả.",
+   "context": "Write a blog post about a healthy habit you changed and what other people can learn from your experience.",
+   "paragraphs": [
+    "Last month I realised that I was drinking four cups of coffee a day just to stay awake. [[That was the moment when|that was the moment when]] I decided to fix my sleep once and for all.",
+    "[[The first thing I did was|the first thing i did was]] set a fixed bedtime of 11 p.m., even at weekends. [[Next,|next]] I put my phone in the kitchen, so I could not scroll in bed. [[After that,|after that]] I stopped drinking coffee after lunch. None of these changes was difficult on its own.",
+    "[[What surprised me was that|what surprised me was that]] the results came so quickly. [[Within|within]] ten days, I was falling asleep in about fifteen minutes instead of an hour. [[In fact,|in fact]] I felt so energetic that I started walking to work, [[which|which]] also improved my mood.",
+    "[[Thanks to|thanks to]] better sleep, I now make fewer mistakes at work. [[For instance,|for instance]] I used to forget small tasks, but this month I have not missed a single deadline.",
+    "If you struggle with sleep, [[my advice is to|my advice is to]] start with just one change. [[Above all,|above all]] be patient with yourself: a habit usually needs a few weeks to settle."
+   ],
+   "structure": [
+    "Mở bài: nêu khoảnh khắc khiến tác giả thay đổi. 'That was the moment when' kể lại điểm bước ngoặt rất tự nhiên.",
+    "Kể các bước theo thứ tự: 'The first thing I did was' → 'Next,' → 'After that,'. 'None of these changes' gom ba bước lại thành một nhận xét.",
+    "Kết quả bất ngờ: 'What surprised me was that' mở đầu điều ngạc nhiên, 'in fact' nhấn mạnh, 'which' nối thêm một lợi ích.",
+    "Ví dụ cụ thể: 'Thanks to' nêu nguyên nhân tích cực, 'For instance' đưa ví dụ minh họa.",
+    "Lời khuyên cho độc giả: 'my advice is to' đưa lời khuyên, 'Above all' nhấn mạnh điều quan trọng nhất."
+   ],
+   "linkers": [
+    {
+     "key": "that was the moment when",
+     "phrase": "That was the moment when...",
+     "func": "sequence",
+     "vi": "đó là lúc mà…",
+     "usage": "Dùng trong bài kể chuyện để chỉ bước ngoặt. Sau 'when' là một mệnh đề đầy đủ (S + V).",
+     "alternatives": ["That was when...", "It was then that..."]
+    },
+    {
+     "key": "the first thing i did was",
+     "phrase": "The first thing I did was (to) + V",
+     "func": "sequence",
+     "vi": "việc đầu tiên tôi làm là…",
+     "usage": "Mở đầu chuỗi các bước đã làm. Sau 'was' dùng động từ nguyên mẫu (có hoặc không có 'to').",
+     "alternatives": ["To begin with,", "I started by + V-ing"]
+    },
+    {
+     "key": "next",
+     "phrase": "Next,",
+     "func": "sequence",
+     "vi": "tiếp theo",
+     "usage": "Đứng đầu câu + dấu phẩy để nối bước thứ hai trong một chuỗi hành động.",
+     "alternatives": ["Then,", "Secondly,"]
+    },
+    {
+     "key": "after that",
+     "phrase": "After that,",
+     "func": "sequence",
+     "vi": "sau đó",
+     "usage": "Đứng đầu câu + dấu phẩy, nối với việc vừa nói trước đó. Dùng sau 'next' để không lặp lại.",
+     "alternatives": ["Afterwards,", "Following that,"]
+    },
+    {
+     "key": "what surprised me was that",
+     "phrase": "What surprised me was that...",
+     "func": "emphasis",
+     "vi": "điều khiến tôi ngạc nhiên là…",
+     "usage": "Câu nhấn mạnh (cleft sentence). Sau 'that' là mệnh đề đầy đủ. Có thể thay 'surprised' bằng 'impressed', 'worried'.",
+     "alternatives": ["I was surprised that...", "Surprisingly,"]
+    },
+    {
+     "key": "within",
+     "phrase": "Within + khoảng thời gian,",
+     "func": "sequence",
+     "vi": "trong vòng…",
+     "usage": "Within + số + đơn vị thời gian (within ten days). Chỉ thời gian không quá khoảng đó; khác với 'in', nhấn mạnh sự nhanh chóng.",
+     "alternatives": ["In less than...", "After only..."]
+    },
+    {
+     "key": "in fact",
+     "phrase": "In fact,",
+     "func": "emphasis",
+     "vi": "thực tế là, thậm chí",
+     "usage": "Đứng đầu câu + dấu phẩy để nhấn mạnh hoặc bổ sung chi tiết mạnh hơn cho ý trước.",
+     "alternatives": ["Indeed,", "Actually,", "As a matter of fact,"]
+    },
+    {
+     "key": "which",
+     "phrase": ", which...",
+     "func": "reference",
+     "vi": ", điều mà…",
+     "usage": "Sau dấu phẩy, 'which' chỉ cả mệnh đề đứng trước và thêm thông tin về nó. Không dùng 'that' trong trường hợp này.",
+     "alternatives": ["and this...", ", and as a result,"]
+    },
+    {
+     "key": "thanks to",
+     "phrase": "Thanks to + N,",
+     "func": "cause",
+     "vi": "nhờ có…",
+     "usage": "Thanks to + danh từ/cụm danh từ, nêu nguyên nhân tích cực. Không theo sau bằng mệnh đề đầy đủ.",
+     "alternatives": ["Owing to + N", "Because of + N"]
+    },
+    {
+     "key": "for instance",
+     "phrase": "For instance,",
+     "func": "example",
+     "vi": "ví dụ",
+     "usage": "Đứng đầu câu + dấu phẩy để đưa một ví dụ cụ thể cho ý đã nêu.",
+     "alternatives": ["For example,", "To illustrate,"]
+    },
+    {
+     "key": "my advice is to",
+     "phrase": "My advice is to + V",
+     "func": "conclusion",
+     "vi": "lời khuyên của tôi là…",
+     "usage": "Dùng khi kết bài để khuyên người đọc. Sau 'to' là động từ nguyên mẫu.",
+     "alternatives": ["I would suggest + V-ing", "You should..."]
+    },
+    {
+     "key": "above all",
+     "phrase": "Above all,",
+     "func": "emphasis",
+     "vi": "trên hết, quan trọng nhất",
+     "usage": "Đứng đầu câu + dấu phẩy để nêu điều quan trọng nhất, thường ở cuối bài.",
+     "alternatives": ["Most importantly,", "More than anything,"]
+    }
+   ],
+   "choose": [
+    {
+     "q": "Small habits can make a big difference. ____, drinking a glass of water after waking up gives you more energy.",
+     "o": ["For instance", "Next", "Thanks to", "Whereas"],
+     "a": 0,
+     "e": "Đưa một ví dụ cụ thể cho ý chung ở câu trước → For instance,"
+    },
+    {
+     "q": "____ the new bus route, my journey to work now takes only twenty minutes.",
+     "o": ["Thanks to", "In fact", "Next", "For instance"],
+     "a": 0,
+     "e": "Thanks to + danh từ chỉ nguyên nhân tích cực của kết quả phía sau."
+    },
+    {
+     "q": "First, I cleaned the kitchen. ____, I washed all the windows.",
+     "o": ["Above all,", "For instance,", "Thanks to", "Next,"],
+     "a": 3,
+     "e": "Chuỗi hành động theo thứ tự: First → Next."
+    },
+    {
+     "q": "Many people think the exam was hard. ____, nearly half of the students failed it.",
+     "o": ["In fact,", "Thanks to", "Whereas", "Next,"],
+     "a": 0,
+     "e": "In fact, nhấn mạnh và bổ sung thông tin cụ thể, mạnh hơn cho ý trước."
+    }
+   ],
+   "combine": [
+    {
+     "a": "I started exercising every morning.",
+     "b": "I lost five kilos in two months.",
+     "use": "Thanks to",
+     "answers": [
+      "Thanks to my morning exercise, I lost five kilos in two months.",
+      "Thanks to exercising every morning, I lost five kilos in two months."
+     ],
+     "e": "Thanks to + danh từ/V-ing, rồi mệnh đề kết quả. Có dấu phẩy sau cụm 'thanks to...' khi đứng đầu câu."
+    },
+    {
+     "a": "I drank a glass of water.",
+     "b": "I made a cup of tea.",
+     "use": "After that",
+     "answers": [
+      "I drank a glass of water. After that, I made a cup of tea.",
+      "I drank a glass of water; after that, I made a cup of tea."
+     ],
+     "e": "'After that,' đứng đầu câu thứ hai (sau dấu chấm hoặc chấm phẩy) và có dấu phẩy theo sau."
+    }
+   ],
+   "task": {
+    "prompt": "Write a blog post about a healthy habit you want to start or have started. Describe the steps in order, mention one surprising result, and give advice to your readers.",
+    "promptVi": "Viết một bài blog về thói quen tốt cho sức khỏe mà bạn muốn bắt đầu hoặc đã bắt đầu. Kể các bước theo thứ tự, nêu một kết quả bất ngờ và đưa lời khuyên cho độc giả.",
+    "words": [150, 220],
+    "targets": [
+      "That was the moment when",
+      "The first thing I did was",
+      "Next,",
+      "After that,",
+      "What surprised me was that",
+      "For instance,",
+      "Above all,"
+    ]
+   }
+  }
+ ]
+}

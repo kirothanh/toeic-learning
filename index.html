@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TOEIC 800+ – Lộ trình 30 ngày</title>
 <link rel="stylesheet" href="assets/style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#3b5bdb">
+<link rel="icon" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TOEIC 800+">
 </head>
 <body>
 <main>
@@ -78,7 +84,12 @@
   <p class="muted small">Tích vào từng nhiệm vụ khi làm xong. Một ngày được tính hoàn thành khi tích hết các mục.</p>
   <div id="plan"></div>
 
-  <div class="card" id="backup" style="margin-top:24px">
+  <div class="card" id="installCard" style="margin-top:24px">
+    <h2>📲 Cài như app & học offline</h2>
+    <div id="installBody"></div>
+  </div>
+
+  <div class="card" id="backup">
     <h2>💾 Sao lưu tiến độ</h2>
     <p class="small muted">Tiến độ lưu trong trình duyệt này. Muốn chuyển sang máy/trình duyệt khác: Xuất file → mở trang trên máy kia → Nhập file.</p>
     <div class="row">
@@ -191,6 +202,35 @@
     document.getElementById('stats').innerHTML = tiles.map(([n, l]) =>
       `<div class="card stat"><div class="num">${n}</div><div class="lbl">${l}</div></div>`).join('');
   }
+
+  // install as an app (PWA)
+  function renderInstall() {
+    const el = document.getElementById('installBody');
+    const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+    const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const offline = '<p class="small muted" style="margin:8px 0 0">📶 Học offline: trang và mọi bài bạn đã mở một lần sẽ dùng được cả khi mất mạng. Có mạng lại thì bài mới tự cập nhật.</p>';
+    if (standalone) { el.innerHTML = '<p>✔ Bạn đang dùng bản app.</p>' + offline; return; }
+    if (location.protocol === 'file:') {
+      el.innerHTML = '<p class="small">Bạn đang mở file trên máy. Muốn cài app hãy mở link <a href="https://kirothanh.github.io/toeic-learning/">kirothanh.github.io/toeic-learning</a>.</p>';
+      return;
+    }
+    if (App.installPrompt) {
+      el.innerHTML = '<p class="small">Cài trang thành app: có icon riêng trên màn hình, mở toàn màn hình, nhanh hơn và học được khi mất mạng.</p><button class="btn primary" id="installBtn">📲 Cài app</button>' + offline;
+      document.getElementById('installBtn').onclick = async () => {
+        App.installPrompt.prompt();
+        const r = await App.installPrompt.userChoice;
+        if (r.outcome === 'accepted') App.installPrompt = null;
+        renderInstall();
+      };
+      return;
+    }
+    el.innerHTML = ios
+      ? '<p class="small">Trên iPhone/iPad: mở trang bằng <b>Safari</b> → bấm nút <b>Chia sẻ</b> (ô vuông có mũi tên lên) → chọn <b>Thêm vào MH chính</b> → <b>Thêm</b>. Sau đó mở app từ icon trên màn hình.</p>' + offline
+      : '<p class="small">Mở menu trình duyệt (<b>⋮</b>) → chọn <b>Cài đặt ứng dụng</b> hoặc <b>Thêm vào màn hình chính</b>. Trên máy tính Chrome/Edge còn có nút cài ở cuối thanh địa chỉ.</p>' + offline;
+  }
+  renderInstall();
+  document.addEventListener('app-installable', renderInstall);
+  document.addEventListener('app-installed', renderInstall);
 
   // backup
   document.getElementById('exportBtn').onclick = () => {

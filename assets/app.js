@@ -317,4 +317,16 @@
 
   window.App = { revealActive, Store, renderNav, shuffle, esc, speak, recordResult, renderQuiz, SRS, todayStr, shuffleOptions };
   document.addEventListener('DOMContentLoaded', renderNav);
+
+  /* ---------- PWA: offline cache + install ---------- */
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  }
+  // Chrome/Edge/Android fire this when the site can be installed; keep it for the "Cài app" button
+  window.addEventListener('beforeinstallprompt', e => {
+    e.preventDefault();
+    App.installPrompt = e;
+    document.dispatchEvent(new Event('app-installable'));
+  });
+  window.addEventListener('appinstalled', () => { App.installPrompt = null; document.dispatchEvent(new Event('app-installed')); });
 })();

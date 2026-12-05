@@ -4,7 +4,10 @@ Website học TOEIC tĩnh (HTML/CSS/JS thuần, không cần cài đặt, chạy
 
 ## Cách dùng
 
-Mở file `index.html` bằng trình duyệt (Chrome/Edge/Firefox), không cần server.
+Mở https://kirothanh.github.io/toeic-learning/ (hoặc file `index.html` trên máy, không cần server).
+
+**Cài như app (PWA):** mở link trên rồi chọn *Cài app* / *Thêm vào màn hình chính* (hướng dẫn ở trang Lộ trình).
+Bản app có icon riêng, mở toàn màn hình và học được khi mất mạng với mọi trang/bài đã mở một lần.
 
 Tiến độ được lưu trong trình duyệt (localStorage). Muốn chuyển sang máy khác thì vào **Lộ trình → Sao lưu tiến độ → Xuất dữ liệu**, rồi **Nhập dữ liệu** ở máy mới.
 
@@ -39,6 +42,10 @@ scripts/STORY_GUIDE.md  hướng dẫn cho tác vụ tự động tạo 5 bài m
 data/dwriting/, data/speaking/   nội dung Viết mỗi ngày / Speaking (json/NGÀY.json là bản gốc)
 scripts/daily_writing.py, scripts/speaking.py   kiểm tra + đóng gói (context | validate FILE | build)
 scripts/WRITING_GUIDE.md, scripts/SPEAKING_GUIDE.md   hướng dẫn cho 2 tác vụ tự động lúc 0h
+data/practice/, scripts/practice.py, scripts/PRACTICE_GUIDE.md   Luyện đề Part 5/6/7 mỗi ngày
+assets/daily.js, assets/lookup.js   phần dùng chung của các tab hằng ngày; tra nghĩa mọi từ trong bài đọc
+manifest.json, sw.js, assets/icons/   PWA: cài app + offline. Thêm trang mới thì thêm vào SHELL_FILES
+                   trong sw.js và tăng VERSION.
 ```
 
 Muốn thêm câu hỏi hoặc từ mới thì chỉ cần sửa các file trong `data/` theo đúng định dạng đang có.

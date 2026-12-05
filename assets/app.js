@@ -53,13 +53,26 @@
     const here = (location.pathname.split('/').pop() || 'index.html');
     const header = document.createElement('header');
     header.className = 'topbar';
+    const cur = NAV.find(([href]) => href === here);
     header.innerHTML = `<div class="topbar-inner">
       <a class="brand" href="index.html">TOEIC <span>800+</span></a>
-      <nav class="nav">${NAV.map(([href, label]) =>
+      <span class="nav-current">${cur ? cur[1] : ''}</span>
+      <nav class="nav" id="mainNav">${NAV.map(([href, label]) =>
         `<a href="${href}" class="${href === here ? 'active' : ''}">${label}</a>`).join('')}</nav>
       <button class="theme-btn" title="Đổi giao diện sáng/tối" id="themeBtn">🌓</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Mở menu" aria-expanded="false" aria-controls="mainNav">☰</button>
     </div>`;
     document.body.prepend(header);
+    // mobile: hamburger toggles the nav as a dropdown list
+    const nav = header.querySelector('#mainNav'), menuBtn = header.querySelector('#menuBtn');
+    const setOpen = open => {
+      nav.classList.toggle('open', open);
+      menuBtn.setAttribute('aria-expanded', open);
+      menuBtn.textContent = open ? '✕' : '☰';
+    };
+    menuBtn.onclick = e => { e.stopPropagation(); setOpen(!nav.classList.contains('open')); };
+    document.addEventListener('click', e => { if (nav.classList.contains('open') && !header.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
     header.querySelector('#themeBtn').onclick = () => {
       const cur = document.documentElement.getAttribute('data-theme');
       const isDark = cur ? cur === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;

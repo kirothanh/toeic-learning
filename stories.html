@@ -36,6 +36,7 @@
   <p class="subtitle">Mỗi ngày 5 bài đọc mới ở nhiều lĩnh vực · bấm vào <span class="vw" style="cursor:default">từ in đậm</span> để xem nghĩa · làm bài tập cuối bài · đưa từ mới vào SRS.</p>
   <div class="layout-side">
     <div>
+      <div id="dayPick"></div>
       <div class="row" style="margin-bottom:8px">
         <select id="fieldFilter" style="flex:1"></select>
         <label class="small"><input type="checkbox" id="unreadOnly"> Chưa đọc</label>
@@ -47,6 +48,7 @@
 </main>
 <div id="pop" hidden></div>
 <script src="assets/app.js"></script>
+<script src="assets/daily.js"></script>
 <script src="data/stories/index.js"></script>
 <script>
 (function () {
@@ -56,6 +58,8 @@
   INDEX.forEach(d => d.stories.forEach(s => META.push(Object.assign({ date: d.date }, s))));
   const MARK = /\[\[([^\[\]|]+)(?:\|([^\[\]]+))?\]\]/g;
   let current = location.hash.slice(1) || null;
+  let picker = null;
+  const dayIndex = () => picker && picker.get() ? INDEX.filter(x => x.date === picker.get()) : INDEX;
   let story = null;
 
   /* ---------- data loading (works on file:// and GitHub Pages) ---------- */
@@ -78,6 +82,7 @@
     const r = readMap();
     r[id] = Object.assign(r[id] || {}, patch, { at: Date.now() });
     Store.set('storyRead', r);
+    if (picker) picker.refresh();
     renderList();
   }
 
@@ -98,8 +103,8 @@
     const r = readMap();
     const list = document.getElementById('list');
     if (!META.length) { list.innerHTML = '<div class="small muted">Chưa có bài nào.</div>'; return; }
-    let html = `<button class="side-item ${!current ? 'active' : ''}" data-id=""><span>🗓️ Bài hôm nay</span></button>`;
-    INDEX.forEach(d => {
+    let html = `<button class="side-item ${!current ? 'active' : ''}" data-id=""><span>🗓️ Tổng quan</span></button>`;
+    dayIndex().forEach(d => {
       const items = d.stories.filter(s => (!ff.value || s.field === ff.value) && (!uo.checked || !r[s.id]));
       if (!items.length) return;
       html += `<div class="small muted" style="margin:8px 4px 2px"><b>${fmtDate(d.date)}</b></div>`;
@@ -116,6 +121,7 @@
     return `${dd}/${m}/${y}`;
   }
   function go(id) {
+    if (id && picker && picker.get()) { const mm = META.find(x => x.id === id); if (mm && mm.date !== picker.get()) picker.set(mm.date); }
     current = id;
     history.replaceState(null, '', id ? '#' + id : location.pathname);
     stopSpeech();
@@ -132,10 +138,10 @@
       return;
     }
     const r = readMap();
-    const d = INDEX[0];
+    const d = INDEX.find(x => picker && x.date === picker.get()) || INDEX[0];
     const totalRead = META.filter(m => r[m.id]).length;
-    el.innerHTML = `<div class="card row"><div><h2 style="margin:0">Bài ngày ${fmtDate(d.date)}</h2>
-        <span class="small muted">Đã đọc ${d.stories.filter(s => r[s.id]).length}/5 hôm nay · tổng ${totalRead}/${META.length} bài</span></div></div>
+    el.innerHTML = `<div class="card row"><div><h2 style="margin:0">Bài ngày ${Daily.fmtDay(d.date)}</h2>
+        <span class="small muted">Đã đọc ${d.stories.filter(s => r[s.id]).length}/5 trong ngày · tổng ${totalRead}/${META.length} bài</span></div></div>
       <div class="day-cards">${d.stories.map(s => `<button class="card scard" data-go="${s.id}">
         <div class="row"><span class="badge pri">${esc(s.fieldVi)}</span><span class="badge">${s.level}</span>${r[s.id] ? '<span class="badge ok">✔ Đã đọc</span>' : ''}</div>
         <h3>${esc(s.title)}</h3>
@@ -366,6 +372,14 @@
   }
   function stopSpeech() { speaking = false; try { speechSynthesis.cancel(); } catch (e) {} }
 
+  /* ---------- day filter ---------- */
+  const startMeta = current ? META.find(x => x.id === current) : null;
+  picker = INDEX.length ? Daily.dayPicker({
+    el: document.getElementById('dayPick'), dates: INDEX.map(x => x.date), storeKey: 'storyDay',
+    initial: startMeta ? startMeta.date : undefined,
+    progress: date => { const dd = INDEX.find(x => x.date === date); return dd ? dd.stories.filter(it => readMap()[it.id]).length + '/' + dd.stories.length : ''; },
+    onChange: () => go(null)
+  }) : null;
   renderList();
   render();
 })();

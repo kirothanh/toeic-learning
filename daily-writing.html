@@ -26,6 +26,7 @@
   <p class="subtitle">Mỗi ngày 3 bài viết mẫu ở các chủ đề khác nhau · <b>cụm liên kết</b> được tô màu theo chức năng, bấm vào để xem cách dùng · luyện nối câu · rồi tự viết bài của bạn.</p>
   <div class="layout-side">
     <div>
+      <div id="dayPick"></div>
       <div class="row" style="margin-bottom:8px"><label class="small"><input type="checkbox" id="todoOnly"> Chưa viết</label></div>
       <div class="side-list" id="list"></div>
     </div>
@@ -43,12 +44,15 @@
   INDEX.forEach(d => d.pieces.forEach(p => META.push(Object.assign({ date: d.date }, p))));
   const FUNC_ORDER = ['addition', 'contrast', 'cause', 'example', 'sequence', 'conclusion', 'emphasis', 'reference'];
   let current = location.hash.slice(1) || null;
+  let picker = null;
+  const dayIndex = () => picker && picker.get() ? INDEX.filter(x => x.date === picker.get()) : INDEX;
 
   const drafts = () => Store.get('dwDrafts', {});
   function saveDraft(id, patch) {
     const d = drafts();
     d[id] = Object.assign(d[id] || {}, patch, { at: Date.now() });
     Store.set('dwDrafts', d);
+    if (picker) picker.refresh();
   }
   const wc = t => (t.match(/[A-Za-z0-9'’-]+/g) || []).length;
 
@@ -59,7 +63,7 @@
   function renderList() {
     const d = drafts();
     Daily.renderSide({
-      el: document.getElementById('list'), index: INDEX, listKey: 'pieces', current,
+      el: document.getElementById('list'), index: dayIndex(), listKey: 'pieces', current,
       filter: p => !todo.checked || !(d[p.id] && d[p.id].done),
       label: p => `${esc(p.title)}<br><span class="small muted">${esc(p.typeVi)} · ${p.level}</span>`,
       isDone: id => d[id] && d[id].done ? '<span class="badge ok">✔</span>' : (d[id] && d[id].text ? '<span class="badge">✎</span>' : ''),
@@ -67,6 +71,7 @@
     });
   }
   function go(id) {
+    if (id && picker && picker.get()) { const mm = META.find(x => x.id === id); if (mm && mm.date !== picker.get()) picker.set(mm.date); }
     current = id;
     history.replaceState(null, '', id ? '#' + id : location.pathname);
     try { speechSynthesis.cancel(); } catch (e) {}
@@ -78,10 +83,10 @@
   function renderOverview() {
     const el = document.getElementById('detail');
     if (!INDEX.length) { el.innerHTML = '<div class="card">Chưa có bài nào. Bài mới được tạo tự động lúc 0h mỗi đêm.</div>'; return; }
-    const d = drafts(), day = INDEX[0];
+    const d = drafts(), day = INDEX.find(x => picker && x.date === picker.get()) || INDEX[0];
     const mine = META.filter(m => d[m.id] && d[m.id].text);
-    el.innerHTML = `<div class="card"><h2 style="margin:0">Bài ngày ${Daily.fmtDate(day.date)}</h2>
-        <span class="small muted">Đã viết ${day.pieces.filter(p => d[p.id] && d[p.id].done).length}/3 hôm nay · tổng ${META.filter(m => d[m.id] && d[m.id].done).length}/${META.length} bài</span></div>
+    el.innerHTML = `<div class="card"><h2 style="margin:0">Bài ngày ${Daily.fmtDay(day.date)}</h2>
+        <span class="small muted">Đã viết ${day.pieces.filter(p => d[p.id] && d[p.id].done).length}/3 trong ngày · tổng ${META.filter(m => d[m.id] && d[m.id].done).length}/${META.length} bài</span></div>
       <div class="day-cards">${day.pieces.map(p => `<button class="card scard" data-go="${p.id}">
         <div class="row"><span class="badge pri">${esc(p.typeVi)}</span><span class="badge">${p.level}</span>${d[p.id] && d[p.id].done ? '<span class="badge ok">✔ Đã viết</span>' : ''}</div>
         <h3>${esc(p.title)}</h3>
@@ -291,6 +296,14 @@ Hãy trả lời bằng tiếng Việt:
     parts.forEach(s => { const u = new SpeechSynthesisUtterance(s.trim()); u.lang = 'en-US'; u.rate = 0.95; if (v) u.voice = v; speechSynthesis.speak(u); });
   }
 
+  /* ---------- day filter ---------- */
+  const startMeta = current ? META.find(x => x.id === current) : null;
+  picker = INDEX.length ? Daily.dayPicker({
+    el: document.getElementById('dayPick'), dates: INDEX.map(x => x.date), storeKey: 'dwDay',
+    initial: startMeta ? startMeta.date : undefined,
+    progress: date => { const dd = INDEX.find(x => x.date === date); return dd ? dd.pieces.filter(it => (drafts()[it.id] || {}).done).length + '/' + dd.pieces.length : ''; },
+    onChange: () => go(null)
+  }) : null;
   renderList();
   render();
 })();

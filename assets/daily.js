@@ -87,8 +87,8 @@
   function renderSide(opts) {
     // opts: { el, index, listKey, current, isDone(id) -> badge html|'' , label(item) -> html, onGo(id) }
     const { el, index, listKey, current } = opts;
-    if (!index.length) { el.innerHTML = '<div class="small muted">Chưa có bài nào.</div>'; return; }
-    let html = `<button class="side-item ${!current ? 'active' : ''}" data-id=""><span>🗓️ Hôm nay</span></button>`;
+    if (!index.length) { el.innerHTML = '<div class="small muted">Không có bài nào.</div>'; return; }
+    let html = `<button class="side-item ${!current ? 'active' : ''}" data-id=""><span>${opts.overviewLabel || '🗓️ Tổng quan'}</span></button>`;
     index.forEach(d => {
       const items = d[listKey].filter(opts.filter || (() => true));
       if (!items.length) return;
@@ -133,5 +133,52 @@
     return { score, html };
   }
 
-  window.Daily = { loadDay, fmtDate, markup, plain, showPop, hidePop, addToSrs, inSrs, renderSide, norm, containsPhrase, compareSpeech };
+  /* ---------- day picker: ‹ [select date] › ---------- */
+  const WD = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
+  function fmtDay(d, short) {
+    const [y, m, dd] = d.split('-').map(Number);
+    const wd = WD[new Date(y, m - 1, dd).getDay()];
+    const t = App.todayStr();
+    const tag = d === t ? ' · hôm nay' : d === App.todayStr(new Date(Date.now() - 864e5)) ? ' · hôm qua' : '';
+    const date = `${String(dd).padStart(2, '0')}/${String(m).padStart(2, '0')}/${y}`;
+    const shortDate = y === new Date().getFullYear() ? date.slice(0, 5) : date;
+    return short ? shortDate + tag : `${wd}, ${date}${tag}`;
+  }
+  /* opts: { el, dates (newest first), storeKey, initial, progress(date) -> '3/5' | '', onChange(date|'') }
+     Returns { get(), set(date) }. '' means "all days". */
+  function dayPicker(opts) {
+    const { el, dates } = opts;
+    let value = opts.initial != null ? opts.initial : Store.get(opts.storeKey, null);
+    if (value !== '' && !dates.includes(value)) value = dates[0] || '';
+    el.innerHTML = `<div class="daypick">
+        <button class="btn sm" data-dir="1" title="Ngày trước">‹</button>
+        <select aria-label="Chọn ngày"></select>
+        <button class="btn sm" data-dir="-1" title="Ngày sau">›</button></div>`;
+    const sel = el.querySelector('select');
+    const draw = () => {
+      sel.innerHTML = dates.map(d => {
+        const pr = opts.progress ? opts.progress(d) : '';
+        return `<option value="${d}">${fmtDay(d, true)}${pr ? ' (' + pr + ')' : ''}</option>`;
+      }).join('') + `<option value="">📚 Tất cả ${dates.length} ngày</option>`;
+      sel.value = value;
+      const i = dates.indexOf(value);
+      el.querySelector('[data-dir="1"]').disabled = value === '' || i >= dates.length - 1;
+      el.querySelector('[data-dir="-1"]').disabled = value === '' || i <= 0;
+    };
+    const set = (v, silent) => {
+      value = v;
+      Store.set(opts.storeKey, v);
+      draw();
+      if (!silent && opts.onChange) opts.onChange(v);
+    };
+    sel.onchange = () => set(sel.value);
+    el.querySelectorAll('[data-dir]').forEach(b => b.onclick = () => {
+      const i = dates.indexOf(value) + Number(b.dataset.dir);
+      if (i >= 0 && i < dates.length) set(dates[i]);
+    });
+    draw();
+    return { get: () => value, set: v => set(v, true), refresh: draw };
+  }
+
+  window.Daily = { fmtDay, dayPicker, loadDay, fmtDate, markup, plain, showPop, hidePop, addToSrs, inSrs, renderSide, norm, containsPhrase, compareSpeech };
 })();

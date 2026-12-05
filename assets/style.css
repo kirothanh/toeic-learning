@@ -94,11 +94,14 @@ ul, ol { padding-left: 1.3em; margin: 0 0 .8em; }
 .nav a:hover { background: var(--surface-2); color: var(--text); }
 .nav a.active { background: var(--primary-soft); color: var(--primary); font-weight: 600; }
 .theme-btn { border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 8px; padding: 4px 10px; cursor: pointer; }
+.menu-btn, .nav-current { display: none; }
 @media (max-width: 820px) {
-  .topbar-inner { gap: 6px; }
-  .brand { flex: 1; }
-  .nav { order: 3; flex: 1 1 100%; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
-  .nav::-webkit-scrollbar { display: none; }
+  .topbar-inner { gap: 8px; }
+  .nav-current { display: block; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .9rem; color: var(--muted); }
+  .menu-btn { display: block; border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 8px; width: 40px; height: 36px; font-size: 1.15rem; cursor: pointer; }
+  .nav { display: none; order: 5; flex: 1 1 100%; flex-direction: column; gap: 2px; padding: 6px 0 4px; border-top: 1px solid var(--border); }
+  .nav.open { display: flex; }
+  .nav a { padding: 11px 12px; font-size: 1rem; }
 }
 
 main { max-width: 1150px; margin: 0 auto; padding: 20px 16px 80px; }
@@ -328,3 +331,8 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 24
 .check-list span { font-size: .85rem; padding: 3px 10px; border-radius: 99px; border: 1px dashed var(--border); }
 .check-list span.done { border-style: solid; border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
 textarea.writebox { width: 100%; min-height: 260px; font: 1.05rem/1.7 Georgia, serif; padding: 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); resize: vertical; box-sizing: border-box; }
+
+.daypick { display: flex; gap: 4px; align-items: center; margin-bottom: 8px; }
+.daypick select { flex: 1; min-width: 0; padding-left: 6px; padding-right: 2px; font-size: .9rem; }
+.daypick .btn { padding-left: 9px; padding-right: 9px; }
+.daypick .btn:disabled { opacity: .4; cursor: default; }

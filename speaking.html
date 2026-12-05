@@ -28,6 +28,7 @@
   <p class="subtitle">Mỗi ngày 5 đoạn hội thoại (ngắn, vừa, dài) ở nhiều tình huống · <span class="ph" style="cursor:default">cụm hay dùng</span> được in đậm · nghe, shadowing, nhập vai, ghi âm giọng bạn.</p>
   <div class="layout-side">
     <div>
+      <div id="dayPick"></div>
       <div class="row" style="margin-bottom:8px"><label class="small"><input type="checkbox" id="todoOnly"> Chưa luyện</label></div>
       <div class="side-list" id="list"></div>
     </div>
@@ -45,9 +46,11 @@
   INDEX.forEach(d => d.dialogues.forEach(x => META.push(Object.assign({ date: d.date }, x))));
   const LEN_VI = { short: 'Ngắn', medium: 'Vừa', long: 'Dài' };
   let current = location.hash.slice(1) || null;
+  let picker = null;
+  const dayIndex = () => picker && picker.get() ? INDEX.filter(x => x.date === picker.get()) : INDEX;
 
   const doneMap = () => Store.get('spDone', {});
-  function markDone(id, patch) { const m = doneMap(); m[id] = Object.assign(m[id] || {}, patch, { at: Date.now() }); Store.set('spDone', m); renderList(); }
+  function markDone(id, patch) { const m = doneMap(); m[id] = Object.assign(m[id] || {}, patch, { at: Date.now() }); Store.set('spDone', m); if (picker) picker.refresh(); renderList(); }
 
   const todo = document.getElementById('todoOnly');
   todo.checked = Store.get('spTodoOnly', false);
@@ -56,7 +59,7 @@
   function renderList() {
     const m = doneMap();
     Daily.renderSide({
-      el: document.getElementById('list'), index: INDEX, listKey: 'dialogues', current,
+      el: document.getElementById('list'), index: dayIndex(), listKey: 'dialogues', current,
       filter: x => !todo.checked || !m[x.id],
       label: x => `${esc(x.title)}<br><span class="small muted">${esc(x.fieldVi)} · ${LEN_VI[x.length]}</span>`,
       isDone: id => m[id] ? `<span class="badge ok">✔${m[id].score != null ? ' ' + m[id].score + '%' : ''}</span>` : '',
@@ -64,6 +67,7 @@
     });
   }
   function go(id) {
+    if (id && picker && picker.get()) { const mm = META.find(x => x.id === id); if (mm && mm.date !== picker.get()) picker.set(mm.date); }
     current = id;
     history.replaceState(null, '', id ? '#' + id : location.pathname);
     stopAll();
@@ -137,9 +141,9 @@
   function renderOverview() {
     const el = document.getElementById('detail');
     if (!INDEX.length) { el.innerHTML = '<div class="card">Chưa có hội thoại nào. Bài mới được tạo tự động lúc 0h mỗi đêm.</div>'; return; }
-    const m = doneMap(), day = INDEX[0];
-    el.innerHTML = `<div class="card"><h2 style="margin:0">Hội thoại ngày ${Daily.fmtDate(day.date)}</h2>
-        <span class="small muted">Đã luyện ${day.dialogues.filter(x => m[x.id]).length}/5 hôm nay · tổng ${META.filter(x => m[x.id]).length}/${META.length}</span></div>
+    const m = doneMap(), day = INDEX.find(x => picker && x.date === picker.get()) || INDEX[0];
+    el.innerHTML = `<div class="card"><h2 style="margin:0">Hội thoại ngày ${Daily.fmtDay(day.date)}</h2>
+        <span class="small muted">Đã luyện ${day.dialogues.filter(x => m[x.id]).length}/5 trong ngày · tổng ${META.filter(x => m[x.id]).length}/${META.length}</span></div>
       <div class="day-cards">${day.dialogues.map(x => `<button class="card scard" data-go="${x.id}">
         <div class="row"><span class="badge pri">${esc(x.fieldVi)}</span><span class="badge">${LEN_VI[x.length]}</span><span class="badge">${x.level}</span>${m[x.id] ? '<span class="badge ok">✔</span>' : ''}</div>
         <h3>${esc(x.title)}</h3>
@@ -421,6 +425,14 @@
     document.getElementById('showFill').onclick = () => checkFill(true);
   }
 
+  /* ---------- day filter ---------- */
+  const startMeta = current ? META.find(x => x.id === current) : null;
+  picker = INDEX.length ? Daily.dayPicker({
+    el: document.getElementById('dayPick'), dates: INDEX.map(x => x.date), storeKey: 'spDay',
+    initial: startMeta ? startMeta.date : undefined,
+    progress: date => { const dd = INDEX.find(x => x.date === date); return dd ? dd.dialogues.filter(it => doneMap()[it.id]).length + '/' + dd.dialogues.length : ''; },
+    onChange: () => go(null)
+  }) : null;
   renderList();
   render();
 })();

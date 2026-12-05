@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:52:23.634Z",
+ "updated": "2026-12-05T16:41:36.310Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -36,6 +36,97 @@
    "vi": "thời gian thử việc",
    "def": "probationary period",
    "ex": "New employees are on probation for three months."
+  },
+  "sp:what can i get for you": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796488880530,
+   "t": 1796488880530,
+   "fresh": 1,
+   "w": "What can I get for you?",
+   "pos": "Trung tính",
+   "vi": "Bạn muốn dùng gì?",
+   "def": "Nhân viên quán hỏi khách muốn gọi gì. · ≈ What would you like?, Are you ready to order?",
+   "ex": "Hi there! What can I get for you today?"
+  },
+  "sp:can i get": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796488880530,
+   "t": 1796488880530,
+   "fresh": 1,
+   "w": "Can I get…, please?",
+   "pos": "Thân mật",
+   "vi": "Cho tôi…",
+   "def": "Cách gọi món tự nhiên nhất ở quán cà phê, cửa hàng đồ ăn nhanh. · ≈ Could I have…?, I'd like…",
+   "ex": "Hi! Can I get a medium iced latte with oat milk, please?"
+  },
+  "sp:for here or to go": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796488880530,
+   "t": 1796488880530,
+   "fresh": 1,
+   "w": "For here or to go?",
+   "pos": "Trung tính",
+   "vi": "Dùng ở đây hay mang đi?",
+   "def": "Câu hỏi quen thuộc ở quán (tiếng Anh-Anh hay nói 'Eat in or take away?'). · ≈ Eat in or take away?",
+   "ex": "Is that for here or to go?"
+  },
+  "sp:anything else": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796488880530,
+   "t": 1796488880530,
+   "fresh": 1,
+   "w": "Anything else?",
+   "pos": "Trung tính",
+   "vi": "Còn gì nữa không?",
+   "def": "Nhân viên hỏi khách có muốn gọi thêm không. Trả lời: 'That's all, thanks.' · ≈ Will that be all?, Can I get you anything else?",
+   "ex": "Anything else?"
+  },
+  "sp:go on then": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796488880530,
+   "t": 1796488880530,
+   "fresh": 1,
+   "w": "Go on then.",
+   "pos": "Thân mật",
+   "vi": "Thôi được, chiều bạn vậy.",
+   "def": "Đồng ý một cách vui vẻ sau khi được mời hoặc gợi ý (thân mật, hay dùng ở Anh). · ≈ Why not?, Sure, I'll have one.",
+   "ex": "Ooh, go on then, I'll have one."
+  },
+  "sp:that'll be": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796488880530,
+   "t": 1796488880530,
+   "fresh": 1,
+   "w": "That'll be + số tiền",
+   "pos": "Trung tính",
+   "vi": "Của bạn hết…",
+   "def": "Nhân viên thông báo tổng số tiền cần trả. · ≈ That comes to…, Your total is…",
+   "ex": "Great. That'll be seven fifty."
+  },
+  "sp:keep the change": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796488880530,
+   "t": 1796488880530,
+   "fresh": 1,
+   "w": "Keep the change.",
+   "pos": "Thân mật",
+   "vi": "Cứ giữ tiền thừa nhé.",
+   "def": "Khi trả dư và muốn để lại tiền thừa làm tiền boa. · ≈ You can keep the change.",
+   "ex": "Here's ten. Keep the change."
   }
  },
  "gone": {},

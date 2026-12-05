@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:28:08.434Z",
+ "updated": "2026-12-05T14:28:57.722Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -69,29 +69,44 @@
    "chosen": 1,
    "src": "2026-12-05-1",
    "t": 1796480849560
+  },
+  "pr:2026-12-05:5:19": {
+   "topic": "vocabulary",
+   "part": 5,
+   "q": "Ms. Torres will ____ the meeting in the director's absence.",
+   "o": [
+    "sit",
+    "take place",
+    "lead up",
+    "chair"
+   ],
+   "a": 3,
+   "chosen": 1,
+   "src": "2026-12-05-1",
+   "t": 1796480921990
   }
  },
  "stats": {
   "o8ikik77": {
    "wordform": {
-    "c": 4,
-    "t": 5
+    "c": 5,
+    "t": 6
    },
    "vocabulary": {
     "c": 4,
-    "t": 4
+    "t": 5
    },
    "verb": {
-    "c": 2,
-    "t": 2
+    "c": 3,
+    "t": 3
    },
    "preposition": {
     "c": 1,
     "t": 2
    },
    "conjunction": {
-    "c": 1,
-    "t": 1
+    "c": 2,
+    "t": 2
    },
    "pronoun": {
     "c": 1,

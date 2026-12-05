@@ -9,6 +9,7 @@ Usage:
   python3 scripts/stories.py context            # recent fields + every word already taught
   python3 scripts/stories.py validate FILE.json # check one day file (exit 1 on error)
   python3 scripts/stories.py build              # validate all days, regenerate the .js files
+  python3 scripts/stories.py candidates FILE.json # list non-basic, non-bold words per story (for "extra")
 """
 import json
 import re
@@ -30,6 +31,8 @@ GENRES = {"Short story", "News article", "Explainer", "Opinion", "Biography"}
 LEVELS = {"B1", "B2", "C1", "C2"}
 POS = {"noun", "verb", "adjective", "adverb", "phrasal verb", "idiom", "phrase", "preposition", "conjunction"}
 MARK = re.compile(r"\[\[([^\[\]|]+)(?:\|([^\[\]]+))?\]\]")
+
+BASIC = set("""a able about above across actually add added after again against age ago agree air all almost alone along already also although always am among an and another answer any anyone anything anywhere are area arm around as ask asked asking at away back bad bag ball bank bar be became because become bed been before began begin beginning behind being believe below best better between big bit black blue body book born both bought box boy bread break bring brought brown build building built bus busy but buy by call called came can car care carry case cat cent center centre change changed cheap child children choose city class clean clear close closed clothes cold colour come comes coming common company cook cool cost could country couple course cup cut dad dark daughter day days dead dear decide decided deep did different difficult dinner do doctor does dog doing done door down draw dream dress drink drive dry during each early earth easy eat eating egg eight else end enjoy enough even evening ever every everyone everything example eye eyes face fact family famous far fast father feel feeling feet fell felt few field fight fill film find fine finish finished fire first fish five floor fly follow food foot for form found four free friend friends from front full fun funny game garden gave get gets getting girl give given glass go goes going gone good got great green grew ground group grow had hair half hand hands happen happened happy hard has hat have having he head hear heard heart hello help her here hers herself hi high hill him himself his hold home hope horse hot hotel hour hours house how however huge hundred i idea if im important in inside interesting into is it its itself job join just keep kept kind king kitchen knew know known lady land language large last late later laugh learn learned learnt least leave left leg less lesson let letter lie life light like line list listen little live lived lives living long look lot lots love low lunch made make makes making man many market matter may me mean meet meeting men met middle might million mind minute minutes miss money month months more morning most mother mountain move moved mr mrs ms much mum music must my myself name near need needed never new news next nice night nine no nobody noise nor north not nothing now number of off office often oh ok okay old on once one only onto open or order other others our ours ourselves out outside over own page paper parent parents park part party pass past pay pen people per percent perhaps person phone photo picture piece place plan play played please point poor possible probably problem put question quick quickly quite radio rain ran rather read ready really reason red remember rest result rich ride right river road room round run running sad safe said same sat saw say says school sea second see seem seemed seen seven several she shop short should shoulder show side sign simple since sing sister sit six sky sleep slow slowly small smile snow so sold some something sometimes son song soon sorry sound south speak special spend spent sport spring stand star start started station stay step still stop stopped story street strong student study such sun sure swim table take taken talk talked tall tea teach teacher team tell ten test text than thank thanks that the their theirs them themselves then there these they thing things think this those though thought thousand three through time times to today together too took town tree tried trip true try trying turn turned two type under understand until up upon us use used usually very village visit wait walk walked wall want warm was wash watch water way we wear weather week weekend weeks well went were west what when where whether which while white who whole whom whose why wife will win window winter with within without woman women won word words work worked working world would write writing wrong year years yes yet you young your yours yourself yourselves zero""".split())
 
 
 def day_files():
@@ -141,6 +144,8 @@ def validate(data, path_name="", check_reuse=True):
             if w not in marked:
                 E(f"{P}: vocab word '{w}' is never marked with [[...]] in the text")
 
+        validate_extra(s, P, paras, lemmas, E, W)
+
         mcq = s.get("mcq")
         if not isinstance(mcq, list) or len(mcq) != 4:
             E(f"{P}: mcq must have exactly 4 questions")
@@ -174,6 +179,84 @@ def validate(data, path_name="", check_reuse=True):
                 if not str(q.get("e", "")).strip():
                     E(f"{FP}: missing e (explanation)")
     return errors, warnings
+
+
+def bold_forms(s):
+    """Lower-case surface forms and lemmas of the bold vocab words of a story."""
+    out = set()
+    for p in s.get("paragraphs", []):
+        for m in MARK.finditer(p):
+            out.add(m.group(1).strip().lower())
+            out.add((m.group(2) or m.group(1)).strip().lower())
+    return out
+
+
+def has_form(text_lower, form):
+    return re.search(r"(?<![a-z'’-])" + re.escape(form) + r"(?![a-z'’-])", text_lower) is not None
+
+
+def validate_extra(s, P, paras, lemmas, E, W):
+    """The extra glossary: every non-bold word of level B1+ in the story, for tap-to-look-up."""
+    extra = s.get("extra")
+    if not isinstance(extra, list) or not 15 <= len(extra) <= 100:
+        E(f"{P}: extra must be a list of 15-100 entries (all B1+ words that are not bold)")
+        return
+    text = re.sub(r"['’]s\b", "", plain_text(paras).lower())   # possessive: stranger's -> stranger
+    bold = bold_forms(s)
+    seen = {}
+    for j, x in enumerate(extra, 1):
+        XP = f"{P} extra {j}"
+        for k in ("word", "ipa", "pos", "cefr", "def", "vi"):
+            if not str(x.get(k, "")).strip():
+                E(f"{XP}: missing {k}")
+        w = str(x.get("word", "")).lower()
+        if x.get("pos") not in POS:
+            E(f"{XP} ({w}): pos must be one of {sorted(POS)}")
+        if x.get("cefr") not in LEVELS:
+            E(f"{XP} ({w}): cefr must be one of {sorted(LEVELS)}")
+        if not str(x.get("ipa", "")).startswith("/"):
+            E(f"{XP} ({w}): ipa should look like /.../")
+        syn = x.get("synonyms", [])
+        if not isinstance(syn, list) or len(syn) > 4 or not all(isinstance(y, str) for y in syn):
+            E(f"{XP} ({w}): synonyms must be a list of at most 4 strings")
+        forms = x.get("forms")
+        if not isinstance(forms, list) or not forms or not all(isinstance(f, str) and f.strip() for f in forms):
+            E(f"{XP} ({w}): forms must list the exact word forms used in the text")
+            continue
+        for f in forms:
+            fl = f.strip().lower()
+            if fl != f or not re.fullmatch(r"[a-z][a-z'’-]*", fl):
+                E(f"{XP} ({w}): form '{f}' must be one lower-case word (letters, - or ' only)")
+            if not has_form(text, fl):
+                E(f"{XP} ({w}): form '{f}' does not appear in the story")
+            if fl in bold or w in lemmas:
+                E(f"{XP} ({w}): '{f}' is already a bold vocab word")
+            if fl in seen:
+                E(f"{XP} ({w}): form '{f}' is also listed under '{seen[fl]}'")
+            seen[fl] = w
+
+
+def candidates(s):
+    """Words of a story not in BASIC and not bold, with counts (helps write the extra glossary)."""
+    bold = bold_forms(s)
+    c = {}
+    for t in re.findall(r"[a-z][a-z'’-]*", plain_text(s["paragraphs"]).lower()):
+        t = t.strip("'’-")
+        if len(t) < 3 or t in BASIC or t in bold or t.endswith(("'s", "’s")) and t[:-2] in BASIC:
+            continue
+        c[t] = c.get(t, 0) + 1
+    return c
+
+
+def cmd_candidates(path):
+    data = load(path)
+    for i, s in enumerate(data["stories"], 1):
+        c = candidates(s)
+        covered = {f for x in s.get("extra", []) for f in x.get("forms", [])}
+        todo = sorted(t for t in c if t not in covered)
+        print(f"story {i} ({s['title']}): {len(c)} candidate words, {len(todo)} not yet in extra")
+        print("  " + ", ".join(todo))
+    return 0
 
 
 def cmd_validate(path):
@@ -237,6 +320,8 @@ if __name__ == "__main__":
         sys.exit(cmd_validate(args[1]))
     if args == ["build"]:
         sys.exit(cmd_build())
+    if args[:1] == ["candidates"] and len(args) == 2:
+        sys.exit(cmd_candidates(args[1]))
     if args == ["context"]:
         sys.exit(cmd_context())
     print(__doc__)

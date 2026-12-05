@@ -11,7 +11,9 @@ wants to read widely beyond TOEIC and grow vocabulary that lasts.
    If `data/stories/json/DATE.json` already exists, stop: that day is done.
 2. Run `python3 scripts/stories.py context`. It prints the fields used in the last 7 days and **every word
    already taught**. Never reuse those words.
-3. Write `data/stories/json/DATE.json` following the format below.
+3. Write `data/stories/json/DATE.json` following the format below (stories, vocab, questions).
+   Then, for each story, run `python3 scripts/stories.py candidates data/stories/json/DATE.json` and write
+   the story's `extra` glossary (see "Extra glossary" below) from that list.
 4. Run `python3 scripts/stories.py validate data/stories/json/DATE.json`. Fix every ERROR and run it again
    until it prints `OK`. Treat WARN lines as things to fix when reasonable.
 5. Run `python3 scripts/stories.py build` (it must exit 0).
@@ -49,6 +51,23 @@ wants to read widely beyond TOEIC and grow vocabulary that lasts.
   - `vi`: natural Vietnamese meaning for this context (short, 1–6 words; add a second sense with `;` only if useful)
   - `synonyms`: 0–3 **common** synonyms that really fit this sense (empty list if none fit well)
   - `example`: the sentence from the story containing the word (plain text, no brackets)
+
+### Extra glossary (`extra`, 15–60 entries per story)
+
+The learner can tap **any** word in the story. Bold words use `vocab`; every other word the learner might
+not know must be in `extra`, so the meaning shown fits the story. Words missing from `extra` fall back to a
+generic English-only online dictionary, so be generous.
+
+- `stories.py candidates FILE` lists, per story, the words that are not basic and not bold. From that list,
+  include **every word of level B1 or above** (also B1 words a TOEIC-600 learner may not know well, e.g.
+  *crowd, cope, reward, schedule*). Skip proper names (people, places) and very basic words.
+- One entry per dictionary word. `forms` = every lower-case form of it that appears in the text
+  (e.g. `["sew", "sewing"]`, `["athletes", "athlete"]`). A form may belong to only one entry and must not be
+  a bold word. Possessive `'s` is ignored, so `stranger's` is covered by `stranger`.
+- Same fields and style as `vocab` (`word`, `ipa`, `pos`, `cefr`, Cambridge-style `def`, `vi`, 0–4 `synonyms`)
+  but **no** `example` (the app takes the sentence from the text). The `def` and `vi` must match the sense
+  used in this story (e.g. *flat* = "căn hộ", *rise* (bread) = "nở").
+- Quality matters as much as for bold words: correct IPA, natural Vietnamese, no copied dictionary text.
 
 ### Questions
 
@@ -89,6 +108,10 @@ wants to read widely beyond TOEIC and grow vocabulary that lasts.
           "example": "First paragraph with a resilient community ..."
         }
       ],
+      "extra": [
+        { "word": "community", "forms": ["community", "communities"], "ipa": "/kəˈmjuː.nə.ti/", "pos": "noun",
+          "cefr": "B1", "def": "the people living in one particular area", "vi": "cộng đồng", "synonyms": [] }
+      ],
       "mcq": [
         { "q": "What is the main idea of the story?", "o": ["...", "...", "...", "..."], "a": 2, "e": "Giải thích bằng tiếng Việt." }
       ],
@@ -101,4 +124,5 @@ wants to read widely beyond TOEIC and grow vocabulary that lasts.
 ```
 
 The validator enforces the structure (5 stories, ids `DATE-1`…`DATE-5`, word counts, 8–12 vocab, every
-marked word has an entry and vice versa, no word reused from earlier days, 4 mcq, 4 fill).
+marked word has an entry and vice versa, no word reused from earlier days, 15–100 `extra` entries whose
+forms all appear in the text, 4 mcq, 4 fill).

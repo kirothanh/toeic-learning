@@ -134,6 +134,483 @@
           "example": "Banks use its time signal to stamp financial transactions, mobile networks use it to synchronise their equipment, and farmers use it to steer tractors along perfectly straight lines."
         }
       ],
+      "extra": [
+        {
+          "word": "unfamiliar",
+          "forms": [
+            "unfamiliar"
+          ],
+          "ipa": "/ˌʌn.fəˈmɪl.i.ər/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "not known to you",
+          "vi": "xa lạ, chưa quen",
+          "synonyms": [
+            "strange",
+            "new"
+          ]
+        },
+        {
+          "word": "remarkable",
+          "forms": [
+            "remarkable"
+          ],
+          "ipa": "/rɪˈmɑː.kə.bəl/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "unusual or special in a way that surprises or impresses you",
+          "vi": "đáng chú ý, phi thường",
+          "synonyms": [
+            "extraordinary",
+            "impressive"
+          ]
+        },
+        {
+          "word": "military",
+          "forms": [
+            "military"
+          ],
+          "ipa": "/ˈmɪl.ɪ.tər.i/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the armed forces of a country",
+          "vi": "quân đội",
+          "synonyms": [
+            "armed forces"
+          ]
+        },
+        {
+          "word": "satellite",
+          "forms": [
+            "satellite",
+            "satellites"
+          ],
+          "ipa": "/ˈsæt.əl.aɪt/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a device sent into space to travel around the Earth, used for collecting information or communicating",
+          "vi": "vệ tinh",
+          "synonyms": [
+            "spacecraft"
+          ]
+        },
+        {
+          "word": "roughly",
+          "forms": [
+            "roughly"
+          ],
+          "ipa": "/ˈrʌf.li/",
+          "pos": "adverb",
+          "cefr": "B2",
+          "def": "approximately",
+          "vi": "khoảng chừng",
+          "synonyms": [
+            "approximately",
+            "about"
+          ]
+        },
+        {
+          "word": "precise",
+          "forms": [
+            "precise"
+          ],
+          "ipa": "/prɪˈsaɪs/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "very accurate and exact",
+          "vi": "chính xác",
+          "synonyms": [
+            "exact",
+            "accurate"
+          ]
+        },
+        {
+          "word": "atomic",
+          "forms": [
+            "atomic"
+          ],
+          "ipa": "/əˈtɒm.ɪk/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "relating to atoms; an atomic clock uses atoms to measure time extremely accurately",
+          "vi": "thuộc nguyên tử",
+          "synonyms": []
+        },
+        {
+          "word": "constantly",
+          "forms": [
+            "constantly"
+          ],
+          "ipa": "/ˈkɒn.stənt.li/",
+          "pos": "adverb",
+          "cefr": "B2",
+          "def": "all the time or very often",
+          "vi": "liên tục",
+          "synonyms": [
+            "continuously",
+            "always"
+          ]
+        },
+        {
+          "word": "broadcast",
+          "forms": [
+            "broadcasts"
+          ],
+          "ipa": "/ˈbrɔːd.kɑːst/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to send out a signal or programme by radio or television",
+          "vi": "phát (sóng)",
+          "synonyms": [
+            "transmit"
+          ]
+        },
+        {
+          "word": "signal",
+          "forms": [
+            "signal",
+            "signals"
+          ],
+          "ipa": "/ˈsɪɡ.nəl/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a series of radio waves or electrical pulses that carry information",
+          "vi": "tín hiệu",
+          "synonyms": []
+        },
+        {
+          "word": "delay",
+          "forms": [
+            "delay"
+          ],
+          "ipa": "/dɪˈleɪ/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the amount of time by which something is late",
+          "vi": "độ trễ",
+          "synonyms": [
+            "lag"
+          ]
+        },
+        {
+          "word": "millisecond",
+          "forms": [
+            "milliseconds"
+          ],
+          "ipa": "/ˈmɪl.iˌsek.ənd/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "one thousandth of a second",
+          "vi": "mili giây",
+          "synonyms": []
+        },
+        {
+          "word": "imaginary",
+          "forms": [
+            "imaginary"
+          ],
+          "ipa": "/ɪˈmædʒ.ɪ.nər.i/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "existing only in the mind, not in reality",
+          "vi": "tưởng tượng",
+          "synonyms": []
+        },
+        {
+          "word": "sphere",
+          "forms": [
+            "sphere"
+          ],
+          "ipa": "/sfɪər/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a round object shaped like a ball",
+          "vi": "hình cầu, khối cầu",
+          "synonyms": [
+            "ball",
+            "globe"
+          ]
+        },
+        {
+          "word": "bounce",
+          "forms": [
+            "bounce"
+          ],
+          "ipa": "/baʊns/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to hit a surface and move quickly away from it again",
+          "vi": "nảy, dội lại",
+          "synonyms": [
+            "rebound",
+            "reflect"
+          ]
+        },
+        {
+          "word": "database",
+          "forms": [
+            "databases"
+          ],
+          "ipa": "/ˈdeɪ.tə.beɪs/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a large amount of information stored in a computer system in a way that is easy to search",
+          "vi": "cơ sở dữ liệu",
+          "synonyms": []
+        },
+        {
+          "word": "motion",
+          "forms": [
+            "motion"
+          ],
+          "ipa": "/ˈməʊ.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the act or process of moving",
+          "vi": "chuyển động",
+          "synonyms": [
+            "movement"
+          ]
+        },
+        {
+          "word": "sensor",
+          "forms": [
+            "sensor",
+            "sensors"
+          ],
+          "ipa": "/ˈsen.sər/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a device that discovers and reacts to changes such as movement, heat or light",
+          "vi": "cảm biến",
+          "synonyms": [
+            "detector"
+          ]
+        },
+        {
+          "word": "blending",
+          "forms": [
+            "blending"
+          ],
+          "ipa": "/ˈblen.dɪŋ/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "the act of mixing different things together so that they become one",
+          "vi": "sự pha trộn, kết hợp",
+          "synonyms": [
+            "mixing",
+            "combination"
+          ]
+        },
+        {
+          "word": "fusion",
+          "forms": [
+            "fusion"
+          ],
+          "ipa": "/ˈfjuː.ʒən/",
+          "pos": "noun",
+          "cefr": "C2",
+          "def": "the combination of two or more things to form one thing",
+          "vi": "sự hợp nhất",
+          "synonyms": [
+            "merger",
+            "combination"
+          ]
+        },
+        {
+          "word": "smoothly",
+          "forms": [
+            "smoothly"
+          ],
+          "ipa": "/ˈsmuːð.li/",
+          "pos": "adverb",
+          "cefr": "B2",
+          "def": "without stopping, sudden changes or problems",
+          "vi": "trơn tru, mượt mà",
+          "synonyms": [
+            "seamlessly"
+          ]
+        },
+        {
+          "word": "accuracy",
+          "forms": [
+            "accuracy"
+          ],
+          "ipa": "/ˈæk.jə.rə.si/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the quality of being exact and correct",
+          "vi": "độ chính xác",
+          "synonyms": [
+            "precision"
+          ]
+        },
+        {
+          "word": "relativity",
+          "forms": [
+            "relativity"
+          ],
+          "ipa": "/ˌrel.əˈtɪv.ə.ti/",
+          "pos": "noun",
+          "cefr": "C2",
+          "def": "Einstein's theory that explains how space and time change with speed and gravity",
+          "vi": "thuyết tương đối",
+          "synonyms": []
+        },
+        {
+          "word": "gravity",
+          "forms": [
+            "gravity"
+          ],
+          "ipa": "/ˈɡræv.ə.ti/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the force that attracts objects towards the Earth or another planet",
+          "vi": "trọng lực",
+          "synonyms": []
+        },
+        {
+          "word": "correction",
+          "forms": [
+            "correction"
+          ],
+          "ipa": "/kəˈrek.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a change that makes something right or more accurate",
+          "vi": "sự hiệu chỉnh",
+          "synonyms": [
+            "adjustment",
+            "fix"
+          ]
+        },
+        {
+          "word": "drift",
+          "forms": [
+            "drift"
+          ],
+          "ipa": "/drɪft/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to move slowly, especially as a result of outside forces, with no control",
+          "vi": "trôi dạt, lệch dần",
+          "synonyms": [
+            "wander",
+            "stray"
+          ]
+        },
+        {
+          "word": "navigation",
+          "forms": [
+            "navigation"
+          ],
+          "ipa": "/ˌnæv.ɪˈɡeɪ.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the act of finding the way from one place to another",
+          "vi": "dẫn đường, định vị",
+          "synonyms": []
+        },
+        {
+          "word": "stamp",
+          "forms": [
+            "stamp"
+          ],
+          "ipa": "/stæmp/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to mark something with a date, time, word or sign",
+          "vi": "đóng dấu (thời gian)",
+          "synonyms": [
+            "mark",
+            "label"
+          ]
+        },
+        {
+          "word": "financial",
+          "forms": [
+            "financial"
+          ],
+          "ipa": "/faɪˈnæn.ʃəl/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "relating to money or how money is managed",
+          "vi": "tài chính",
+          "synonyms": [
+            "monetary"
+          ]
+        },
+        {
+          "word": "transaction",
+          "forms": [
+            "transactions"
+          ],
+          "ipa": "/trænˈzæk.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "an occasion when someone buys or sells something, or when money is exchanged",
+          "vi": "giao dịch",
+          "synonyms": [
+            "deal"
+          ]
+        },
+        {
+          "word": "equipment",
+          "forms": [
+            "equipment"
+          ],
+          "ipa": "/ɪˈkwɪp.mənt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the set of necessary tools or machines for a particular purpose",
+          "vi": "thiết bị",
+          "synonyms": [
+            "gear",
+            "apparatus"
+          ]
+        },
+        {
+          "word": "steer",
+          "forms": [
+            "steer"
+          ],
+          "ipa": "/stɪər/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to control the direction of a vehicle",
+          "vi": "lái, điều khiển",
+          "synonyms": [
+            "drive",
+            "guide"
+          ]
+        },
+        {
+          "word": "tractor",
+          "forms": [
+            "tractors"
+          ],
+          "ipa": "/ˈtræk.tər/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a strong vehicle used on farms for pulling machines",
+          "vi": "máy kéo",
+          "synonyms": []
+        },
+        {
+          "word": "fleet",
+          "forms": [
+            "fleet"
+          ],
+          "ipa": "/fliːt/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a group of ships, aircraft or vehicles working together",
+          "vi": "đội, đoàn (tàu, xe…)",
+          "synonyms": [
+            "group"
+          ]
+        }
+      ],
       "mcq": [
         {
           "q": "What is the main idea of the text?",
@@ -350,6 +827,439 @@
           "example": "It was devotion, the habit of paying attention every single day."
         }
       ],
+      "extra": [
+        {
+          "word": "narrow",
+          "forms": [
+            "narrow"
+          ],
+          "ipa": "/ˈnær.əʊ/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "having a small distance from one side to the other",
+          "vi": "hẹp",
+          "synonyms": [
+            "tight"
+          ]
+        },
+        {
+          "word": "bakery",
+          "forms": [
+            "bakery"
+          ],
+          "ipa": "/ˈbeɪ.kər.i/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a place where bread and cakes are made or sold",
+          "vi": "tiệm bánh",
+          "synonyms": []
+        },
+        {
+          "word": "lid",
+          "forms": [
+            "lid"
+          ],
+          "ipa": "/lɪd/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a cover on a container that can be lifted off",
+          "vi": "nắp",
+          "synonyms": [
+            "cover",
+            "top"
+          ]
+        },
+        {
+          "word": "jar",
+          "forms": [
+            "jar"
+          ],
+          "ipa": "/dʒɑːr/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a glass or clay container with a wide opening",
+          "vi": "lọ, hũ",
+          "synonyms": [
+            "pot"
+          ]
+        },
+        {
+          "word": "starter",
+          "forms": [
+            "starter"
+          ],
+          "ipa": "/ˈstɑː.tər/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a mixture of flour, water and natural yeast used to make bread rise (for example, sourdough)",
+          "vi": "bột cái, men cái làm bánh mì",
+          "synonyms": []
+        },
+        {
+          "word": "bubble",
+          "forms": [
+            "bubble",
+            "bubbles",
+            "bubbling"
+          ],
+          "ipa": "/ˈbʌb.əl/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a ball of air or gas in a liquid; \"bubbling\" means producing bubbles",
+          "vi": "bọt khí, bong bóng; sủi bọt",
+          "synonyms": []
+        },
+        {
+          "word": "paste",
+          "forms": [
+            "paste"
+          ],
+          "ipa": "/peɪst/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a soft, thick, wet substance",
+          "vi": "hỗn hợp sệt",
+          "synonyms": [
+            "mixture"
+          ]
+        },
+        {
+          "word": "flour",
+          "forms": [
+            "flour"
+          ],
+          "ipa": "/flaʊər/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "powder made from grain, used to make bread and cakes",
+          "vi": "bột mì",
+          "synonyms": []
+        },
+        {
+          "word": "accounting",
+          "forms": [
+            "accounting"
+          ],
+          "ipa": "/əˈkaʊn.tɪŋ/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the job of keeping or checking the financial records of a business",
+          "vi": "kế toán",
+          "synonyms": [
+            "bookkeeping"
+          ]
+        },
+        {
+          "word": "paperwork",
+          "forms": [
+            "paperwork"
+          ],
+          "ipa": "/ˈpeɪ.pə.wɜːk/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the part of a job or process that involves documents, forms and letters",
+          "vi": "giấy tờ, thủ tục",
+          "synonyms": [
+            "documents"
+          ]
+        },
+        {
+          "word": "precious",
+          "forms": [
+            "precious"
+          ],
+          "ipa": "/ˈpreʃ.əs/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "of great value because rare, expensive or important to you",
+          "vi": "quý giá",
+          "synonyms": [
+            "valuable",
+            "treasured"
+          ]
+        },
+        {
+          "word": "disaster",
+          "forms": [
+            "disaster"
+          ],
+          "ipa": "/dɪˈzɑː.stər/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "something very bad or a complete failure",
+          "vi": "thảm họa, thất bại hoàn toàn",
+          "synonyms": [
+            "catastrophe",
+            "failure"
+          ]
+        },
+        {
+          "word": "loaf",
+          "forms": [
+            "loaves"
+          ],
+          "ipa": "/ləʊf/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "bread that has been shaped and baked in one piece",
+          "vi": "ổ bánh mì",
+          "synonyms": []
+        },
+        {
+          "word": "sour",
+          "forms": [
+            "sour"
+          ],
+          "ipa": "/saʊər/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "having a sharp, sometimes unpleasant taste, like a lemon",
+          "vi": "chua",
+          "synonyms": [
+            "acidic",
+            "tart"
+          ]
+        },
+        {
+          "word": "polite",
+          "forms": [
+            "polite"
+          ],
+          "ipa": "/pəˈlaɪt/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "behaving in a way that shows respect for other people",
+          "vi": "lịch sự",
+          "synonyms": [
+            "courteous"
+          ]
+        },
+        {
+          "word": "rise",
+          "forms": [
+            "rise"
+          ],
+          "ipa": "/raɪz/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "(of bread) to become bigger as gas forms inside it",
+          "vi": "nở (bánh)",
+          "synonyms": []
+        },
+        {
+          "word": "dough",
+          "forms": [
+            "dough"
+          ],
+          "ipa": "/dəʊ/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a mixture of flour, water and other things that is baked to make bread",
+          "vi": "bột nhào",
+          "synonyms": []
+        },
+        {
+          "word": "retired",
+          "forms": [
+            "retired"
+          ],
+          "ipa": "/rɪˈtaɪəd/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "having stopped working because of your age",
+          "vi": "đã nghỉ hưu",
+          "synonyms": []
+        },
+        {
+          "word": "mechanic",
+          "forms": [
+            "mechanic"
+          ],
+          "ipa": "/məˈkæn.ɪk/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a person whose job is repairing engines, especially in cars",
+          "vi": "thợ máy",
+          "synonyms": []
+        },
+        {
+          "word": "annoy",
+          "forms": [
+            "annoyed"
+          ],
+          "ipa": "/əˈnɔɪ/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to make someone feel slightly angry",
+          "vi": "làm khó chịu, bực mình",
+          "synonyms": [
+            "irritate",
+            "bother"
+          ]
+        },
+        {
+          "word": "timer",
+          "forms": [
+            "timer"
+          ],
+          "ipa": "/ˈtaɪ.mər/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a device that measures time and makes a sound when the time has finished",
+          "vi": "đồng hồ hẹn giờ",
+          "synonyms": []
+        },
+        {
+          "word": "surface",
+          "forms": [
+            "surface"
+          ],
+          "ipa": "/ˈsɜː.fɪs/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the top layer of something",
+          "vi": "bề mặt",
+          "synonyms": [
+            "top"
+          ]
+        },
+        {
+          "word": "fruity",
+          "forms": [
+            "fruity"
+          ],
+          "ipa": "/ˈfruː.ti/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "smelling or tasting of fruit",
+          "vi": "có mùi/vị trái cây",
+          "synonyms": []
+        },
+        {
+          "word": "freezing",
+          "forms": [
+            "freezing"
+          ],
+          "ipa": "/ˈfriː.zɪŋ/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "extremely cold",
+          "vi": "lạnh cóng",
+          "synonyms": [
+            "icy",
+            "frosty"
+          ]
+        },
+        {
+          "word": "hardly",
+          "forms": [
+            "hardly"
+          ],
+          "ipa": "/ˈhɑːd.li/",
+          "pos": "adverb",
+          "cefr": "B2",
+          "def": "almost not",
+          "vi": "hầu như không",
+          "synonyms": [
+            "barely",
+            "scarcely"
+          ]
+        },
+        {
+          "word": "stove",
+          "forms": [
+            "stove"
+          ],
+          "ipa": "/stəʊv/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a piece of equipment used for cooking or heating",
+          "vi": "bếp lò",
+          "synonyms": [
+            "cooker"
+          ]
+        },
+        {
+          "word": "ridiculous",
+          "forms": [
+            "ridiculous"
+          ],
+          "ipa": "/rɪˈdɪk.jə.ləs/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "very silly or unreasonable",
+          "vi": "lố bịch, buồn cười",
+          "synonyms": [
+            "absurd",
+            "silly"
+          ]
+        },
+        {
+          "word": "crust",
+          "forms": [
+            "crust"
+          ],
+          "ipa": "/krʌst/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the hard outer layer of bread",
+          "vi": "vỏ bánh mì",
+          "synonyms": []
+        },
+        {
+          "word": "crackle",
+          "forms": [
+            "crackled"
+          ],
+          "ipa": "/ˈkræk.əl/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to make a lot of short, sharp sounds",
+          "vi": "kêu lách tách, giòn rụm",
+          "synonyms": []
+        },
+        {
+          "word": "queue",
+          "forms": [
+            "queue"
+          ],
+          "ipa": "/kjuː/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a line of people waiting for something",
+          "vi": "hàng người xếp hàng",
+          "synonyms": [
+            "line"
+          ]
+        },
+        {
+          "word": "habit",
+          "forms": [
+            "habit"
+          ],
+          "ipa": "/ˈhæb.ɪt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "something that you do often and regularly",
+          "vi": "thói quen",
+          "synonyms": [
+            "routine",
+            "practice"
+          ]
+        },
+        {
+          "word": "spoonful",
+          "forms": [
+            "spoonful"
+          ],
+          "ipa": "/ˈspuːn.fʊl/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the amount that a spoon can hold",
+          "vi": "một thìa",
+          "synonyms": []
+        }
+      ],
       "mcq": [
         {
           "q": "What is the main idea of the story?",
@@ -563,6 +1473,435 @@
             "pace"
           ],
           "example": "Today, every long-distance runner who feels tired after a few kilometres can think of the man with the steady stride who needed no shoes to reach the top."
+        }
+      ],
+      "extra": [
+        {
+          "word": "line",
+          "forms": [
+            "lined"
+          ],
+          "ipa": "/laɪn/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to form a row along the side of something",
+          "vi": "xếp hàng dọc theo",
+          "synonyms": [
+            "border"
+          ]
+        },
+        {
+          "word": "marathon",
+          "forms": [
+            "marathon",
+            "marathons"
+          ],
+          "ipa": "/ˈmær.ə.θən/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a running race of about 42 kilometres",
+          "vi": "cuộc chạy marathon",
+          "synonyms": []
+        },
+        {
+          "word": "bodyguard",
+          "forms": [
+            "bodyguard"
+          ],
+          "ipa": "/ˈbɒd.i.ɡɑːd/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a person or group of people whose job is to protect someone important",
+          "vi": "vệ sĩ, đội cận vệ",
+          "synonyms": [
+            "guard"
+          ]
+        },
+        {
+          "word": "imperial",
+          "forms": [
+            "imperial"
+          ],
+          "ipa": "/ɪmˈpɪə.ri.əl/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "belonging to an empire or an emperor",
+          "vi": "thuộc hoàng gia, đế quốc",
+          "synonyms": [
+            "royal"
+          ]
+        },
+        {
+          "word": "injured",
+          "forms": [
+            "injured"
+          ],
+          "ipa": "/ˈɪn.dʒəd/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "hurt or physically harmed",
+          "vi": "bị thương",
+          "synonyms": [
+            "hurt",
+            "wounded"
+          ]
+        },
+        {
+          "word": "comfortably",
+          "forms": [
+            "comfortably"
+          ],
+          "ipa": "/ˈkʌm.fə.tə.bli/",
+          "pos": "adverb",
+          "cefr": "B1",
+          "def": "in a comfortable way",
+          "vi": "vừa vặn, thoải mái",
+          "synonyms": []
+        },
+        {
+          "word": "bare",
+          "forms": [
+            "bare"
+          ],
+          "ipa": "/beər/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "not covered by clothes or shoes",
+          "vi": "trần (chân trần)",
+          "synonyms": [
+            "naked",
+            "uncovered"
+          ]
+        },
+        {
+          "word": "calmly",
+          "forms": [
+            "calmly"
+          ],
+          "ipa": "/ˈkɑːm.li/",
+          "pos": "adverb",
+          "cefr": "B1",
+          "def": "in a relaxed and quiet way, without strong emotion",
+          "vi": "một cách bình tĩnh",
+          "synonyms": [
+            "quietly",
+            "coolly"
+          ]
+        },
+        {
+          "word": "ancient",
+          "forms": [
+            "ancient"
+          ],
+          "ipa": "/ˈeɪn.ʃənt/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "from a very long time ago",
+          "vi": "cổ xưa, cổ đại",
+          "synonyms": [
+            "old",
+            "antique"
+          ]
+        },
+        {
+          "word": "obelisk",
+          "forms": [
+            "obelisk"
+          ],
+          "ipa": "/ˈɒb.əl.ɪsk/",
+          "pos": "noun",
+          "cefr": "C2",
+          "def": "a tall stone column with four sides and a pointed top",
+          "vi": "cột tháp đá",
+          "synonyms": [
+            "monument"
+          ]
+        },
+        {
+          "word": "arch",
+          "forms": [
+            "arch"
+          ],
+          "ipa": "/ɑːtʃ/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a curved structure, sometimes built as a monument (for example the Arch of Constantine)",
+          "vi": "cổng vòm, khải hoàn môn",
+          "synonyms": []
+        },
+        {
+          "word": "medal",
+          "forms": [
+            "medal"
+          ],
+          "ipa": "/ˈmed.əl/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a small metal disc given as a prize in a competition",
+          "vi": "huy chương",
+          "synonyms": []
+        },
+        {
+          "word": "critic",
+          "forms": [
+            "critics"
+          ],
+          "ipa": "/ˈkrɪt.ɪk/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "someone who says that they do not believe in or approve of someone or something",
+          "vi": "người chỉ trích",
+          "synonyms": []
+        },
+        {
+          "word": "operation",
+          "forms": [
+            "operation"
+          ],
+          "ipa": "/ˌɒp.ərˈeɪ.ʃən/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the process of cutting open a person's body to repair or remove a part",
+          "vi": "ca phẫu thuật",
+          "synonyms": [
+            "surgery"
+          ]
+        },
+        {
+          "word": "appendix",
+          "forms": [
+            "appendix"
+          ],
+          "ipa": "/əˈpen.dɪks/",
+          "pos": "noun",
+          "cefr": "C2",
+          "def": "a small tube-shaped part inside the body that can be removed by an operation",
+          "vi": "ruột thừa",
+          "synonyms": []
+        },
+        {
+          "word": "expert",
+          "forms": [
+            "experts"
+          ],
+          "ipa": "/ˈek.spɜːt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a person with a high level of knowledge or skill in a subject",
+          "vi": "chuyên gia",
+          "synonyms": [
+            "specialist"
+          ]
+        },
+        {
+          "word": "compete",
+          "forms": [
+            "compete",
+            "competed"
+          ],
+          "ipa": "/kəmˈpiːt/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to take part in a race or competition",
+          "vi": "thi đấu",
+          "synonyms": [
+            "contend",
+            "take part"
+          ]
+        },
+        {
+          "word": "crowd",
+          "forms": [
+            "crowds"
+          ],
+          "ipa": "/kraʊd/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a large group of people together in one place",
+          "vi": "đám đông",
+          "synonyms": []
+        },
+        {
+          "word": "amaze",
+          "forms": [
+            "amazed"
+          ],
+          "ipa": "/əˈmeɪz/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to surprise someone very much",
+          "vi": "làm kinh ngạc",
+          "synonyms": [
+            "astonish",
+            "stun"
+          ]
+        },
+        {
+          "word": "cruel",
+          "forms": [
+            "cruel"
+          ],
+          "ipa": "/ˈkruː.əl/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "causing pain or suffering",
+          "vi": "tàn nhẫn, nghiệt ngã",
+          "synonyms": [
+            "harsh",
+            "brutal"
+          ]
+        },
+        {
+          "word": "archery",
+          "forms": [
+            "archery"
+          ],
+          "ipa": "/ˈɑː.tʃər.i/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "the sport of shooting arrows from a bow",
+          "vi": "môn bắn cung",
+          "synonyms": []
+        },
+        {
+          "word": "disabled",
+          "forms": [
+            "disabled"
+          ],
+          "ipa": "/dɪˈseɪ.bəld/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "having an illness, injury or condition that makes it difficult to do things other people do",
+          "vi": "khuyết tật",
+          "synonyms": []
+        },
+        {
+          "word": "athlete",
+          "forms": [
+            "athletes",
+            "athlete"
+          ],
+          "ipa": "/ˈæθ.liːt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a person who is very good at sports",
+          "vi": "vận động viên",
+          "synonyms": []
+        },
+        {
+          "word": "fate",
+          "forms": [
+            "fate"
+          ],
+          "ipa": "/feɪt/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a power that some people believe decides what will happen",
+          "vi": "số phận",
+          "synonyms": [
+            "destiny"
+          ]
+        },
+        {
+          "word": "attitude",
+          "forms": [
+            "attitude"
+          ],
+          "ipa": "/ˈæt.ɪ.tʃuːd/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a feeling or opinion about something, and the way it makes you behave",
+          "vi": "thái độ",
+          "synonyms": [
+            "outlook"
+          ]
+        },
+        {
+          "word": "defeat",
+          "forms": [
+            "defeat"
+          ],
+          "ipa": "/dɪˈfiːt/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "failure to win or succeed",
+          "vi": "thất bại",
+          "synonyms": [
+            "loss"
+          ]
+        },
+        {
+          "word": "funeral",
+          "forms": [
+            "funeral"
+          ],
+          "ipa": "/ˈfjuː.nər.əl/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a ceremony for a person who has recently died",
+          "vi": "tang lễ",
+          "synonyms": [
+            "burial"
+          ]
+        },
+        {
+          "word": "stadium",
+          "forms": [
+            "stadium"
+          ],
+          "ipa": "/ˈsteɪ.di.əm/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a large sports ground with rows of seats around it",
+          "vi": "sân vận động",
+          "synonyms": [
+            "arena"
+          ]
+        },
+        {
+          "word": "lasting",
+          "forms": [
+            "lasting"
+          ],
+          "ipa": "/ˈlɑː.stɪŋ/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "continuing for a long time",
+          "vi": "lâu dài, bền vững",
+          "synonyms": [
+            "enduring",
+            "permanent"
+          ]
+        },
+        {
+          "word": "steady",
+          "forms": [
+            "steady"
+          ],
+          "ipa": "/ˈsted.i/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "happening in a smooth, regular way",
+          "vi": "đều đặn, vững vàng",
+          "synonyms": [
+            "regular",
+            "even"
+          ]
+        },
+        {
+          "word": "victory",
+          "forms": [
+            "victory"
+          ],
+          "ipa": "/ˈvɪk.tər.i/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the fact of winning a competition or fight",
+          "vi": "chiến thắng",
+          "synonyms": [
+            "win",
+            "success"
+          ]
         }
       ],
       "mcq": [
@@ -792,6 +2131,370 @@
           "example": "Allow yourself one detour with no purpose."
         }
       ],
+      "extra": [
+        {
+          "word": "landmark",
+          "forms": [
+            "landmark",
+            "landmarks"
+          ],
+          "ipa": "/ˈlænd.mɑːk/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a famous building or place that is easy to recognize",
+          "vi": "địa danh nổi tiếng",
+          "synonyms": [
+            "sight",
+            "monument"
+          ]
+        },
+        {
+          "word": "traveller",
+          "forms": [
+            "traveller"
+          ],
+          "ipa": "/ˈtræv.əl.ər/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "someone who is travelling or who often travels",
+          "vi": "người đi du lịch",
+          "synonyms": [
+            "tourist"
+          ]
+        },
+        {
+          "word": "schedule",
+          "forms": [
+            "schedule"
+          ],
+          "ipa": "/ˈʃedʒ.uːl/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a plan that lists what will happen and when",
+          "vi": "lịch trình",
+          "synonyms": [
+            "timetable",
+            "plan"
+          ]
+        },
+        {
+          "word": "tick",
+          "forms": [
+            "tick"
+          ],
+          "ipa": "/tɪk/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "tick something off: to mark items on a list to show they have been done",
+          "vi": "đánh dấu (đã xong)",
+          "synonyms": [
+            "check off"
+          ]
+        },
+        {
+          "word": "efficient",
+          "forms": [
+            "efficient"
+          ],
+          "ipa": "/ɪˈfɪʃ.ənt/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "working well without wasting time, money or energy",
+          "vi": "hiệu quả",
+          "synonyms": [
+            "productive"
+          ]
+        },
+        {
+          "word": "ordinary",
+          "forms": [
+            "ordinary"
+          ],
+          "ipa": "/ˈɔː.dən.əri/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "not different, special or unexpected",
+          "vi": "bình thường",
+          "synonyms": [
+            "normal",
+            "everyday"
+          ]
+        },
+        {
+          "word": "region",
+          "forms": [
+            "region"
+          ],
+          "ipa": "/ˈriː.dʒən/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a particular area of a country or the world",
+          "vi": "vùng, khu vực",
+          "synonyms": [
+            "area"
+          ]
+        },
+        {
+          "word": "familiar",
+          "forms": [
+            "familiar"
+          ],
+          "ipa": "/fəˈmɪl.i.ər/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "easy to recognize because seen or heard many times",
+          "vi": "quen thuộc",
+          "synonyms": [
+            "well-known"
+          ]
+        },
+        {
+          "word": "bakery",
+          "forms": [
+            "bakery"
+          ],
+          "ipa": "/ˈbeɪ.kər.i/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a place where bread and cakes are made or sold",
+          "vi": "tiệm bánh",
+          "synonyms": []
+        },
+        {
+          "word": "nod",
+          "forms": [
+            "nods"
+          ],
+          "ipa": "/nɒd/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to move your head up and down, as a greeting or to show agreement",
+          "vi": "gật đầu",
+          "synonyms": []
+        },
+        {
+          "word": "kindly",
+          "forms": [
+            "kindly"
+          ],
+          "ipa": "/ˈkaɪnd.li/",
+          "pos": "adverb",
+          "cefr": "B1",
+          "def": "in a kind way",
+          "vi": "một cách tử tế",
+          "synonyms": [
+            "warmly"
+          ]
+        },
+        {
+          "word": "guidebook",
+          "forms": [
+            "guidebook"
+          ],
+          "ipa": "/ˈɡaɪd.bʊk/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a book that gives information about a place for visitors",
+          "vi": "sách hướng dẫn du lịch",
+          "synonyms": []
+        },
+        {
+          "word": "recommend",
+          "forms": [
+            "recommended"
+          ],
+          "ipa": "/ˌrek.əˈmend/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to suggest that someone or something would be good for a purpose",
+          "vi": "giới thiệu, khuyên dùng",
+          "synonyms": [
+            "suggest"
+          ]
+        },
+        {
+          "word": "hive",
+          "forms": [
+            "hives"
+          ],
+          "ipa": "/haɪv/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a structure where bees live",
+          "vi": "tổ ong",
+          "synonyms": [
+            "beehive"
+          ]
+        },
+        {
+          "word": "flavour",
+          "forms": [
+            "flavour"
+          ],
+          "ipa": "/ˈfleɪ.vər/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the particular taste of a food or drink",
+          "vi": "hương vị",
+          "synonyms": [
+            "taste"
+          ]
+        },
+        {
+          "word": "monument",
+          "forms": [
+            "monument"
+          ],
+          "ipa": "/ˈmɒn.jə.mənt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a building, statue or old structure that is important for historical reasons",
+          "vi": "đài tưởng niệm, công trình lịch sử",
+          "synonyms": [
+            "memorial"
+          ]
+        },
+        {
+          "word": "reward",
+          "forms": [
+            "reward"
+          ],
+          "ipa": "/rɪˈwɔːd/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to give something good to someone because of what they have done",
+          "vi": "đền đáp xứng đáng",
+          "synonyms": [
+            "repay"
+          ]
+        },
+        {
+          "word": "curiosity",
+          "forms": [
+            "curiosity"
+          ],
+          "ipa": "/ˌkjʊə.riˈɒs.ə.ti/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a strong wish to know or learn something",
+          "vi": "sự tò mò",
+          "synonyms": [
+            "interest"
+          ]
+        },
+        {
+          "word": "crowded",
+          "forms": [
+            "crowded"
+          ],
+          "ipa": "/ˈkraʊ.dɪd/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "full of people",
+          "vi": "đông đúc",
+          "synonyms": [
+            "packed",
+            "busy"
+          ]
+        },
+        {
+          "word": "sights",
+          "forms": [
+            "sights"
+          ],
+          "ipa": "/saɪts/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the interesting places in a city or country that visitors go to see",
+          "vi": "danh lam thắng cảnh",
+          "synonyms": [
+            "attractions"
+          ]
+        },
+        {
+          "word": "unforgettable",
+          "forms": [
+            "unforgettable"
+          ],
+          "ipa": "/ˌʌn.fəˈɡet.ə.bəl/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "so good or special that you cannot forget it",
+          "vi": "khó quên",
+          "synonyms": [
+            "memorable"
+          ]
+        },
+        {
+          "word": "forest",
+          "forms": [
+            "forest"
+          ],
+          "ipa": "/ˈfɒr.ɪst/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a large area of trees; \"a forest of\" means a lot of tall things close together",
+          "vi": "rừng (nghĩa bóng: rất nhiều)",
+          "synonyms": [
+            "mass"
+          ]
+        },
+        {
+          "word": "courtyard",
+          "forms": [
+            "courtyard"
+          ],
+          "ipa": "/ˈkɔːt.jɑːd/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "an open area surrounded by walls or buildings",
+          "vi": "sân trong",
+          "synonyms": [
+            "yard"
+          ]
+        },
+        {
+          "word": "purpose",
+          "forms": [
+            "purpose"
+          ],
+          "ipa": "/ˈpɜː.pəs/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "why you do something",
+          "vi": "mục đích",
+          "synonyms": [
+            "aim",
+            "reason"
+          ]
+        },
+        {
+          "word": "valuable",
+          "forms": [
+            "valuable"
+          ],
+          "ipa": "/ˈvæl.jə.bəl/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "very useful or important",
+          "vi": "quý giá",
+          "synonyms": [
+            "precious"
+          ]
+        },
+        {
+          "word": "belong",
+          "forms": [
+            "belong"
+          ],
+          "ipa": "/bɪˈlɒŋ/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to be someone's property, or to be connected with someone",
+          "vi": "thuộc về",
+          "synonyms": []
+        }
+      ],
       "mcq": [
         {
           "q": "What is the writer's main argument?",
@@ -1017,6 +2720,600 @@
             "compare"
           ],
           "example": "To juxtapose the dull ceramic with the shining seam is to see the whole philosophy in a single object."
+        }
+      ],
+      "extra": [
+        {
+          "word": "treasured",
+          "forms": [
+            "treasured"
+          ],
+          "ipa": "/ˈtreʒ.əd/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "very valuable or important to someone",
+          "vi": "quý giá, được nâng niu",
+          "synonyms": [
+            "cherished",
+            "precious"
+          ]
+        },
+        {
+          "word": "pang",
+          "forms": [
+            "pang"
+          ],
+          "ipa": "/pæŋ/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a sudden, sharp feeling of a painful emotion",
+          "vi": "cảm giác nhói (tiếc nuối, đau)",
+          "synonyms": [
+            "twinge"
+          ]
+        },
+        {
+          "word": "regret",
+          "forms": [
+            "regret"
+          ],
+          "ipa": "/rɪˈɡret/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a feeling of sadness about something sad or wrong, or about a mistake",
+          "vi": "sự tiếc nuối",
+          "synonyms": [
+            "remorse"
+          ]
+        },
+        {
+          "word": "rubbish",
+          "forms": [
+            "rubbish"
+          ],
+          "ipa": "/ˈrʌb.ɪʃ/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "(UK) waste material or things that are no longer wanted",
+          "vi": "rác",
+          "synonyms": [
+            "trash",
+            "garbage"
+          ]
+        },
+        {
+          "word": "bin",
+          "forms": [
+            "bin"
+          ],
+          "ipa": "/bɪn/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a container for rubbish",
+          "vi": "thùng rác",
+          "synonyms": []
+        },
+        {
+          "word": "craft",
+          "forms": [
+            "craft"
+          ],
+          "ipa": "/krɑːft/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "skilled work, especially making things by hand",
+          "vi": "nghề thủ công",
+          "synonyms": [
+            "handicraft",
+            "art"
+          ]
+        },
+        {
+          "word": "joinery",
+          "forms": [
+            "joinery"
+          ],
+          "ipa": "/ˈdʒɔɪ.nər.i/",
+          "pos": "noun",
+          "cefr": "C2",
+          "def": "the skill or work of joining pieces together, usually of wood",
+          "vi": "nghề ghép nối",
+          "synonyms": []
+        },
+        {
+          "word": "pottery",
+          "forms": [
+            "pottery"
+          ],
+          "ipa": "/ˈpɒt.ər.i/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "objects such as bowls and plates made from clay",
+          "vi": "đồ gốm",
+          "synonyms": [
+            "ceramics"
+          ]
+        },
+        {
+          "word": "arguably",
+          "forms": [
+            "arguably"
+          ],
+          "ipa": "/ˈɑːɡ.ju.ə.bli/",
+          "pos": "adverb",
+          "cefr": "C1",
+          "def": "used when giving an opinion that you believe can be shown to be true",
+          "vi": "có thể nói là",
+          "synonyms": [
+            "possibly"
+          ]
+        },
+        {
+          "word": "demanding",
+          "forms": [
+            "demanding"
+          ],
+          "ipa": "/dɪˈmɑːn.dɪŋ/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "needing a lot of time, attention, skill or energy",
+          "vi": "đòi hỏi khắt khe",
+          "synonyms": [
+            "challenging",
+            "tough"
+          ]
+        },
+        {
+          "word": "craftsperson",
+          "forms": [
+            "craftsperson",
+            "craftspeople"
+          ],
+          "ipa": "/ˈkrɑːfts.pɜː.sən/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a person who makes things skilfully by hand",
+          "vi": "thợ thủ công",
+          "synonyms": [
+            "artisan"
+          ]
+        },
+        {
+          "word": "glue",
+          "forms": [
+            "glues"
+          ],
+          "ipa": "/ɡluː/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to stick things together using glue",
+          "vi": "dán (bằng keo)",
+          "synonyms": [
+            "stick"
+          ]
+        },
+        {
+          "word": "sap",
+          "forms": [
+            "sap"
+          ],
+          "ipa": "/sæp/",
+          "pos": "noun",
+          "cefr": "C2",
+          "def": "the liquid that carries food through a plant or tree",
+          "vi": "nhựa cây",
+          "synonyms": []
+        },
+        {
+          "word": "powdered",
+          "forms": [
+            "powdered"
+          ],
+          "ipa": "/ˈpaʊ.dəd/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "in the form of a powder",
+          "vi": "dạng bột",
+          "synonyms": [
+            "ground"
+          ]
+        },
+        {
+          "word": "dust",
+          "forms": [
+            "dusted"
+          ],
+          "ipa": "/dʌst/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to cover something with a fine powder",
+          "vi": "rắc (bột)",
+          "synonyms": [
+            "sprinkle"
+          ]
+        },
+        {
+          "word": "seam",
+          "forms": [
+            "seams",
+            "seam"
+          ],
+          "ipa": "/siːm/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a line where two pieces of something are joined",
+          "vi": "đường nối",
+          "synonyms": [
+            "joint",
+            "join"
+          ]
+        },
+        {
+          "word": "sticky",
+          "forms": [
+            "sticky"
+          ],
+          "ipa": "/ˈstɪk.i/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "made of or covered with something that sticks to other things",
+          "vi": "dính",
+          "synonyms": [
+            "tacky"
+          ]
+        },
+        {
+          "word": "crack",
+          "forms": [
+            "crack"
+          ],
+          "ipa": "/kræk/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a very narrow space or line on the surface of something where it has broken",
+          "vi": "vết nứt",
+          "synonyms": [
+            "fissure"
+          ]
+        },
+        {
+          "word": "trace",
+          "forms": [
+            "traces"
+          ],
+          "ipa": "/treɪs/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to find the origin or history of something",
+          "vi": "truy nguyên, lần về nguồn gốc",
+          "synonyms": [
+            "track"
+          ]
+        },
+        {
+          "word": "shogun",
+          "forms": [
+            "shogun"
+          ],
+          "ipa": "/ˈʃəʊ.ɡʌn/",
+          "pos": "noun",
+          "cefr": "C2",
+          "def": "one of the military leaders who ruled Japan in the past",
+          "vi": "tướng quân (shogun) Nhật Bản",
+          "synonyms": []
+        },
+        {
+          "word": "staple",
+          "forms": [
+            "staples"
+          ],
+          "ipa": "/ˈsteɪ.pəl/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a small piece of bent metal used to hold things together",
+          "vi": "ghim kim loại",
+          "synonyms": [
+            "clip"
+          ]
+        },
+        {
+          "word": "graceful",
+          "forms": [
+            "graceful"
+          ],
+          "ipa": "/ˈɡreɪs.fəl/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "attractive and elegant",
+          "vi": "thanh nhã, duyên dáng",
+          "synonyms": [
+            "elegant"
+          ]
+        },
+        {
+          "word": "worn",
+          "forms": [
+            "worn"
+          ],
+          "ipa": "/wɔːn/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "old and damaged because of a lot of use",
+          "vi": "sờn, cũ mòn",
+          "synonyms": [
+            "shabby",
+            "used"
+          ]
+        },
+        {
+          "word": "imperfect",
+          "forms": [
+            "imperfect"
+          ],
+          "ipa": "/ɪmˈpɜː.fɪkt/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "having faults; not perfect",
+          "vi": "không hoàn hảo",
+          "synonyms": [
+            "flawed"
+          ]
+        },
+        {
+          "word": "outlook",
+          "forms": [
+            "outlook"
+          ],
+          "ipa": "/ˈaʊt.lʊk/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a person's general attitude to life and the world",
+          "vi": "quan điểm, cách nhìn",
+          "synonyms": [
+            "perspective",
+            "view"
+          ]
+        },
+        {
+          "word": "awareness",
+          "forms": [
+            "awareness"
+          ],
+          "ipa": "/əˈweə.nəs/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "knowledge that something exists, or understanding of a situation",
+          "vi": "sự nhận thức",
+          "synonyms": [
+            "consciousness"
+          ]
+        },
+        {
+          "word": "lens",
+          "forms": [
+            "lens"
+          ],
+          "ipa": "/lenz/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a particular way of looking at or thinking about something (literally: the curved glass in glasses or a camera)",
+          "vi": "lăng kính, góc nhìn",
+          "synonyms": [
+            "perspective"
+          ]
+        },
+        {
+          "word": "flawless",
+          "forms": [
+            "flawless"
+          ],
+          "ipa": "/ˈflɔː.ləs/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "perfect, or without mistakes or faults",
+          "vi": "hoàn hảo, không tì vết",
+          "synonyms": [
+            "perfect",
+            "faultless"
+          ]
+        },
+        {
+          "word": "mend",
+          "forms": [
+            "mended"
+          ],
+          "ipa": "/mend/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to repair something that is broken or damaged",
+          "vi": "sửa, hàn gắn",
+          "synonyms": [
+            "repair",
+            "fix"
+          ]
+        },
+        {
+          "word": "ceremony",
+          "forms": [
+            "ceremony"
+          ],
+          "ipa": "/ˈser.ɪ.mə.ni/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a formal event performed on an important social or religious occasion",
+          "vi": "nghi lễ",
+          "synonyms": [
+            "ritual"
+          ]
+        },
+        {
+          "word": "utensil",
+          "forms": [
+            "utensils"
+          ],
+          "ipa": "/juːˈten.səl/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a tool with a particular use, especially in the kitchen",
+          "vi": "dụng cụ (bếp, pha trà)",
+          "synonyms": [
+            "tool",
+            "implement"
+          ]
+        },
+        {
+          "word": "humble",
+          "forms": [
+            "humble"
+          ],
+          "ipa": "/ˈhʌm.bəl/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "ordinary; not special or important",
+          "vi": "giản dị, khiêm tốn",
+          "synonyms": [
+            "modest",
+            "simple"
+          ]
+        },
+        {
+          "word": "container",
+          "forms": [
+            "container"
+          ],
+          "ipa": "/kənˈteɪ.nər/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "an object such as a box or bowl, used for holding something",
+          "vi": "đồ đựng",
+          "synonyms": [
+            "vessel"
+          ]
+        },
+        {
+          "word": "collector",
+          "forms": [
+            "collectors"
+          ],
+          "ipa": "/kəˈlek.tər/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a person who collects objects because they are interesting or valuable",
+          "vi": "nhà sưu tầm",
+          "synonyms": []
+        },
+        {
+          "word": "deliberately",
+          "forms": [
+            "deliberately"
+          ],
+          "ipa": "/dɪˈlɪb.ər.ət.li/",
+          "pos": "adverb",
+          "cefr": "B2",
+          "def": "intentionally, not by accident",
+          "vi": "cố ý, có chủ đích",
+          "synonyms": [
+            "intentionally",
+            "on purpose"
+          ]
+        },
+        {
+          "word": "ceramics",
+          "forms": [
+            "ceramics",
+            "ceramic"
+          ],
+          "ipa": "/səˈræm.ɪks/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "objects made from clay that has been heated to make it hard",
+          "vi": "đồ gốm sứ",
+          "synonyms": [
+            "pottery"
+          ]
+        },
+        {
+          "word": "therapist",
+          "forms": [
+            "therapists"
+          ],
+          "ipa": "/ˈθer.ə.pɪst/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "someone whose job is to treat a mental or physical illness",
+          "vi": "nhà trị liệu",
+          "synonyms": []
+        },
+        {
+          "word": "metaphor",
+          "forms": [
+            "metaphor"
+          ],
+          "ipa": "/ˈmet.ə.fɔːr/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a way of describing something by comparing it to something else with similar qualities",
+          "vi": "phép ẩn dụ",
+          "synonyms": [
+            "symbol"
+          ]
+        },
+        {
+          "word": "appealing",
+          "forms": [
+            "appealing"
+          ],
+          "ipa": "/əˈpiː.lɪŋ/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "attractive or interesting",
+          "vi": "hấp dẫn",
+          "synonyms": [
+            "attractive"
+          ]
+        },
+        {
+          "word": "dull",
+          "forms": [
+            "dull"
+          ],
+          "ipa": "/dʌl/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "not bright or shiny",
+          "vi": "xỉn, mờ",
+          "synonyms": [
+            "drab"
+          ]
+        },
+        {
+          "word": "erase",
+          "forms": [
+            "erased"
+          ],
+          "ipa": "/ɪˈreɪz/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to remove something completely",
+          "vi": "xóa bỏ",
+          "synonyms": [
+            "remove",
+            "wipe out"
+          ]
+        },
+        {
+          "word": "deny",
+          "forms": [
+            "denied"
+          ],
+          "ipa": "/dɪˈnaɪ/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to refuse to accept that something is true or exists",
+          "vi": "phủ nhận",
+          "synonyms": [
+            "reject"
+          ]
         }
       ],
       "mcq": [

@@ -336,3 +336,9 @@ textarea.writebox { width: 100%; min-height: 260px; font: 1.05rem/1.7 Georgia, s
 .daypick select { flex: 1; min-width: 0; padding-left: 6px; padding-right: 2px; font-size: .9rem; }
 .daypick .btn { padding-left: 9px; padding-right: 9px; }
 .daypick .btn:disabled { opacity: .4; cursor: default; }
+
+/* tap-any-word lookup */
+.xw { cursor: pointer; border-radius: 3px; }
+.xw:hover, .xw.on { background: var(--surface-2); }
+.xw.on { box-shadow: 0 0 0 1px var(--border); }
+.xw.seen { text-decoration: underline dotted; text-decoration-color: var(--muted); text-underline-offset: 4px; }

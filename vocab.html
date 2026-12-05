@@ -102,7 +102,7 @@
     const c = CUSTOM[k];
     ALL.push({ set: 'S', src: k.split(':')[0], idx: i, key: k, w: c.w, pos: c.pos, vi: c.vi, ex: c.ex, note: c.note || '' });
   });
-  const SRC_LABEL = { st: '📰 Từ bài đọc', wp: '🖊️ Cụm liên kết (Viết)', sp: '🗣️ Cụm giao tiếp (Speaking)' };
+  const SRC_LABEL = { st: '📰 Từ bài đọc', wp: '🖊️ Cụm liên kết (Viết)', sp: '🗣️ Cụm giao tiếp (Speaking)', lk: '🔎 Từ tra thêm' };
   const byKey = Object.fromEntries(ALL.map(x => [x.key, x]));
 
   function findWord(w, ex) {

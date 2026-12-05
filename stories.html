@@ -33,7 +33,7 @@
 <body>
 <main>
   <h1 class="page-title">📰 Đọc mở rộng</h1>
-  <p class="subtitle">Mỗi ngày 5 bài đọc mới ở nhiều lĩnh vực · bấm vào <span class="vw" style="cursor:default">từ in đậm</span> để xem nghĩa · làm bài tập cuối bài · đưa từ mới vào SRS.</p>
+  <p class="subtitle">Mỗi ngày 5 bài đọc mới ở nhiều lĩnh vực · bấm vào <span class="vw" style="cursor:default">từ in đậm</span> hoặc bất kỳ từ nào để xem nghĩa · làm bài tập cuối bài · đưa từ mới vào SRS.</p>
   <div class="layout-side">
     <div>
       <div id="dayPick"></div>
@@ -49,6 +49,7 @@
 <div id="pop" hidden></div>
 <script src="assets/app.js"></script>
 <script src="assets/daily.js"></script>
+<script src="assets/lookup.js"></script>
 <script src="data/stories/index.js"></script>
 <script>
 (function () {
@@ -180,8 +181,17 @@
     const el = document.getElementById('detail');
     const vocab = {};
     s.vocab.forEach(v => vocab[v.word.toLowerCase()] = v);
-    const body = s.paragraphs.map(p => '<p>' + esc(p).replace(MARK, (all, text, lemma) =>
-      `<button class="vw" data-w="${esc((lemma || text).trim().toLowerCase())}">${text}</button>`) + '</p>').join('');
+    // bold vocab -> .vw buttons; every other word -> tappable .xw span (Lookup)
+    const body = s.paragraphs.map(p => {
+      let out = '', last = 0;
+      p.replace(MARK, (all, text, lemma, off) => {
+        out += Lookup.words(p.slice(last, off)) +
+          `<button class="vw" data-w="${esc((lemma || text).trim().toLowerCase())}">${esc(text)}</button>`;
+        last = off + all.length;
+        return all;
+      });
+      return '<p>' + out + Lookup.words(p.slice(last)) + '</p>';
+    }).join('');
     const custom = Store.get('customVocab', {});
     const srs = SRS.load();
     const inSrs = s.vocab.filter(v => srs['st:' + v.word.toLowerCase()]).length;
@@ -200,6 +210,7 @@
           <button class="btn sm" id="hideBold">👁️ Ẩn tô màu từ mới</button>
         </div>
         <div id="sumBox" class="note" hidden>${esc(s.summaryVi)}</div>
+        <p class="small muted" style="margin:8px 0 0">💡 Gặp từ lạ? <b>Bấm vào bất kỳ từ nào</b> để tra nghĩa ngay · bôi đen nhiều từ để tra cả cụm · từ đã tra sẽ được <span style="text-decoration:underline dotted;text-underline-offset:3px">gạch chân chấm</span>.</p>
       </div>
       <div class="card story-body" id="storyBody">${body}</div>
 
@@ -237,7 +248,8 @@
       </div>`;
 
     // word popover
-    el.querySelectorAll('.vw').forEach(b => b.onclick = e => { e.stopPropagation(); showPop(b, vocab[b.dataset.w]); });
+    el.querySelectorAll('.vw').forEach(b => b.onclick = e => { e.stopPropagation(); Daily.hidePop(); showPop(b, vocab[b.dataset.w]); });
+    Lookup.attach(document.getElementById('storyBody'), { extra: s.extra || [], vocab, srcId: s.id, onOpen: hidePop });
     el.querySelectorAll('[data-say]').forEach(b => b.onclick = () => App.speak(b.dataset.say));
     el.querySelectorAll('[data-nav]').forEach(b => b.onclick = () => go(b.dataset.nav));
     document.getElementById('sum').onclick = () => { const x = document.getElementById('sumBox'); x.hidden = !x.hidden; };

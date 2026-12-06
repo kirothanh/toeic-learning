@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-07",
+  "dialogues": [
+   {
+    "id": "2026-12-07-1",
+    "title": "Asking the Way to the Station",
+    "field": "Travel",
+    "fieldVi": "Du lịch",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Mia, một du khách, hỏi một người địa phương đường đi bộ đến ga trung tâm.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-07-2",
+    "title": "Booking a Doctor's Appointment",
+    "field": "Health",
+    "fieldVi": "Sức khỏe",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Huy gọi đến phòng khám vì anh ấy bị ho và sốt.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-07-3",
+    "title": "A Housewarming Party",
+    "field": "Socialising",
+    "fieldVi": "Giao tiếp xã giao",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Carla chào đón Ken, bạn đại học cũ của chồng cô, đến bữa tiệc tân gia của họ.",
+    "lines": 14,
+    "phrases": 9
+   },
+   {
+    "id": "2026-12-07-4",
+    "title": "Can You Give Me a Hand?",
+    "field": "Workplace",
+    "fieldVi": "Công sở",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Hana bị chậm tiến độ với bài thuyết trình cho khách hàng và nhờ đồng nghiệp Marco giúp.",
+    "lines": 14,
+    "phrases": 9
+   },
+   {
+    "id": "2026-12-07-5",
+    "title": "The Wrong Backpack",
+    "field": "Customer service",
+    "fieldVi": "Chăm sóc khách hàng",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Peter gọi cho một cửa hàng online vì họ giao nhầm ba lô, và anh cần đúng chiếc ba lô cho chuyến đi.",
+    "lines": 22,
+    "phrases": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-06",
   "dialogues": [
    {

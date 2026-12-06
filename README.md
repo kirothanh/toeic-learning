@@ -19,11 +19,11 @@ Tiến độ được lưu trong trình duyệt (localStorage). Muốn chuyển 
 | `vocab.html` | **480 từ / 24 chủ đề** TOEIC: flashcard SRS (thuật toán SM-2 rút gọn), phát âm 🔊, 4 dạng luyện tập: *Gõ từ*, *Điền từ vào câu*, *Việt → Anh*, *Anh → Việt* |
 | `grammar.html` | **14 chủ đề ngữ pháp Part 5**, lý thuyết ngắn + **229 câu** có giải thích tiếng Việt |
 | `reading.html` | Chiến thuật & phân bổ thời gian, **6 đoạn Part 6** + **12 bài Part 7** (đơn, chuỗi tin nhắn, chat, đoạn đôi, đoạn ba), có bấm giờ |
-| `stories.html` | **Đọc mở rộng**: mỗi ngày 3 bài đọc mới ở nhiều lĩnh vực (2 bài B2 + 1 bài C1; 04–05/12 có 5 bài), từ mới in đậm bấm để xem nghĩa, bảng từ (IPA, định nghĩa kiểu Cambridge, nghĩa Việt, từ đồng nghĩa), 4 câu đọc hiểu + 4 câu điền từ, nút đưa từ vào SRS. Bài mới được tạo tự động lúc 0h mỗi đêm |
+| `stories.html` | **Đọc mở rộng**: 3 bài đọc mới vào thứ 2, 4, 6 ở nhiều lĩnh vực (2 bài B2 + 1 bài C1; 04–05/12 có 5 bài), từ mới in đậm bấm để xem nghĩa, bảng từ (IPA, định nghĩa kiểu Cambridge, nghĩa Việt, từ đồng nghĩa), 4 câu đọc hiểu + 4 câu điền từ, nút đưa từ vào SRS. Bài mới được tạo tự động lúc 0h thứ 2, 4, 6 (trước 07/12 là mỗi ngày) |
 | `today.html` | **Hôm nay**: danh sách việc trong ngày (ôn từ SRS, bộ luyện dạng hay sai, Luyện đề Part 5/6/7, bài đọc ôn từ, 1 bài Đọc mở rộng, nhiệm vụ Lộ trình; thêm Viết & Speaking), tự đánh dấu xong theo tiến độ, bấm để mở đúng chỗ, chuỗi ngày làm đủ. Là trang mở đầu khi cài app |
 | `review.html` | **Ôn tập**: mỗi đêm 1 bài đọc dùng lại tối đa 25 từ bạn bấm Quên/Khó khi lật thẻ và từ vừa thêm vào SRS từ bài đọc (in đậm, bấm xem nghĩa), bài điền từ và chấm lại từng từ vào SRS; cộng 7 câu luyện cho mỗi dạng Part 5/6 bạn làm sai hôm trước (chỉ tạo khi có câu sai), kèm nhắc lý thuyết và thống kê dạng hay sai. Danh sách từ được đồng bộ lên `data/review/queue.json` bằng token GitHub cài ở trang Lộ trình |
 | `practice.html` | **Luyện đề mỗi ngày**: mỗi đêm một bộ đúng format TOEIC (30 câu Part 5, 2 đoạn Part 6, 3 bài Part 7 có đoạn đôi/ba), luyện từng phần có đáp án ngay hoặc thi thử bấm giờ, thống kê dạng Part 5 hay sai, câu sai vào Sổ lỗi sai |
-| `daily-writing.html` | **Viết mỗi ngày**: 3 bài viết mẫu mỗi ngày (email, nghị luận, kể chuyện…), cụm liên kết tô màu theo chức năng kèm cách dùng và dấu câu, phần "vì sao bài mạch lạc", bài tập chọn từ nối và nối câu, ô tự viết có tự tích cụm đã dùng và nút nhờ AI chấm |
+| `daily-writing.html` | **Viết mỗi ngày**: 3 bài viết mẫu vào thứ 2, 4, 6 (email, nghị luận, kể chuyện…), cụm liên kết tô màu theo chức năng kèm cách dùng và dấu câu, phần "vì sao bài mạch lạc", bài tập chọn từ nối và nối câu, ô tự viết có tự tích cụm đã dùng và nút nhờ AI chấm |
 | `speaking.html` | **Speaking**: 5 hội thoại mỗi ngày (2 ngắn, 2 vừa, 1 dài), cụm giao tiếp hay dùng in đậm, nghe hai giọng, shadowing, nhập vai có nhận diện giọng nói, Việt → Anh, ghi âm, bài tập tình huống |
 | `writing.html` | Lý thuyết TOEIC Writing, 30 câu sắp xếp, 20 câu viết theo từ khóa, 24 câu sửa lỗi, 6 email, 6 essay (có bài mẫu/dàn ý), nhật ký từ vựng, nút **"Copy để nhờ AI chấm"** |
 | `test.html` | Mini Test ngẫu nhiên (P5 + P6 + P7, bấm giờ, ước lượng điểm), Part 5 tốc độ (30 câu / 10 phút), **Sổ lỗi sai** tự động, lịch sử điểm |
@@ -40,7 +40,7 @@ data/writing.js    bài tập Writing
 data/plan.js       lộ trình 30 ngày
 data/stories/      bài Đọc mở rộng (json/NGÀY.json là bản gốc; NGÀY.js và index.js do script tạo ra)
 scripts/stories.py kiểm tra + đóng gói bài đọc (context | validate FILE | build)
-scripts/STORY_GUIDE.md  hướng dẫn cho tác vụ tự động tạo 3 bài mỗi ngày
+scripts/STORY_GUIDE.md  hướng dẫn cho tác vụ tự động tạo 3 bài (0h thứ 2, 4, 6)
 data/dwriting/, data/speaking/   nội dung Viết mỗi ngày / Speaking (json/NGÀY.json là bản gốc)
 scripts/daily_writing.py, scripts/speaking.py   kiểm tra + đóng gói (context | validate FILE | build)
 scripts/WRITING_GUIDE.md, scripts/SPEAKING_GUIDE.md   hướng dẫn cho 2 tác vụ tự động lúc 0h

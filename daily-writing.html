@@ -88,7 +88,7 @@
   /* ---------- overview ---------- */
   function renderOverview() {
     const el = document.getElementById('detail');
-    if (!INDEX.length) { el.innerHTML = '<div class="card">Chưa có bài nào. Bài mới được tạo tự động lúc 0h mỗi đêm.</div>'; return; }
+    if (!INDEX.length) { el.innerHTML = '<div class="card">Chưa có bài nào. Bài mới được tạo tự động lúc 0h thứ 2, thứ 4 và thứ 6.</div>'; return; }
     const d = drafts(), day = INDEX.find(x => picker && x.date === picker.get()) || INDEX[0];
     const mine = META.filter(m => d[m.id] && d[m.id].text);
     el.innerHTML = `<div class="card"><h2 style="margin:0">Bài ngày ${Daily.fmtDay(day.date)}</h2>

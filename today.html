@@ -116,17 +116,33 @@
     }
 
     // 5. one extended reading
+    // stories and writing come out on Mon/Wed/Fri: on other days, carry on with unread items from recent sets
+    const t0 = new Date(today + 'T00:00:00').getTime();
+    const isToday = r => !!(r && r.at >= t0);
     const st = dayOf(window.STORY_INDEX, today), read = Store.get('storyRead', {});
     if (st) {
-      const n = st.stories.filter(s => read[s.id]).length, next = st.stories.find(s => !read[s.id]) || st.stories[0];
-      core.push({ ic: '📰', t: 'Đọc mở rộng: ít nhất 1 bài', d: n ? `Đã đọc ${n}/${st.stories.length} bài hôm nay${next && !read[next.id] ? ` · bài tiếp: ${next.title}` : ''}` : `Gợi ý: ${next.title}`, href: `stories.html#${next.id}`, done: n > 0, st: `${n}/${st.stories.length}` });
+      const fresh = st.date === today;
+      const pool = (window.STORY_INDEX || []).filter(d => d.date <= today).slice(0, 4).flatMap(d => d.stories);
+      const readToday = pool.filter(x => isToday(read[x.id])).length;
+      const next = pool.find(x => !read[x.id]);
+      const d = next
+        ? `${fresh ? 'Bài mới hôm nay' : 'Hôm nay không có bài mới (ra T2/T4/T6)'} · ${readToday ? `đã đọc ${readToday} bài hôm nay · ` : ''}bài tiếp: ${next.title}`
+        : 'Đã đọc hết các bài gần đây, bài mới ra vào T2/T4/T6';
+      core.push({ ic: '📰', t: 'Đọc mở rộng: ít nhất 1 bài', d, href: `stories.html${next ? '#' + next.id : ''}`, done: readToday > 0 || !next, st: readToday ? `${readToday} bài` : (next ? '' : '✔') });
     }
 
     // extras: writing, speaking
     const dw = dayOf(window.DWRITING_INDEX, today), drafts = Store.get('dwDrafts', {});
     if (dw) {
-      const n = dw.pieces.filter(p => drafts[p.id] && drafts[p.id].done).length, next = dw.pieces.find(p => !(drafts[p.id] && drafts[p.id].done)) || dw.pieces[0];
-      extra.push({ ic: '🖊️', t: 'Viết mỗi ngày: 1 bài', d: `Đọc bài mẫu, học cụm nối câu rồi tự viết · ${next.title}`, href: `daily-writing.html#${next.id}`, done: n > 0, st: `${n}/${dw.pieces.length}` });
+      const fresh = dw.date === today;
+      const pool = (window.DWRITING_INDEX || []).filter(d => d.date <= today).slice(0, 4).flatMap(d => d.pieces);
+      const doneP = x => drafts[x.id] && drafts[x.id].done;
+      const doneToday = pool.filter(x => doneP(x) && isToday(drafts[x.id])).length;
+      const next = pool.find(x => !doneP(x));
+      const d = next
+        ? `${fresh ? 'Bài mới hôm nay' : 'Không có bài mới (ra T2/T4/T6)'} · đọc bài mẫu, học cụm nối câu rồi tự viết · ${next.title}`
+        : 'Đã viết hết các bài gần đây, bài mới ra vào T2/T4/T6';
+      extra.push({ ic: '🖊️', t: 'Viết mỗi ngày: 1 bài', d, href: `daily-writing.html${next ? '#' + next.id : ''}`, done: doneToday > 0 || !next, st: doneToday ? `${doneToday} bài` : (next ? '' : '✔') });
     }
     const sp = dayOf(window.SPEAKING_INDEX, today), spDone = Store.get('spDone', {});
     if (sp) {

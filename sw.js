@@ -4,7 +4,7 @@
    - data/ (lessons, daily content): network first so the nightly content appears immediately;
      the cached copy is used when offline. Any day you have opened once works offline.
    Bump VERSION when the SHELL list changes (e.g. a new page is added). */
-const VERSION = 'v3';
+const VERSION = 'v4';
 const SHELL = 'toeic-shell-' + VERSION;
 const DATA = 'toeic-data';
 const SHELL_FILES = [

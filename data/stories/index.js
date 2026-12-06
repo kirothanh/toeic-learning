@@ -1,5 +1,43 @@
 window.STORY_INDEX=[
  {
+  "date": "2026-12-07",
+  "stories": [
+   {
+    "id": "2026-12-07-1",
+    "title": "The Clock Inside You",
+    "field": "Health",
+    "fieldVi": "Sức khỏe",
+    "genre": "Explainer",
+    "level": "B2",
+    "summaryVi": "Cơ thể bạn có một chiếc đồng hồ sinh học riêng: nó hoạt động thế nào, ánh sáng điều chỉnh nó ra sao và điều gì làm nó rối loạn.",
+    "words": 426,
+    "vocab": 10
+   },
+   {
+    "id": "2026-12-07-2",
+    "title": "The Woman Who Mapped the Hidden Ocean",
+    "field": "Biography",
+    "fieldVi": "Tiểu sử",
+    "genre": "Biography",
+    "level": "B2",
+    "summaryVi": "Marie Tharp đã vẽ nên bản đồ đáy đại dương và phát hiện một rãnh nứt khổng lồ dưới Đại Tây Dương, dù bà không được phép lên tàu nghiên cứu.",
+    "words": 394,
+    "vocab": 10
+   },
+   {
+    "id": "2026-12-07-3",
+    "title": "In Praise of Failed Experiments",
+    "field": "Science",
+    "fieldVi": "Khoa học",
+    "genre": "Opinion",
+    "level": "C1",
+    "summaryVi": "Bài bình luận cho rằng khoa học sẽ tốt hơn nếu những thí nghiệm thất bại cũng được công bố và trân trọng.",
+    "words": 369,
+    "vocab": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-06",
   "stories": [
    {

@@ -1,0 +1,3848 @@
+{
+  "date": "2026-12-07",
+  "stories": [
+    {
+      "id": "2026-12-07-1",
+      "title": "The Clock Inside You",
+      "field": "Health",
+      "genre": "Explainer",
+      "level": "B2",
+      "summaryVi": "Cơ thể bạn có một chiếc đồng hồ sinh học riêng: nó hoạt động thế nào, ánh sáng điều chỉnh nó ra sao và điều gì làm nó rối loạn.",
+      "paragraphs": [
+        "Have you ever landed in a new country at noon and felt as though it was the middle of the night? Perhaps you were wide awake at midnight and [[drowsy]] at lunchtime. Your body was not confused by the airport. It was following an internal clock that keeps its own time, and that clock does not change just because your watch does.",
+        "Scientists call this internal timekeeping the circadian rhythm, from Latin words meaning \"about a day\". Almost every living thing has one, from plants to fruit flies to humans. In people, a tiny area of the brain called the suprachiasmatic nucleus acts as the master clock. It helps [[regulate]] body temperature, hunger, hormone levels and, above all, the cycle of sleeping and waking. The [[rhythm]] lasts close to, but not exactly, twenty-four hours.",
+        "Because the clock is not perfect, it needs daily corrections, and the strongest [[cue]] is light. Special cells at the back of the eye detect brightness and send a message to the master clock. In the evening, as darkness arrives, the brain releases a hormone called melatonin, which [[triggers|trigger]] the feeling of sleepiness. In the morning, light tells the brain to produce less melatonin and to prepare the body for activity, which is why your [[alertness]] usually rises soon after you wake up and see the sun.",
+        "The discovery of how these clocks work at the level of genes was important enough to win the 2017 Nobel Prize in Physiology or Medicine, awarded to Jeffrey Hall, Michael Rosbash and Michael Young. Working with fruit flies, they identified a gene whose activity rises and falls in a regular daily pattern inside individual cells. Later research showed that humans have similar genes.",
+        "Modern life can easily [[disrupt]] this system. Bright screens late at night send the brain a confusing signal that the day is not over. Night-shift workers must stay awake when their bodies expect to sleep, and travellers suffer jet lag because the clock needs several days to catch up with a new time zone. Researchers have linked long-term disruption to a higher risk of health problems, although the exact connections are still being studied.",
+        "Many sleep experts suggest a few simple habits: waking up at regular hours, getting some daylight [[exposure]] in the morning, and keeping the lights low as bedtime approaches so that the body can [[wind down]]. None of this is a magic cure, but it works with the clock instead of against it. After all, the clock will [[inevitably]] keep its own schedule, whether we respect it or not."
+      ],
+      "vocab": [
+        {
+          "word": "drowsy",
+          "ipa": "/ˈdraʊ.zi/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "feeling tired and wanting to sleep",
+          "vi": "buồn ngủ, lờ đờ",
+          "synonyms": [
+            "sleepy",
+            "tired"
+          ],
+          "example": "Perhaps you were wide awake at midnight and drowsy at lunchtime."
+        },
+        {
+          "word": "regulate",
+          "ipa": "/ˈreɡ.jə.leɪt/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to control something so that it keeps working in the right way",
+          "vi": "điều hòa, điều chỉnh",
+          "synonyms": [
+            "control",
+            "manage",
+            "adjust"
+          ],
+          "example": "It helps regulate body temperature, hunger, hormone levels and, above all, the cycle of sleeping and waking."
+        },
+        {
+          "word": "rhythm",
+          "ipa": "/ˈrɪð.əm/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a regular pattern of change or movement",
+          "vi": "nhịp, chu kỳ",
+          "synonyms": [
+            "pattern",
+            "cycle"
+          ],
+          "example": "The rhythm lasts close to, but not exactly, twenty-four hours."
+        },
+        {
+          "word": "cue",
+          "ipa": "/kjuː/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a signal that tells someone what to do or when to do it",
+          "vi": "tín hiệu, dấu hiệu",
+          "synonyms": [
+            "signal",
+            "sign",
+            "prompt"
+          ],
+          "example": "Because the clock is not perfect, it needs daily corrections, and the strongest cue is light."
+        },
+        {
+          "word": "trigger",
+          "ipa": "/ˈtrɪɡ.ə/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to make something start to happen",
+          "vi": "kích hoạt, gây ra",
+          "synonyms": [
+            "cause",
+            "set off",
+            "prompt"
+          ],
+          "example": "In the evening, as darkness arrives, the brain releases a hormone called melatonin, which triggers the feeling of sleepiness."
+        },
+        {
+          "word": "alertness",
+          "ipa": "/əˈlɜːt.nəs/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "the state of being awake, watchful and ready to act",
+          "vi": "sự tỉnh táo",
+          "synonyms": [
+            "wakefulness",
+            "attention"
+          ],
+          "example": "In the morning, light tells the brain to produce less melatonin and to prepare the body for activity, which is why your alertness usually rises soon after you wake up and see the sun."
+        },
+        {
+          "word": "disrupt",
+          "ipa": "/dɪsˈrʌpt/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to stop something from continuing in its usual way",
+          "vi": "làm gián đoạn, làm xáo trộn",
+          "synonyms": [
+            "interrupt",
+            "upset",
+            "disturb"
+          ],
+          "example": "Modern life can easily disrupt this system."
+        },
+        {
+          "word": "exposure",
+          "ipa": "/ɪkˈspəʊ.ʒə/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the fact of being in a situation where something has an effect on you",
+          "vi": "sự tiếp xúc",
+          "synonyms": [
+            "contact"
+          ],
+          "example": "Many sleep experts suggest a few simple habits: waking up at regular hours, getting some daylight exposure in the morning, and keeping the lights low as bedtime approaches so that the body can wind down."
+        },
+        {
+          "word": "wind down",
+          "ipa": "/waɪnd daʊn/",
+          "pos": "phrasal verb",
+          "cefr": "C1",
+          "def": "to relax after a period of work or activity",
+          "vi": "thư giãn, xả hơi",
+          "synonyms": [
+            "relax",
+            "unwind",
+            "calm down"
+          ],
+          "example": "Many sleep experts suggest a few simple habits: waking up at regular hours, getting some daylight exposure in the morning, and keeping the lights low as bedtime approaches so that the body can wind down."
+        },
+        {
+          "word": "inevitably",
+          "ipa": "/ɪˈnev.ɪ.tə.bli/",
+          "pos": "adverb",
+          "cefr": "C1",
+          "def": "in a way that cannot be avoided",
+          "vi": "tất yếu, không tránh khỏi",
+          "synonyms": [
+            "unavoidably",
+            "necessarily"
+          ],
+          "example": "After all, the clock will inevitably keep its own schedule, whether we respect it or not."
+        }
+      ],
+      "extra": [
+        {
+          "word": "awake",
+          "forms": [
+            "awake"
+          ],
+          "ipa": "/əˈweɪk/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "not sleeping",
+          "vi": "tỉnh táo, thức",
+          "synonyms": []
+        },
+        {
+          "word": "award",
+          "forms": [
+            "awarded"
+          ],
+          "ipa": "/əˈwɔːd/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to give someone a prize or an honour",
+          "vi": "trao tặng",
+          "synonyms": [
+            "give",
+            "present"
+          ]
+        },
+        {
+          "word": "bright",
+          "forms": [
+            "bright"
+          ],
+          "ipa": "/braɪt/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "giving out or reflecting a lot of light",
+          "vi": "sáng chói",
+          "synonyms": []
+        },
+        {
+          "word": "brightness",
+          "forms": [
+            "brightness"
+          ],
+          "ipa": "/ˈbraɪt.nəs/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the amount of light that something gives out",
+          "vi": "độ sáng",
+          "synonyms": []
+        },
+        {
+          "word": "catch up",
+          "forms": [
+            "catch"
+          ],
+          "ipa": "/kætʃ ʌp/",
+          "pos": "phrasal verb",
+          "cefr": "B2",
+          "def": "to reach the same level or point as something that was ahead",
+          "vi": "bắt kịp",
+          "synonyms": []
+        },
+        {
+          "word": "cell",
+          "forms": [
+            "cells"
+          ],
+          "ipa": "/sel/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the smallest living part of a plant or animal",
+          "vi": "tế bào",
+          "synonyms": []
+        },
+        {
+          "word": "circadian",
+          "forms": [
+            "circadian"
+          ],
+          "ipa": "/sɜːˈkeɪ.di.ən/",
+          "pos": "adjective",
+          "cefr": "C2",
+          "def": "relating to the body's natural cycle of about 24 hours",
+          "vi": "thuộc nhịp sinh học 24 giờ",
+          "synonyms": []
+        },
+        {
+          "word": "clock",
+          "forms": [
+            "clock",
+            "clocks"
+          ],
+          "ipa": "/klɒk/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a machine that shows the time; here, the body's natural timing system",
+          "vi": "đồng hồ (sinh học)",
+          "synonyms": []
+        },
+        {
+          "word": "confuse",
+          "forms": [
+            "confused",
+            "confusing"
+          ],
+          "ipa": "/kənˈfjuːz/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to make someone unable to think clearly or understand",
+          "vi": "làm bối rối, gây nhầm lẫn",
+          "synonyms": [
+            "puzzle"
+          ]
+        },
+        {
+          "word": "connection",
+          "forms": [
+            "connections"
+          ],
+          "ipa": "/kəˈnek.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a link between two things or ideas",
+          "vi": "mối liên hệ",
+          "synonyms": [
+            "link",
+            "relationship"
+          ]
+        },
+        {
+          "word": "correction",
+          "forms": [
+            "corrections"
+          ],
+          "ipa": "/kəˈrek.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a change that makes something more accurate or right",
+          "vi": "sự chỉnh sửa, điều chỉnh",
+          "synonyms": [
+            "adjustment"
+          ]
+        },
+        {
+          "word": "cure",
+          "forms": [
+            "cure"
+          ],
+          "ipa": "/kjʊə/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a treatment that makes an illness go away",
+          "vi": "thuốc chữa, cách chữa",
+          "synonyms": [
+            "remedy",
+            "treatment"
+          ]
+        },
+        {
+          "word": "cycle",
+          "forms": [
+            "cycle"
+          ],
+          "ipa": "/ˈsaɪ.kəl/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a series of events that happen again and again in the same order",
+          "vi": "chu kỳ",
+          "synonyms": []
+        },
+        {
+          "word": "daily",
+          "forms": [
+            "daily"
+          ],
+          "ipa": "/ˈdeɪ.li/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "happening every day",
+          "vi": "hằng ngày",
+          "synonyms": []
+        },
+        {
+          "word": "darkness",
+          "forms": [
+            "darkness"
+          ],
+          "ipa": "/ˈdɑːk.nəs/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the lack of light",
+          "vi": "bóng tối",
+          "synonyms": []
+        },
+        {
+          "word": "daylight",
+          "forms": [
+            "daylight"
+          ],
+          "ipa": "/ˈdeɪ.laɪt/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the natural light from the sun during the day",
+          "vi": "ánh sáng ban ngày",
+          "synonyms": []
+        },
+        {
+          "word": "detect",
+          "forms": [
+            "detect"
+          ],
+          "ipa": "/dɪˈtekt/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to notice or discover something that is difficult to see",
+          "vi": "phát hiện",
+          "synonyms": [
+            "notice",
+            "sense"
+          ]
+        },
+        {
+          "word": "discovery",
+          "forms": [
+            "discovery"
+          ],
+          "ipa": "/dɪˈskʌv.ər.i/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "something that is found or learned about for the first time",
+          "vi": "phát hiện, khám phá",
+          "synonyms": []
+        },
+        {
+          "word": "disruption",
+          "forms": [
+            "disruption"
+          ],
+          "ipa": "/dɪsˈrʌp.ʃən/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a problem that stops something from working normally",
+          "vi": "sự gián đoạn, xáo trộn",
+          "synonyms": []
+        },
+        {
+          "word": "easily",
+          "forms": [
+            "easily"
+          ],
+          "ipa": "/ˈiː.zɪ.li/",
+          "pos": "adverb",
+          "cefr": "B1",
+          "def": "without difficulty",
+          "vi": "một cách dễ dàng",
+          "synonyms": []
+        },
+        {
+          "word": "exact",
+          "forms": [
+            "exact"
+          ],
+          "ipa": "/ɪɡˈzækt/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "completely correct and accurate",
+          "vi": "chính xác",
+          "synonyms": [
+            "precise"
+          ]
+        },
+        {
+          "word": "exactly",
+          "forms": [
+            "exactly"
+          ],
+          "ipa": "/ɪɡˈzækt.li/",
+          "pos": "adverb",
+          "cefr": "B1",
+          "def": "in a completely correct way",
+          "vi": "chính xác",
+          "synonyms": [
+            "precisely"
+          ]
+        },
+        {
+          "word": "expect",
+          "forms": [
+            "expect"
+          ],
+          "ipa": "/ɪkˈspekt/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to think that something will happen",
+          "vi": "mong đợi, dự đoán",
+          "synonyms": [
+            "anticipate"
+          ]
+        },
+        {
+          "word": "expert",
+          "forms": [
+            "experts"
+          ],
+          "ipa": "/ˈek.spɜːt/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a person with a lot of skill or knowledge in a subject",
+          "vi": "chuyên gia",
+          "synonyms": [
+            "specialist"
+          ]
+        },
+        {
+          "word": "fall",
+          "forms": [
+            "falls"
+          ],
+          "ipa": "/fɔːl/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to become lower in level or amount",
+          "vi": "giảm xuống",
+          "synonyms": [
+            "drop",
+            "decrease"
+          ]
+        },
+        {
+          "word": "gene",
+          "forms": [
+            "gene",
+            "genes"
+          ],
+          "ipa": "/dʒiːn/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a part of a cell that controls how a living thing grows and works",
+          "vi": "gen",
+          "synonyms": []
+        },
+        {
+          "word": "habit",
+          "forms": [
+            "habits"
+          ],
+          "ipa": "/ˈhæb.ɪt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "something you do regularly without thinking",
+          "vi": "thói quen",
+          "synonyms": [
+            "routine"
+          ]
+        },
+        {
+          "word": "hormone",
+          "forms": [
+            "hormone"
+          ],
+          "ipa": "/ˈhɔː.məʊn/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a chemical made in the body that affects how it works",
+          "vi": "hoóc-môn",
+          "synonyms": []
+        },
+        {
+          "word": "hunger",
+          "forms": [
+            "hunger"
+          ],
+          "ipa": "/ˈhʌŋ.ɡə/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the feeling you have when you need to eat",
+          "vi": "cơn đói",
+          "synonyms": []
+        },
+        {
+          "word": "identify",
+          "forms": [
+            "identified"
+          ],
+          "ipa": "/aɪˈden.tɪ.faɪ/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to find and recognise something",
+          "vi": "xác định, nhận ra",
+          "synonyms": [
+            "recognise",
+            "pinpoint"
+          ]
+        },
+        {
+          "word": "individual",
+          "forms": [
+            "individual"
+          ],
+          "ipa": "/ˌɪn.dɪˈvɪdʒ.u.əl/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "single and separate from others",
+          "vi": "riêng lẻ, từng",
+          "synonyms": [
+            "single"
+          ]
+        },
+        {
+          "word": "internal",
+          "forms": [
+            "internal"
+          ],
+          "ipa": "/ɪnˈtɜː.nəl/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "inside a person, thing or place",
+          "vi": "bên trong, nội tại",
+          "synonyms": [
+            "inner"
+          ]
+        },
+        {
+          "word": "landed",
+          "forms": [
+            "landed"
+          ],
+          "ipa": "/ˈlæn.dɪd/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "came down onto the ground after a flight",
+          "vi": "hạ cánh",
+          "synonyms": []
+        },
+        {
+          "word": "lasts",
+          "forms": [
+            "lasts"
+          ],
+          "ipa": "/lɑːsts/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "continues for a period of time",
+          "vi": "kéo dài",
+          "synonyms": [
+            "continue"
+          ]
+        },
+        {
+          "word": "level",
+          "forms": [
+            "level",
+            "levels"
+          ],
+          "ipa": "/ˈlev.əl/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the amount of something; or a particular stage or scale",
+          "vi": "mức độ; cấp độ",
+          "synonyms": []
+        },
+        {
+          "word": "link",
+          "forms": [
+            "linked"
+          ],
+          "ipa": "/lɪŋk/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to show that two things are connected",
+          "vi": "liên kết, gắn với",
+          "synonyms": [
+            "connect",
+            "associate"
+          ]
+        },
+        {
+          "word": "long-term",
+          "forms": [
+            "long-term"
+          ],
+          "ipa": "/ˌlɒŋˈtɜːm/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "continuing for a long time",
+          "vi": "lâu dài",
+          "synonyms": []
+        },
+        {
+          "word": "master",
+          "forms": [
+            "master"
+          ],
+          "ipa": "/ˈmɑː.stə/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "main and controlling other parts",
+          "vi": "chính, chủ",
+          "synonyms": [
+            "main"
+          ]
+        },
+        {
+          "word": "medicine",
+          "forms": [
+            "medicine"
+          ],
+          "ipa": "/ˈmed.ɪ.sən/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the science of treating or preventing illness",
+          "vi": "y học",
+          "synonyms": []
+        },
+        {
+          "word": "modern",
+          "forms": [
+            "modern"
+          ],
+          "ipa": "/ˈmɒd.ən/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "relating to the present time",
+          "vi": "hiện đại",
+          "synonyms": [
+            "contemporary"
+          ]
+        },
+        {
+          "word": "night-shift",
+          "forms": [
+            "night-shift"
+          ],
+          "ipa": "/ˌnaɪt ˈʃɪft/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "working during the night instead of the day",
+          "vi": "làm ca đêm",
+          "synonyms": []
+        },
+        {
+          "word": "none",
+          "forms": [
+            "none"
+          ],
+          "ipa": "/nʌn/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "not any",
+          "vi": "không cái nào",
+          "synonyms": []
+        },
+        {
+          "word": "nucleus",
+          "forms": [
+            "nucleus"
+          ],
+          "ipa": "/ˈnjuː.kli.əs/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "here, a small group of nerve cells that work together",
+          "vi": "nhân (nhóm tế bào thần kinh)",
+          "synonyms": []
+        },
+        {
+          "word": "pattern",
+          "forms": [
+            "pattern"
+          ],
+          "ipa": "/ˈpæt.ən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a regular way in which something happens or is arranged",
+          "vi": "mô hình, quy luật",
+          "synonyms": []
+        },
+        {
+          "word": "perfect",
+          "forms": [
+            "perfect"
+          ],
+          "ipa": "/ˈpɜː.fekt/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "having no mistakes or faults",
+          "vi": "hoàn hảo",
+          "synonyms": [
+            "flawless"
+          ]
+        },
+        {
+          "word": "physiology",
+          "forms": [
+            "physiology"
+          ],
+          "ipa": "/ˌfɪz.iˈɒl.ə.dʒi/",
+          "pos": "noun",
+          "cefr": "C2",
+          "def": "the science that studies how living things work",
+          "vi": "sinh lý học",
+          "synonyms": []
+        },
+        {
+          "word": "prepare",
+          "forms": [
+            "prepare"
+          ],
+          "ipa": "/prɪˈpeə/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to make someone or something ready",
+          "vi": "chuẩn bị",
+          "synonyms": []
+        },
+        {
+          "word": "prize",
+          "forms": [
+            "prize"
+          ],
+          "ipa": "/praɪz/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "something valuable given to the winner of a competition or for great achievement",
+          "vi": "giải thưởng",
+          "synonyms": [
+            "award"
+          ]
+        },
+        {
+          "word": "produce",
+          "forms": [
+            "produce"
+          ],
+          "ipa": "/prəˈdjuːs/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to make or create something",
+          "vi": "tạo ra, sản xuất",
+          "synonyms": [
+            "make",
+            "generate"
+          ]
+        },
+        {
+          "word": "regular",
+          "forms": [
+            "regular"
+          ],
+          "ipa": "/ˈreɡ.jə.lə/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "happening at the same times or with the same space between",
+          "vi": "đều đặn",
+          "synonyms": [
+            "steady"
+          ]
+        },
+        {
+          "word": "release",
+          "forms": [
+            "releases"
+          ],
+          "ipa": "/rɪˈliːs/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to let a substance come out",
+          "vi": "tiết ra, thải ra",
+          "synonyms": [
+            "emit"
+          ]
+        },
+        {
+          "word": "research",
+          "forms": [
+            "research"
+          ],
+          "ipa": "/rɪˈsɜːtʃ/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "careful study to find new facts about something",
+          "vi": "nghiên cứu",
+          "synonyms": [
+            "study"
+          ]
+        },
+        {
+          "word": "researcher",
+          "forms": [
+            "researchers"
+          ],
+          "ipa": "/rɪˈsɜː.tʃə/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a person who studies something carefully to discover new facts",
+          "vi": "nhà nghiên cứu",
+          "synonyms": [
+            "scientist"
+          ]
+        },
+        {
+          "word": "respect",
+          "forms": [
+            "respect"
+          ],
+          "ipa": "/rɪˈspekt/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to treat something as important and follow it",
+          "vi": "tôn trọng",
+          "synonyms": [
+            "honour"
+          ]
+        },
+        {
+          "word": "rise",
+          "forms": [
+            "rises"
+          ],
+          "ipa": "/raɪz/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to go up or increase",
+          "vi": "tăng lên",
+          "synonyms": [
+            "increase",
+            "go up"
+          ]
+        },
+        {
+          "word": "risk",
+          "forms": [
+            "risk"
+          ],
+          "ipa": "/rɪsk/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the chance that something bad will happen",
+          "vi": "rủi ro, nguy cơ",
+          "synonyms": [
+            "danger"
+          ]
+        },
+        {
+          "word": "schedule",
+          "forms": [
+            "schedule"
+          ],
+          "ipa": "/ˈʃed.juːl/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a plan of when things will happen",
+          "vi": "lịch trình",
+          "synonyms": [
+            "timetable"
+          ]
+        },
+        {
+          "word": "screen",
+          "forms": [
+            "screens"
+          ],
+          "ipa": "/skriːn/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the flat surface of a phone or computer where you see pictures and words",
+          "vi": "màn hình",
+          "synonyms": []
+        },
+        {
+          "word": "signal",
+          "forms": [
+            "signal"
+          ],
+          "ipa": "/ˈsɪɡ.nəl/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a sign, sound or message that tells you something",
+          "vi": "tín hiệu",
+          "synonyms": []
+        },
+        {
+          "word": "sleepiness",
+          "forms": [
+            "sleepiness"
+          ],
+          "ipa": "/ˈsliː.pi.nəs/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the feeling of wanting to sleep",
+          "vi": "cảm giác buồn ngủ",
+          "synonyms": [
+            "drowsiness"
+          ]
+        },
+        {
+          "word": "suffer",
+          "forms": [
+            "suffer"
+          ],
+          "ipa": "/ˈsʌf.ə/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to experience something unpleasant or painful",
+          "vi": "chịu đựng, bị",
+          "synonyms": []
+        },
+        {
+          "word": "suggest",
+          "forms": [
+            "suggest"
+          ],
+          "ipa": "/səˈdʒest/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to offer an idea or plan for someone to think about",
+          "vi": "đề xuất, gợi ý",
+          "synonyms": [
+            "recommend",
+            "propose"
+          ]
+        },
+        {
+          "word": "system",
+          "forms": [
+            "system"
+          ],
+          "ipa": "/ˈsɪs.təm/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a set of parts that work together",
+          "vi": "hệ thống",
+          "synonyms": []
+        },
+        {
+          "word": "temperature",
+          "forms": [
+            "temperature"
+          ],
+          "ipa": "/ˈtem.prə.tʃər/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "how hot or cold something is",
+          "vi": "nhiệt độ",
+          "synonyms": []
+        },
+        {
+          "word": "tiny",
+          "forms": [
+            "tiny"
+          ],
+          "ipa": "/ˈtaɪ.ni/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "extremely small",
+          "vi": "rất nhỏ",
+          "synonyms": [
+            "minute"
+          ]
+        },
+        {
+          "word": "travellers",
+          "forms": [
+            "travellers"
+          ],
+          "ipa": "/ˈtræv.əl.əz/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "people who are making a journey",
+          "vi": "du khách, người đi xa",
+          "synonyms": []
+        },
+        {
+          "word": "wake",
+          "forms": [
+            "wake",
+            "waking"
+          ],
+          "ipa": "/weɪk/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to stop sleeping",
+          "vi": "thức dậy",
+          "synonyms": []
+        },
+        {
+          "word": "activity",
+          "forms": [
+            "activity"
+          ],
+          "ipa": "/ækˈtɪv.ə.ti/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "things that people do or the state of being active",
+          "vi": "hoạt động",
+          "synonyms": []
+        },
+        {
+          "word": "approach",
+          "forms": [
+            "approaches"
+          ],
+          "ipa": "/əˈprəʊtʃ/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to come closer in time or distance",
+          "vi": "đến gần",
+          "synonyms": []
+        },
+        {
+          "word": "arrive",
+          "forms": [
+            "arrives"
+          ],
+          "ipa": "/əˈraɪv/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to reach a place or a point in time",
+          "vi": "đến, tới",
+          "synonyms": []
+        },
+        {
+          "word": "bedtime",
+          "forms": [
+            "bedtime"
+          ],
+          "ipa": "/ˈbed.taɪm/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the time when you go to bed",
+          "vi": "giờ đi ngủ",
+          "synonyms": []
+        },
+        {
+          "word": "brain",
+          "forms": [
+            "brain"
+          ],
+          "ipa": "/breɪn/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the organ in the head that controls thought and the body",
+          "vi": "não",
+          "synonyms": []
+        },
+        {
+          "word": "jet lag",
+          "forms": [
+            "jet",
+            "lag"
+          ],
+          "ipa": "/ˈdʒet ˌlæɡ/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "tiredness after a long flight across time zones",
+          "vi": "hội chứng lệch múi giờ",
+          "synonyms": []
+        },
+        {
+          "word": "melatonin",
+          "forms": [
+            "melatonin"
+          ],
+          "ipa": "/ˌmel.əˈtəʊ.nɪn/",
+          "pos": "noun",
+          "cefr": "C2",
+          "def": "a hormone that helps control sleep",
+          "vi": "mê-la-tô-nin (hoóc-môn ngủ)",
+          "synonyms": []
+        },
+        {
+          "word": "midnight",
+          "forms": [
+            "midnight"
+          ],
+          "ipa": "/ˈmɪd.naɪt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "twelve o'clock at night",
+          "vi": "nửa đêm",
+          "synonyms": []
+        },
+        {
+          "word": "zone",
+          "forms": [
+            "zone"
+          ],
+          "ipa": "/zəʊn/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "an area with a particular feature; here, one of the regions of the world that share the same clock time",
+          "vi": "múi giờ",
+          "synonyms": []
+        }
+      ],
+      "mcq": [
+        {
+          "q": "What is the text mainly about?",
+          "o": [
+            "How to cure jet lag with medicine",
+            "How the body's internal clock works and what can disturb it",
+            "Why fruit flies sleep more than humans",
+            "Why modern people need less sleep than before"
+          ],
+          "a": 1,
+          "e": "Bài giải thích đồng hồ sinh học (nhịp sinh học) vận hành thế nào, ánh sáng tác động ra sao và điều gì làm nó rối loạn."
+        },
+        {
+          "q": "According to the text, what is the strongest cue that corrects the master clock?",
+          "o": [
+            "Food",
+            "Exercise",
+            "Temperature",
+            "Light"
+          ],
+          "a": 3,
+          "e": "Bài viết nói: \"the strongest cue is light\" (tín hiệu mạnh nhất là ánh sáng)."
+        },
+        {
+          "q": "What can we infer about a traveller who has jet lag?",
+          "o": [
+            "Their internal clock has not yet adjusted to the new time zone",
+            "Their eyes can no longer detect light",
+            "Their body has stopped making melatonin",
+            "Their watch is showing the wrong time"
+          ],
+          "a": 0,
+          "e": "Bài nói du khách bị jet lag vì đồng hồ sinh học cần vài ngày để bắt kịp múi giờ mới."
+        },
+        {
+          "q": "In the text, the word \"cue\" is closest in meaning to ...",
+          "o": [
+            "a long stick",
+            "a rule",
+            "a signal",
+            "a hormone"
+          ],
+          "a": 2,
+          "e": "\"Cue\" ở đây là tín hiệu (light là tín hiệu giúp chỉnh đồng hồ), gần nghĩa với signal."
+        }
+      ],
+      "fill": [
+        {
+          "s": "Loud music late at night can ____ the sleep of everyone in the building.",
+          "word": "disrupt",
+          "a": [
+            "disrupt"
+          ],
+          "e": "disrupt = làm gián đoạn; sau 'can' cần động từ nguyên mẫu."
+        },
+        {
+          "s": "A thermostat helps ____ the temperature in a room.",
+          "word": "regulate",
+          "a": [
+            "regulate"
+          ],
+          "e": "regulate = điều chỉnh; sau 'helps' dùng động từ nguyên mẫu."
+        },
+        {
+          "s": "After a stressful week, I like to ____ with a book and a cup of tea.",
+          "word": "wind down",
+          "a": [
+            "wind down",
+            "unwind"
+          ],
+          "e": "wind down = thư giãn sau khi làm việc căng thẳng; sau 'to' dùng nguyên mẫu."
+        },
+        {
+          "s": "The smell of fresh bread can ____ memories of my grandmother's kitchen.",
+          "word": "trigger",
+          "a": [
+            "trigger"
+          ],
+          "e": "trigger = gợi lên, kích hoạt; sau 'can' dùng nguyên mẫu."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-2",
+      "title": "The Woman Who Mapped the Hidden Ocean",
+      "field": "Biography",
+      "genre": "Biography",
+      "level": "B2",
+      "summaryVi": "Marie Tharp đã vẽ nên bản đồ đáy đại dương và phát hiện một rãnh nứt khổng lồ dưới Đại Tây Dương, dù bà không được phép lên tàu nghiên cứu.",
+      "paragraphs": [
+        "In 1948, a young scientist named Marie Tharp joined a research group at Columbia University in New York. She had grown up travelling with her father, a soil surveyor, across the American countryside, and she had learned to read maps the way other children read stories. What she did not know yet was that she would one day [[chart]] a hidden mountain range that runs through the middle of the Atlantic Ocean.",
+        "Women were not allowed on research ships at that time, a rule that [[restricted|restrict]] Tharp to the laboratory. So her colleague Bruce Heezen sailed across the ocean, measuring its depth with sonar, and sent the numbers back to her. Her job was to turn thousands of separate measurements into a picture of the seafloor. It was a [[painstaking]] task that took months of careful drawing by hand.",
+        "As the map took shape, Tharp noticed something strange. Along the top of the great underwater mountain range known as the Mid-Atlantic Ridge, there seemed to be a deep valley, a [[rift]] running down its centre. To her, it looked like the place where the earth's crust was slowly pulling apart. This idea supported a [[hypothesis]] that most scientists then [[dismissed|dismiss]]: continental drift, the suggestion that the continents move very slowly across the planet.",
+        "Heezen was at first unconvinced and thought her interpretation was wrong, but he could not [[overlook]] the evidence for long. When he plotted the locations of earthquakes in the Atlantic, they lined up along the same valley she had drawn. In the following years, other discoveries from the ocean floor helped to build the theory of plate tectonics, which is now the basic framework of modern geology.",
+        "In 1977, Tharp and Heezen published a famous map of the whole ocean floor, painted by the Austrian artist Heinrich Berann. For the first time, many people could see the bottom of the sea as a landscape with mountains, canyons and wide plains.",
+        "For years, Tharp's part in the discovery was rarely [[acknowledged|acknowledge]] in public, and she was often described as an assistant. Yet her ideas were eventually [[vindicated|vindicate]], and she later received honours for her work. She died in 2006. Her story shows the power of [[perseverance]]: she kept working carefully while she was kept off the ships and often ignored, and the map she drew changed how people understand their own planet."
+      ],
+      "vocab": [
+        {
+          "word": "chart",
+          "ipa": "/tʃɑːt/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to make a map of an area or to record information about it",
+          "vi": "vẽ bản đồ, lập biểu đồ",
+          "synonyms": [
+            "map",
+            "plot",
+            "record"
+          ],
+          "example": "What she did not know yet was that she would one day chart a hidden mountain range that runs through the middle of the Atlantic Ocean."
+        },
+        {
+          "word": "restrict",
+          "ipa": "/rɪˈstrɪkt/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to limit what someone can do or where they can go",
+          "vi": "hạn chế, giới hạn",
+          "synonyms": [
+            "limit",
+            "confine"
+          ],
+          "example": "Women were not allowed on research ships at that time, a rule that restricted Tharp to the laboratory."
+        },
+        {
+          "word": "painstaking",
+          "ipa": "/ˈpeɪnzˌteɪ.kɪŋ/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "done very carefully, with a lot of attention to detail",
+          "vi": "tỉ mỉ, cần cù",
+          "synonyms": [
+            "careful",
+            "thorough"
+          ],
+          "example": "It was a painstaking task that took months of careful drawing by hand."
+        },
+        {
+          "word": "rift",
+          "ipa": "/rɪft/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a long, deep crack in the ground or rock",
+          "vi": "khe nứt, rãnh",
+          "synonyms": [
+            "crack",
+            "split",
+            "gap"
+          ],
+          "example": "Along the top of the great underwater mountain range known as the Mid-Atlantic Ridge, there seemed to be a deep valley, a rift running down its centre."
+        },
+        {
+          "word": "hypothesis",
+          "ipa": "/haɪˈpɒθ.ə.sɪs/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "an idea that tries to explain something but has not yet been proved",
+          "vi": "giả thuyết",
+          "synonyms": [
+            "theory",
+            "assumption"
+          ],
+          "example": "This idea supported a hypothesis that most scientists then dismissed: continental drift, the suggestion that the continents move very slowly across the planet."
+        },
+        {
+          "word": "dismiss",
+          "ipa": "/dɪsˈmɪs/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to refuse to consider an idea because you think it is not true or not important",
+          "vi": "bác bỏ, gạt đi",
+          "synonyms": [
+            "reject",
+            "ignore",
+            "brush aside"
+          ],
+          "example": "This idea supported a hypothesis that most scientists then dismissed: continental drift, the suggestion that the continents move very slowly across the planet."
+        },
+        {
+          "word": "overlook",
+          "ipa": "/ˌəʊ.vəˈlʊk/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to fail to notice or think about something",
+          "vi": "bỏ qua, không để ý",
+          "synonyms": [
+            "miss",
+            "ignore",
+            "neglect"
+          ],
+          "example": "Heezen was at first unconvinced and thought her interpretation was wrong, but he could not overlook the evidence for long."
+        },
+        {
+          "word": "acknowledge",
+          "ipa": "/əkˈnɒl.ɪdʒ/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to accept or say publicly that something is true or important",
+          "vi": "thừa nhận, ghi nhận",
+          "synonyms": [
+            "recognise",
+            "admit",
+            "credit"
+          ],
+          "example": "For years, Tharp's part in the discovery was rarely acknowledged in public, and she was often described as an assistant."
+        },
+        {
+          "word": "vindicate",
+          "ipa": "/ˈvɪn.dɪ.keɪt/",
+          "pos": "verb",
+          "cefr": "C2",
+          "def": "to show that someone was right when other people thought they were wrong",
+          "vi": "chứng minh là đúng, minh oan",
+          "synonyms": [
+            "justify",
+            "prove right"
+          ],
+          "example": "Yet her ideas were eventually vindicated, and she later received honours for her work."
+        },
+        {
+          "word": "perseverance",
+          "ipa": "/ˌpɜː.sɪˈvɪə.rəns/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "the quality of continuing to try to do something difficult",
+          "vi": "sự kiên trì",
+          "synonyms": [
+            "persistence",
+            "determination"
+          ],
+          "example": "Her story shows the power of perseverance: she kept working carefully while she was kept off the ships and often ignored, and the map she drew changed how people understand their own planet."
+        }
+      ],
+      "extra": [
+        {
+          "word": "allow",
+          "forms": [
+            "allowed"
+          ],
+          "ipa": "/əˈlaʊ/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to let someone do something",
+          "vi": "cho phép",
+          "synonyms": [
+            "permit"
+          ]
+        },
+        {
+          "word": "apart",
+          "forms": [
+            "apart"
+          ],
+          "ipa": "/əˈpɑːt/",
+          "pos": "adverb",
+          "cefr": "B2",
+          "def": "separated into pieces or away from each other",
+          "vi": "rời ra, tách ra",
+          "synonyms": []
+        },
+        {
+          "word": "assistant",
+          "forms": [
+            "assistant"
+          ],
+          "ipa": "/əˈsɪs.tənt/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a person whose job is to help someone more senior",
+          "vi": "trợ lý",
+          "synonyms": [
+            "helper"
+          ]
+        },
+        {
+          "word": "bottom",
+          "forms": [
+            "bottom"
+          ],
+          "ipa": "/ˈbɒt.əm/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the lowest part of something",
+          "vi": "đáy",
+          "synonyms": [
+            "base"
+          ]
+        },
+        {
+          "word": "canyon",
+          "forms": [
+            "canyons"
+          ],
+          "ipa": "/ˈkæn.jən/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a deep valley with steep sides",
+          "vi": "hẻm núi sâu",
+          "synonyms": [
+            "gorge"
+          ]
+        },
+        {
+          "word": "colleague",
+          "forms": [
+            "colleague"
+          ],
+          "ipa": "/ˈkɒl.iːɡ/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a person you work with",
+          "vi": "đồng nghiệp",
+          "synonyms": [
+            "coworker"
+          ]
+        },
+        {
+          "word": "continent",
+          "forms": [
+            "continents"
+          ],
+          "ipa": "/ˈkɒn.tɪ.nənt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "one of the seven very large areas of land on the Earth",
+          "vi": "châu lục",
+          "synonyms": []
+        },
+        {
+          "word": "continental",
+          "forms": [
+            "continental"
+          ],
+          "ipa": "/ˌkɒn.tɪˈnen.təl/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "relating to a continent",
+          "vi": "thuộc lục địa, châu lục",
+          "synonyms": []
+        },
+        {
+          "word": "countryside",
+          "forms": [
+            "countryside"
+          ],
+          "ipa": "/ˈkʌn.tri.saɪd/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "land outside towns and cities",
+          "vi": "miền quê, nông thôn",
+          "synonyms": []
+        },
+        {
+          "word": "crust",
+          "forms": [
+            "crust"
+          ],
+          "ipa": "/krʌst/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "the hard outer layer of the Earth",
+          "vi": "vỏ Trái Đất",
+          "synonyms": []
+        },
+        {
+          "word": "depth",
+          "forms": [
+            "depth"
+          ],
+          "ipa": "/depθ/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "how deep something is",
+          "vi": "độ sâu",
+          "synonyms": []
+        },
+        {
+          "word": "describe",
+          "forms": [
+            "described"
+          ],
+          "ipa": "/dɪˈskraɪb/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to say what someone or something is like",
+          "vi": "mô tả, miêu tả",
+          "synonyms": []
+        },
+        {
+          "word": "discovery",
+          "forms": [
+            "discoveries",
+            "discovery"
+          ],
+          "ipa": "/dɪˈskʌv.ər.i/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "something found or learned for the first time",
+          "vi": "phát hiện, khám phá",
+          "synonyms": []
+        },
+        {
+          "word": "draw",
+          "forms": [
+            "drawing",
+            "drawn",
+            "drew"
+          ],
+          "ipa": "/drɔː/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to make a picture or map with a pen or pencil",
+          "vi": "vẽ",
+          "synonyms": [
+            "sketch"
+          ]
+        },
+        {
+          "word": "drift",
+          "forms": [
+            "drift"
+          ],
+          "ipa": "/drɪft/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a slow movement from one place to another",
+          "vi": "sự trôi dạt",
+          "synonyms": []
+        },
+        {
+          "word": "earthquake",
+          "forms": [
+            "earthquakes"
+          ],
+          "ipa": "/ˈɜːθ.kweɪk/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a sudden, violent shaking of the ground",
+          "vi": "động đất",
+          "synonyms": []
+        },
+        {
+          "word": "eventually",
+          "forms": [
+            "eventually"
+          ],
+          "ipa": "/ɪˈven.tʃu.əl.i/",
+          "pos": "adverb",
+          "cefr": "B2",
+          "def": "after a long time or a series of events",
+          "vi": "cuối cùng, rốt cuộc",
+          "synonyms": [
+            "finally"
+          ]
+        },
+        {
+          "word": "evidence",
+          "forms": [
+            "evidence"
+          ],
+          "ipa": "/ˈev.ɪ.dəns/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "facts or signs that show something is true",
+          "vi": "bằng chứng",
+          "synonyms": [
+            "proof"
+          ]
+        },
+        {
+          "word": "framework",
+          "forms": [
+            "framework"
+          ],
+          "ipa": "/ˈfreɪm.wɜːk/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a basic structure of ideas that something is built on",
+          "vi": "khuôn khổ, nền tảng",
+          "synonyms": [
+            "structure"
+          ]
+        },
+        {
+          "word": "geology",
+          "forms": [
+            "geology"
+          ],
+          "ipa": "/dʒiˈɒl.ə.dʒi/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "the science of the rocks and soil that make up the Earth",
+          "vi": "địa chất học",
+          "synonyms": []
+        },
+        {
+          "word": "grow up",
+          "forms": [
+            "grown"
+          ],
+          "ipa": "/ɡrəʊ ʌp/",
+          "pos": "phrasal verb",
+          "cefr": "B1",
+          "def": "to change from a child into an adult",
+          "vi": "lớn lên",
+          "synonyms": []
+        },
+        {
+          "word": "hidden",
+          "forms": [
+            "hidden"
+          ],
+          "ipa": "/ˈhɪd.ən/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "not easy to see or find",
+          "vi": "ẩn giấu",
+          "synonyms": [
+            "concealed"
+          ]
+        },
+        {
+          "word": "honour",
+          "forms": [
+            "honours"
+          ],
+          "ipa": "/ˈɒn.ə/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a special prize or public sign of respect",
+          "vi": "vinh dự, giải thưởng",
+          "synonyms": [
+            "award",
+            "prize"
+          ]
+        },
+        {
+          "word": "ignore",
+          "forms": [
+            "ignored"
+          ],
+          "ipa": "/ɪɡˈnɔːr/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to pay no attention to someone or something",
+          "vi": "phớt lờ",
+          "synonyms": [
+            "overlook",
+            "disregard"
+          ]
+        },
+        {
+          "word": "interpretation",
+          "forms": [
+            "interpretation"
+          ],
+          "ipa": "/ɪnˌtɜː.prɪˈteɪ.ʃən/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "an explanation of what something means",
+          "vi": "cách giải thích, diễn giải",
+          "synonyms": [
+            "explanation"
+          ]
+        },
+        {
+          "word": "laboratory",
+          "forms": [
+            "laboratory"
+          ],
+          "ipa": "/ləˈbɒr.ə.tər.i/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a room where scientists do experiments",
+          "vi": "phòng thí nghiệm",
+          "synonyms": [
+            "lab"
+          ]
+        },
+        {
+          "word": "landscape",
+          "forms": [
+            "landscape"
+          ],
+          "ipa": "/ˈlænd.skeɪp/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "everything you can see in an area of land",
+          "vi": "phong cảnh, địa hình",
+          "synonyms": [
+            "scenery"
+          ]
+        },
+        {
+          "word": "line up",
+          "forms": [
+            "lined"
+          ],
+          "ipa": "/laɪn ʌp/",
+          "pos": "phrasal verb",
+          "cefr": "B2",
+          "def": "to be arranged in a straight line or to match exactly",
+          "vi": "xếp thẳng hàng, trùng khớp",
+          "synonyms": []
+        },
+        {
+          "word": "location",
+          "forms": [
+            "locations"
+          ],
+          "ipa": "/ləʊˈkeɪ.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the place where something is",
+          "vi": "vị trí",
+          "synonyms": [
+            "position",
+            "place"
+          ]
+        },
+        {
+          "word": "map",
+          "forms": [
+            "map",
+            "maps"
+          ],
+          "ipa": "/mæp/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a drawing that shows the shape of land, seas or roads",
+          "vi": "bản đồ",
+          "synonyms": []
+        },
+        {
+          "word": "measure",
+          "forms": [
+            "measuring"
+          ],
+          "ipa": "/ˈmeʒ.ə/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to find the size, amount or depth of something",
+          "vi": "đo, đo đạc",
+          "synonyms": []
+        },
+        {
+          "word": "measurement",
+          "forms": [
+            "measurements"
+          ],
+          "ipa": "/ˈmeʒ.ə.mənt/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a number that shows the size, amount or depth of something",
+          "vi": "số đo, phép đo",
+          "synonyms": []
+        },
+        {
+          "word": "modern",
+          "forms": [
+            "modern"
+          ],
+          "ipa": "/ˈmɒd.ən/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "relating to the present time",
+          "vi": "hiện đại",
+          "synonyms": [
+            "contemporary"
+          ]
+        },
+        {
+          "word": "notice",
+          "forms": [
+            "noticed"
+          ],
+          "ipa": "/ˈnəʊ.tɪs/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to see or become aware of something",
+          "vi": "nhận thấy",
+          "synonyms": [
+            "spot"
+          ]
+        },
+        {
+          "word": "ocean",
+          "forms": [
+            "ocean"
+          ],
+          "ipa": "/ˈəʊ.ʃən/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a very large area of salt water",
+          "vi": "đại dương",
+          "synonyms": []
+        },
+        {
+          "word": "paint",
+          "forms": [
+            "painted"
+          ],
+          "ipa": "/peɪnt/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to put colour on a surface",
+          "vi": "vẽ, sơn",
+          "synonyms": []
+        },
+        {
+          "word": "plain",
+          "forms": [
+            "plains"
+          ],
+          "ipa": "/pleɪn/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a large flat area of land",
+          "vi": "đồng bằng",
+          "synonyms": []
+        },
+        {
+          "word": "planet",
+          "forms": [
+            "planet"
+          ],
+          "ipa": "/ˈplæn.ɪt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a very large round object that moves around a star",
+          "vi": "hành tinh",
+          "synonyms": []
+        },
+        {
+          "word": "plate",
+          "forms": [
+            "plate"
+          ],
+          "ipa": "/pleɪt/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "here, one of the huge pieces of rock that form the Earth's surface",
+          "vi": "mảng kiến tạo",
+          "synonyms": []
+        },
+        {
+          "word": "plot",
+          "forms": [
+            "plotted"
+          ],
+          "ipa": "/plɒt/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to mark positions or numbers on a map or graph",
+          "vi": "vẽ, đánh dấu (lên bản đồ)",
+          "synonyms": [
+            "mark",
+            "chart"
+          ]
+        },
+        {
+          "word": "power",
+          "forms": [
+            "power"
+          ],
+          "ipa": "/paʊər/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the ability or strength to do something",
+          "vi": "sức mạnh",
+          "synonyms": [
+            "strength"
+          ]
+        },
+        {
+          "word": "public",
+          "forms": [
+            "public"
+          ],
+          "ipa": "/ˈpʌb.lɪk/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "open to or known by everyone",
+          "vi": "công khai, công chúng",
+          "synonyms": []
+        },
+        {
+          "word": "publish",
+          "forms": [
+            "published"
+          ],
+          "ipa": "/ˈpʌb.lɪʃ/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to make something available to the public, for example in a book or journal",
+          "vi": "công bố, xuất bản",
+          "synonyms": []
+        },
+        {
+          "word": "pull",
+          "forms": [
+            "pulling"
+          ],
+          "ipa": "/pʊl/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to move something towards you or in a direction",
+          "vi": "kéo",
+          "synonyms": []
+        },
+        {
+          "word": "range",
+          "forms": [
+            "range"
+          ],
+          "ipa": "/reɪndʒ/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a line of mountains or hills",
+          "vi": "dãy (núi)",
+          "synonyms": [
+            "chain"
+          ]
+        },
+        {
+          "word": "rarely",
+          "forms": [
+            "rarely"
+          ],
+          "ipa": "/ˈreə.li/",
+          "pos": "adverb",
+          "cefr": "B2",
+          "def": "not often",
+          "vi": "hiếm khi",
+          "synonyms": [
+            "seldom"
+          ]
+        },
+        {
+          "word": "receive",
+          "forms": [
+            "received"
+          ],
+          "ipa": "/rɪˈsiːv/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to get something that is given or sent",
+          "vi": "nhận được",
+          "synonyms": [
+            "get"
+          ]
+        },
+        {
+          "word": "ridge",
+          "forms": [
+            "ridge"
+          ],
+          "ipa": "/rɪdʒ/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a long, narrow line of high land or a mountain range",
+          "vi": "sống núi",
+          "synonyms": []
+        },
+        {
+          "word": "rule",
+          "forms": [
+            "rule"
+          ],
+          "ipa": "/ruːl/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "an official instruction about what you must or must not do",
+          "vi": "quy tắc, quy định",
+          "synonyms": [
+            "regulation"
+          ]
+        },
+        {
+          "word": "sail",
+          "forms": [
+            "sailed"
+          ],
+          "ipa": "/seɪl/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to travel across water in a boat or ship",
+          "vi": "đi thuyền, đi tàu",
+          "synonyms": []
+        },
+        {
+          "word": "scientist",
+          "forms": [
+            "scientist",
+            "scientists"
+          ],
+          "ipa": "/ˈsaɪ.ən.tɪst/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a person who studies science",
+          "vi": "nhà khoa học",
+          "synonyms": []
+        },
+        {
+          "word": "seafloor",
+          "forms": [
+            "seafloor"
+          ],
+          "ipa": "/ˈsiː.flɔː/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "the bottom of the sea",
+          "vi": "đáy biển",
+          "synonyms": []
+        },
+        {
+          "word": "separate",
+          "forms": [
+            "separate"
+          ],
+          "ipa": "/ˈsep.ər.ət/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "not connected to each other",
+          "vi": "riêng rẽ, tách biệt",
+          "synonyms": [
+            "individual"
+          ]
+        },
+        {
+          "word": "shape",
+          "forms": [
+            "shape"
+          ],
+          "ipa": "/ʃeɪp/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the form of something; to 'take shape' means to develop a clear form",
+          "vi": "hình dạng",
+          "synonyms": []
+        },
+        {
+          "word": "ship",
+          "forms": [
+            "ships"
+          ],
+          "ipa": "/ʃɪp/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a large boat that carries people or goods across the sea",
+          "vi": "tàu thủy",
+          "synonyms": []
+        },
+        {
+          "word": "soil",
+          "forms": [
+            "soil"
+          ],
+          "ipa": "/sɔɪl/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the top layer of the ground in which plants grow",
+          "vi": "đất",
+          "synonyms": [
+            "earth"
+          ]
+        },
+        {
+          "word": "sonar",
+          "forms": [
+            "sonar"
+          ],
+          "ipa": "/ˈsəʊ.nɑː/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a system that uses sound waves to find objects or measure depth underwater",
+          "vi": "sô-na (dò bằng sóng âm)",
+          "synonyms": []
+        },
+        {
+          "word": "strange",
+          "forms": [
+            "strange"
+          ],
+          "ipa": "/streɪndʒ/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "unusual or unexpected",
+          "vi": "kỳ lạ",
+          "synonyms": [
+            "odd",
+            "unusual"
+          ]
+        },
+        {
+          "word": "suggestion",
+          "forms": [
+            "suggestion"
+          ],
+          "ipa": "/səˈdʒes.tʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "an idea that you offer for someone to think about",
+          "vi": "gợi ý, ý kiến đề xuất",
+          "synonyms": [
+            "proposal"
+          ]
+        },
+        {
+          "word": "support",
+          "forms": [
+            "supported"
+          ],
+          "ipa": "/səˈpɔːt/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to show or help to prove that an idea is true",
+          "vi": "ủng hộ, củng cố",
+          "synonyms": [
+            "back"
+          ]
+        },
+        {
+          "word": "surveyor",
+          "forms": [
+            "surveyor"
+          ],
+          "ipa": "/səˈveɪ.ə/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a person whose job is to measure and record the features of land",
+          "vi": "người đo đạc, khảo sát đất",
+          "synonyms": []
+        },
+        {
+          "word": "task",
+          "forms": [
+            "task"
+          ],
+          "ipa": "/tɑːsk/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a piece of work that must be done",
+          "vi": "nhiệm vụ",
+          "synonyms": [
+            "job"
+          ]
+        },
+        {
+          "word": "tectonics",
+          "forms": [
+            "tectonics"
+          ],
+          "ipa": "/tekˈtɒn.ɪks/",
+          "pos": "noun",
+          "cefr": "C2",
+          "def": "the study of how the Earth's large plates move; 'plate tectonics' is the theory about this",
+          "vi": "kiến tạo địa chất",
+          "synonyms": []
+        },
+        {
+          "word": "theory",
+          "forms": [
+            "theory"
+          ],
+          "ipa": "/ˈθɪə.ri/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "an idea or set of ideas that explains something",
+          "vi": "lý thuyết",
+          "synonyms": []
+        },
+        {
+          "word": "travel",
+          "forms": [
+            "travelling"
+          ],
+          "ipa": "/ˈtræv.əl/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to go on a journey",
+          "vi": "đi lại, du hành",
+          "synonyms": []
+        },
+        {
+          "word": "unconvinced",
+          "forms": [
+            "unconvinced"
+          ],
+          "ipa": "/ˌʌn.kənˈvɪnst/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "not believing that something is true or right",
+          "vi": "chưa bị thuyết phục",
+          "synonyms": [
+            "doubtful"
+          ]
+        },
+        {
+          "word": "underwater",
+          "forms": [
+            "underwater"
+          ],
+          "ipa": "/ˌʌn.dəˈwɔː.tər/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "existing or happening below the surface of water",
+          "vi": "dưới nước",
+          "synonyms": []
+        },
+        {
+          "word": "university",
+          "forms": [
+            "university"
+          ],
+          "ipa": "/ˌjuː.nɪˈvɜː.sɪ.ti/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a place where students study for a degree",
+          "vi": "trường đại học",
+          "synonyms": []
+        },
+        {
+          "word": "research",
+          "forms": [
+            "research"
+          ],
+          "ipa": "/rɪˈsɜːtʃ/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a group of people or study that looks for new facts; here, scientific study",
+          "vi": "nghiên cứu",
+          "synonyms": []
+        },
+        {
+          "word": "mountain",
+          "forms": [
+            "mountains"
+          ],
+          "ipa": "/ˈmaʊn.tɪn/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a very high hill",
+          "vi": "núi",
+          "synonyms": []
+        },
+        {
+          "word": "valley",
+          "forms": [
+            "valley"
+          ],
+          "ipa": "/ˈvæl.i/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a low area of land between hills or mountains",
+          "vi": "thung lũng",
+          "synonyms": []
+        }
+      ],
+      "mcq": [
+        {
+          "q": "What is the text mainly about?",
+          "o": [
+            "How sonar technology was invented",
+            "A scientist who sailed across the Atlantic for decades",
+            "How Marie Tharp's maps revealed a hidden feature of the ocean floor despite obstacles",
+            "The history of Columbia University"
+          ],
+          "a": 2,
+          "e": "Bài kể về Marie Tharp, người vẽ bản đồ đáy đại dương và phát hiện rãnh nứt dù bị cấm lên tàu."
+        },
+        {
+          "q": "Why did Tharp not collect the ocean measurements herself?",
+          "o": [
+            "She was afraid of the sea",
+            "Women were not allowed on the research ships",
+            "She preferred to study soil",
+            "She could not read maps"
+          ],
+          "a": 1,
+          "e": "Bài viết: \"Women were not allowed on research ships at that time\"."
+        },
+        {
+          "q": "What can we infer about continental drift in the 1950s?",
+          "o": [
+            "Most scientists already accepted it",
+            "It had already been proved by sonar",
+            "It was popular only among artists",
+            "It was a controversial idea among scientists"
+          ],
+          "a": 3,
+          "e": "Bài nói đa số nhà khoa học lúc đó bác bỏ (dismissed) giả thuyết này, nên nó còn gây tranh cãi."
+        },
+        {
+          "q": "In the text, \"painstaking\" means ...",
+          "o": [
+            "done with great care and effort",
+            "very fast",
+            "unpaid",
+            "dangerous"
+          ],
+          "a": 0,
+          "e": "\"Painstaking\" = tỉ mỉ, cẩn thận; hợp với việc vẽ tay suốt nhiều tháng."
+        }
+      ],
+      "fill": [
+        {
+          "s": "The museum was criticised for failing to ____ the contribution of its volunteers.",
+          "word": "acknowledge",
+          "a": [
+            "acknowledge"
+          ],
+          "e": "acknowledge = ghi nhận, thừa nhận; sau 'to' dùng nguyên mẫu."
+        },
+        {
+          "s": "Years later, new tests ____ the scientist by proving her original theory correct.",
+          "word": "vindicate",
+          "a": [
+            "vindicated"
+          ],
+          "e": "vindicate = chứng minh là đúng; câu ở quá khứ nên dùng 'vindicated'."
+        },
+        {
+          "s": "After years of ____, she finally passed the exam on her fifth attempt.",
+          "word": "perseverance",
+          "a": [
+            "perseverance"
+          ],
+          "e": "perseverance = sự kiên trì; sau 'years of' cần danh từ."
+        },
+        {
+          "s": "New rules ____ the number of cars allowed in the city centre.",
+          "word": "restrict",
+          "a": [
+            "restrict"
+          ],
+          "e": "restrict = hạn chế; chủ ngữ số nhiều 'rules' nên dùng nguyên mẫu."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-3",
+      "title": "In Praise of Failed Experiments",
+      "field": "Science",
+      "genre": "Opinion",
+      "level": "C1",
+      "summaryVi": "Bài bình luận cho rằng khoa học sẽ tốt hơn nếu những thí nghiệm thất bại cũng được công bố và trân trọng.",
+      "paragraphs": [
+        "Every scientist knows the quiet disappointment of a failed experiment. Months of work produce a flat line on a graph, a result that says nothing is happening, and the project disappears into a drawer. I want to argue that this habit, repeated in thousands of laboratories, is one of the quiet scandals of modern science.",
+        "The problem is not that researchers are dishonest. It is that the system rewards the wrong things. Journals compete to publish exciting discoveries, and a [[prestigious]] journal rarely wants a paper reporting that a promising treatment did nothing. Scientists need published papers to win jobs and funding, so the [[incentive]] is clear: publish the surprise and forget the disappointment.",
+        "The consequences are serious. If only positive results reach print, the published record becomes [[skewed|skew]] towards success, like a casino that advertises only its winners. Readers see a handful of studies suggesting that a drug works and cannot know how many others found nothing. Effects look larger than they really are, and the evidence is quietly [[inflated|inflate]].",
+        "Silence also has a practical cost. When a negative result stays private, another team may spend years and public money pursuing the same dead end. Meanwhile, since the early 2010s, psychology and other fields have faced what is often called a replication crisis: large projects that tried to [[replicate]] well-known findings frequently failed to obtain the same results. This is not proof of fraud, but it suggests that many early claims were more [[tentative]] than they looked.",
+        "Some remedies already exist. Under the system known as registered reports, a journal agrees to publish a study on the strength of its question and method before the results are known, so a dull answer cannot be a reason for rejection. Public databases allow researchers to upload results that found no effect, and a growing culture of [[transparency]] encourages them to share their data and methods. These are [[unglamorous]] reforms, but a [[rigorous]] [[endeavour]] such as science depends on them.",
+        "A negative result is not the opposite of discovery; it is a map of where the treasure is not. If we want science to deserve public trust, we should honour the experiment that failed as warmly as the one that dazzled."
+      ],
+      "vocab": [
+        {
+          "word": "prestigious",
+          "ipa": "/preˈstɪdʒ.əs/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "respected and admired as one of the best",
+          "vi": "danh tiếng, uy tín",
+          "synonyms": [
+            "respected",
+            "renowned",
+            "elite"
+          ],
+          "example": "Journals compete to publish exciting discoveries, and a prestigious journal rarely wants a paper reporting that a promising treatment did nothing."
+        },
+        {
+          "word": "incentive",
+          "ipa": "/ɪnˈsen.tɪv/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "something that encourages you to do something",
+          "vi": "động lực, sự khuyến khích",
+          "synonyms": [
+            "motivation",
+            "encouragement",
+            "reward"
+          ],
+          "example": "Scientists need published papers to win jobs and funding, so the incentive is clear: publish the surprise and forget the disappointment."
+        },
+        {
+          "word": "skew",
+          "ipa": "/skjuː/",
+          "pos": "verb",
+          "cefr": "C2",
+          "def": "to change something so that it is not accurate or fair",
+          "vi": "làm sai lệch",
+          "synonyms": [
+            "bias",
+            "twist"
+          ],
+          "example": "If only positive results reach print, the published record becomes skewed towards success, like a casino that advertises only its winners."
+        },
+        {
+          "word": "inflate",
+          "ipa": "/ɪnˈfleɪt/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to make something seem bigger or more important than it really is",
+          "vi": "thổi phồng",
+          "synonyms": [
+            "exaggerate",
+            "magnify"
+          ],
+          "example": "Effects look larger than they really are, and the evidence is quietly inflated."
+        },
+        {
+          "word": "replicate",
+          "ipa": "/ˈrep.lɪ.keɪt/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to repeat an experiment in the same way to see if you get the same result",
+          "vi": "lặp lại (thí nghiệm)",
+          "synonyms": [
+            "repeat",
+            "reproduce",
+            "copy"
+          ],
+          "example": "Meanwhile, since the early 2010s, psychology and other fields have faced what is often called a replication crisis: large projects that tried to replicate well-known findings frequently failed to obtain the same results."
+        },
+        {
+          "word": "tentative",
+          "ipa": "/ˈten.tə.tɪv/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "not certain or not final",
+          "vi": "chưa chắc chắn, dè dặt",
+          "synonyms": [
+            "provisional",
+            "uncertain",
+            "cautious"
+          ],
+          "example": "This is not proof of fraud, but it suggests that many early claims were more tentative than they looked."
+        },
+        {
+          "word": "transparency",
+          "ipa": "/trænˈspær.ən.si/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "the quality of being open, so that people can see what is happening",
+          "vi": "sự minh bạch",
+          "synonyms": [
+            "openness"
+          ],
+          "example": "Public databases allow researchers to upload results that found no effect, and a growing culture of transparency encourages them to share their data and methods."
+        },
+        {
+          "word": "unglamorous",
+          "ipa": "/ʌnˈɡlæm.ər.əs/",
+          "pos": "adjective",
+          "cefr": "C2",
+          "def": "not exciting or attractive",
+          "vi": "kém hào nhoáng, tẻ nhạt",
+          "synonyms": [
+            "dull",
+            "ordinary",
+            "plain"
+          ],
+          "example": "These are unglamorous reforms, but a rigorous endeavour such as science depends on them."
+        },
+        {
+          "word": "rigorous",
+          "ipa": "/ˈrɪɡ.ər.əs/",
+          "pos": "adjective",
+          "cefr": "C1",
+          "def": "very careful and exact",
+          "vi": "nghiêm ngặt, chặt chẽ",
+          "synonyms": [
+            "strict",
+            "thorough",
+            "careful"
+          ],
+          "example": "These are unglamorous reforms, but a rigorous endeavour such as science depends on them."
+        },
+        {
+          "word": "endeavour",
+          "ipa": "/ɪnˈdev.ə/",
+          "pos": "noun",
+          "cefr": "C2",
+          "def": "an attempt to do something, especially something new or difficult",
+          "vi": "nỗ lực, công cuộc",
+          "synonyms": [
+            "effort",
+            "attempt",
+            "undertaking"
+          ],
+          "example": "These are unglamorous reforms, but a rigorous endeavour such as science depends on them."
+        }
+      ],
+      "extra": [
+        {
+          "word": "advertise",
+          "forms": [
+            "advertises"
+          ],
+          "ipa": "/ˈæd.və.taɪz/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to tell people publicly about something so that they want it",
+          "vi": "quảng cáo",
+          "synonyms": [
+            "promote"
+          ]
+        },
+        {
+          "word": "allow",
+          "forms": [
+            "allow"
+          ],
+          "ipa": "/əˈlaʊ/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to make it possible for someone to do something",
+          "vi": "cho phép",
+          "synonyms": [
+            "permit"
+          ]
+        },
+        {
+          "word": "argue",
+          "forms": [
+            "argue"
+          ],
+          "ipa": "/ˈɑː.ɡjuː/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to give reasons to support an opinion",
+          "vi": "lập luận, cho rằng",
+          "synonyms": [
+            "claim",
+            "maintain"
+          ]
+        },
+        {
+          "word": "casino",
+          "forms": [
+            "casino"
+          ],
+          "ipa": "/kəˈsiː.nəʊ/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a place where people play games of chance for money",
+          "vi": "sòng bạc",
+          "synonyms": []
+        },
+        {
+          "word": "claim",
+          "forms": [
+            "claims"
+          ],
+          "ipa": "/kleɪm/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a statement that something is true, usually without proof",
+          "vi": "lời khẳng định",
+          "synonyms": [
+            "assertion"
+          ]
+        },
+        {
+          "word": "compete",
+          "forms": [
+            "compete"
+          ],
+          "ipa": "/kəmˈpiːt/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to try to win or be more successful than others",
+          "vi": "cạnh tranh",
+          "synonyms": []
+        },
+        {
+          "word": "consequence",
+          "forms": [
+            "consequences"
+          ],
+          "ipa": "/ˈkɒn.sɪ.kwəns/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a result of something that has happened",
+          "vi": "hậu quả, kết quả",
+          "synonyms": [
+            "result",
+            "outcome"
+          ]
+        },
+        {
+          "word": "crisis",
+          "forms": [
+            "crisis"
+          ],
+          "ipa": "/ˈkraɪ.sɪs/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a time of great danger or difficulty",
+          "vi": "khủng hoảng",
+          "synonyms": []
+        },
+        {
+          "word": "culture",
+          "forms": [
+            "culture"
+          ],
+          "ipa": "/ˈkʌl.tʃər/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the ideas, habits and attitudes shared by a group",
+          "vi": "văn hóa, nếp văn hóa",
+          "synonyms": []
+        },
+        {
+          "word": "data",
+          "forms": [
+            "data"
+          ],
+          "ipa": "/ˈdeɪ.tə/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "facts or numbers collected for study",
+          "vi": "dữ liệu",
+          "synonyms": [
+            "information"
+          ]
+        },
+        {
+          "word": "database",
+          "forms": [
+            "databases"
+          ],
+          "ipa": "/ˈdeɪ.tə.beɪs/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a large store of information kept on a computer",
+          "vi": "cơ sở dữ liệu",
+          "synonyms": []
+        },
+        {
+          "word": "dazzle",
+          "forms": [
+            "dazzled"
+          ],
+          "ipa": "/ˈdæz.əl/",
+          "pos": "verb",
+          "cefr": "C2",
+          "def": "to impress someone very much, as if with a bright light",
+          "vi": "làm choáng ngợp, làm lóa mắt",
+          "synonyms": [
+            "amaze",
+            "impress"
+          ]
+        },
+        {
+          "word": "depend",
+          "forms": [
+            "depends"
+          ],
+          "ipa": "/dɪˈpend/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to need something in order to exist or succeed",
+          "vi": "phụ thuộc vào",
+          "synonyms": [
+            "rely"
+          ]
+        },
+        {
+          "word": "disappear",
+          "forms": [
+            "disappears"
+          ],
+          "ipa": "/ˌdɪs.əˈpɪər/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to stop being seen or to go away",
+          "vi": "biến mất",
+          "synonyms": [
+            "vanish"
+          ]
+        },
+        {
+          "word": "disappointment",
+          "forms": [
+            "disappointment"
+          ],
+          "ipa": "/ˌdɪs.əˈpɔɪnt.mənt/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the sad feeling when something is not as good as you hoped",
+          "vi": "sự thất vọng",
+          "synonyms": []
+        },
+        {
+          "word": "discovery",
+          "forms": [
+            "discoveries",
+            "discovery"
+          ],
+          "ipa": "/dɪˈskʌv.ər.i/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "something found or learned for the first time",
+          "vi": "phát hiện, khám phá",
+          "synonyms": []
+        },
+        {
+          "word": "dishonest",
+          "forms": [
+            "dishonest"
+          ],
+          "ipa": "/dɪsˈɒn.ɪst/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "not telling the truth; likely to lie or cheat",
+          "vi": "không trung thực",
+          "synonyms": []
+        },
+        {
+          "word": "drawer",
+          "forms": [
+            "drawer"
+          ],
+          "ipa": "/drɔːr/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a box-like part of a desk or cupboard that you pull out",
+          "vi": "ngăn kéo",
+          "synonyms": []
+        },
+        {
+          "word": "drug",
+          "forms": [
+            "drug"
+          ],
+          "ipa": "/drʌɡ/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a medicine or chemical used to treat illness",
+          "vi": "thuốc",
+          "synonyms": [
+            "medicine"
+          ]
+        },
+        {
+          "word": "dull",
+          "forms": [
+            "dull"
+          ],
+          "ipa": "/dʌl/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "not interesting or exciting",
+          "vi": "tẻ nhạt, nhàm chán",
+          "synonyms": [
+            "boring"
+          ]
+        },
+        {
+          "word": "effect",
+          "forms": [
+            "effect",
+            "effects"
+          ],
+          "ipa": "/ɪˈfekt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a change that is caused by something",
+          "vi": "tác động, hiệu quả",
+          "synonyms": [
+            "impact",
+            "result"
+          ]
+        },
+        {
+          "word": "encourage",
+          "forms": [
+            "encourages"
+          ],
+          "ipa": "/ɪnˈkʌr.ɪdʒ/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to give someone support or hope so that they do something",
+          "vi": "khuyến khích",
+          "synonyms": [
+            "motivate"
+          ]
+        },
+        {
+          "word": "evidence",
+          "forms": [
+            "evidence"
+          ],
+          "ipa": "/ˈev.ɪ.dəns/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "facts or signs that show something is true",
+          "vi": "bằng chứng",
+          "synonyms": [
+            "proof"
+          ]
+        },
+        {
+          "word": "exciting",
+          "forms": [
+            "exciting"
+          ],
+          "ipa": "/ɪkˈsaɪ.tɪŋ/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "making you feel very interested or happy",
+          "vi": "thú vị, hấp dẫn",
+          "synonyms": [
+            "thrilling"
+          ]
+        },
+        {
+          "word": "exist",
+          "forms": [
+            "exist"
+          ],
+          "ipa": "/ɪɡˈzɪst/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to be real or present",
+          "vi": "tồn tại",
+          "synonyms": []
+        },
+        {
+          "word": "experiment",
+          "forms": [
+            "experiment"
+          ],
+          "ipa": "/ɪkˈsper.ɪ.mənt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a scientific test to find out what happens",
+          "vi": "thí nghiệm",
+          "synonyms": [
+            "test",
+            "trial"
+          ]
+        },
+        {
+          "word": "face",
+          "forms": [
+            "faced"
+          ],
+          "ipa": "/feɪs/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to have to deal with something difficult",
+          "vi": "đối mặt với",
+          "synonyms": [
+            "confront"
+          ]
+        },
+        {
+          "word": "fail",
+          "forms": [
+            "failed"
+          ],
+          "ipa": "/feɪl/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to not succeed",
+          "vi": "thất bại",
+          "synonyms": []
+        },
+        {
+          "word": "finding",
+          "forms": [
+            "findings"
+          ],
+          "ipa": "/ˈfaɪn.dɪŋ/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "information that is discovered from research",
+          "vi": "kết quả nghiên cứu",
+          "synonyms": []
+        },
+        {
+          "word": "flat",
+          "forms": [
+            "flat"
+          ],
+          "ipa": "/flæt/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "level and smooth, with no change or rise",
+          "vi": "phẳng, đều",
+          "synonyms": [
+            "level"
+          ]
+        },
+        {
+          "word": "fraud",
+          "forms": [
+            "fraud"
+          ],
+          "ipa": "/frɔːd/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "the crime of cheating people to get money or advantage",
+          "vi": "gian lận",
+          "synonyms": [
+            "deception"
+          ]
+        },
+        {
+          "word": "frequently",
+          "forms": [
+            "frequently"
+          ],
+          "ipa": "/ˈfriː.kwənt.li/",
+          "pos": "adverb",
+          "cefr": "B2",
+          "def": "often",
+          "vi": "thường xuyên",
+          "synonyms": [
+            "often"
+          ]
+        },
+        {
+          "word": "funding",
+          "forms": [
+            "funding"
+          ],
+          "ipa": "/ˈfʌn.dɪŋ/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "money given for a particular purpose",
+          "vi": "kinh phí, tài trợ",
+          "synonyms": []
+        },
+        {
+          "word": "graph",
+          "forms": [
+            "graph"
+          ],
+          "ipa": "/ɡrɑːf/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a picture with lines that shows how numbers change",
+          "vi": "biểu đồ",
+          "synonyms": [
+            "chart"
+          ]
+        },
+        {
+          "word": "habit",
+          "forms": [
+            "habit"
+          ],
+          "ipa": "/ˈhæb.ɪt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "something you do regularly without thinking",
+          "vi": "thói quen",
+          "synonyms": [
+            "routine"
+          ]
+        },
+        {
+          "word": "handful",
+          "forms": [
+            "handful"
+          ],
+          "ipa": "/ˈhænd.fʊl/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a small number of people or things",
+          "vi": "một nhúm, một vài",
+          "synonyms": [
+            "few"
+          ]
+        },
+        {
+          "word": "honour",
+          "forms": [
+            "honour"
+          ],
+          "ipa": "/ˈɒn.ə/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to show great respect for someone or something",
+          "vi": "tôn vinh",
+          "synonyms": [
+            "respect",
+            "celebrate"
+          ]
+        },
+        {
+          "word": "journal",
+          "forms": [
+            "journal",
+            "journals"
+          ],
+          "ipa": "/ˈdʒɜː.nəl/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a magazine that publishes serious articles on a special subject",
+          "vi": "tạp chí khoa học",
+          "synonyms": []
+        },
+        {
+          "word": "laboratory",
+          "forms": [
+            "laboratories"
+          ],
+          "ipa": "/ləˈbɒr.ə.tər.i/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a room where scientists do experiments",
+          "vi": "phòng thí nghiệm",
+          "synonyms": [
+            "lab"
+          ]
+        },
+        {
+          "word": "map",
+          "forms": [
+            "map"
+          ],
+          "ipa": "/mæp/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a drawing that shows where things are",
+          "vi": "bản đồ",
+          "synonyms": []
+        },
+        {
+          "word": "meanwhile",
+          "forms": [
+            "meanwhile"
+          ],
+          "ipa": "/ˈmiːn.waɪl/",
+          "pos": "adverb",
+          "cefr": "B2",
+          "def": "during the same period of time",
+          "vi": "trong khi đó",
+          "synonyms": []
+        },
+        {
+          "word": "method",
+          "forms": [
+            "method",
+            "methods"
+          ],
+          "ipa": "/ˈmeθ.əd/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a way of doing something",
+          "vi": "phương pháp",
+          "synonyms": [
+            "approach"
+          ]
+        },
+        {
+          "word": "modern",
+          "forms": [
+            "modern"
+          ],
+          "ipa": "/ˈmɒd.ən/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "relating to the present time",
+          "vi": "hiện đại",
+          "synonyms": [
+            "contemporary"
+          ]
+        },
+        {
+          "word": "negative",
+          "forms": [
+            "negative"
+          ],
+          "ipa": "/ˈneɡ.ə.tɪv/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "here, showing that something did not have an effect",
+          "vi": "âm tính, tiêu cực",
+          "synonyms": []
+        },
+        {
+          "word": "obtain",
+          "forms": [
+            "obtain"
+          ],
+          "ipa": "/əbˈteɪn/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to get something",
+          "vi": "đạt được, thu được",
+          "synonyms": [
+            "get",
+            "gain"
+          ]
+        },
+        {
+          "word": "opposite",
+          "forms": [
+            "opposite"
+          ],
+          "ipa": "/ˈɒp.ə.zɪt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "something completely different from another thing",
+          "vi": "điều trái ngược",
+          "synonyms": [
+            "reverse"
+          ]
+        },
+        {
+          "word": "paper",
+          "forms": [
+            "papers"
+          ],
+          "ipa": "/ˈpeɪ.pər/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a written scientific article",
+          "vi": "bài báo khoa học",
+          "synonyms": [
+            "article"
+          ]
+        },
+        {
+          "word": "positive",
+          "forms": [
+            "positive"
+          ],
+          "ipa": "/ˈpɒz.ə.tɪv/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "here, showing that something did have an effect",
+          "vi": "dương tính, tích cực",
+          "synonyms": []
+        },
+        {
+          "word": "practical",
+          "forms": [
+            "practical"
+          ],
+          "ipa": "/ˈpræk.tɪ.kəl/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "useful or relating to real situations rather than ideas",
+          "vi": "thực tế, thiết thực",
+          "synonyms": []
+        },
+        {
+          "word": "print",
+          "forms": [
+            "print"
+          ],
+          "ipa": "/prɪnt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "text that is published in a book, newspaper or magazine",
+          "vi": "bản in, ấn phẩm",
+          "synonyms": []
+        },
+        {
+          "word": "private",
+          "forms": [
+            "private"
+          ],
+          "ipa": "/ˈpraɪ.vət/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "not shared with other people",
+          "vi": "riêng tư, không công khai",
+          "synonyms": []
+        },
+        {
+          "word": "produce",
+          "forms": [
+            "produce"
+          ],
+          "ipa": "/prəˈdjuːs/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to make or create something",
+          "vi": "tạo ra",
+          "synonyms": []
+        },
+        {
+          "word": "project",
+          "forms": [
+            "project",
+            "projects"
+          ],
+          "ipa": "/ˈprɒdʒ.ekt/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a piece of planned work",
+          "vi": "dự án",
+          "synonyms": []
+        },
+        {
+          "word": "promising",
+          "forms": [
+            "promising"
+          ],
+          "ipa": "/ˈprɒm.ɪ.sɪŋ/",
+          "pos": "adjective",
+          "cefr": "B2",
+          "def": "likely to be good or successful",
+          "vi": "đầy hứa hẹn",
+          "synonyms": [
+            "encouraging"
+          ]
+        },
+        {
+          "word": "proof",
+          "forms": [
+            "proof"
+          ],
+          "ipa": "/pruːf/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "facts that show that something is true",
+          "vi": "bằng chứng",
+          "synonyms": [
+            "evidence"
+          ]
+        },
+        {
+          "word": "psychology",
+          "forms": [
+            "psychology"
+          ],
+          "ipa": "/saɪˈkɒl.ə.dʒi/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the study of the human mind and behaviour",
+          "vi": "tâm lý học",
+          "synonyms": []
+        },
+        {
+          "word": "public",
+          "forms": [
+            "public"
+          ],
+          "ipa": "/ˈpʌb.lɪk/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "relating to ordinary people in general",
+          "vi": "công chúng",
+          "synonyms": []
+        },
+        {
+          "word": "publish",
+          "forms": [
+            "publish",
+            "published"
+          ],
+          "ipa": "/ˈpʌb.lɪʃ/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to print or put something out for the public to read",
+          "vi": "công bố, xuất bản",
+          "synonyms": []
+        },
+        {
+          "word": "pursue",
+          "forms": [
+            "pursuing"
+          ],
+          "ipa": "/pəˈsjuː/",
+          "pos": "verb",
+          "cefr": "C1",
+          "def": "to follow an idea or plan in order to achieve something",
+          "vi": "theo đuổi",
+          "synonyms": [
+            "chase"
+          ]
+        },
+        {
+          "word": "quiet",
+          "forms": [
+            "quiet"
+          ],
+          "ipa": "/ˈkwaɪ.ət/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "here, not obvious or not talked about much",
+          "vi": "âm thầm, lặng lẽ",
+          "synonyms": []
+        },
+        {
+          "word": "quietly",
+          "forms": [
+            "quietly"
+          ],
+          "ipa": "/ˈkwaɪ.ət.li/",
+          "pos": "adverb",
+          "cefr": "B2",
+          "def": "here, without being noticed or announced",
+          "vi": "một cách âm thầm",
+          "synonyms": [
+            "silently"
+          ]
+        },
+        {
+          "word": "rarely",
+          "forms": [
+            "rarely"
+          ],
+          "ipa": "/ˈreə.li/",
+          "pos": "adverb",
+          "cefr": "B2",
+          "def": "not often",
+          "vi": "hiếm khi",
+          "synonyms": [
+            "seldom"
+          ]
+        },
+        {
+          "word": "reach",
+          "forms": [
+            "reach"
+          ],
+          "ipa": "/riːtʃ/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to arrive at or get to something",
+          "vi": "đạt tới, đến được",
+          "synonyms": []
+        },
+        {
+          "word": "record",
+          "forms": [
+            "record"
+          ],
+          "ipa": "/ˈrek.ɔːd/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "written information about the past",
+          "vi": "hồ sơ, tư liệu",
+          "synonyms": []
+        },
+        {
+          "word": "reform",
+          "forms": [
+            "reforms"
+          ],
+          "ipa": "/rɪˈfɔːm/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a change made to improve a system",
+          "vi": "cải cách",
+          "synonyms": []
+        },
+        {
+          "word": "register",
+          "forms": [
+            "registered"
+          ],
+          "ipa": "/ˈredʒ.ɪ.stəd/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "officially recorded on a list",
+          "vi": "đã đăng ký",
+          "synonyms": []
+        },
+        {
+          "word": "rejection",
+          "forms": [
+            "rejection"
+          ],
+          "ipa": "/rɪˈdʒek.ʃən/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the act of refusing to accept something",
+          "vi": "sự từ chối",
+          "synonyms": []
+        },
+        {
+          "word": "remedy",
+          "forms": [
+            "remedies"
+          ],
+          "ipa": "/ˈrem.ə.di/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "a way of solving a problem",
+          "vi": "biện pháp khắc phục",
+          "synonyms": [
+            "solution",
+            "cure"
+          ]
+        },
+        {
+          "word": "repeat",
+          "forms": [
+            "repeated"
+          ],
+          "ipa": "/rɪˈpiːt/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to do something again",
+          "vi": "lặp đi lặp lại",
+          "synonyms": []
+        },
+        {
+          "word": "replication",
+          "forms": [
+            "replication"
+          ],
+          "ipa": "/ˌrep.lɪˈkeɪ.ʃən/",
+          "pos": "noun",
+          "cefr": "C1",
+          "def": "the act of repeating an experiment to see if you get the same result",
+          "vi": "sự lặp lại thí nghiệm",
+          "synonyms": []
+        },
+        {
+          "word": "report",
+          "forms": [
+            "reporting",
+            "reports"
+          ],
+          "ipa": "/rɪˈpɔːt/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to tell people about something that has been found out",
+          "vi": "báo cáo, thông báo",
+          "synonyms": []
+        },
+        {
+          "word": "researcher",
+          "forms": [
+            "researchers"
+          ],
+          "ipa": "/rɪˈsɜː.tʃə/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a person who studies something carefully to discover new facts",
+          "vi": "nhà nghiên cứu",
+          "synonyms": []
+        },
+        {
+          "word": "reward",
+          "forms": [
+            "rewards"
+          ],
+          "ipa": "/rɪˈwɔːd/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to give something to someone because of what they have done",
+          "vi": "thưởng cho, tưởng thưởng",
+          "synonyms": []
+        },
+        {
+          "word": "scandal",
+          "forms": [
+            "scandals"
+          ],
+          "ipa": "/ˈskæn.dəl/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "an event that shocks people because it seems wrong or shameful",
+          "vi": "vụ bê bối",
+          "synonyms": []
+        },
+        {
+          "word": "science",
+          "forms": [
+            "science"
+          ],
+          "ipa": "/ˈsaɪ.əns/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the study of the natural world through experiments",
+          "vi": "khoa học",
+          "synonyms": []
+        },
+        {
+          "word": "scientist",
+          "forms": [
+            "scientists"
+          ],
+          "ipa": "/ˈsaɪ.ən.tɪst/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a person who studies science",
+          "vi": "nhà khoa học",
+          "synonyms": []
+        },
+        {
+          "word": "serious",
+          "forms": [
+            "serious"
+          ],
+          "ipa": "/ˈsɪə.ri.əs/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "bad or important enough to worry about",
+          "vi": "nghiêm trọng",
+          "synonyms": [
+            "grave"
+          ]
+        },
+        {
+          "word": "share",
+          "forms": [
+            "share"
+          ],
+          "ipa": "/ʃeər/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to let other people use or see something",
+          "vi": "chia sẻ",
+          "synonyms": []
+        },
+        {
+          "word": "silence",
+          "forms": [
+            "silence"
+          ],
+          "ipa": "/ˈsaɪ.ləns/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "here, not talking or writing about something",
+          "vi": "sự im lặng",
+          "synonyms": []
+        },
+        {
+          "word": "strength",
+          "forms": [
+            "strength"
+          ],
+          "ipa": "/streŋkθ/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "here, 'on the strength of' means because of or based on",
+          "vi": "(on the strength of) dựa trên",
+          "synonyms": []
+        },
+        {
+          "word": "success",
+          "forms": [
+            "success"
+          ],
+          "ipa": "/səkˈses/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "the achieving of what you wanted",
+          "vi": "thành công",
+          "synonyms": []
+        },
+        {
+          "word": "suggest",
+          "forms": [
+            "suggesting",
+            "suggests"
+          ],
+          "ipa": "/səˈdʒest/",
+          "pos": "verb",
+          "cefr": "B1",
+          "def": "to show that something is probably true",
+          "vi": "gợi ý, cho thấy",
+          "synonyms": [
+            "indicate",
+            "imply"
+          ]
+        },
+        {
+          "word": "surprise",
+          "forms": [
+            "surprise"
+          ],
+          "ipa": "/səˈpraɪz/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "something that you did not expect",
+          "vi": "điều bất ngờ",
+          "synonyms": [
+            "shock"
+          ]
+        },
+        {
+          "word": "system",
+          "forms": [
+            "system"
+          ],
+          "ipa": "/ˈsɪs.təm/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a set of rules or methods for doing something",
+          "vi": "hệ thống, cách thức",
+          "synonyms": []
+        },
+        {
+          "word": "treasure",
+          "forms": [
+            "treasure"
+          ],
+          "ipa": "/ˈtreʒ.ər/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "a collection of gold, jewels or other valuable things",
+          "vi": "kho báu",
+          "synonyms": []
+        },
+        {
+          "word": "treatment",
+          "forms": [
+            "treatment"
+          ],
+          "ipa": "/ˈtriːt.mənt/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "something done to cure an illness",
+          "vi": "phương pháp điều trị",
+          "synonyms": [
+            "therapy"
+          ]
+        },
+        {
+          "word": "trust",
+          "forms": [
+            "trust"
+          ],
+          "ipa": "/trʌst/",
+          "pos": "noun",
+          "cefr": "B2",
+          "def": "the belief that someone or something is honest and reliable",
+          "vi": "niềm tin",
+          "synonyms": [
+            "confidence"
+          ]
+        },
+        {
+          "word": "upload",
+          "forms": [
+            "upload"
+          ],
+          "ipa": "/ʌpˈləʊd/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to send a file from your computer to the internet",
+          "vi": "tải lên",
+          "synonyms": []
+        },
+        {
+          "word": "warmly",
+          "forms": [
+            "warmly"
+          ],
+          "ipa": "/ˈwɔːm.li/",
+          "pos": "adverb",
+          "cefr": "B2",
+          "def": "in a friendly or enthusiastic way",
+          "vi": "nồng nhiệt",
+          "synonyms": []
+        },
+        {
+          "word": "deserve",
+          "forms": [
+            "deserve"
+          ],
+          "ipa": "/dɪˈzɜːv/",
+          "pos": "verb",
+          "cefr": "B2",
+          "def": "to have earned something because of your actions or qualities",
+          "vi": "xứng đáng",
+          "synonyms": [
+            "merit"
+          ]
+        },
+        {
+          "word": "scientist",
+          "forms": [
+            "scientist"
+          ],
+          "ipa": "/ˈsaɪ.ən.tɪst/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a person who studies science",
+          "vi": "nhà khoa học",
+          "synonyms": []
+        },
+        {
+          "word": "well-known",
+          "forms": [
+            "well-known"
+          ],
+          "ipa": "/ˌwelˈnəʊn/",
+          "pos": "adjective",
+          "cefr": "B1",
+          "def": "famous or known by many people",
+          "vi": "nổi tiếng",
+          "synonyms": [
+            "famous"
+          ]
+        },
+        {
+          "word": "winner",
+          "forms": [
+            "winners"
+          ],
+          "ipa": "/ˈwɪn.ər/",
+          "pos": "noun",
+          "cefr": "B1",
+          "def": "a person who wins something",
+          "vi": "người chiến thắng",
+          "synonyms": []
+        }
+      ],
+      "mcq": [
+        {
+          "q": "What is the author's main argument?",
+          "o": [
+            "Scientists are dishonest and should be punished",
+            "Journals should publish fewer papers",
+            "Experiments are too expensive to repeat",
+            "Science would improve if failed experiments were shared and valued"
+          ],
+          "a": 3,
+          "e": "Tác giả cho rằng kết quả âm tính nên được công bố và trân trọng để khoa học tốt hơn."
+        },
+        {
+          "q": "According to the author, why are disappointing results rarely published?",
+          "o": [
+            "Journals and career incentives favour exciting findings",
+            "The law forbids it",
+            "Negative results are always wrong",
+            "Scientists forget what they found"
+          ],
+          "a": 0,
+          "e": "Bài viết: tạp chí muốn công bố khám phá thú vị và nhà khoa học cần bài báo để có việc làm, kinh phí."
+        },
+        {
+          "q": "Why does the author compare the published record to a casino that advertises only its winners?",
+          "o": [
+            "Because science is a kind of gambling",
+            "Because journals earn money from advertisements",
+            "Because readers see only the successes and so get a false impression",
+            "Because most experiments succeed"
+          ],
+          "a": 2,
+          "e": "Phép so sánh cho thấy người đọc chỉ thấy các thành công nên có cái nhìn sai lệch."
+        },
+        {
+          "q": "In the text, \"tentative\" means ...",
+          "o": [
+            "very expensive",
+            "not yet certain",
+            "completely false",
+            "widely known"
+          ],
+          "a": 1,
+          "e": "\"More tentative than they looked\" = kém chắc chắn hơn vẻ ngoài."
+        }
+      ],
+      "fill": [
+        {
+          "s": "The company offers a cash bonus as an ____ for employees who suggest good ideas.",
+          "word": "incentive",
+          "a": [
+            "incentive"
+          ],
+          "e": "incentive = động lực khuyến khích; sau 'an' cần danh từ bắt đầu bằng nguyên âm."
+        },
+        {
+          "s": "Other laboratories were unable to ____ the experiment and got different results.",
+          "word": "replicate",
+          "a": [
+            "replicate"
+          ],
+          "e": "replicate = lặp lại thí nghiệm; sau 'to' dùng nguyên mẫu."
+        },
+        {
+          "s": "Some advertisers ____ the benefits of their products to attract more customers.",
+          "word": "inflate",
+          "a": [
+            "inflate"
+          ],
+          "e": "inflate = thổi phồng; chủ ngữ số nhiều nên dùng nguyên mẫu."
+        },
+        {
+          "s": "Investors demanded greater ____ about how the charity spent its money.",
+          "word": "transparency",
+          "a": [
+            "transparency"
+          ],
+          "e": "transparency = sự minh bạch; sau 'greater' cần danh từ."
+        }
+      ]
+    }
+  ]
+}

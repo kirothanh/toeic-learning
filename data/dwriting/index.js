@@ -1,5 +1,43 @@
 window.DWRITING_INDEX=[
  {
+  "date": "2026-12-07",
+  "pieces": [
+   {
+    "id": "2026-12-07-1",
+    "title": "A Full-Moon Night in Hoi An",
+    "type": "Description",
+    "typeVi": "Mô tả",
+    "topic": "Culture: lantern festival",
+    "level": "B2",
+    "summaryVi": "Bài miêu tả lễ hội đèn lồng ở Hội An theo trình tự giác quan: ánh sáng, âm thanh, phong tục, không khí chung và cảm xúc kết lại.",
+    "words": 216,
+    "linkers": 9
+   },
+   {
+    "id": "2026-12-07-2",
+    "title": "Should Supermarkets Stop Free Plastic Bags?",
+    "type": "Opinion essay",
+    "typeVi": "Bài nêu quan điểm",
+    "topic": "Environment: plastic bags",
+    "level": "B2",
+    "summaryVi": "Bài luận nêu quan điểm: nên chấm dứt túi nhựa miễn phí. Có luận điểm, ví dụ, phản biện – đáp lại và kết luận.",
+    "words": 184,
+    "linkers": 9
+   },
+   {
+    "id": "2026-12-07-3",
+    "title": "My First Open-Water Swim",
+    "type": "Narrative",
+    "typeVi": "Kể chuyện",
+    "topic": "Hobbies: learning to swim",
+    "level": "B2",
+    "summaryVi": "Truyện kể trình tự thời gian về lần bơi hồ đầu tiên: bắt đầu, tiến bộ, thử thách, cảm xúc và kết quả.",
+    "words": 183,
+    "linkers": 9
+   }
+  ]
+ },
+ {
   "date": "2026-12-06",
   "pieces": [
    {

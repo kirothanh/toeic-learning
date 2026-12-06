@@ -1,0 +1,653 @@
+{
+ "date": "2026-12-07",
+ "pieces": [
+  {
+   "id": "2026-12-07-1",
+   "title": "A Full-Moon Night in Hoi An",
+   "type": "Description",
+   "topic": "Culture: lantern festival",
+   "level": "B2",
+   "summaryVi": "Bài miêu tả lễ hội đèn lồng ở Hội An theo trình tự giác quan: ánh sáng, âm thanh, phong tục, không khí chung và cảm xúc kết lại.",
+   "context": "Describe a place you visited during a traditional festival. Explain what you saw and heard and why the atmosphere was special.",
+   "paragraphs": [
+    "On every full-moon night, the old town of Hoi An turns into a sea of colour, and I have never seen a more beautiful street festival.",
+    "[[The first thing you notice is|the first thing you notice is]] the light. Hundreds of silk lanterns hang above the narrow streets, and their red, yellow and green glow reflects in the river. [[Beyond that,|beyond that]] there is the sound of the town: musicians play folk songs on bamboo flutes [[as well as|as well as]] on drums, and children laugh and run between the stalls.",
+    "Many visitors buy a small paper boat, light the candle inside and place it on the river with a wish. [[This tradition|this + noun]] is said to bring good luck. [[Because of this,|because of this]] the riverbank is crowded with people from early evening, and it can be difficult to find a quiet place to stand.",
+    "[[Even so,|even so]] the festival never feels rushed. [[What makes the evening so special is that|what makes ... special is that]] nobody seems to be in a hurry: families share bowls of noodles, friends take photographs, and old neighbours stop to talk.",
+    "[[By the end of the evening,|by the end of the evening]] the candles have drifted far down the river, and the streets slowly become quiet. [[In short,|in short]] Hoi An at full moon is a place where light, music and tradition come together, and I would recommend it to any traveller."
+   ],
+   "structure": [
+    "Mở bài: một câu giới thiệu địa điểm và cảm nhận chung, chưa đi vào chi tiết.",
+    "Miêu tả giác quan: 'The first thing you notice is' mở đầu bằng thị giác (ánh sáng), 'Beyond that' chuyển sang thính giác, 'as well as' thêm một chi tiết nữa trong cùng câu.",
+    "Miêu tả phong tục: 'This tradition' nhắc lại việc thả thuyền giấy ở câu trước, rồi 'Because of this,' nêu hệ quả (bờ sông đông người).",
+    "Cảm xúc/không khí: 'Even so,' tạo đối lập với cảnh đông đúc; 'What makes… so special is that' nhấn mạnh điều đặc biệt nhất.",
+    "Kết bài: 'By the end of the evening,' đưa người đọc đến cuối buổi tối, 'In short,' tóm lại và đưa ra lời khuyên."
+   ],
+   "linkers": [
+    {
+     "key": "the first thing you notice is",
+     "phrase": "The first thing you notice is…",
+     "func": "sequence",
+     "vi": "điều đầu tiên bạn nhận thấy là…",
+     "usage": "Dùng để mở đầu một đoạn miêu tả theo thứ tự ấn tượng. Sau 'is' là một danh từ (the light) hoặc mệnh đề với 'that'. Không dùng dấu phẩy sau 'is'.",
+     "alternatives": [
+      "The first thing that strikes you is…",
+      "What stands out first is…"
+     ]
+    },
+    {
+     "key": "beyond that",
+     "phrase": "Beyond that,",
+     "func": "addition",
+     "vi": "ngoài điều đó ra, ngoài ra",
+     "usage": "Đứng đầu câu + dấu phẩy để chuyển sang một chi tiết mới sau chi tiết đã nêu. 'That' chỉ ý ở câu trước.",
+     "alternatives": [
+      "Apart from that,",
+      "In addition,",
+      "Besides that,"
+     ]
+    },
+    {
+     "key": "as well as",
+     "phrase": "as well as",
+     "func": "addition",
+     "vi": "cũng như, và cả",
+     "usage": "Đứng giữa câu, theo sau là danh từ hoặc cụm giới từ cùng loại ('on flutes as well as on drums'). Nếu theo sau là động từ thì dùng V-ing. Không thêm dấu phẩy phía trước khi chỉ nối hai danh từ.",
+     "alternatives": [
+      "and also",
+      "in addition to"
+     ]
+    },
+    {
+     "key": "this + noun",
+     "phrase": "This + noun",
+     "func": "reference",
+     "vi": "(danh từ) này",
+     "usage": "Dùng 'this/that + danh từ' để nhắc lại ý ở câu trước bằng một từ tóm tắt (This tradition), tránh lặp lại cả câu. Danh từ phải khái quát đúng nội dung vừa nói.",
+     "alternatives": [
+      "This custom",
+      "This practice",
+      "These traditions"
+     ]
+    },
+    {
+     "key": "because of this",
+     "phrase": "Because of this,",
+     "func": "cause",
+     "vi": "vì thế, do điều này",
+     "usage": "Đứng đầu câu + dấu phẩy; 'this' chỉ cả ý ở câu trước, đó là nguyên nhân. Sau 'because of' là danh từ, không phải mệnh đề (đừng viết 'because of this is...').",
+     "alternatives": [
+      "For this reason,",
+      "As a result,",
+      "Consequently,"
+     ]
+    },
+    {
+     "key": "even so",
+     "phrase": "Even so,",
+     "func": "contrast",
+     "vi": "dù vậy, tuy nhiên",
+     "usage": "Đứng đầu câu + dấu phẩy, nêu ý trái với điều bạn có thể mong đợi sau câu trước. Không nhầm với 'even though' (nối hai mệnh đề trong một câu).",
+     "alternatives": [
+      "Nevertheless,",
+      "Still,",
+      "All the same,"
+     ]
+    },
+    {
+     "key": "what makes ... special is that",
+     "phrase": "What makes X so special is that…",
+     "func": "emphasis",
+     "vi": "điều làm cho X đặc biệt là…",
+     "usage": "Cấu trúc nhấn mạnh (cleft sentence): What + V + O + is that + mệnh đề. Đặt ở đầu đoạn hoặc đầu câu để làm nổi bật ý chính.",
+     "alternatives": [
+      "The thing that makes X special is…",
+      "X is special because…"
+     ]
+    },
+    {
+     "key": "by the end of the evening",
+     "phrase": "By the end of the evening,",
+     "func": "sequence",
+     "vi": "đến cuối buổi tối",
+     "usage": "Cụm chỉ thời gian đặt đầu câu + dấu phẩy, báo hiệu phần kết của một chuỗi sự việc. Có thể thay 'evening' bằng day/week/trip.",
+     "alternatives": [
+      "Towards the end of the night,",
+      "In the end,",
+      "Eventually,"
+     ]
+    },
+    {
+     "key": "in short",
+     "phrase": "In short,",
+     "func": "conclusion",
+     "vi": "tóm lại",
+     "usage": "Đứng đầu câu cuối + dấu phẩy để tóm tắt toàn bài. Đừng dùng nó để mở ý mới.",
+     "alternatives": [
+      "All in all,",
+      "To sum up,",
+      "Overall,"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "It rained all day. ____, hundreds of people came to the street market in the evening.",
+     "o": [
+      "Because of this",
+      "Even so",
+      "As well as",
+      "In short"
+     ],
+     "a": 1,
+     "e": "Kết quả bất ngờ, trái với mong đợi (mưa mà vẫn đông) → Even so,"
+    },
+    {
+     "q": "The old bridge is covered in lanterns. ____, the streets nearby are full of small cafés.",
+     "o": [
+      "Beyond that",
+      "Even so",
+      "What makes it special",
+      "By the end of the evening"
+     ],
+     "a": 0,
+     "e": "Thêm một chi tiết nữa cùng hướng → Beyond that,"
+    },
+    {
+     "q": "The tour includes a cooking class ____ a visit to the local market.",
+     "o": [
+      "because of this",
+      "even so",
+      "as well as",
+      "in short"
+     ],
+     "a": 2,
+     "e": "'as well as' + danh từ (a visit) nối hai hoạt động, nghĩa là 'cũng như'."
+    },
+    {
+     "q": "The festival ends at midnight. ____, the whole town has gone quiet.",
+     "o": [
+      "Beyond that",
+      "By the end of the evening",
+      "Even so",
+      "What makes it special is"
+     ],
+     "a": 1,
+     "e": "Chỉ thời điểm cuối buổi tối, mở đầu câu mô tả phần kết → By the end of the evening,"
+    }
+   ],
+   "combine": [
+    {
+     "a": "The street was very crowded.",
+     "b": "We enjoyed the walk.",
+     "use": "Even so",
+     "answers": [
+      "The street was very crowded. Even so, we enjoyed the walk.",
+      "The street was very crowded; even so, we enjoyed the walk."
+     ],
+     "e": "'Even so,' đứng đầu câu thứ hai (sau dấu chấm hoặc chấm phẩy) và có dấu phẩy theo sau."
+    },
+    {
+     "a": "The restaurant serves local dishes.",
+     "b": "It serves international food.",
+     "use": "as well as",
+     "answers": [
+      "The restaurant serves local dishes as well as international food.",
+      "The restaurant serves international food as well as local dishes."
+     ],
+     "e": "'as well as' nối hai cụm danh từ trong một câu, không cần dấu phẩy; không dùng 'and' cùng lúc."
+    }
+   ],
+   "task": {
+    "prompt": "Describe a market, festival or street you know well. Explain what visitors see, hear and do, and say what makes the place special.",
+    "promptVi": "Miêu tả một khu chợ, lễ hội hoặc con phố mà bạn biết rõ: người đến thấy gì, nghe gì, làm gì và điều gì làm nơi đó đặc biệt.",
+    "words": [
+     150,
+     220
+    ],
+    "targets": [
+     "The first thing you notice is",
+     "Beyond that,",
+     "as well as",
+     "Because of this,",
+     "Even so,",
+     "What makes ... special is that",
+     "In short,"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-2",
+   "title": "Should Supermarkets Stop Free Plastic Bags?",
+   "type": "Opinion essay",
+   "topic": "Environment: plastic bags",
+   "level": "B2",
+   "summaryVi": "Bài luận nêu quan điểm: nên chấm dứt túi nhựa miễn phí. Có luận điểm, ví dụ, phản biện – đáp lại và kết luận.",
+   "context": "Some people say banning free plastic bags in supermarkets will not help the environment. To what extent do you agree or disagree?",
+   "paragraphs": [
+    "[[It is often claimed that|it is often claimed that]] banning free plastic bags in supermarkets changes very little. [[I firmly believe that|i firmly believe that]] the opposite is true: [[this policy|this + noun]] is simple, cheap and effective.",
+    "[[For one thing,|for one thing]] even a small charge changes behaviour quickly. [[A good example of this is|a good example of this is]] Ireland, where a tax introduced in 2002 reduced the use of plastic bags by about 90 per cent within a year.",
+    "Some shoppers complain about the trouble of remembering their own bags. [[Nevertheless,|nevertheless]] [[this problem|this + noun]] is minor, [[given that|given that]] a strong reusable bag can be used hundreds of times and costs very little.",
+    "The environmental benefits are also clear. Plastic bags are used for only a few minutes, but they often end up in rivers and oceans, where they harm fish, birds and other wildlife for many years. [[Therefore,|therefore]] reducing their use is one of the easiest ways for a city to protect its water.",
+    "[[In conclusion,|in conclusion]] free plastic bags should disappear from supermarkets. The change is easy to introduce, its results arrive quickly, and every shopper can see the difference in their own neighbourhood within a few months."
+   ],
+   "structure": [
+    "Mở bài: 'It is often claimed that' nêu quan điểm của người khác, 'I firmly believe that' nêu quan điểm của mình; 'this policy' tóm tắt chủ đề bằng danh từ.",
+    "Luận điểm 1: 'For one thing,' mở lý do đầu tiên; 'A good example of this is' đưa ví dụ minh họa cho ý vừa nêu.",
+    "Phản biện và đáp lại: 'Nevertheless,' phản bác ý kiến trái chiều, 'this problem' nhắc lại vấn đề, 'given that' đưa lý do chứng minh.",
+    "Luận điểm 2: nêu lợi ích môi trường, 'Therefore,' rút ra kết quả hợp lý từ những điều vừa nói.",
+    "Kết bài: 'In conclusion,' nhắc lại quan điểm và tóm tắt ngắn gọn."
+   ],
+   "linkers": [
+    {
+     "key": "it is often claimed that",
+     "phrase": "It is often claimed that…",
+     "func": "reference",
+     "vi": "người ta thường cho rằng…",
+     "usage": "Mở bài để nêu ý kiến phổ biến mà bạn sắp phản biện. Sau 'that' là một mệnh đề đầy đủ. Trang trọng hơn 'people say that'.",
+     "alternatives": [
+      "Some people argue that…",
+      "It is widely believed that…"
+     ]
+    },
+    {
+     "key": "i firmly believe that",
+     "phrase": "I firmly believe that…",
+     "func": "emphasis",
+     "vi": "tôi tin chắc rằng…",
+     "usage": "Nêu quan điểm cá nhân một cách mạnh mẽ trong bài luận. Sau 'that' là mệnh đề. Đừng lạm dụng nhiều lần trong một bài.",
+     "alternatives": [
+      "I strongly believe that…",
+      "In my view,…"
+     ]
+    },
+    {
+     "key": "this + noun",
+     "phrase": "This + noun",
+     "func": "reference",
+     "vi": "(danh từ) này",
+     "usage": "'this/these + danh từ' nhắc lại ý đã nêu bằng một từ tóm tắt (this policy, this problem), giúp hai câu nối nhau mà không lặp lại cả ý.",
+     "alternatives": [
+      "This approach",
+      "This issue",
+      "These measures"
+     ]
+    },
+    {
+     "key": "for one thing",
+     "phrase": "For one thing,",
+     "func": "sequence",
+     "vi": "thứ nhất, một mặt là",
+     "usage": "Đứng đầu câu + dấu phẩy để mở lý do đầu tiên; thường có 'For another (thing),' ở lý do tiếp theo.",
+     "alternatives": [
+      "First of all,",
+      "To begin with,",
+      "In the first place,"
+     ]
+    },
+    {
+     "key": "a good example of this is",
+     "phrase": "A good example of this is…",
+     "func": "example",
+     "vi": "một ví dụ điển hình là…",
+     "usage": "'this' chỉ ý vừa nêu; sau 'is' là danh từ (Ireland) hoặc mệnh đề với 'that'. Không dùng dấu phẩy sau 'is'.",
+     "alternatives": [
+      "For instance,",
+      "One example is…",
+      "Take… for example."
+     ]
+    },
+    {
+     "key": "nevertheless",
+     "phrase": "Nevertheless,",
+     "func": "contrast",
+     "vi": "tuy nhiên, dù vậy",
+     "usage": "Đứng đầu câu + dấu phẩy, trang trọng hơn 'but/however'; dùng để đáp lại một ý kiến trái chiều vừa nêu.",
+     "alternatives": [
+      "However,",
+      "Even so,",
+      "That said,"
+     ]
+    },
+    {
+     "key": "given that",
+     "phrase": "given that",
+     "func": "cause",
+     "vi": "vì, xét đến việc",
+     "usage": "Nối hai mệnh đề trong cùng câu; sau 'given that' là mệnh đề đầy đủ (S + V). Mang nghĩa 'vì sự thật là', thường dùng để đưa lý do hiển nhiên.",
+     "alternatives": [
+      "since",
+      "as",
+      "considering that"
+     ]
+    },
+    {
+     "key": "therefore",
+     "phrase": "Therefore,",
+     "func": "cause",
+     "vi": "do đó, vì vậy",
+     "usage": "Đứng đầu câu + dấu phẩy, rút ra kết quả hợp lý từ ý trước. Không nối hai mệnh đề chỉ bằng dấu phẩy.",
+     "alternatives": [
+      "Thus,",
+      "Consequently,",
+      "As a result,"
+     ]
+    },
+    {
+     "key": "in conclusion",
+     "phrase": "In conclusion,",
+     "func": "conclusion",
+     "vi": "tóm lại, kết luận",
+     "usage": "Đứng đầu đoạn kết + dấu phẩy, sau đó nhắc lại quan điểm. Không đưa ý mới sau cụm này.",
+     "alternatives": [
+      "To conclude,",
+      "To sum up,",
+      "All things considered,"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "Many people say cycling is dangerous. ____, new bike lanes have made it much safer.",
+     "o": [
+      "Nevertheless",
+      "Therefore",
+      "For one thing",
+      "In conclusion"
+     ],
+     "a": 0,
+     "e": "Ý sau phản bác ý trước (nguy hiểm >< an toàn hơn) → Nevertheless,"
+    },
+    {
+     "q": "The company wants to save money. ____, it has stopped printing monthly reports.",
+     "o": [
+      "Nevertheless",
+      "Therefore",
+      "A good example of this is",
+      "Given that"
+     ],
+     "a": 1,
+     "e": "Câu sau là kết quả hợp lý của câu trước → Therefore,"
+    },
+    {
+     "q": "We should not worry about the cost, ____ the new system will save us time every day.",
+     "o": [
+      "therefore",
+      "nevertheless",
+      "given that",
+      "in conclusion"
+     ],
+     "a": 2,
+     "e": "'given that' + mệnh đề nối hai vế trong một câu, mang nghĩa 'vì'; 'therefore/nevertheless' không nối hai mệnh đề chỉ bằng dấu phẩy."
+    },
+    {
+     "q": "Many people disagree with me. ____ a shorter school week would improve students' health.",
+     "o": [
+      "Nevertheless,",
+      "I firmly believe that",
+      "Given that",
+      "A good example of this is"
+     ],
+     "a": 1,
+     "e": "Nêu quan điểm cá nhân → I firmly believe that + mệnh đề; các lựa chọn khác sai chức năng hoặc sai ngữ pháp trong câu này."
+    }
+   ],
+   "combine": [
+    {
+     "a": "Some people say the project is too expensive.",
+     "b": "It will save money in the long run.",
+     "use": "Nevertheless",
+     "answers": [
+      "Some people say the project is too expensive. Nevertheless, it will save money in the long run.",
+      "Some people say the project is too expensive; nevertheless, it will save money in the long run."
+     ],
+     "e": "'Nevertheless,' đứng đầu câu thứ hai, có dấu phẩy theo sau; có thể dùng dấu chấm phẩy ở trước."
+    },
+    {
+     "a": "We should use public transport more often.",
+     "b": "It is cheap and reliable.",
+     "use": "given that",
+     "answers": [
+      "We should use public transport more often, given that it is cheap and reliable.",
+      "Given that it is cheap and reliable, we should use public transport more often."
+     ],
+     "e": "'given that' + mệnh đề; nếu đứng đầu câu thì có dấu phẩy sau mệnh đề đó."
+    }
+   ],
+   "task": {
+    "prompt": "Some people think schools should ban mobile phones in classrooms. To what extent do you agree or disagree? Give reasons and an example.",
+    "promptVi": "Một số người cho rằng trường học nên cấm điện thoại trong lớp. Bạn đồng ý hay không đồng ý ở mức độ nào? Nêu lý do và một ví dụ.",
+    "words": [
+     160,
+     230
+    ],
+    "targets": [
+     "It is often claimed that",
+     "I firmly believe that",
+     "For one thing,",
+     "A good example of this is",
+     "Nevertheless,",
+     "given that",
+     "In conclusion,"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-3",
+   "title": "My First Open-Water Swim",
+   "type": "Narrative",
+   "topic": "Hobbies: learning to swim",
+   "level": "B2",
+   "summaryVi": "Truyện kể trình tự thời gian về lần bơi hồ đầu tiên: bắt đầu, tiến bộ, thử thách, cảm xúc và kết quả.",
+   "context": "Write about a time you overcame a fear to learn a new skill. Explain how you felt and what you learned.",
+   "paragraphs": [
+    "[[At first,|at first]] I could not even put my face in the water. I started swimming lessons at thirty-two, [[since|since]] my friends had invited me on a sailing holiday and I did not want to stay on the beach all week.",
+    "[[By the time|by the time]] the course finished, I could swim a full length of the pool without stopping. [[Even though|even though]] I felt proud, I was nervous about the lake swim my instructor had planned for the final lesson.",
+    "On the morning of the swim, the water looked dark and cold, and my hands were shaking as I walked in. [[Still,|still]] I told myself to take one stroke at a time. [[What I learned in those first minutes is that|what i learned is that]] fear gets smaller when you keep moving.",
+    "Halfway across, I felt two things at once: fear and excitement. [[Both of these|both of these]] feelings stayed with me until my hand touched the wooden platform on the other side.",
+    "[[In the end,|in the end]] I swam four hundred metres that day. [[This experience|this + noun]] taught me that a skill I once thought impossible was only a series of small, patient steps."
+   ],
+   "structure": [
+    "Mở đầu: 'At first,' đặt người đọc vào thời điểm bắt đầu; 'since' nêu lý do tham gia lớp học.",
+    "Tiến triển: 'By the time' nối thời điểm kết thúc khóa học với khả năng đạt được; 'Even though' tạo đối lập giữa niềm tự hào và nỗi lo.",
+    "Cao trào: 'Still,' cho thấy nhân vật vẫn tiến lên dù sợ; 'What I learned… is that' chuyển từ kể sang rút ra bài học.",
+    "Cảm xúc: 'Both of these' nhắc lại hai cảm xúc vừa nêu, giúp câu nối liền mạch.",
+    "Kết: 'In the end,' báo hiệu kết quả cuối cùng; 'This experience' tóm tắt cả câu chuyện trước khi nêu bài học."
+   ],
+   "linkers": [
+    {
+     "key": "at first",
+     "phrase": "At first,",
+     "func": "sequence",
+     "vi": "lúc đầu",
+     "usage": "Đứng đầu câu + dấu phẩy, mô tả giai đoạn đầu của câu chuyện, thường đối lập với giai đoạn sau. Đừng nhầm với 'first' (đầu tiên trong một danh sách).",
+     "alternatives": [
+      "In the beginning,",
+      "Initially,",
+      "To begin with,"
+     ]
+    },
+    {
+     "key": "since",
+     "phrase": "since",
+     "func": "cause",
+     "vi": "vì, bởi vì",
+     "usage": "Nối hai mệnh đề trong cùng câu, nêu lý do; sau 'since' là mệnh đề đầy đủ. Có thể đứng đầu câu (có dấu phẩy) hoặc giữa câu. Khi chỉ thời gian, 'since' mang nghĩa 'kể từ khi'.",
+     "alternatives": [
+      "because",
+      "as",
+      "given that"
+     ]
+    },
+    {
+     "key": "by the time",
+     "phrase": "By the time",
+     "func": "sequence",
+     "vi": "vào lúc, tới khi",
+     "usage": "'By the time + mệnh đề, mệnh đề chính': nói kết quả hoặc trạng thái đã có tại thời điểm đó. Mệnh đề sau 'by the time' dùng thì hiện tại hoặc quá khứ đơn, không dùng 'will'.",
+     "alternatives": [
+      "When",
+      "By then,",
+      "Once"
+     ]
+    },
+    {
+     "key": "even though",
+     "phrase": "Even though",
+     "func": "contrast",
+     "vi": "mặc dù",
+     "usage": "Nối hai mệnh đề, mạnh hơn 'although'. Không dùng 'but' trong cùng câu. Đứng đầu câu thì có dấu phẩy giữa hai mệnh đề.",
+     "alternatives": [
+      "Although",
+      "Though",
+      "In spite of the fact that"
+     ]
+    },
+    {
+     "key": "still",
+     "phrase": "Still,",
+     "func": "contrast",
+     "vi": "dù vậy, tuy thế",
+     "usage": "Đứng đầu câu + dấu phẩy, nêu hành động hoặc ý trái với điều có thể mong đợi sau câu trước. Nhẹ và thân mật hơn 'nevertheless'.",
+     "alternatives": [
+      "Even so,",
+      "Nevertheless,",
+      "All the same,"
+     ]
+    },
+    {
+     "key": "what i learned is that",
+     "phrase": "What I learned (from X) is that…",
+     "func": "emphasis",
+     "vi": "điều tôi học được là…",
+     "usage": "Cấu trúc nhấn mạnh bài học rút ra; sau 'is that' là mệnh đề đầy đủ. Hay dùng trong bài kể chuyện cá nhân.",
+     "alternatives": [
+      "The lesson I learned is that…",
+      "I realised that…"
+     ]
+    },
+    {
+     "key": "both of these",
+     "phrase": "Both of these + noun",
+     "func": "reference",
+     "vi": "cả hai điều này",
+     "usage": "Nhắc lại hai điều vừa nói ở câu trước. Sau 'Both of these' thường là danh từ số nhiều (feelings, reasons), động từ chia số nhiều.",
+     "alternatives": [
+      "These two…",
+      "Both…",
+      "The two of them…"
+     ]
+    },
+    {
+     "key": "in the end",
+     "phrase": "In the end,",
+     "func": "conclusion",
+     "vi": "cuối cùng thì",
+     "usage": "Đứng đầu câu + dấu phẩy, báo hiệu kết quả cuối cùng sau một quá trình khó khăn. Không dùng ở đầu câu chuyện.",
+     "alternatives": [
+      "Eventually,",
+      "Finally,",
+      "In the long run,"
+     ]
+    },
+    {
+     "key": "this + noun",
+     "phrase": "This + noun",
+     "func": "reference",
+     "vi": "(danh từ) này",
+     "usage": "'This/that + danh từ' (This experience) gói gọn cả một đoạn vừa kể vào một cụm, tránh lặp lại và dẫn sang ý nhận xét.",
+     "alternatives": [
+      "This journey",
+      "That moment",
+      "This lesson"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "I stayed at home all weekend ____ the weather was terrible.",
+     "o": [
+      "since",
+      "even though",
+      "by the time",
+      "still"
+     ],
+     "a": 0,
+     "e": "Câu nêu lý do (thời tiết xấu) → since + mệnh đề."
+    },
+    {
+     "q": "____ she arrived at the station, the train had already left.",
+     "o": [
+      "At first",
+      "In the end",
+      "By the time",
+      "Both of these"
+     ],
+     "a": 2,
+     "e": "'By the time + mệnh đề' chỉ mốc thời gian; mệnh đề chính nói trạng thái đã xảy ra rồi."
+    },
+    {
+     "q": "I was very tired. ____, I finished the report before midnight.",
+     "o": [
+      "Since",
+      "Still",
+      "By the time",
+      "In the end of"
+     ],
+     "a": 1,
+     "e": "Ý trái với mong đợi (mệt mà vẫn xong) → Still, (đứng đầu câu + dấu phẩy)."
+    },
+    {
+     "q": "I felt nervous and excited at the same time. ____ emotions made it hard to sleep.",
+     "o": [
+      "Both of these",
+      "At first",
+      "Since",
+      "Even though"
+     ],
+     "a": 0,
+     "e": "'Both of these' nhắc lại hai cảm xúc ở câu trước, theo sau là danh từ số nhiều."
+    }
+   ],
+   "combine": [
+    {
+     "a": "I had never cooked for a large group.",
+     "b": "I agreed to prepare dinner for twenty guests.",
+     "use": "Even though",
+     "answers": [
+      "Even though I had never cooked for a large group, I agreed to prepare dinner for twenty guests.",
+      "I agreed to prepare dinner for twenty guests, even though I had never cooked for a large group."
+     ],
+     "e": "'Even though' + mệnh đề; nếu đứng đầu câu thì có dấu phẩy giữa hai vế. Không dùng 'but'."
+    },
+    {
+     "a": "I was afraid of speaking in public.",
+     "b": "I gave the speech.",
+     "use": "Still",
+     "answers": [
+      "I was afraid of speaking in public. Still, I gave the speech.",
+      "I was afraid of speaking in public; still, I gave the speech."
+     ],
+     "e": "'Still,' đứng đầu câu thứ hai và có dấu phẩy theo sau."
+    }
+   ],
+   "task": {
+    "prompt": "Write a story about a time you learned a new skill or overcame a fear. Describe how you felt at the start, what made it difficult, and what you learned in the end.",
+    "promptVi": "Viết một câu chuyện về lần bạn học một kỹ năng mới hoặc vượt qua nỗi sợ: cảm giác lúc đầu, điều khó khăn và điều bạn học được cuối cùng.",
+    "words": [
+     150,
+     230
+    ],
+    "targets": [
+     "At first,",
+     "since",
+     "By the time",
+     "Even though",
+     "Still,",
+     "What I learned ... is that",
+     "In the end,"
+    ]
+   }
+  }
+ ]
+}

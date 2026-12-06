@@ -1,5 +1,34 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-07",
+  "sections": [
+   {
+    "id": "2026-12-07-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-07-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Notice: Thông báo bảo trì bãi đỗ xe của tòa nhà",
+     "Instructions: Hướng dẫn xin hoàn chi phí công tác"
+    ]
+   },
+   {
+    "id": "2026-12-07-3",
+    "part": 7,
+    "n": 12,
+    "titles": [
+     "Thông cáo báo chí: Hãng thiết bị gia dụng mở nhà máy thứ hai",
+     "Biểu mẫu: Yêu cầu mua ghế công thái học",
+     "Quảng cáo + thư: Không gian làm việc chung Harborview"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-06",
   "sections": [
    {

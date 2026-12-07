@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:09:47.941Z",
+ "updated": "2026-12-07T14:10:17.132Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -512,6 +512,36 @@
    "chosen": 0,
    "src": "2026-12-07-1",
    "t": 1796652474217
+  },
+  "pr:2026-12-07:5:14": {
+   "topic": "comparison",
+   "part": 5,
+   "q": "Of all the candidates, Mr. Reyes has the ____ experience in international sales.",
+   "o": [
+    "most",
+    "much",
+    "more",
+    "mostly"
+   ],
+   "a": 0,
+   "chosen": 3,
+   "src": "2026-12-07-1",
+   "t": 1796652593633
+  },
+  "pr:2026-12-07:5:15": {
+   "topic": "relative",
+   "part": 5,
+   "q": "The designer ____ proposal was selected will lead the renovation project.",
+   "o": [
+    "who",
+    "whom",
+    "which",
+    "whose"
+   ],
+   "a": 3,
+   "chosen": 0,
+   "src": "2026-12-07-1",
+   "t": 1796652601302
   }
  },
  "stats": {
@@ -542,11 +572,11 @@
    },
    "relative": {
     "c": 1,
-    "t": 1
+    "t": 2
    },
    "comparison": {
     "c": 1,
-    "t": 1
+    "t": 2
    },
    "verbform": {
     "c": 3,

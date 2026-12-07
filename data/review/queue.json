@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:06:28.587Z",
+ "updated": "2026-12-07T14:07:03.377Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -467,13 +467,28 @@
    "chosen": 1,
    "src": "2026-12-07-1",
    "t": 1796652372849
+  },
+  "pr:2026-12-07:5:7": {
+   "topic": "wordform",
+   "part": 5,
+   "q": "Ms. Tanaka is a highly ____ negotiator who has closed deals in over twenty countries.",
+   "o": [
+    "skill",
+    "skillfully",
+    "skilled",
+    "skills"
+   ],
+   "a": 2,
+   "chosen": 0,
+   "src": "2026-12-07-1",
+   "t": 1796652407605
   }
  },
  "stats": {
   "o8ikik77": {
    "wordform": {
     "c": 8,
-    "t": 11
+    "t": 12
    },
    "vocabulary": {
     "c": 5,

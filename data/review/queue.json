@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:20:14.893Z",
+ "updated": "2026-12-07T14:20:41.651Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -572,13 +572,28 @@
    "chosen": 3,
    "src": "2026-12-07-1",
    "t": 1796652859735
+  },
+  "pr:2026-12-07:6:0:0": {
+   "topic": "wordform",
+   "part": 6,
+   "q": "NOTICE TO ALL TENANTS\nFrom: Harbor Point Property Management\nDate: January 5 Beginning Monday, January 12, the underground parking garage will remain ____ to all vehicles until January 23 for essential maintenance.",
+   "o": [
+    "close",
+    "closing",
+    "closed",
+    "closes"
+   ],
+   "a": 2,
+   "chosen": 0,
+   "src": "2026-12-07-2",
+   "t": 1796653226043
   }
  },
  "stats": {
   "o8ikik77": {
    "wordform": {
     "c": 19,
-    "t": 23
+    "t": 24
    },
    "vocabulary": {
     "c": 17,

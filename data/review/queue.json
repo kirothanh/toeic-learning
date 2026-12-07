@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:07:03.377Z",
+ "updated": "2026-12-07T14:07:43.236Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -482,6 +482,21 @@
    "chosen": 0,
    "src": "2026-12-07-1",
    "t": 1796652407605
+  },
+  "pr:2026-12-07:5:8": {
+   "topic": "vocabulary",
+   "part": 5,
+   "q": "Mr. Park was ____ for his outstanding contribution to the Marketing Department.",
+   "o": [
+    "replaced",
+    "reduced",
+    "recognized",
+    "relocated"
+   ],
+   "a": 2,
+   "chosen": 0,
+   "src": "2026-12-07-1",
+   "t": 1796652447497
   }
  },
  "stats": {
@@ -492,7 +507,7 @@
    },
    "vocabulary": {
     "c": 5,
-    "t": 11
+    "t": 12
    },
    "verb": {
     "c": 5,

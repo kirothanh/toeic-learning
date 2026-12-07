@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:02:10.647Z",
+ "updated": "2026-12-07T14:04:34.908Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -422,6 +422,21 @@
    "chosen": 1,
    "src": "2026-12-07-1",
    "t": 1796652114927
+  },
+  "pr:2026-12-07:5:1": {
+   "topic": "vocabulary",
+   "part": 5,
+   "q": "The warranty is ____ if the device is repaired by an unauthorized technician.",
+   "o": [
+    "void",
+    "empty",
+    "blank",
+    "vacant"
+   ],
+   "a": 0,
+   "chosen": 2,
+   "src": "2026-12-07-1",
+   "t": 1796652259040
   }
  },
  "stats": {
@@ -432,7 +447,7 @@
    },
    "vocabulary": {
     "c": 5,
-    "t": 9
+    "t": 10
    },
    "verb": {
     "c": 4,

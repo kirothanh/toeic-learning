@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:53:52.530Z",
+ "updated": "2026-12-07T13:54:22.243Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -218,6 +218,18 @@
    "vi": "Giữ gìn sức khỏe nhé! / Bảo trọng!",
    "def": "Lời chào tạm biệt thân thiện. · ≈ See you!, Look after yourself!",
    "ex": "It was so good to see you! Take care!"
+  },
+  "1:8": {
+   "lapses": 0,
+   "hard": 1,
+   "added": 1796651646647,
+   "w": "equipment",
+   "pos": "n.",
+   "vi": "thiết bị (không đếm được)",
+   "def": "KHÔNG có dạng \"equipments\"",
+   "ex": "The office equipment will be replaced next month.",
+   "good": 0,
+   "t": 1796651646647
   }
  },
  "gone": {},

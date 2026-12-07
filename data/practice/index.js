@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-08",
+  "sections": [
+   {
+    "id": "2026-12-08-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-08-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Letter: Thư mời nhận việc của Calloway Foods",
+     "Announcement: Hãng hàng không đổi quy định hành lý"
+    ]
+   },
+   {
+    "id": "2026-12-08-3",
+    "part": 7,
+    "n": 11,
+    "titles": [
+     "Review: Đánh giá tiệm sửa máy tính Byte Doctor",
+     "E-mail: So sánh nhà cung cấp dịch vụ vệ sinh",
+     "Trang web + e-mail: Tuyển nhân viên chăm sóc khách hàng"
+    ]
+   },
+   {
+    "id": "2026-12-08-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-07",
   "sections": [
    {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:52:39.829Z",
+ "updated": "2026-12-07T13:53:52.530Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -183,9 +183,9 @@
   "sp:we should catch up": {
    "lapses": 0,
    "hard": 0,
-   "good": 0,
+   "good": 1,
    "added": 1796489413048,
-   "t": 1796489413048,
+   "t": 1796651611184,
    "fresh": 1,
    "w": "We should catch up (sometime).",
    "pos": "Thân mật",
@@ -196,9 +196,9 @@
   "sp:let me grab your number": {
    "lapses": 0,
    "hard": 0,
-   "good": 0,
+   "good": 1,
    "added": 1796489413048,
-   "t": 1796489413048,
+   "t": 1796651615000,
    "fresh": 1,
    "w": "Let me grab your number.",
    "pos": "Thân mật",
@@ -209,9 +209,9 @@
   "sp:take care": {
    "lapses": 0,
    "hard": 0,
-   "good": 0,
+   "good": 1,
    "added": 1796489413048,
-   "t": 1796489413048,
+   "t": 1796651616606,
    "fresh": 1,
    "w": "Take care!",
    "pos": "Thân mật",

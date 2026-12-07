@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:07:43.236Z",
+ "updated": "2026-12-07T14:08:09.847Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -497,6 +497,21 @@
    "chosen": 0,
    "src": "2026-12-07-1",
    "t": 1796652447497
+  },
+  "pr:2026-12-07:5:9": {
+   "topic": "verb",
+   "part": 5,
+   "q": "All new employees ____ to attend the orientation session on their first day.",
+   "o": [
+    "require",
+    "requiring",
+    "have required",
+    "are required"
+   ],
+   "a": 3,
+   "chosen": 0,
+   "src": "2026-12-07-1",
+   "t": 1796652474217
   }
  },
  "stats": {
@@ -511,7 +526,7 @@
    },
    "verb": {
     "c": 5,
-    "t": 5
+    "t": 6
    },
    "preposition": {
     "c": 2,

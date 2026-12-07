@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-08",
+  "dialogues": [
+   {
+    "id": "2026-12-08-1",
+    "title": "A Birthday Gift for Mum",
+    "field": "Shopping",
+    "fieldVi": "Mua sắm",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Daniel đang ở một cửa hàng quần áo để tìm quà sinh nhật cho mẹ.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-08-2",
+    "title": "Sending Money Abroad",
+    "field": "Banking & Money",
+    "fieldVi": "Ngân hàng – Tiền bạc",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Kenji hỏi nhân viên ngân hàng cách chuyển tiền cho em gái ở nước ngoài.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-08-3",
+    "title": "The Wrong Risotto",
+    "field": "Restaurant & Food",
+    "fieldVi": "Nhà hàng – Ẩm thực",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Minh gọi bữa tối ở nhà hàng nhưng cô phục vụ mang nhầm món cho anh.",
+    "lines": 14,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-08-4",
+    "title": "Viewing a One-Bedroom Flat",
+    "field": "Housing",
+    "fieldVi": "Nhà ở",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Arjun đến xem một căn hộ một phòng ngủ cùng bà chủ nhà và hỏi về tiền thuê và ngày dọn vào.",
+    "lines": 13,
+    "phrases": 8
+   },
+   {
+    "id": "2026-12-08-5",
+    "title": "Moving the Launch Date",
+    "field": "Meetings",
+    "fieldVi": "Họp hành",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Một quản lý và một thành viên trong nhóm họp để quyết định có hoãn ngày ra mắt website hay không.",
+    "lines": 22,
+    "phrases": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-07",
   "dialogues": [
    {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:22:33.761Z",
+ "updated": "2026-12-07T17:40:07.805Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -384,6 +384,110 @@
    "vi": "bảo trì",
    "def": "",
    "ex": "Beginning Monday, January 12, the underground parking garage will remain closed to all vehicles until January 23 for essential maintenance."
+  },
+  "sp:do you have a minute": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796665191968,
+   "t": 1796665191968,
+   "fresh": 1,
+   "w": "Do you have a minute?",
+   "pos": "Trung tính",
+   "vi": "Anh/chị có rảnh một chút không?",
+   "def": "Mở lời lịch sự khi muốn nói chuyện với ai đó đang bận, nhất là cấp trên. · ≈ Have you got a second?, Is now a good time?",
+   "ex": "Hi David, do you have a minute?"
+  },
+  "sp:i was wondering if": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796665191968,
+   "t": 1796665191968,
+   "fresh": 1,
+   "w": "I was wondering if I could…",
+   "pos": "Trang trọng",
+   "vi": "Tôi muốn hỏi liệu tôi có thể…",
+   "def": "Cách đề nghị/nhờ vả rất lịch sự và nhẹ nhàng; dùng thì quá khứ để nghe mềm mỏng hơn. · ≈ Would it be possible to…?, Do you think I could…?",
+   "ex": "It's about the customer survey report. I was wondering if I could have a bit more time to finish it."
+  },
+  "sp:to be honest": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796665191968,
+   "t": 1796665191968,
+   "fresh": 1,
+   "w": "To be honest,",
+   "pos": "Trung tính",
+   "vi": "Thật lòng mà nói,",
+   "def": "Mở đầu khi nói thật một điều có thể không dễ nghe. · ≈ Honestly,, Frankly,, To tell you the truth,",
+   "ex": "To be honest, the data is messier than I expected."
+  },
+  "sp:i see what you mean": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796665191968,
+   "t": 1796665191968,
+   "fresh": 1,
+   "w": "I see what you mean.",
+   "pos": "Trung tính",
+   "vi": "Tôi hiểu ý bạn.",
+   "def": "Cho thấy bạn hiểu và đồng cảm với điều người kia nói. · ≈ I get it., That makes sense.",
+   "ex": "I see what you mean."
+  },
+  "sp:how about": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796665191968,
+   "t": 1796665191968,
+   "fresh": 1,
+   "w": "How about + V-ing / noun?",
+   "pos": "Trung tính",
+   "vi": "Hay là…? / … thì sao?",
+   "def": "Đưa ra gợi ý hoặc một phương án khác. · ≈ What about…?, Why don't we…?",
+   "ex": "Monday is a bit late, because I'm presenting the results to the managers on Monday afternoon. How about Friday evening instead?"
+  },
+  "sp:that works for me": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796665191968,
+   "t": 1796665191968,
+   "fresh": 1,
+   "w": "That works for me.",
+   "pos": "Trung tính",
+   "vi": "Vậy là ổn với tôi.",
+   "def": "Đồng ý với một đề xuất về thời gian, kế hoạch. · ≈ Sounds good., That's fine with me.",
+   "ex": "Great idea. That works for me."
+  },
+  "sp:i'll get back to you": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796665191968,
+   "t": 1796665191968,
+   "fresh": 1,
+   "w": "I'll get back to you.",
+   "pos": "Trung tính",
+   "vi": "Tôi sẽ báo lại cho bạn sau.",
+   "def": "Hứa sẽ trả lời sau khi kiểm tra thông tin. · ≈ I'll let you know., I'll come back to you on that.",
+   "ex": "Let me check with Minh first, and I'll get back to you this afternoon."
+  },
+  "sp:no worries": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796665191968,
+   "t": 1796665191968,
+   "fresh": 1,
+   "w": "No worries.",
+   "pos": "Thân mật",
+   "vi": "Không sao đâu.",
+   "def": "Đáp lại lời cảm ơn hoặc xin lỗi một cách thân thiện. · ≈ No problem., Don't worry about it.",
+   "ex": "No worries."
   }
  },
  "gone": {},

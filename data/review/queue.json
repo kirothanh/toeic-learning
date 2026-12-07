@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T13:54:22.243Z",
+ "updated": "2026-12-07T13:55:09.772Z",
  "words": {
   "1:9": {
    "lapses": 1,
-   "hard": 0,
-   "good": 0,
+   "hard": 1,
    "added": 1796477687259,
-   "t": 1796477687259,
+   "good": 0,
+   "t": 1796651693987,
    "w": "supplies",
    "pos": "n.",
    "vi": "đồ dùng, vật tư",
@@ -230,6 +230,18 @@
    "ex": "The office equipment will be replaced next month.",
    "good": 0,
    "t": 1796651646647
+  },
+  "1:12": {
+   "lapses": 0,
+   "hard": 1,
+   "added": 1796651709545,
+   "w": "extension",
+   "pos": "n.",
+   "vi": "số máy lẻ; sự gia hạn",
+   "def": "extend (v), extensive (adj) rộng",
+   "ex": "You can reach me at extension 205.",
+   "good": 0,
+   "t": 1796651709545
   }
  },
  "gone": {},

@@ -3,6 +3,41 @@
   'use strict';
   const PREFIX = 'toeic800:';
 
+  /* Keys that stay on this device only (UI settings, caches, sync bookkeeping). Everything else under the
+     prefix is progress and is synced between devices (see Progress below). The review list has its own sync. */
+  const NO_SYNC = new Set(['theme', 'vocabReverse', 'vocabAutoSpeak', 'storyField', 'storyUnread', 'spTodoOnly',
+    'spShowVi', 'spRate', 'dwTodoOnly', 'grammarExam', 'dictCache', 'deviceId', 'reviewSync', 'reviewDirty',
+    'reviewSeeded', 'reviewWords', 'reviewGone', 'drillMistakes', 'topicStats', 'progSync', 'progDirty']);
+  const META_KEY = 'toeic800-sync-meta';   // when each item last changed; outside the prefix, so not in backups
+  const isMap = v => !!v && typeof v === 'object' && !Array.isArray(v);
+  // compare ignoring key order (data coming back from GitHub may list keys in another order)
+  const stable = v => Array.isArray(v) ? '[' + v.map(stable).join(',') + ']'
+    : isMap(v) ? '{' + Object.keys(v).sort().map(k => JSON.stringify(k) + ':' + stable(v[k])).join(',') + '}'
+    : JSON.stringify(v === undefined ? null : v);
+  const same = (a, b) => stable(a) === stable(b);
+  const Meta = {
+    load() { try { return JSON.parse(localStorage.getItem(META_KEY)) || {}; } catch (e) { return {}; } },
+    save(m) { try { localStorage.setItem(META_KEY, JSON.stringify(m)); } catch (e) { /* ignore */ } }
+  };
+  let onProgressChange = null;   // set by Progress: schedules a sync
+  /* record what changed: for an object (a map of items) each changed, added or removed item gets the time,
+     so two devices can be merged item by item; any other value is stamped as a whole */
+  function stamp(key, oldV, newV) {
+    if (NO_SYNC.has(key)) return;
+    const m = Meta.load(), e = m[key] = m[key] || { t: 0, i: {} }, now = Date.now();
+    let changed = false;
+    if (isMap(newV) && (oldV === undefined || isMap(oldV))) {
+      const o = oldV || {};
+      new Set([...Object.keys(o), ...Object.keys(newV)]).forEach(id => {
+        if (!same(o[id], newV[id])) { e.i[id] = now; changed = true; }
+      });
+    } else changed = !same(oldV, newV);
+    if (!changed) return;
+    e.t = now;
+    Meta.save(m);
+    if (onProgressChange) onProgressChange(key);
+  }
+
   const Store = {
     get(key, def) {
       try {
@@ -11,7 +46,13 @@
       } catch (e) { return def; }
     },
     set(key, val) {
-      try { localStorage.setItem(PREFIX + key, JSON.stringify(val)); } catch (e) { /* ignore */ }
+      const old = NO_SYNC.has(key) ? undefined : Store.get(key, undefined);
+      try { localStorage.setItem(PREFIX + key, JSON.stringify(val)); } catch (e) { return; }
+      stamp(key, old, val);
+    },
+    // write without stamping (used when merging data that came from another device)
+    _raw(key, val) {
+      try { val === undefined ? localStorage.removeItem(PREFIX + key) : localStorage.setItem(PREFIX + key, JSON.stringify(val)); } catch (e) { /* ignore */ }
     },
     exportAll() {
       const out = {};
@@ -24,8 +65,12 @@
       return out;
     },
     importAll(obj) {
+      // a restored backup counts as a fresh change, so it wins over older data on other devices
       Object.keys(obj).forEach(k => {
-        if (k.startsWith(PREFIX)) { try { localStorage.setItem(k, obj[k]); } catch (e) { /* ignore */ } }
+        if (!k.startsWith(PREFIX)) return;
+        const key = k.slice(PREFIX.length);
+        let v; try { v = JSON.parse(obj[k]); } catch (e) { return; }
+        Store.set(key, v);
       });
     }
   };
@@ -85,8 +130,9 @@
       document.documentElement.setAttribute('data-theme', next);
       Store.set('theme', next);
     };
+    mountSyncBtn();
     const f = document.createElement('footer');
-    f.innerHTML = 'Tiến độ được lưu trong trình duyệt (localStorage). Vào <a href="index.html#backup">Lộ trình → Sao lưu</a> để xuất/nhập dữ liệu.';
+    f.innerHTML = 'Tiến độ lưu trong trình duyệt và tự đồng bộ giữa các thiết bị khi đã cài token (<a href="index.html#syncCard">Lộ trình → Đồng bộ</a>). Sao lưu: <a href="index.html#backup">Xuất/nhập dữ liệu</a>.';
     document.body.appendChild(f);
   }
 
@@ -454,16 +500,221 @@
       return syncing;
     }
   };
-  // sync when something changed, or at least every 6 hours to pull changes made on another device
+  /* ---------- Progress sync between devices ----------
+     All progress (SRS cards, scores, wrong answers, what was read/written, plan ticks…) is merged with
+     progress.json in the private repo kirothanh/toeic-progress, using the same token. Each item carries the
+     time it last changed (see stamp above): the newer change wins, removals included. */
+  const PG = { owner: 'kirothanh', repo: 'toeic-progress', path: 'progress.json' };
+  const TOMB_DAYS = 120;
+  let pgTimer = null, pgRunning = null, interacted = false, reloading = false;
+  ['pointerdown', 'keydown'].forEach(ev => window.addEventListener(ev, () => { interacted = true; }, { capture: true, passive: true }));
+
+  // two devices had different values for an item before syncing existed: keep the one with more progress
+  // (on a tie the copy on GitHub wins, so every device ends up with the same value)
+  function moreProgress(a, b) {
+    const n = v => isMap(v) ? ((v.r || 0) + (v.l || 0)) * 1e13 + (v.at || v.t || v.d || 0) : 0;
+    return n(a) > n(b) ? 'l' : 'r';
+  }
+  function mergeKey(lv, rv, lm, rm) {
+    lm = lm || { t: 0, i: {} }; rm = rm || { t: 0, i: {} };
+    const t = Math.max(lm.t || 0, rm.t || 0);
+    if (Array.isArray(lv) || Array.isArray(rv)) {        // history lists: keep the entries of both
+      const out = (lv || []).slice(), seen = new Set(out.map(x => JSON.stringify(x)));
+      (rv || []).forEach(x => { const j = JSON.stringify(x); if (!seen.has(j)) { seen.add(j); out.push(x); } });
+      // same order on every device (entries carry "at"), otherwise devices would keep re-sorting each other
+      const key = x => (isMap(x) && (x.at || x.t)) || 0;
+      out.sort((x, y) => key(x) - key(y) || (stable(x) < stable(y) ? -1 : stable(x) > stable(y) ? 1 : 0));
+      return { v: out, m: { t, i: {} } };
+    }
+    if (isMap(lv) || isMap(rv)) {
+      const L = isMap(lv) ? lv : {}, R = isMap(rv) ? rv : {}, li = lm.i || {}, ri = rm.i || {};
+      const out = {}, mi = {}, cut = Date.now() - TOMB_DAYS * 86400000;
+      new Set([...Object.keys(L), ...Object.keys(R), ...Object.keys(li), ...Object.keys(ri)]).forEach(id => {
+        const lt = li[id] || 0, rt = ri[id] || 0;
+        let side;
+        if (lt !== rt) side = lt > rt ? 'l' : 'r';
+        else if (!(id in R)) side = 'l';
+        else if (!(id in L)) side = 'r';
+        else side = same(L[id], R[id]) ? 'l' : lt ? 'r' : moreProgress(L[id], R[id]);
+        const val = side === 'l' ? L[id] : R[id], tt = Math.max(lt, rt);
+        if (val !== undefined) out[id] = val;
+        if (tt && (val !== undefined || tt > cut)) mi[id] = tt;   // old removals are forgotten after a while
+      });
+      return { v: out, m: { t, i: mi } };
+    }
+    const lt = lm.t || 0, rt = rm.t || 0;
+    return { v: lt > rt ? lv : rv !== undefined ? rv : lv, m: { t, i: {} } };
+  }
+  function localProgress() {
+    const data = {};
+    try {
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (!k || !k.startsWith(PREFIX)) continue;
+        const key = k.slice(PREFIX.length);
+        if (NO_SYNC.has(key)) continue;
+        try { data[key] = JSON.parse(localStorage.getItem(k)); } catch (e) { /* skip */ }
+      }
+    } catch (e) { /* ignore */ }
+    return data;
+  }
+  const b64decode = b64 => { const bin = atob(b64.replace(/\n/g, '')); return new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0))); };
+  const b64encode = text => {
+    const bytes = new TextEncoder().encode(text);
+    let bin = '';
+    for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
+    return btoa(bin);
+  };
+
+  const Progress = {
+    status() { return Store.get('progSync', null); },
+    dirty() { return Store.get('progDirty', false); },
+    sync() {
+      const token = Review.token();
+      if (!token) return Promise.resolve({ skipped: 'no-token' });
+      if (pgRunning) return pgRunning;
+      clearTimeout(pgTimer);
+      setBadge('busy');
+      const api = `https://api.github.com/repos/${PG.owner}/${PG.repo}/contents/${PG.path}`;
+      const headers = { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' };
+      const run = async (attempt) => {
+        const r = await fetch(api + '?ref=main&t=' + Date.now(), { headers, cache: 'no-store' });
+        if (r.status === 401) throw new Error('Token không hợp lệ hoặc đã hết hạn.');
+        if (r.status === 403) throw new Error('Token chưa có quyền với repo toeic-progress (Contents: Read and write).');
+        let remote = { data: {}, meta: {} }, sha;
+        if (r.ok) { const j = await r.json(); sha = j.sha; remote = JSON.parse(b64decode(j.content)); }
+        else if (r.status === 404) {
+          // either the file doesn't exist yet, or the token cannot see the repo: check the repo itself
+          const rr = await fetch(`https://api.github.com/repos/${PG.owner}/${PG.repo}`, { headers, cache: 'no-store' });
+          if (!rr.ok) throw new Error('Token chưa có quyền với repo toeic-progress (Contents: Read and write).');
+        } else throw new Error('GitHub trả lỗi ' + r.status);
+        const ld = localProgress(), lmeta = Meta.load(), rd = remote.data || {}, rmeta = remote.meta || {};
+        const data = {}, meta = {}, changed = [];
+        new Set([...Object.keys(ld), ...Object.keys(rd), ...Object.keys(lmeta).filter(k => !NO_SYNC.has(k)), ...Object.keys(rmeta)]).forEach(k => {
+          if (NO_SYNC.has(k)) return;
+          if (ld[k] === undefined && rd[k] === undefined) return;
+          const res = mergeKey(ld[k], rd[k], lmeta[k], rmeta[k]);
+          data[k] = res.v; meta[k] = res.m;
+          if (!same(ld[k], res.v)) { Store._raw(k, res.v); changed.push(k); }
+        });
+        Meta.save(Object.assign(lmeta, meta));
+        const pushed = !same({ data: rd, meta: rmeta }, { data, meta });
+        if (pushed) {
+          const put = await fetch(api, {
+            method: 'PUT', headers,
+            body: JSON.stringify({ message: 'Sync progress', content: b64encode(JSON.stringify({ v: 1, updated: new Date().toISOString(), device: Review.deviceId(), data, meta })), branch: 'main', sha })
+          });
+          if ((put.status === 409 || put.status === 422) && attempt < 2) return run(attempt + 1);
+          if (!put.ok) throw new Error('Không ghi được lên GitHub (' + put.status + ')');
+        }
+        Store.set('progDirty', false);
+        const st = { at: Date.now(), ok: true, pushed, pulled: changed.length };
+        Store.set('progSync', st);
+        if (changed.length) progressArrived(changed);
+        return st;
+      };
+      pgRunning = run(0).catch(err => {
+        const st = { at: Date.now(), ok: false, err: String(err.message || err) };
+        Store.set('progSync', st);
+        return st;
+      }).finally(() => {
+        pgRunning = null;
+        setBadge();
+        document.dispatchEvent(new Event('progress-synced'));
+        // just paired by QR: confirm once the first sync is done (after the reload, if data came in)
+        if (!reloading && sessionStorage.getItem('toeic800-paired')) {
+          sessionStorage.removeItem('toeic800-paired');
+          const st = Progress.status();
+          toast(st && st.ok ? '✅ Đã ghép thiết bị này: tiến độ đã được đồng bộ với máy kia.' : '⚠️ Đã lưu token nhưng chưa đồng bộ được: ' + (st && st.err || ''));
+        }
+      });
+      return pgRunning;
+    },
+    // review list (public repo, read by the nightly task) + all progress (private repo)
+    syncAll() { return Promise.all([Review.sync(), Progress.sync()]); }
+  };
+  onProgressChange = () => {
+    Store._raw('progDirty', true);
+    setBadge();
+    clearTimeout(pgTimer);
+    if (Review.token()) pgTimer = setTimeout(() => Progress.sync(), 15000);
+  };
+
+  // data from another device arrived: reload the page if the learner hasn't started using it yet
+  function progressArrived() {
+    const last = +sessionStorage.getItem('toeic800-reloaded') || 0;
+    if (!interacted && Date.now() - last > 30000) {   // at most one automatic reload in a row
+      sessionStorage.setItem('toeic800-reloaded', String(Date.now()));
+      reloading = true;
+      location.reload();
+      return;
+    }
+    toast('🔄 Tiến độ vừa được cập nhật từ thiết bị khác.', 'Tải lại', () => location.reload());
+  }
+  function toast(msg, action, fn) {
+    let el = document.getElementById('appToast');
+    if (!el) { el = document.createElement('div'); el.id = 'appToast'; el.className = 'app-toast'; document.body.appendChild(el); }
+    el.innerHTML = `<span>${esc(msg)}</span>${action ? `<button class="btn small">${esc(action)}</button>` : ''}<button class="x" aria-label="Đóng">✕</button>`;
+    if (action) el.querySelector('.btn').onclick = fn;
+    el.querySelector('.x').onclick = () => el.remove();
+    clearTimeout(el._t); el._t = setTimeout(() => el && el.remove(), 12000);
+  }
+
+  // small cloud button in the top bar: sync state, click = sync now
+  function setBadge(state) {
+    const b = document.getElementById('syncBtn');
+    if (!b) return;
+    if (!Review.token()) { b.textContent = '☁️'; b.className = 'theme-btn sync-btn off'; b.title = 'Chưa đồng bộ giữa các thiết bị: bấm để cài'; return; }
+    const st = Progress.status();
+    if (state === 'busy') { b.textContent = '⏳'; b.className = 'theme-btn sync-btn'; b.title = 'Đang đồng bộ…'; return; }
+    if (st && !st.ok) { b.textContent = '⚠️'; b.className = 'theme-btn sync-btn bad'; b.title = 'Lỗi đồng bộ: ' + st.err + ' (bấm để thử lại)'; return; }
+    if (Progress.dirty()) { b.textContent = '☁️'; b.className = 'theme-btn sync-btn wait'; b.title = 'Có thay đổi chưa đồng bộ (bấm để đồng bộ ngay)'; return; }
+    b.textContent = '☁️'; b.className = 'theme-btn sync-btn ok';
+    b.title = st ? 'Đã đồng bộ lúc ' + new Date(st.at).toLocaleTimeString('vi-VN') : 'Bấm để đồng bộ';
+  }
+  function mountSyncBtn() {
+    const theme = document.getElementById('themeBtn');
+    if (!theme || document.getElementById('syncBtn')) return;
+    const b = document.createElement('button');
+    b.id = 'syncBtn';
+    b.onclick = () => { if (!Review.token()) location.href = 'index.html#syncCard'; else Progress.syncAll(); };
+    theme.before(b);
+    setBadge();
+  }
+
+  /* pairing: index.html shows a QR code with index.html#pair=<token>; opening it on the phone saves the token */
+  function takePairing() {
+    const m = location.hash.match(/^#pair=(.+)$/);
+    if (!m) return false;
+    let tok = '';
+    try { tok = decodeURIComponent(m[1]); } catch (e) { /* ignore */ }
+    history.replaceState(null, '', location.pathname + location.search);
+    if (!/^(github_pat_|ghp_)\w+$/.test(tok)) return false;
+    Review.setToken(tok);
+    Store._raw('progDirty', true);
+    sessionStorage.setItem('toeic800-paired', '1');
+    return true;
+  }
+
+  const paired = takePairing();
+  // on open: pull changes from the other device (and push our own); the review list at least every 6 hours
   window.addEventListener('load', () => {
+    if (!Review.token() || navigator.onLine === false) return;
+    Progress.sync();
     const st = Review.status();
-    if (Review.token() && navigator.onLine !== false && (Store.get('reviewDirty', false) || !st || Date.now() - st.at > 6 * 3600000)) Review.sync();
+    if (paired || Store.get('reviewDirty', false) || !st || Date.now() - st.at > 6 * 3600000) Review.sync();
   });
+  let hiddenAt = 0;
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'hidden' && Store.get('reviewDirty', false)) Review.sync();
+    if (!Review.token()) return;
+    if (document.visibilityState === 'hidden') {
+      hiddenAt = Date.now();
+      if (Store.get('reviewDirty', false)) Review.sync();
+      if (Progress.dirty()) Progress.sync();
+    } else if (Date.now() - hiddenAt > 60000 || Progress.dirty()) Progress.sync();   // back after a while: pull
   });
 
-  window.App = { revealActive, Store, renderNav, shuffle, esc, speak, recordResult, renderQuiz, SRS, todayStr, shuffleOptions, Review };
+  window.App = { revealActive, Store, renderNav, shuffle, esc, speak, recordResult, renderQuiz, SRS, todayStr, shuffleOptions, Review, Progress, toast };
   document.addEventListener('DOMContentLoaded', renderNav);
 
   /* ---------- PWA: offline cache + install ---------- */

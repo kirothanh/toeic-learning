@@ -86,8 +86,8 @@
   <div id="plan"></div>
 
   <div class="card" id="syncCard" style="margin-top:24px">
-    <h2>🔁 Đồng bộ từ cần ôn lên GitHub</h2>
-    <p class="small muted">Từ bạn bấm <b>Quên/Khó</b> khi lật thẻ và từ thêm vào SRS từ các bài đọc sẽ được gửi lên repo, để mỗi đêm có <a href="review.html">1 bài đọc ôn lại đúng những từ đó</a>. Cần cài token một lần trên mỗi máy/trình duyệt.</p>
+    <h2>☁️ Đồng bộ giữa máy tính và điện thoại</h2>
+    <p class="small muted">Toàn bộ tiến độ (lịch ôn thẻ SRS, từ đã thêm, điểm Luyện đề, Sổ lỗi sai, bài đã đọc/viết, Ôn tập, tick Lộ trình, chuỗi ngày…) được lưu vào repo riêng tư <code>toeic-progress</code> và tự gộp giữa các thiết bị. Từ bấm <b>Quên/Khó</b> còn được gửi lên repo web để mỗi đêm có <a href="review.html">bài đọc ôn lại đúng những từ đó</a>. Mỗi máy/trình duyệt cài token một lần (điện thoại: quét mã QR).</p>
     <div id="syncBody"></div>
   </div>
 
@@ -210,42 +210,71 @@
       `<div class="card stat"><div class="num">${n}</div><div class="lbl">${l}</div></div>`).join('');
   }
 
-  // GitHub token for syncing the review-word list
+  // GitHub token: syncs all progress (private repo toeic-progress) and the review-word list (this repo)
   function renderSync() {
     const el = document.getElementById('syncBody');
-    const R = App.Review, st = R.status(), n = Object.keys(R.list()).length;
-    const stHtml = st ? (st.ok
-      ? `<span class="badge ok">✔ Đồng bộ lúc ${new Date(st.at).toLocaleString('vi-VN')}</span> <span class="small muted">${st.n} từ trên GitHub</span>`
-      : `<span class="badge bad">✘ Lỗi lúc ${new Date(st.at).toLocaleString('vi-VN')}</span> <span class="small">${esc(st.err)}</span>`) : '';
+    const R = App.Review, P = App.Progress, ps = P.status(), rs = R.status(), n = Object.keys(R.list()).length;
+    const when = t => new Date(t).toLocaleString('vi-VN');
+    const line = (st, label, okText) => !st ? '' : st.ok
+      ? `<div><span class="badge ok">✔ ${label}</span> <span class="small muted">lúc ${when(st.at)}${okText ? ' · ' + okText : ''}</span></div>`
+      : `<div><span class="badge bad">✘ ${label}</span> <span class="small">${esc(st.err)} <span class="muted">(${when(st.at)})</span></span></div>`;
+    const stHtml = line(ps, 'Tiến độ', P.dirty() ? 'có thay đổi đang chờ' : '') + line(rs, 'Từ cần ôn', rs && rs.ok ? `${rs.n} từ` : '');
     if (R.token()) {
-      el.innerHTML = `<p>✔ Đã cài token trên máy này · <b>${n}</b> từ cần ôn trong máy.</p><p>${stHtml}</p>
-        <div class="row"><button class="btn primary" id="syncNow">🔄 Đồng bộ ngay</button><button class="btn bad" id="syncOff">Xóa token</button></div>`;
-      document.getElementById('syncNow').onclick = async e => { e.target.disabled = true; e.target.textContent = 'Đang đồng bộ…'; await R.sync(); renderSync(); };
-      document.getElementById('syncOff').onclick = () => { if (confirm('Xóa token khỏi máy này? Danh sách từ sẽ không được gửi lên nữa.')) { R.setToken(''); renderSync(); } };
+      el.innerHTML = `<p>✔ Đã cài token trên máy này · <b>${n}</b> từ cần ôn.</p>${stHtml}
+        <div class="row" style="margin-top:10px"><button class="btn primary" id="syncNow">🔄 Đồng bộ ngay</button>
+          <button class="btn" id="pairBtn">📱 Ghép điện thoại (mã QR)</button><button class="btn bad" id="syncOff">Xóa token</button></div>
+        <div id="pairBox"></div>`;
+      document.getElementById('syncNow').onclick = async e => { e.target.disabled = true; e.target.textContent = 'Đang đồng bộ…'; await P.syncAll(); renderSync(); };
+      document.getElementById('syncOff').onclick = () => { if (confirm('Xóa token khỏi máy này? Máy này sẽ không đồng bộ nữa.')) { R.setToken(''); renderSync(); } };
+      document.getElementById('pairBtn').onclick = showPairQr;
       return;
     }
-    el.innerHTML = `<ol class="small">
+    el.innerHTML = `<p class="small"><b>Đã có token trên máy tính?</b> Trên máy tính mở Lộ trình → <b>📱 Ghép điện thoại</b> rồi quét mã QR bằng Camera của điện thoại, không cần làm các bước dưới.</p>
+      <ol class="small">
         <li>Mở <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">trang tạo token của GitHub</a> (đăng nhập tài khoản kirothanh).</li>
-        <li><b>Token name</b>: <code>toeic-review</code> · <b>Expiration</b>: chọn 90 ngày hoặc lâu hơn.</li>
-        <li><b>Repository access</b> → <b>Only select repositories</b> → chọn <code>toeic-learning</code>.</li>
+        <li><b>Token name</b>: <code>toeic-sync</code> · <b>Expiration</b>: chọn 90 ngày hoặc lâu hơn.</li>
+        <li><b>Repository access</b> → <b>Only select repositories</b> → chọn <b>cả hai</b> <code>toeic-learning</code> và <code>toeic-progress</code>.</li>
         <li><b>Permissions</b> → <b>Repository permissions</b> → <b>Contents</b> → <b>Read and write</b>. Không cần quyền nào khác.</li>
         <li>Bấm <b>Generate token</b>, copy chuỗi bắt đầu bằng <code>github_pat_</code> rồi dán vào ô dưới.</li></ol>
       <div class="row"><input type="password" id="tokIn" placeholder="github_pat_…" style="flex:1;min-width:220px" autocomplete="off">
         <button class="btn primary" id="tokSave">Lưu & thử đồng bộ</button></div>
-      <p class="small muted" style="margin-top:6px">Token chỉ lưu trong trình duyệt này, không nằm trong file sao lưu và không gửi đi đâu ngoài GitHub. Token chỉ sửa được repo toeic-learning; thu hồi bất cứ lúc nào ở GitHub → Settings → Developer settings.</p>
-      ${stHtml ? `<p>${stHtml}</p>` : ''}`;
+      <p class="small muted" style="margin-top:6px">Token chỉ lưu trong trình duyệt này, không nằm trong file sao lưu và không gửi đi đâu ngoài GitHub. Token chỉ sửa được 2 repo trên; thu hồi bất cứ lúc nào ở GitHub → Settings → Developer settings.</p>
+      ${stHtml}`;
     document.getElementById('tokSave').onclick = async e => {
       const v = document.getElementById('tokIn').value.trim();
       if (!v) return;
       e.target.disabled = true; e.target.textContent = 'Đang thử…';
       R.setToken(v);
-      const res = await R.sync();
+      const [res] = await P.syncAll();
       if (!res.ok) R.setToken('');
       renderSync();
     };
   }
+  // QR code with index.html#pair=<token>: scanning it with the phone's camera opens the site and saves the token
+  function showPairQr() {
+    const box = document.getElementById('pairBox');
+    const draw = () => {
+      const url = location.origin + location.pathname.replace(/[^/]*$/, '') + 'index.html#pair=' + encodeURIComponent(App.Review.token());
+      const qr = qrcode(0, 'L'); qr.addData(url); qr.make();
+      box.innerHTML = `<div class="pair-qr"><img alt="Mã QR ghép thiết bị" src="${qr.createDataURL(6, 2)}">
+        <div class="small"><ol style="margin:0;padding-left:18px">
+          <li>Mở <b>Camera</b> trên iPhone, hướng vào mã này.</li>
+          <li>Bấm vào đường link hiện ra: Safari mở trang web và tự lưu token.</li>
+          <li>Điện thoại tự đồng bộ: tiến độ trên máy này sẽ hiện ở đó sau vài giây.</li></ol>
+          <p class="muted" style="margin-top:8px">⚠️ Mã chứa token, đừng để người khác chụp. Mã tự ẩn sau 2 phút.</p>
+          <button class="btn small" id="pairHide">Ẩn mã</button></div></div>`;
+      document.getElementById('pairHide').onclick = () => { box.innerHTML = ''; };
+      clearTimeout(box._t); box._t = setTimeout(() => { box.innerHTML = ''; }, 120000);
+    };
+    if (window.qrcode) return draw();
+    const sc = document.createElement('script');
+    sc.src = 'assets/vendor/qrcode.js'; sc.onload = draw;
+    sc.onerror = () => { box.innerHTML = '<p class="small bad">Không tải được thư viện mã QR (cần mạng).</p>'; };
+    document.head.appendChild(sc);
+  }
   renderSync();
   document.addEventListener('review-synced', renderSync);
+  document.addEventListener('progress-synced', renderSync);
 
   // install as an app (PWA)
   function renderInstall() {
@@ -294,9 +323,16 @@
     });
   };
   document.getElementById('resetBtn').onclick = () => {
-    if (!confirm('Xóa TOÀN BỘ tiến độ (từ vựng, điểm, lộ trình)? Không thể hoàn tác.')) return;
-    Object.keys(Store.exportAll()).forEach(k => { try { localStorage.removeItem(k); } catch (e) {} });
-    location.reload();
+    const synced = !!App.Review.token();
+    if (!confirm('Xóa TOÀN BỘ tiến độ (từ vựng, điểm, lộ trình)?' + (synced ? ' Việc xóa sẽ được đồng bộ sang cả các thiết bị khác.' : '') + ' Không thể hoàn tác.')) return;
+    // empty every value through Store.set, so the removal is recorded and reaches the other devices too
+    Object.keys(Store.exportAll()).forEach(k => {
+      const key = k.slice('toeic800:'.length), v = Store.get(key, null);
+      if (key === 'deviceId') return;
+      Store.set(key, Array.isArray(v) ? [] : (v && typeof v === 'object') ? {} : null);
+      try { localStorage.removeItem(k); } catch (e) {}
+    });
+    (synced ? App.Progress.sync() : Promise.resolve()).then(() => location.reload());
   };
 
   render();

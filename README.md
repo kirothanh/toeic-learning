@@ -28,11 +28,16 @@ Tiến độ được lưu trong trình duyệt (localStorage). Muốn chuyển 
 | `writing.html` | Lý thuyết TOEIC Writing, 30 câu sắp xếp, 20 câu viết theo từ khóa, 24 câu sửa lỗi, 6 email, 6 essay (có bài mẫu/dàn ý), nhật ký từ vựng, nút **"Copy để nhờ AI chấm"** |
 | `test.html` | Mini Test ngẫu nhiên (P5 + P6 + P7, bấm giờ, ước lượng điểm), Part 5 tốc độ (30 câu / 10 phút), **Sổ lỗi sai** tự động, lịch sử điểm |
 
+## Đồng bộ giữa các thiết bị
+
+Toàn bộ tiến độ (trừ cài đặt giao diện và bộ nhớ tạm tra từ) được gộp với `progress.json` trong repo **riêng tư** `kirothanh/toeic-progress`, bằng cùng token GitHub cài ở trang Lộ trình (token cần Contents: Read and write cho cả `toeic-learning` và `toeic-progress`). Mỗi mục (từng thẻ SRS, từng bài, từng câu sai…) ghi lại thời điểm sửa; khi gộp, bản sửa sau thắng, kể cả việc xóa. Điện thoại ghép bằng mã QR ở trang Lộ trình. Nút ☁️ trên thanh menu cho biết trạng thái và bấm để đồng bộ ngay.
+
 ## Cấu trúc
 
 ```
 assets/style.css   giao diện (hỗ trợ sáng/tối, mobile)
-assets/app.js      lưu trữ, quiz engine, SRS, phát âm
+assets/app.js      lưu trữ + đồng bộ tiến độ, quiz engine, SRS, phát âm
+assets/vendor/qrcode.js  thư viện tạo mã QR (qrcode-generator, MIT) để ghép điện thoại
 data/vocab.js      bộ từ vựng
 data/grammar.js    lý thuyết + bài tập Part 5
 data/reading.js    Part 6, Part 7, chiến thuật

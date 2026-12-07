@@ -25,6 +25,11 @@ window.PRACTICE_INDEX=[
      "Biểu mẫu: Yêu cầu mua ghế công thái học",
      "Quảng cáo + thư: Không gian làm việc chung Harborview"
     ]
+   },
+   {
+    "id": "2026-12-07-4",
+    "part": "C",
+    "n": 10
    }
   ]
  },

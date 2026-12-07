@@ -15,7 +15,8 @@
           ],
           "a": 2,
           "e": "Bổ nghĩa cho động từ “complete” → cần trạng từ; “more + trạng từ” là so sánh hơn → efficiently.",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Phần mềm mới giúp nhân viên hoàn thành báo cáo hiệu quả hơn."
         },
         {
           "q": "Ms. Patel was praised for her ____ to the success of the product launch.",
@@ -27,7 +28,8 @@
           ],
           "a": 2,
           "e": "Sau tính từ sở hữu “her” cần danh từ → contribution (sự đóng góp). Cấu trúc: contribution to something.",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Cô Patel được khen ngợi vì đã đóng góp vào thành công của đợt ra mắt sản phẩm."
         },
         {
           "q": "All visitors must ____ at the front desk before entering the laboratory.",
@@ -39,7 +41,8 @@
           ],
           "a": 0,
           "e": "register at the front desk = đăng ký tại quầy lễ tân. “inform” cần tân ngữ chỉ người, “attend” cần tân ngữ (attend a meeting), “apply” đi với for/to.",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Mọi khách đến thăm phải đăng ký tại quầy lễ tân trước khi vào phòng thí nghiệm."
         },
         {
           "q": "By the time the director arrives, the team ____ the presentation slides.",
@@ -51,7 +54,8 @@
           ],
           "a": 2,
           "e": "“By the time + hiện tại đơn” → mệnh đề chính dùng tương lai hoàn thành: will have finished (sẽ xong trước lúc đó).",
-          "topic": "verb"
+          "topic": "verb",
+          "vi": "Đến lúc giám đốc tới, nhóm sẽ đã làm xong các trang trình chiếu."
         },
         {
           "q": "The conference room is unavailable ____ 2 P.M. and 4 P.M. on Friday.",
@@ -63,7 +67,8 @@
           ],
           "a": 1,
           "e": "Cấu trúc between … and … (giữa hai mốc). “from” phải đi với “to”.",
-          "topic": "preposition"
+          "topic": "preposition",
+          "vi": "Phòng họp không thể sử dụng từ 2 giờ đến 4 giờ chiều thứ Sáu."
         },
         {
           "q": "____ the weather was poor, the outdoor concert went ahead as planned.",
@@ -75,7 +80,8 @@
           ],
           "a": 1,
           "e": "Sau chỗ trống là mệnh đề và hai vế trái ngược → Although. “Despite” + danh từ/V-ing; “However” không nối hai mệnh đề trong một câu như thế này.",
-          "topic": "conjunction"
+          "topic": "conjunction",
+          "vi": "Mặc dù thời tiết xấu, buổi hòa nhạc ngoài trời vẫn diễn ra như kế hoạch."
         },
         {
           "q": "The hotel's rooftop restaurant offers ____ views of the harbor.",
@@ -87,7 +93,8 @@
           ],
           "a": 2,
           "e": "Đứng trước danh từ “views” cần tính từ → impressive (ấn tượng).",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Nhà hàng trên sân thượng của khách sạn có tầm nhìn ấn tượng ra bến cảng."
         },
         {
           "q": "Please ____ the attached form and return it to Human Resources by Friday.",
@@ -99,7 +106,8 @@
           ],
           "a": 3,
           "e": "complete a form = điền (đầy đủ) mẫu đơn. comply with (tuân thủ), consist of (bao gồm), conduct a survey (tiến hành khảo sát).",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Vui lòng điền vào mẫu đơn đính kèm và gửi lại cho phòng Nhân sự trước thứ Sáu."
         },
         {
           "q": "Mr. Chen asked the interns to check the figures ____ before submitting the report.",
@@ -111,7 +119,8 @@
           ],
           "a": 3,
           "e": "Nhấn mạnh chính các thực tập sinh tự kiểm tra → đại từ phản thân themselves.",
-          "topic": "pronoun"
+          "topic": "pronoun",
+          "vi": "Ông Chen yêu cầu các thực tập sinh tự kiểm tra số liệu trước khi nộp báo cáo."
         },
         {
           "q": "Customer satisfaction has increased ____ since the company extended its opening hours.",
@@ -123,7 +132,8 @@
           ],
           "a": 2,
           "e": "Bổ nghĩa cho động từ “has increased” → trạng từ significantly (đáng kể).",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Mức độ hài lòng của khách hàng đã tăng đáng kể kể từ khi công ty kéo dài giờ mở cửa."
         },
         {
           "q": "The marketing team is confident that the new campaign will ____ younger customers.",
@@ -135,7 +145,8 @@
           ],
           "a": 3,
           "e": "attract + tân ngữ = thu hút. “appeal” phải có “to” (appeal to), “consist of”, “result in” → thiếu giới từ.",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Nhóm marketing tin rằng chiến dịch mới sẽ thu hút khách hàng trẻ hơn."
         },
         {
           "q": "The quarterly sales report ____ to all department heads yesterday afternoon.",
@@ -147,7 +158,8 @@
           ],
           "a": 1,
           "e": "Báo cáo “được gửi” → bị động; có “yesterday” → quá khứ đơn bị động was sent.",
-          "topic": "verb"
+          "topic": "verb",
+          "vi": "Báo cáo doanh số quý đã được gửi tới tất cả trưởng phòng vào chiều hôm qua."
         },
         {
           "q": "Employees ____ wish to attend the training session should sign up by Wednesday.",
@@ -159,7 +171,8 @@
           ],
           "a": 0,
           "e": "Thay cho danh từ chỉ người và làm chủ ngữ của “wish” → who. “whom” làm tân ngữ, “whose” + danh từ.",
-          "topic": "relative"
+          "topic": "relative",
+          "vi": "Nhân viên nào muốn tham gia buổi đào tạo nên đăng ký trước thứ Tư."
         },
         {
           "q": "The ____ of the new branch office has been postponed until next spring.",
@@ -171,7 +184,8 @@
           ],
           "a": 2,
           "e": "Sau “The” và trước “of” cần danh từ → opening (lễ/việc khai trương).",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Việc khai trương văn phòng chi nhánh mới đã bị hoãn đến mùa xuân năm sau."
         },
         {
           "q": "Applications must be submitted ____ the end of the month.",
@@ -183,7 +197,8 @@
           ],
           "a": 3,
           "e": "Hạn chót “trước/chậm nhất là” → by. “until” dùng cho hành động kéo dài liên tục đến một mốc.",
-          "topic": "preposition"
+          "topic": "preposition",
+          "vi": "Hồ sơ phải được nộp chậm nhất vào cuối tháng."
         },
         {
           "q": "The restaurant has received ____ reviews from food critics since it opened in May.",
@@ -195,7 +210,8 @@
           ],
           "a": 0,
           "e": "favorable reviews = những đánh giá tích cực. accurate (chính xác), eager (háo hức), convenient (tiện lợi) không hợp nghĩa.",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Nhà hàng đã nhận được nhiều đánh giá tích cực từ các nhà phê bình ẩm thực kể từ khi mở cửa vào tháng Năm."
         },
         {
           "q": "Please call the help desk ____ you have any trouble logging in to the system.",
@@ -207,7 +223,8 @@
           ],
           "a": 0,
           "e": "“Nếu gặp trục trặc thì hãy gọi” → if. unless = trừ khi; so that = để mà; whereas = trong khi (đối lập).",
-          "topic": "conjunction"
+          "topic": "conjunction",
+          "vi": "Vui lòng gọi bộ phận hỗ trợ nếu bạn gặp khó khăn khi đăng nhập vào hệ thống."
         },
         {
           "q": "Mr. Alvarez is ____ for organizing the annual company picnic.",
@@ -219,7 +236,8 @@
           ],
           "a": 1,
           "e": "Sau “is” cần tính từ; be responsible for = chịu trách nhiệm về.",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Ông Alvarez chịu trách nhiệm tổ chức buổi dã ngoại thường niên của công ty."
         },
         {
           "q": "Ms. Kim ____ for the company for over ten years before she started her own business.",
@@ -231,7 +249,8 @@
           ],
           "a": 2,
           "e": "Hành động xảy ra (và kéo dài) trước một hành động khác trong quá khứ (started) → quá khứ hoàn thành had worked.",
-          "topic": "verb"
+          "topic": "verb",
+          "vi": "Cô Kim đã làm việc cho công ty hơn mười năm trước khi tự mở doanh nghiệp riêng."
         },
         {
           "q": "Ms. Torres will ____ the meeting in the director's absence.",
@@ -243,7 +262,8 @@
           ],
           "a": 3,
           "e": "chair a meeting = chủ trì cuộc họp. “take place” là nội động từ (không có tân ngữ); “sit”, “lead up” không đúng nghĩa.",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Cô Torres sẽ chủ trì cuộc họp khi giám đốc vắng mặt."
         },
         {
           "q": "This year's sales figures are ____ than last year's, thanks to the new online store.",
@@ -255,7 +275,8 @@
           ],
           "a": 1,
           "e": "Có “than” → so sánh hơn higher.",
-          "topic": "comparison"
+          "topic": "comparison",
+          "vi": "Doanh số năm nay cao hơn năm ngoái nhờ cửa hàng trực tuyến mới."
         },
         {
           "q": "The training manual explains the safety procedures ____ and clearly.",
@@ -267,7 +288,8 @@
           ],
           "a": 1,
           "e": "Song song với trạng từ “clearly”, cùng bổ nghĩa cho “explains” → trạng từ simply.",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Sổ tay đào tạo giải thích các quy trình an toàn một cách đơn giản và rõ ràng."
         },
         {
           "q": "The keynote speech will be delivered by Dr. Hassan, a leading expert ____ renewable energy.",
@@ -279,7 +301,8 @@
           ],
           "a": 0,
           "e": "an expert on/in a subject = chuyên gia về lĩnh vực nào đó; trong 4 lựa chọn chỉ có “on” đúng.",
-          "topic": "preposition"
+          "topic": "preposition",
+          "vi": "Bài phát biểu chính sẽ do Tiến sĩ Hassan, một chuyên gia hàng đầu về năng lượng tái tạo, trình bày."
         },
         {
           "q": "Our technicians are available ____ the clock to assist with urgent repairs.",
@@ -291,7 +314,8 @@
           ],
           "a": 0,
           "e": "around the clock = suốt ngày đêm, 24/7 (cụm cố định).",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Các kỹ thuật viên của chúng tôi sẵn sàng hỗ trợ sửa chữa khẩn cấp suốt ngày đêm."
         },
         {
           "q": "The manager suggested ____ the product launch until the design issues were resolved.",
@@ -303,7 +327,8 @@
           ],
           "a": 2,
           "e": "suggest + V-ing → postponing. (Không dùng suggest to V.)",
-          "topic": "verbform"
+          "topic": "verbform",
+          "vi": "Quản lý đề nghị hoãn việc ra mắt sản phẩm cho đến khi các vấn đề về thiết kế được giải quyết."
         },
         {
           "q": "The package was sent by express mail ____ it would arrive before the weekend.",
@@ -315,7 +340,8 @@
           ],
           "a": 0,
           "e": "Chỉ mục đích “để mà” → so that (thường đi với would/could).",
-          "topic": "conjunction"
+          "topic": "conjunction",
+          "vi": "Gói hàng được gửi bằng thư chuyển phát nhanh để nó đến nơi trước cuối tuần."
         },
         {
           "q": "Due to the ____ of several key staff members, the meeting was rescheduled.",
@@ -327,7 +353,8 @@
           ],
           "a": 1,
           "e": "Sau “the” và trước “of” cần danh từ → absence (sự vắng mặt).",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Do một số nhân viên chủ chốt vắng mặt, cuộc họp đã được dời lịch."
         },
         {
           "q": "The new parking policy ____ effect on the first of next month.",
@@ -339,7 +366,8 @@
           ],
           "a": 1,
           "e": "Mốc thời gian tương lai (next month) và chủ ngữ số ít → will take. take effect = có hiệu lực.",
-          "topic": "verb"
+          "topic": "verb",
+          "vi": "Chính sách đỗ xe mới sẽ có hiệu lực từ ngày mùng một tháng sau."
         },
         {
           "q": "Ms. Nguyen was ____ to the position of regional sales manager last week.",
@@ -351,7 +379,8 @@
           ],
           "a": 3,
           "e": "be promoted to + chức vụ = được thăng chức lên.",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Cô Nguyen đã được thăng chức lên vị trí quản lý kinh doanh khu vực vào tuần trước."
         },
         {
           "q": "Please keep your receipt as ____ of purchase in case you need to return the item.",
@@ -363,7 +392,8 @@
           ],
           "a": 3,
           "e": "proof of purchase = bằng chứng mua hàng (cụm cố định trên hóa đơn, chính sách đổi trả).",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Vui lòng giữ lại hóa đơn làm bằng chứng mua hàng phòng khi bạn cần trả lại sản phẩm."
         }
       ]
     },

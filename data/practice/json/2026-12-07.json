@@ -15,7 +15,8 @@
           ],
           "a": 3,
           "topic": "wordform",
-          "e": "Sau sở hữu cách “hotel's” cần danh từ; commitment to + N = sự cam kết với. committed là tính từ, committing là V-ing."
+          "e": "Sau sở hữu cách “hotel's” cần danh từ; commitment to + N = sự cam kết với. committed là tính từ, committing là V-ing.",
+          "vi": "Cam kết của khách sạn đối với sự phát triển bền vững đã giúp nó giành được nhiều giải thưởng về môi trường."
         },
         {
           "q": "The warranty is ____ if the device is repaired by an unauthorized technician.",
@@ -27,7 +28,8 @@
           ],
           "a": 0,
           "topic": "vocabulary",
-          "e": "void = vô hiệu, mất hiệu lực: a warranty is void if... Empty/blank/vacant không đi với warranty."
+          "e": "void = vô hiệu, mất hiệu lực: a warranty is void if... Empty/blank/vacant không đi với warranty.",
+          "vi": "Chế độ bảo hành sẽ mất hiệu lực nếu thiết bị được sửa bởi kỹ thuật viên không được ủy quyền."
         },
         {
           "q": "The new software allows accountants to process payroll more ____ than before.",
@@ -39,7 +41,8 @@
           ],
           "a": 2,
           "topic": "wordform",
-          "e": "Cần trạng từ bổ nghĩa cho động từ process (sau more) → efficiently. efficient là tính từ."
+          "e": "Cần trạng từ bổ nghĩa cho động từ process (sau more) → efficiently. efficient là tính từ.",
+          "vi": "Phần mềm mới giúp kế toán xử lý bảng lương hiệu quả hơn trước."
         },
         {
           "q": "The shipment of laptops ____ at our warehouse before noon tomorrow.",
@@ -51,7 +54,8 @@
           ],
           "a": 1,
           "topic": "verb",
-          "e": "Có “tomorrow” → tương lai: will arrive. Chủ ngữ số ít nên “arrive” sai; “arrived” là quá khứ; “arriving” không đủ động từ chính."
+          "e": "Có “tomorrow” → tương lai: will arrive. Chủ ngữ số ít nên “arrive” sai; “arrived” là quá khứ; “arriving” không đủ động từ chính.",
+          "vi": "Lô máy tính xách tay sẽ đến kho của chúng tôi trước trưa mai."
         },
         {
           "q": "The conference room is available for reservation ____ 9 A.M. and 5 P.M. on weekdays.",
@@ -63,7 +67,8 @@
           ],
           "a": 1,
           "topic": "preposition",
-          "e": "between A and B = giữa A và B (hai mốc giờ). among dùng với 3 đối tượng trở lên; until/beside không đi với cấu trúc “… and …”."
+          "e": "between A and B = giữa A và B (hai mốc giờ). among dùng với 3 đối tượng trở lên; until/beside không đi với cấu trúc “… and …”.",
+          "vi": "Phòng hội nghị có thể đặt trước từ 9 giờ sáng đến 5 giờ chiều các ngày trong tuần."
         },
         {
           "q": "____ the registration deadline has passed, we will still accept applications submitted by Friday.",
@@ -75,7 +80,8 @@
           ],
           "a": 3,
           "topic": "conjunction",
-          "e": "Hai vế đối lập (hết hạn nhưng vẫn nhận) → Although. Because/Once chỉ nguyên nhân/thời điểm, Unless = trừ khi, đều phi logic."
+          "e": "Hai vế đối lập (hết hạn nhưng vẫn nhận) → Although. Because/Once chỉ nguyên nhân/thời điểm, Unless = trừ khi, đều phi logic.",
+          "vi": "Mặc dù đã quá hạn đăng ký, chúng tôi vẫn nhận hồ sơ nộp trước thứ Sáu."
         },
         {
           "q": "The company offers a generous ____ package, including health insurance and paid leave.",
@@ -87,7 +93,8 @@
           ],
           "a": 0,
           "topic": "vocabulary",
-          "e": "compensation package = gói đãi ngộ/lương thưởng, cụm cố định. Các từ còn lại không tạo collocation với package."
+          "e": "compensation package = gói đãi ngộ/lương thưởng, cụm cố định. Các từ còn lại không tạo collocation với package.",
+          "vi": "Công ty đưa ra gói đãi ngộ hậu hĩnh, bao gồm bảo hiểm y tế và nghỉ phép có lương."
         },
         {
           "q": "Ms. Tanaka is a highly ____ negotiator who has closed deals in over twenty countries.",
@@ -99,7 +106,8 @@
           ],
           "a": 2,
           "topic": "wordform",
-          "e": "Trước danh từ negotiator, sau trạng từ highly cần tính từ → skilled (lành nghề). skillfully là trạng từ nên sai vị trí."
+          "e": "Trước danh từ negotiator, sau trạng từ highly cần tính từ → skilled (lành nghề). skillfully là trạng từ nên sai vị trí.",
+          "vi": "Cô Tanaka là một nhà đàm phán rất giỏi, đã chốt được hợp đồng ở hơn hai mươi quốc gia."
         },
         {
           "q": "Mr. Park was ____ for his outstanding contribution to the Marketing Department.",
@@ -111,7 +119,8 @@
           ],
           "a": 2,
           "topic": "vocabulary",
-          "e": "be recognized for = được ghi nhận vì (thành tích). replaced/reduced/relocated không đi với giới từ for trong nghĩa này."
+          "e": "be recognized for = được ghi nhận vì (thành tích). replaced/reduced/relocated không đi với giới từ for trong nghĩa này.",
+          "vi": "Ông Park được ghi nhận vì những đóng góp xuất sắc cho phòng Marketing."
         },
         {
           "q": "All new employees ____ to attend the orientation session on their first day.",
@@ -123,7 +132,8 @@
           ],
           "a": 3,
           "topic": "verb",
-          "e": "require someone to V ở dạng bị động: are required to attend. “require” chủ động thiếu tân ngữ; “have required” cũng chủ động."
+          "e": "require someone to V ở dạng bị động: are required to attend. “require” chủ động thiếu tân ngữ; “have required” cũng chủ động.",
+          "vi": "Tất cả nhân viên mới phải tham dự buổi định hướng vào ngày làm việc đầu tiên."
         },
         {
           "q": "Ms. Evans reviewed the budget proposal ____ before submitting it to the board.",
@@ -135,7 +145,8 @@
           ],
           "a": 0,
           "topic": "pronoun",
-          "e": "Đại từ phản thân herself nhấn mạnh chủ ngữ tự làm (tự mình xem lại). she/her/hers không đứng được ở vị trí này."
+          "e": "Đại từ phản thân herself nhấn mạnh chủ ngữ tự làm (tự mình xem lại). she/her/hers không đứng được ở vị trí này.",
+          "vi": "Cô Evans tự mình xem lại bản đề xuất ngân sách trước khi trình lên hội đồng quản trị."
         },
         {
           "q": "Regular ____ of the production equipment helps prevent costly breakdowns.",
@@ -147,7 +158,8 @@
           ],
           "a": 1,
           "topic": "wordform",
-          "e": "Sau tính từ Regular cần danh từ: maintenance (việc bảo trì). Các dạng còn lại là động từ/tính từ."
+          "e": "Sau tính từ Regular cần danh từ: maintenance (việc bảo trì). Các dạng còn lại là động từ/tính từ.",
+          "vi": "Bảo trì định kỳ thiết bị sản xuất giúp tránh những sự cố hỏng hóc tốn kém."
         },
         {
           "q": "The factory operates at full ____ during the holiday season.",
@@ -159,7 +171,8 @@
           ],
           "a": 3,
           "topic": "vocabulary",
-          "e": "at full capacity = hết công suất, collocation chuẩn. ability = khả năng (người), quantity = số lượng, không đi với operate at full."
+          "e": "at full capacity = hết công suất, collocation chuẩn. ability = khả năng (người), quantity = số lượng, không đi với operate at full.",
+          "vi": "Nhà máy hoạt động hết công suất trong mùa lễ."
         },
         {
           "q": "The board decided ____ the headquarters to a larger building next year.",
@@ -171,7 +184,8 @@
           ],
           "a": 2,
           "topic": "verbform",
-          "e": "decide + to V → to relocate. Không dùng V-ing hay bare infinitive sau decide."
+          "e": "decide + to V → to relocate. Không dùng V-ing hay bare infinitive sau decide.",
+          "vi": "Hội đồng quản trị quyết định chuyển trụ sở sang một tòa nhà lớn hơn vào năm tới."
         },
         {
           "q": "Of all the candidates, Mr. Reyes has the ____ experience in international sales.",
@@ -183,7 +197,8 @@
           ],
           "a": 0,
           "topic": "comparison",
-          "e": "“Of all the candidates” → so sánh nhất: the most experience. more dùng khi so sánh hai đối tượng; mostly là trạng từ."
+          "e": "“Of all the candidates” → so sánh nhất: the most experience. more dùng khi so sánh hai đối tượng; mostly là trạng từ.",
+          "vi": "Trong tất cả ứng viên, ông Reyes có nhiều kinh nghiệm nhất về kinh doanh quốc tế."
         },
         {
           "q": "The designer ____ proposal was selected will lead the renovation project.",
@@ -195,7 +210,8 @@
           ],
           "a": 3,
           "topic": "relative",
-          "e": "Sau chỗ trống là danh từ proposal thuộc về designer → đại từ sở hữu whose."
+          "e": "Sau chỗ trống là danh từ proposal thuộc về designer → đại từ sở hữu whose.",
+          "vi": "Nhà thiết kế có bản đề xuất được chọn sẽ phụ trách dự án cải tạo."
         },
         {
           "q": "Each ____ must submit two letters of recommendation along with a résumé.",
@@ -207,7 +223,8 @@
           ],
           "a": 1,
           "topic": "wordform",
-          "e": "Sau Each cần danh từ chỉ người làm chủ ngữ của must submit → applicant (ứng viên). application là “đơn”, không thể tự nộp."
+          "e": "Sau Each cần danh từ chỉ người làm chủ ngữ của must submit → applicant (ứng viên). application là “đơn”, không thể tự nộp.",
+          "vi": "Mỗi ứng viên phải nộp hai thư giới thiệu kèm theo sơ yếu lý lịch."
         },
         {
           "q": "The hotel offers a ____ shuttle service to the airport every thirty minutes.",
@@ -219,7 +236,8 @@
           ],
           "a": 2,
           "topic": "vocabulary",
-          "e": "complimentary = miễn phí (tặng kèm). complementary = bổ trợ, compliant = tuân thủ, complicated = phức tạp."
+          "e": "complimentary = miễn phí (tặng kèm). complementary = bổ trợ, compliant = tuân thủ, complicated = phức tạp.",
+          "vi": "Khách sạn có dịch vụ xe đưa đón miễn phí ra sân bay cứ ba mươi phút một chuyến."
         },
         {
           "q": "By the time the auditors arrived, the finance team ____ all the records.",
@@ -231,7 +249,8 @@
           ],
           "a": 0,
           "topic": "verb",
-          "e": "“By the time + quá khứ đơn” → hành động xảy ra trước dùng quá khứ hoàn thành: had organized."
+          "e": "“By the time + quá khứ đơn” → hành động xảy ra trước dùng quá khứ hoàn thành: had organized.",
+          "vi": "Đến lúc kiểm toán viên tới, nhóm tài chính đã sắp xếp xong toàn bộ hồ sơ."
         },
         {
           "q": "Mr. Dunn has been responsible ____ the company's overseas accounts since 2019.",
@@ -243,7 +262,8 @@
           ],
           "a": 1,
           "topic": "preposition",
-          "e": "be responsible for + N = chịu trách nhiệm về. Các giới từ khác không đi với responsible trong nghĩa này."
+          "e": "be responsible for + N = chịu trách nhiệm về. Các giới từ khác không đi với responsible trong nghĩa này.",
+          "vi": "Ông Dunn phụ trách các tài khoản nước ngoài của công ty từ năm 2019."
         },
         {
           "q": "Passengers must show their passports, ____ they will not be allowed to board.",
@@ -255,7 +275,8 @@
           ],
           "a": 3,
           "topic": "conjunction",
-          "e": "“or” mang nghĩa nếu không thì: phải xuất trình hộ chiếu, nếu không sẽ không được lên máy bay. but/so/yet không hợp logic."
+          "e": "“or” mang nghĩa nếu không thì: phải xuất trình hộ chiếu, nếu không sẽ không được lên máy bay. but/so/yet không hợp logic.",
+          "vi": "Hành khách phải xuất trình hộ chiếu, nếu không sẽ không được lên máy bay."
         },
         {
           "q": "The contract will ____ automatically unless either party gives written notice.",
@@ -267,7 +288,8 @@
           ],
           "a": 0,
           "topic": "vocabulary",
-          "e": "renew a contract = gia hạn hợp đồng. resume/repeat/return không đi với contract trong nghĩa này."
+          "e": "renew a contract = gia hạn hợp đồng. resume/repeat/return không đi với contract trong nghĩa này.",
+          "vi": "Hợp đồng sẽ tự động gia hạn trừ khi một trong hai bên gửi thông báo bằng văn bản."
         },
         {
           "q": "The ____ of the new shopping center is expected to boost local employment.",
@@ -279,7 +301,8 @@
           ],
           "a": 2,
           "topic": "wordform",
-          "e": "Sau “The” và trước “of” cần danh từ → construction (việc xây dựng). constructive là tính từ."
+          "e": "Sau “The” và trước “of” cần danh từ → construction (việc xây dựng). constructive là tính từ.",
+          "vi": "Việc xây dựng trung tâm mua sắm mới được kỳ vọng sẽ thúc đẩy việc làm tại địa phương."
         },
         {
           "q": "Ms. Alvarez ____ the quarterly report to the director every Monday morning.",
@@ -291,7 +314,8 @@
           ],
           "a": 3,
           "topic": "verb",
-          "e": "Chủ ngữ số ít ngôi thứ ba + thói quen “every Monday” → hiện tại đơn: sends."
+          "e": "Chủ ngữ số ít ngôi thứ ba + thói quen “every Monday” → hiện tại đơn: sends.",
+          "vi": "Cô Alvarez gửi báo cáo quý cho giám đốc vào mỗi sáng thứ Hai."
         },
         {
           "q": "Because of the heavy snow, the outdoor concert has been ____ until next Saturday.",
@@ -303,7 +327,8 @@
           ],
           "a": 1,
           "topic": "vocabulary",
-          "e": "postpone until = hoãn đến. prevent/prohibit = ngăn cấm, preserve = bảo tồn, đều không hợp với until next Saturday."
+          "e": "postpone until = hoãn đến. prevent/prohibit = ngăn cấm, preserve = bảo tồn, đều không hợp với until next Saturday.",
+          "vi": "Vì tuyết rơi dày, buổi hòa nhạc ngoài trời đã bị hoãn đến thứ Bảy tuần sau."
         },
         {
           "q": "The warehouse manager asked staff to handle fragile items ____.",
@@ -315,7 +340,8 @@
           ],
           "a": 2,
           "topic": "wordform",
-          "e": "Cần trạng từ bổ nghĩa cho động từ handle → carefully. careful là tính từ."
+          "e": "Cần trạng từ bổ nghĩa cho động từ handle → carefully. careful là tính từ.",
+          "vi": "Quản lý kho yêu cầu nhân viên xử lý các món hàng dễ vỡ một cách cẩn thận."
         },
         {
           "q": "Applicants should have ____ knowledge of spreadsheet software.",
@@ -327,7 +353,8 @@
           ],
           "a": 0,
           "topic": "vocabulary",
-          "e": "extensive knowledge = kiến thức sâu rộng, collocation thường gặp. expensive = đắt, expired = hết hạn, expected = được mong đợi."
+          "e": "extensive knowledge = kiến thức sâu rộng, collocation thường gặp. expensive = đắt, expired = hết hạn, expected = được mong đợi.",
+          "vi": "Ứng viên cần có kiến thức sâu rộng về phần mềm bảng tính."
         },
         {
           "q": "The new policy ____ in January to reduce overtime costs.",
@@ -339,7 +366,8 @@
           ],
           "a": 1,
           "topic": "verb",
-          "e": "Chính sách được áp dụng (bị động, có mốc January) → was introduced. Các dạng còn lại không tạo thành động từ chính hợp lệ."
+          "e": "Chính sách được áp dụng (bị động, có mốc January) → was introduced. Các dạng còn lại không tạo thành động từ chính hợp lệ.",
+          "vi": "Chính sách mới được áp dụng từ tháng Một nhằm giảm chi phí làm thêm giờ."
         },
         {
           "q": "The workshop was informative; ____, several participants thought it was too long.",
@@ -351,7 +379,8 @@
           ],
           "a": 0,
           "topic": "conjunction",
-          "e": "Hai vế tương phản (bổ ích nhưng quá dài) → however. moreover = hơn nữa, therefore = vì vậy, instead = thay vào đó."
+          "e": "Hai vế tương phản (bổ ích nhưng quá dài) → however. moreover = hơn nữa, therefore = vì vậy, instead = thay vào đó.",
+          "vi": "Buổi hội thảo rất bổ ích; tuy nhiên, một số người tham dự thấy nó quá dài."
         },
         {
           "q": "Please submit your expense report ____ e-mail no later than Friday.",
@@ -363,7 +392,8 @@
           ],
           "a": 2,
           "topic": "preposition",
-          "e": "by e-mail = qua e-mail (phương tiện). with/on/in không tạo cụm này."
+          "e": "by e-mail = qua e-mail (phương tiện). with/on/in không tạo cụm này.",
+          "vi": "Vui lòng nộp báo cáo chi phí qua e-mail chậm nhất là thứ Sáu."
         }
       ]
     },
@@ -687,6 +717,152 @@
               "e": "credited toward the higher price = khoản đã trả được trừ/áp vào giá cao hơn → applied."
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-4",
+      "part": "C",
+      "questions": [
+        {
+          "q": "Our sales team managed to ____ a new contract with a major hotel chain.",
+          "o": [
+            "reach",
+            "gather",
+            "secure",
+            "perform"
+          ],
+          "a": 2,
+          "colloc": "secure a contract",
+          "cvi": "giành được / ký được hợp đồng",
+          "e": "secure a contract = giành được hợp đồng (sau nhiều nỗ lực). Reach đi với agreement/target, gather đi với information, perform đi với a task: không đi với contract.",
+          "vi": "Đội kinh doanh của chúng tôi đã giành được hợp đồng mới với một chuỗi khách sạn lớn."
+        },
+        {
+          "q": "Please ____ attention to the safety instructions posted near each machine.",
+          "o": [
+            "pay",
+            "put",
+            "hold",
+            "keep"
+          ],
+          "a": 0,
+          "colloc": "pay attention to",
+          "cvi": "chú ý đến",
+          "e": "pay attention to + N = chú ý đến. Tiếng Anh không nói put/hold/keep attention to (chỉ có keep somebody's attention = giữ sự chú ý của ai).",
+          "vi": "Vui lòng chú ý đến các hướng dẫn an toàn dán gần mỗi máy."
+        },
+        {
+          "q": "The CEO will ____ a speech at the opening ceremony of the new factory.",
+          "o": [
+            "tell",
+            "deliver",
+            "speak",
+            "say"
+          ],
+          "a": 1,
+          "colloc": "deliver a speech",
+          "cvi": "đọc / trình bày bài phát biểu",
+          "e": "deliver a speech (hoặc give/make a speech) = phát biểu. Tell đi với a story/the truth, say không có tân ngữ là speech, speak là nội động từ (speak at an event).",
+          "vi": "Giám đốc điều hành sẽ phát biểu tại lễ khánh thành nhà máy mới."
+        },
+        {
+          "q": "We apologize for any inconvenience this delay may ____.",
+          "o": [
+            "make",
+            "do",
+            "take",
+            "cause"
+          ],
+          "a": 3,
+          "colloc": "cause inconvenience",
+          "cvi": "gây ra sự bất tiện",
+          "e": "cause (any) inconvenience = gây bất tiện, câu xin lỗi rất hay gặp trong thông báo TOEIC. Không nói make/do/take inconvenience.",
+          "vi": "Chúng tôi xin lỗi vì bất kỳ sự bất tiện nào mà sự chậm trễ này có thể gây ra."
+        },
+        {
+          "q": "The company has a ____ reputation for reliable customer service.",
+          "o": [
+            "solid",
+            "hard",
+            "thick",
+            "dense"
+          ],
+          "a": 0,
+          "colloc": "solid reputation",
+          "cvi": "danh tiếng vững chắc",
+          "e": "a solid (= strong, excellent) reputation for something = danh tiếng vững chắc về điều gì. Hard, thick, dense nói về độ cứng/độ dày của vật, không đi với reputation.",
+          "vi": "Công ty có danh tiếng vững chắc về dịch vụ khách hàng đáng tin cậy."
+        },
+        {
+          "q": "All prices listed in the catalog are subject ____ change without prior notice.",
+          "o": [
+            "for",
+            "with",
+            "to",
+            "on"
+          ],
+          "a": 2,
+          "colloc": "subject to change",
+          "cvi": "có thể thay đổi",
+          "e": "be subject to + N = có thể bị/phải chịu (subject to change, subject to approval). Giới từ luôn là to; for/with/on sai.",
+          "vi": "Mọi giá niêm yết trong catalog có thể thay đổi mà không cần báo trước."
+        },
+        {
+          "q": "Staff members who wish to take part ____ the charity run should contact Ms. Ruiz.",
+          "o": [
+            "on",
+            "in",
+            "at",
+            "for"
+          ],
+          "a": 1,
+          "colloc": "take part in",
+          "cvi": "tham gia",
+          "e": "take part in = participate in = tham gia vào. Đừng nhầm với join (không có giới từ) hay attend (không có giới từ).",
+          "vi": "Nhân viên nào muốn tham gia cuộc chạy từ thiện nên liên hệ với cô Ruiz."
+        },
+        {
+          "q": "The new laptop model is ____ recommended by technology reviewers.",
+          "o": [
+            "deeply",
+            "heavily",
+            "tightly",
+            "highly"
+          ],
+          "a": 3,
+          "colloc": "highly recommended",
+          "cvi": "rất được khuyên dùng / đánh giá cao",
+          "e": "highly recommended = rất được khuyến nghị. Deeply đi với cảm xúc (deeply grateful), heavily đi với lượng (heavily dependent), tightly đi với kiểm soát (tightly controlled).",
+          "vi": "Mẫu máy tính xách tay mới rất được các nhà đánh giá công nghệ khuyên dùng."
+        },
+        {
+          "q": "Our consultants will help you ____ the most of your marketing budget.",
+          "o": [
+            "make",
+            "do",
+            "take",
+            "get"
+          ],
+          "a": 0,
+          "colloc": "make the most of",
+          "cvi": "tận dụng tối đa",
+          "e": "make the most of something = tận dụng tối đa. Đây là cụm cố định, không thay make bằng do/take/get.",
+          "vi": "Các chuyên viên tư vấn của chúng tôi sẽ giúp bạn tận dụng tối đa ngân sách marketing."
+        },
+        {
+          "q": "The two companies finally ____ an agreement after months of negotiations.",
+          "o": [
+            "arrived",
+            "approached",
+            "reached",
+            "attended"
+          ],
+          "a": 2,
+          "colloc": "reach an agreement",
+          "cvi": "đạt được thỏa thuận",
+          "e": "reach an agreement = đạt được thỏa thuận (cũng nói come to an agreement). Arrive cần at, approach = tiến lại gần, attend = tham dự: không đi với agreement.",
+          "vi": "Hai công ty cuối cùng đã đạt được thỏa thuận sau nhiều tháng đàm phán."
         }
       ]
     }

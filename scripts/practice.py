@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Daily TOEIC-format reading practice (Part 5, 6, 7): validate, build and inspect.
+"""Daily TOEIC-format reading practice (Part 5, 6, 7 + 10 collocation questions): validate, build and inspect.
 
 Source of truth:  data/practice/json/YYYY-MM-DD.json
 Generated files:  data/practice/YYYY-MM-DD.js and data/practice/index.js (loaded by practice.html)
@@ -27,6 +27,8 @@ LABELS = {"E-mail", "Letter", "Memo", "Notice", "Announcement", "Advertisement",
 P6_KINDS = {"word", "grammar", "vocabulary", "sentence"}
 P7_TYPES = {"single": 1, "double": 2, "triple": 3}
 MARKER = re.compile(r"\[(\d)\]")
+COLLOC_FROM = "2026-12-07"   # from this day: a 4th section with 10 collocation questions
+COLLOC_N = 10
 
 
 def norm(t):
@@ -42,6 +44,11 @@ class Practice(Kind):
     js_index = "PRACTICE_INDEX"
     list_key = "sections"
     count = 3
+
+    def check_header(self, data, path_name, E):
+        # 3 sections (Part 5, 6, 7) before COLLOC_FROM, then a 4th: collocations
+        self.count = 4 if str(data.get("date", "")) >= COLLOC_FROM else 3
+        return super().check_header(data, path_name, E)
 
     def check_q(self, q, P, E, need_q=True, blank=False):
         o = q.get("o")
@@ -59,6 +66,51 @@ class Practice(Kind):
             E(f"{P}: a must be 0-3")
         return q.get("a")
 
+    def check_vi(self, q, P, E):
+        """vi = Vietnamese translation of the completed sentence (shown after answering)"""
+        vi = str(q.get("vi", "")).strip()
+        if not vi:
+            E(f"{P}: missing vi (Vietnamese translation of the whole sentence with the answer filled in)")
+        elif "____" in vi or not re.search(r"[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]", vi.lower()):
+            E(f"{P}: vi must be a full Vietnamese sentence (no ____)")
+
+    def check_colloc(self, data, date, E):
+        sec = data["sections"][3]
+        if sec.get("part") != "C":
+            E("section 4: part must be \"C\" (collocations)")
+        qs = sec.get("questions")
+        if not isinstance(qs, list) or len(qs) != COLLOC_N:
+            E(f"collocations: needs exactly {COLLOC_N} questions")
+            return
+        earlier = set()
+        for d in self.days_before(date):
+            if len(d["sections"]) > 3:
+                earlier |= {norm(q.get("colloc", "")) for q in d["sections"][3].get("questions", [])}
+        p5_answers = {norm(q["o"][q["a"]]) for q in data["sections"][0].get("questions", [])
+                      if q.get("topic") == "vocabulary" and q.get("a") in (0, 1, 2, 3)}
+        letters, seen = Counter(), set()
+        for i, q in enumerate(qs, 1):
+            P = f"collocation q{i}"
+            a = self.check_q(q, P, E, blank=True)
+            letters[a] += 1
+            self.check_vi(q, P, E)
+            col = str(q.get("colloc", "")).strip()
+            if not col or not str(q.get("cvi", "")).strip():
+                E(f"{P}: needs colloc (the collocation, e.g. 'make a decision') and cvi (its Vietnamese meaning)")
+                continue
+            key = q["o"][a] if a in (0, 1, 2, 3) and isinstance(q.get("o"), list) and len(q["o"]) == 4 else ""
+            if key and norm(key).split()[0][:4] not in norm(col):
+                E(f"{P}: the correct option '{key}' must be part of colloc '{col}'")
+            if norm(col) in earlier:
+                E(f"{P}: collocation '{col}' was already taught on an earlier day")
+            if norm(col) in seen:
+                E(f"{P}: collocation '{col}' appears twice today")
+            if key and norm(key) in p5_answers:
+                E(f"{P}: '{key}' is already a Part 5 vocabulary answer today")
+            seen.add(norm(col))
+        if max(letters.values()) > 4:
+            E("collocations: one answer letter is correct more than 4 times out of 10")
+
     def check_paras(self, paras, P, E, lo, hi):
         if not isinstance(paras, list) or not paras or not all(isinstance(p, str) and p.strip() for p in paras):
             E(f"{P}: paragraphs must be a non-empty list of strings")
@@ -72,7 +124,7 @@ class Practice(Kind):
         errors, warnings = [], []
         E, W = errors.append, warnings.append
         date = data["date"]
-        s5, s6, s7 = data["sections"]
+        s5, s6, s7 = data["sections"][:3]
         for s, part in ((s5, 5), (s6, 6), (s7, 7)):
             if s.get("part") != part:
                 E(f"section {s.get('id')}: part must be {part}")
@@ -91,6 +143,7 @@ class Practice(Kind):
             topics[q.get("topic")] += 1
             if norm(q.get("q", "")) in earlier:
                 E(f"part 5 q{i}: same sentence as an earlier day")
+            self.check_vi(q, f"part 5 q{i}", E)
         if qs:
             for t, lo in P5_MIN.items():
                 if topics[t] < lo:
@@ -176,6 +229,10 @@ class Practice(Kind):
         if n67 and max(all_letters.values()) > 0.45 * n67:
             E("part 6+7: one answer letter is correct too often; vary the correct position")
 
+        # ---- collocations ----
+        if date >= COLLOC_FROM:
+            self.check_colloc(data, date, E)
+
         # ---- vocab ----
         voc = data.get("vocab")
         alltext = " ".join(
@@ -197,8 +254,8 @@ class Practice(Kind):
         return errors, warnings
 
     def summary(self, s):
-        if s["part"] == 5:
-            return {"id": s["id"], "part": 5, "n": len(s["questions"])}
+        if s["part"] in (5, "C"):
+            return {"id": s["id"], "part": s["part"], "n": len(s["questions"])}
         return {"id": s["id"], "part": s["part"], "n": sum(len(p["questions"]) for p in s["passages"]),
                 "titles": [p["title"] for p in s["passages"]]}
 
@@ -211,7 +268,7 @@ class Practice(Kind):
         print("Part 5 topics: " + ", ".join(f"{k} ({v})" for k, v in TOPICS.items()))
         print(f"\nLast {len(days)} day(s):")
         for d in days:
-            s5, s6, s7 = d["sections"]
+            s5, s6, s7 = d["sections"][:3]
             print(f"- {d['date']}")
             print("  P6: " + " | ".join(f"{p['label']}: {p['title']}" for p in s6["passages"]))
             print("  P7: " + " | ".join(f"{p['type']} {'+'.join(t['label'] for t in p['texts'])}: {p['title']}"
@@ -219,6 +276,8 @@ class Practice(Kind):
             vocab_answers = [q["o"][q["a"]] for q in s5["questions"] if q.get("topic") == "vocabulary"]
             print("  P5 vocabulary answers (do not test again): " + ", ".join(vocab_answers))
             print("  vocab: " + ", ".join(v["word"] for v in d.get("vocab", [])))
+            if len(d["sections"]) > 3:
+                print("  collocations (do not teach again): " + ", ".join(q.get("colloc", "") for q in d["sections"][3]["questions"]))
 
 
 if __name__ == "__main__":

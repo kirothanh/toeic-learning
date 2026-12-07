@@ -27,12 +27,14 @@
   @media (max-width: 520px) { .topic-row { grid-template-columns: 110px 1fr 56px; } }
   .vocab-list { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
   .vocab-list > div { border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; }
+  .vi-line { margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--border); color: var(--muted); }
+  .colloc-tag { display: inline-block; font-weight: 700; color: var(--primary); }
 </style>
 </head>
 <body>
 <main>
   <h1 class="page-title">🎯 Luyện đề mỗi ngày</h1>
-  <p class="subtitle">Mỗi ngày một bộ đúng format TOEIC: 30 câu Part 5 · 2 đoạn Part 6 · 3 bài Part 7. Luyện từng phần (xem đáp án ngay) hoặc làm cả bộ bấm giờ như thi thật. Câu sai tự vào Sổ lỗi sai.</p>
+  <p class="subtitle">Mỗi ngày một bộ đúng format TOEIC: 30 câu Part 5 · 2 đoạn Part 6 · 3 bài Part 7, cộng 10 câu Collocation. Luyện từng phần (xem đáp án ngay) hoặc làm cả bộ bấm giờ như thi thật. Câu sai tự vào Sổ lỗi sai.</p>
   <div class="layout-side">
     <div>
       <div id="dayPick"></div>
@@ -48,10 +50,13 @@
 (function () {
   const { Store, esc } = App;
   const INDEX = window.PRACTICE_INDEX || [];
-  const PART_ICON = { 5: '✏️', 6: '📄', 7: '📖' };
-  const PART_NAME = { 5: 'Điền câu', 6: 'Điền đoạn văn', 7: 'Đọc hiểu' };
+  const PART_ICON = { 5: '✏️', 6: '📄', 7: '📖', C: '🔗' };
+  const PART_NAME = { 5: 'Điền câu', 6: 'Điền đoạn văn', 7: 'Đọc hiểu', C: 'Cụm từ hay đi cùng nhau' };
+  // "C" = 10 collocation questions: extra practice, not part of the timed TOEIC set
+  const partLabel = p => p === 'C' ? 'Collocation' : 'Part ' + p;
+  const isToeic = s => s.part !== 'C';
   // target pace: Part 5 ~22 s/question, Part 6 ~35 s, Part 7 ~1 min (the pace needed to finish a real test)
-  const PACE = { 5: 22, 6: 35, 7: 60 };
+  const PACE = { 5: 22, 6: 35, 7: 60, C: 20 };
   let current = location.hash.slice(1) || null;
   let picker = null, timerId = null;
   const dayIndex = () => picker && picker.get() ? INDEX.filter(x => x.date === picker.get()) : INDEX;
@@ -68,7 +73,7 @@
     Daily.renderSide({
       el: document.getElementById('list'), index: dayIndex(), listKey: 'sections', current: current && !current.endsWith('-exam') ? current : null,
       overviewLabel: '🗓️ Tổng quan & thi thử',
-      label: s => `${PART_ICON[s.part]} Part ${s.part} · ${s.n} câu${s.titles ? `<br><span class="small muted">${s.titles.map(esc).join(' · ')}</span>` : ''}`,
+      label: s => `${PART_ICON[s.part]} ${partLabel(s.part)} · ${s.n} câu${s.titles ? `<br><span class="small muted">${s.titles.map(esc).join(' · ')}</span>` : ''}`,
       isDone: badge,
       onGo: go
     });
@@ -98,9 +103,22 @@
       id: `pr:${day.date}:5:${i}`, num: i + 1, part: 5, topic: q.topic, raw: q, link: `${day.date}-1`,
       // the topic is shown only after answering: spotting the question type yourself is part of the skill
       q: esc(q.q).replace('____', '<span class="gap">&nbsp;</span>'), o: q.o.map(esc), a: q.a,
-      e: `<span class="badge">${esc(day.topics[q.topic])}</span> ${esc(q.e)}`, wrongPre: `${day.topics[q.topic]} · Luyện đề ${short(day.date)}`
+      e: `<span class="badge">${esc(day.topics[q.topic])}</span> ${esc(q.e)}${viLine(q)}`, wrongPre: `${day.topics[q.topic]} · Luyện đề ${short(day.date)}`
     }));
   }
+  // the sentence translated into Vietnamese, shown under the explanation after answering
+  const viLine = q => q.vi ? `<div class="vi-line">🇻🇳 ${esc(q.vi)}</div>` : '';
+  function colQuestions(day, sec) {
+    return sec.questions.map((q, i) => ({
+      id: `pr:${day.date}:C:${i}`, num: i + 1, part: 'C', link: `${day.date}-4`,
+      q: esc(q.q).replace('____', '<span class="gap">&nbsp;</span>'), o: q.o.map(esc), a: q.a,
+      e: `<span class="colloc-tag">🔗 ${esc(q.colloc)}</span> = ${esc(q.cvi)}<br>${esc(q.e)}${viLine(q)}`,
+      wrongPre: `Collocation · Luyện đề ${short(day.date)}`
+    }));
+  }
+  const sectionGroups = (day, sec) => sec.part === 5 ? [{ qs: p5Questions(day, sec) }]
+    : sec.part === 'C' ? [{ qs: colQuestions(day, sec) }]
+    : sec.passages.map((p, j) => ({ p, qs: passQuestions(day, sec.part, j, p) }));
   function passQuestions(day, part, j, p) {
     return p.questions.map((q, k) => ({
       id: `pr:${day.date}:${part}:${j}:${k}`, part, link: `${day.date}-${part - 4}`, title: p.title,
@@ -132,7 +150,7 @@
       Store.set('p5topics', t);
     }
     const w = Store.get('wrongQ', {});
-    if (!ok) w[q.id] = q.part === 5
+    if (!ok) w[q.id] = q.part === 5 || q.part === 'C'
       ? { kind: 'p5', q: q.q, o: q.o, a: q.a, e: q.e, pre: q.wrongPre, link: q.link }
       : { kind: 'pass', title: q.title, part: q.part, link: q.link };
     Store.set('wrongQ', w);
@@ -160,13 +178,14 @@
     }).catch(() => { el.innerHTML = '<div class="card">Không tải được bộ đề này.</div>'; });
   }
 
-  function countQ(sec) { return sec.part === 5 ? sec.questions.length : sec.passages.reduce((n, p) => n + p.questions.length, 0); }
+  function countQ(sec) { return sec.questions ? sec.questions.length : sec.passages.reduce((n, p) => n + p.questions.length, 0); }
   function targetSec(sec) { return countQ(sec) * PACE[sec.part]; }
 
   function renderOverview(day) {
     const el = document.getElementById('detail');
-    const total = day.sections.reduce((n, s) => n + countQ(s), 0);
-    const mins = Math.round(day.sections.reduce((n, s) => n + targetSec(s), 0) / 60);
+    const toeic = day.sections.filter(isToeic);
+    const total = toeic.reduce((n, s) => n + countQ(s), 0);
+    const mins = Math.round(toeic.reduce((n, s) => n + targetSec(s), 0) / 60);
     const hist = Store.get('prHistory', []).filter(h => h.date === day.date);
     const last = hist[hist.length - 1];
     const keys = day.vocab.map(v => 'pr:' + v.word.toLowerCase());
@@ -180,9 +199,9 @@
       </div>
       <div class="sec-cards">${day.sections.map(s => `
         <button class="card sec-card" data-go="${s.id}">
-          <div class="row"><span class="badge pri">Part ${s.part}</span>${badge(s.id)}</div>
+          <div class="row"><span class="badge pri">${partLabel(s.part)}</span>${badge(s.id)}</div>
           <h3>${PART_ICON[s.part]} ${PART_NAME[s.part]} · ${countQ(s)} câu</h3>
-          <div class="small muted">${s.part === 5 ? 'Từ loại, thì, giới từ, liên từ, từ vựng…' : s.passages.map(p => esc(p.title)).join('<br>')}</div>
+          <div class="small muted">${s.part === 5 ? 'Từ loại, thì, giới từ, liên từ, từ vựng…' : s.part === 'C' ? 'Chọn từ đi đúng cụm như Part 5: ' + s.questions.slice(0, 3).map(q => esc(q.colloc)).join(', ') + '… (không tính vào bài thi thử)' : s.passages.map(p => esc(p.title)).join('<br>')}</div>
           <div class="small" style="margin-top:6px">⏱ mục tiêu ~${Math.max(1, Math.round(targetSec(s) / 60))} phút · luyện có đáp án ngay</div>
         </button>`).join('')}</div>
       ${statsHtml()}
@@ -224,15 +243,15 @@
     const i = day.sections.indexOf(sec), next = day.sections[i + 1], prev = day.sections[i - 1];
     el.innerHTML = `
       <div class="card row">
-        <div><b>${PART_ICON[sec.part]} Part ${sec.part} · ${PART_NAME[sec.part]}</b><br><span class="small muted">${Daily.fmtDay(day.date)} · ${countQ(sec)} câu</span></div>
+        <div><b>${PART_ICON[sec.part]} ${partLabel(sec.part)} · ${PART_NAME[sec.part]}</b><br><span class="small muted">${Daily.fmtDay(day.date)} · ${countQ(sec)} câu</span></div>
         <div class="spacer"></div>
         <div style="text-align:right"><span class="timer" id="timer">00:00</span><br><span class="small muted">mục tiêu ${fmtTime(target)}</span></div>
         <button class="btn sm" id="resetTimer" title="Bấm giờ lại">↺</button>
       </div>
       <div id="blocks"></div>
       <div class="row" style="margin-top:12px">
-        ${prev ? `<button class="btn" data-go="${prev.id}">← Part ${prev.part}</button>` : `<button class="btn" data-go="">← Tổng quan</button>`}<div class="spacer"></div>
-        ${next ? `<button class="btn primary" data-go="${next.id}">Part ${next.part} →</button>` : `<button class="btn primary" data-go="">Xong · về tổng quan</button>`}
+        ${prev ? `<button class="btn" data-go="${prev.id}">← ${partLabel(prev.part)}</button>` : `<button class="btn" data-go="">← Tổng quan</button>`}<div class="spacer"></div>
+        ${next ? `<button class="btn primary" data-go="${next.id}">${partLabel(next.part)} →</button>` : `<button class="btn primary" data-go="">Xong · về tổng quan</button>`}
       </div>`;
     let secs = 0;
     const tEl = document.getElementById('timer');
@@ -242,8 +261,7 @@
     el.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go || null));
 
     const blocks = document.getElementById('blocks');
-    const groups = sec.part === 5 ? [{ qs: p5Questions(day, sec) }]
-      : sec.passages.map((p, j) => ({ p, qs: passQuestions(day, sec.part, j, p) }));
+    const groups = sectionGroups(day, sec);
     const res = groups.map(() => null);
     groups.forEach((g, j) => {
       const box = document.createElement('div');
@@ -260,12 +278,32 @@
         }
       });
     });
+    if (sec.part === 'C') collocSrs(sec, blocks);
+  }
+
+  // the day's collocations as flashcards: key "co:<collocation>", the completed sentence as the example
+  function collocSrs(sec, parent) {
+    const items = sec.questions.map(q => ({ key: 'co:' + q.colloc.toLowerCase(), w: q.colloc, pos: 'collocation', vi: q.cvi, ex: q.q.replace('____', q.o[q.a]) }));
+    const have = Daily.inSrs(items.map(x => x.key));
+    const box = document.createElement('div');
+    box.className = 'card';
+    box.style.marginTop = '14px';
+    box.innerHTML = `<div class="row"><h3 style="margin:0">🔗 ${items.length} collocation hôm nay</h3><div class="spacer"></div>
+        <button class="btn sm ${have === items.length ? '' : 'primary'}" ${have === items.length ? 'disabled' : ''}>${have === items.length ? '✔ Đã có trong SRS' : `➕ Thêm ${items.length - have} cụm vào SRS`}</button></div>
+      <div class="vocab-list" style="margin-top:10px">${items.map(x => `<div><b>${esc(x.w)}</b><br><span style="color:var(--primary)">${esc(x.vi)}</span><div class="small muted">${esc(x.ex)}</div></div>`).join('')}</div>`;
+    parent.appendChild(box);
+    const b = box.querySelector('button');
+    if (!b.disabled) b.onclick = () => {
+      const n = Daily.addToSrs(items, sec.id.slice(0, 10));
+      b.textContent = `✔ Đã thêm ${n} cụm – ôn ở tab Từ vựng`; b.disabled = true; b.classList.remove('primary');
+    };
   }
 
   /* ---------- the whole set as a timed test ---------- */
   function renderExam(day) {
     const el = document.getElementById('detail');
-    const total = day.sections.reduce((n, s) => n + targetSec(s), 0);
+    const sections = day.sections.filter(isToeic);   // the timed test is the TOEIC part only
+    const total = sections.reduce((n, s) => n + targetSec(s), 0);
     el.innerHTML = `
       <div class="examhead"><b>⏱️ Thi thử ${short(day.date)}</b><span class="timer" id="timer">${fmtTime(total)}</span>
         <span class="small muted" id="examInfo">Part 5 → 6 → 7, không xem đáp án đến khi nộp</span><div class="spacer"></div>
@@ -275,13 +313,12 @@
     const exam = document.getElementById('exam');
     const submits = [], results = {};
     let groupsLeft = 0;
-    day.sections.forEach(sec => {
+    sections.forEach(sec => {
       const h = document.createElement('h2');
       h.className = 'part-title';
       h.textContent = `${PART_ICON[sec.part]} Part ${sec.part} · ${PART_NAME[sec.part]}`;
       exam.appendChild(h);
-      const groups = sec.part === 5 ? [{ qs: p5Questions(day, sec) }]
-        : sec.passages.map((p, j) => ({ p, qs: passQuestions(day, sec.part, j, p) }));
+      const groups = sectionGroups(day, sec);
       results[sec.part] = [0, 0];
       groups.forEach(g => {
         groupsLeft++;
@@ -317,7 +354,7 @@
       let c = 0, t = 0;
       Object.values(results).forEach(([a, b]) => { c += a; t += b; });
       const pct = Math.round(c / t * 100);
-      day.sections.forEach(s => saveScore(s.id, results[s.part][0], results[s.part][1]));
+      sections.forEach(s => saveScore(s.id, results[s.part][0], results[s.part][1]));
       const h = Store.get('prHistory', []);
       h.push({ date: day.date, at: Date.now(), c, t, sec: used, parts: results });
       Store.set('prHistory', h);
@@ -343,7 +380,7 @@
   picker = INDEX.length ? Daily.dayPicker({
     el: document.getElementById('dayPick'), dates: INDEX.map(x => x.date), storeKey: 'prDay',
     initial: startDate && INDEX.find(x => x.date === startDate) ? startDate : undefined,
-    progress: date => { const s = scores(); const d = INDEX.find(x => x.date === date); return d ? d.sections.filter(x => s[x.id]).length + '/3' : ''; },
+    progress: date => { const s = scores(); const d = INDEX.find(x => x.date === date); return d ? d.sections.filter(x => s[x.id]).length + '/' + d.sections.length : ''; },
     onChange: () => go(null)
   }) : null;
   renderList();

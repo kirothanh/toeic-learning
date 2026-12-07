@@ -1,7 +1,7 @@
 # Daily TOEIC reading practice — generation guide
 
 This file is the full brief for the scheduled task that writes **one TOEIC-format reading set every day** for
-the "🎯 Luyện đề" tab (`practice.html`). The learner is Vietnamese, TOEIC ~600 aiming for 800+ in Reading.
+the "🎯 Luyện đề" tab (`practice.html`), plus **10 collocation questions** (section 4). The learner is Vietnamese, TOEIC ~600 aiming for 800+ in Reading.
 The set must feel like the real test (ETS style): same question types, same business/everyday contexts,
 same traps. Explanations are in Vietnamese and teach *why*, so the learner can spot the pattern next time.
 
@@ -10,10 +10,10 @@ same traps. Explanations are in Vietnamese and teach *why*, so the learner can s
 1. `DATE` is the **Vietnam date**: `TZ=Asia/Ho_Chi_Minh date +%F`. If the Vietnam time is already 22:00 or
    later, use tomorrow's date instead (`TZ=Asia/Ho_Chi_Minh date -d tomorrow +%F`): the run fired early.
    If `data/practice/json/DATE.json` already exists, stop: that day is done.
-2. Run `python3 scripts/practice.py context`. It shows recent Part 6/7 topics, Part 5 vocabulary answers
-   and vocab words. Use **new** scenarios, document types and words.
-3. Write `data/practice/json/DATE.json` following the format below. `data/practice/json/2026-12-05.json` is
-   a complete example of the expected quality and style.
+2. Run `python3 scripts/practice.py context`. It shows recent Part 6/7 topics, Part 5 vocabulary answers,
+   vocab words and collocations already taught. Use **new** scenarios, document types, words and collocations.
+3. Write `data/practice/json/DATE.json` following the format below. `data/practice/json/2026-12-07.json` is
+   a complete example of the expected quality and style (4 sections: Part 5, 6, 7 and collocations).
 4. Run `python3 scripts/practice.py validate data/practice/json/DATE.json`. Fix every ERROR and run it
    again until it prints `OK`.
 5. Run `python3 scripts/practice.py build` (it must exit 0).
@@ -38,6 +38,8 @@ same traps. Explanations are in Vietnamese and teach *why*, so the learner can s
 - `e`: Vietnamese, 1–2 sentences: the clue in the sentence (position, signal word, collocation) and why the
   tempting wrong option fails. Never refer to option letters like "(A)" (options are shown in this order,
   but keep explanations letter-free).
+- `vi`: a natural Vietnamese translation of the **whole sentence with the correct answer filled in** (shown
+  after the learner answers). Translate the meaning, not word by word; keep names and numbers.
 
 ## Part 6 — 2 passages × 4 blanks
 
@@ -67,6 +69,23 @@ same traps. Explanations are in Vietnamese and teach *why*, so the learner can s
 - Text formatting: one string per paragraph; use `\n` for line breaks inside headers (`To:`, `From:`), chat
   turns (`Name (time)\nmessage`), and table-like lines. No HTML, no markdown.
 
+## Collocations — 10 questions (section 4, `"part": "C"`)
+
+Part 5-style questions that test only **collocations**: which word naturally goes with another. Not part of
+the timed test; the learner does them after Part 7 and can add them to SRS.
+
+- One business/everyday sentence each (12–25 words) with exactly one `____`; 4 options of the same part of
+  speech; exactly one forms the collocation. Never offer two options that both collocate (e.g. *make* and
+  *give* a speech, *strongly* and *highly* recommended): solve each one strictly.
+- Mix the kinds over the 10: verb + noun (`secure a contract`, `meet a deadline`), adjective + noun
+  (`solid reputation`), adverb + adjective/participle (`highly recommended`), noun/adjective/verb +
+  preposition (`subject to`, `take part in`), fixed expressions (`make the most of`).
+- `colloc`: the collocation in its base form ("reach an agreement"); it must contain the correct option.
+  `cvi`: its short Vietnamese meaning. `e`: Vietnamese: what the collocation means and why the other three
+  don't go with that word. `vi`: Vietnamese translation of the completed sentence.
+- Do not reuse collocations listed by `context`, nor today's Part 5 vocabulary answers. Each letter is
+  correct at most 4 times out of 10.
+
 ## Vocabulary — 8–12 words
 
 Useful TOEIC words or phrases that appear in the Part 6/7 texts (`word`, `pos`, `vi` = short Vietnamese
@@ -80,7 +99,8 @@ meaning in context, `ex` = the sentence from the text).
   "sections": [
     { "id": "2026-12-05-1", "part": 5, "questions": [
       { "q": "Please ____ the attached form by Friday.", "o": ["comply", "consist", "conduct", "complete"], "a": 3,
-        "topic": "vocabulary", "e": "complete a form = điền mẫu đơn; comply with, consist of, conduct a survey." }
+        "topic": "vocabulary", "e": "complete a form = điền mẫu đơn; comply with, consist of, conduct a survey.",
+        "vi": "Vui lòng điền vào mẫu đơn đính kèm trước thứ Sáu." }
     ]},
     { "id": "2026-12-05-2", "part": 6, "passages": [
       { "title": "E-mail: Phòng gym đóng cửa để cải tạo", "label": "E-mail",
@@ -91,6 +111,12 @@ meaning in context, `ex` = the sentence from the text).
       { "title": "Tin nhắn: Dời giờ họp", "type": "single",
         "texts": [ { "label": "Text-message chain", "paragraphs": ["Daniel Ortiz (9:12 A.M.)\nHi Mei, ..."] } ],
         "questions": [ { "q": "Why will the meeting be rescheduled?", "o": ["...", "...", "...", "..."], "a": 1, "e": "..." } ] }
+    ]},
+    { "id": "2026-12-05-4", "part": "C", "questions": [
+      { "q": "The two companies finally ____ an agreement after months of negotiations.",
+        "o": ["arrived", "approached", "reached", "attended"], "a": 2, "colloc": "reach an agreement",
+        "cvi": "đạt được thỏa thuận", "e": "reach an agreement = đạt được thỏa thuận; arrive cần at, attend = tham dự.",
+        "vi": "Hai công ty cuối cùng đã đạt được thỏa thuận sau nhiều tháng đàm phán." }
     ]}
   ],
   "vocab": [ { "word": "renovation", "pos": "noun", "vi": "sự cải tạo", "ex": "The center will be closed for renovation." } ]

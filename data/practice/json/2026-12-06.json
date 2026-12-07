@@ -15,7 +15,8 @@
           ],
           "a": 2,
           "e": "Sau sở hữu cách “Mr. Lopez's” cần danh từ → appointment (việc bổ nhiệm).",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Việc bổ nhiệm ông Lopez làm trưởng bộ phận thu mua đã được công bố trong cuộc họp nhân viên hôm qua."
         },
         {
           "q": "The research team will ____ a customer satisfaction survey in all twelve branches this spring.",
@@ -27,7 +28,8 @@
           ],
           "a": 0,
           "e": "conduct a survey = tiến hành khảo sát. participate/respond cần giới từ (in/to); confirm không đi với survey.",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Nhóm nghiên cứu sẽ tiến hành khảo sát mức độ hài lòng của khách hàng ở cả mười hai chi nhánh vào mùa xuân này."
         },
         {
           "q": "Since the new manager joined the company, sales ____ steadily.",
@@ -39,7 +41,8 @@
           ],
           "a": 3,
           "e": "“Since + quá khứ đơn” → mệnh đề chính dùng hiện tại hoàn thành: have risen.",
-          "topic": "verb"
+          "topic": "verb",
+          "vi": "Kể từ khi quản lý mới vào công ty, doanh số đã tăng đều đặn."
         },
         {
           "q": "All invoices must be paid ____ thirty days of receipt.",
@@ -51,7 +54,8 @@
           ],
           "a": 1,
           "e": "within + khoảng thời gian = trong vòng. during đi với danh từ chỉ giai đoạn, since với mốc quá khứ.",
-          "topic": "preposition"
+          "topic": "preposition",
+          "vi": "Mọi hóa đơn phải được thanh toán trong vòng ba mươi ngày kể từ khi nhận."
         },
         {
           "q": "The seminar was fully booked; ____, the organizers added a second session.",
@@ -63,7 +67,8 @@
           ],
           "a": 2,
           "e": "Quan hệ kết quả: hết chỗ → thêm buổi thứ hai → Therefore. Otherwise = nếu không thì; Nevertheless = tuy nhiên; Meanwhile = trong lúc đó.",
-          "topic": "conjunction"
+          "topic": "conjunction",
+          "vi": "Hội thảo đã kín chỗ; vì vậy, ban tổ chức đã mở thêm một buổi thứ hai."
         },
         {
           "q": "Ms. Ito explained the new refund policy ____ to the customer.",
@@ -75,7 +80,8 @@
           ],
           "a": 2,
           "e": "Bổ nghĩa cho động từ “explained” → trạng từ patiently (một cách kiên nhẫn).",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Cô Ito kiên nhẫn giải thích chính sách hoàn tiền mới cho khách hàng."
         },
         {
           "q": "Customers who are not satisfied may return the item for a full ____ within 14 days.",
@@ -87,7 +93,8 @@
           ],
           "a": 1,
           "e": "a full refund = hoàn tiền toàn bộ. invoice (hóa đơn), receipt (biên lai), deposit (tiền đặt cọc) không hợp nghĩa.",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Khách hàng không hài lòng có thể trả lại sản phẩm để được hoàn tiền toàn bộ trong vòng 14 ngày."
         },
         {
           "q": "The annual report ____ by the finance team before the board meeting next week.",
@@ -99,7 +106,8 @@
           ],
           "a": 2,
           "e": "Báo cáo “được hoàn thành” → bị động; có “next week” → tương lai: will be completed.",
-          "topic": "verb"
+          "topic": "verb",
+          "vi": "Báo cáo thường niên sẽ được nhóm tài chính hoàn thành trước cuộc họp hội đồng quản trị tuần sau."
         },
         {
           "q": "Ms. Park asked ____ colleagues to review the proposal before she submitted it.",
@@ -111,7 +119,8 @@
           ],
           "a": 3,
           "e": "Trước danh từ “colleagues” cần tính từ sở hữu → her.",
-          "topic": "pronoun"
+          "topic": "pronoun",
+          "vi": "Cô Park nhờ các đồng nghiệp xem lại bản đề xuất trước khi cô nộp."
         },
         {
           "q": "Applicants with ____ experience in logistics will be given priority.",
@@ -123,7 +132,8 @@
           ],
           "a": 1,
           "e": "Đứng trước danh từ “experience” cần tính từ → relevant (liên quan).",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Ứng viên có kinh nghiệm phù hợp trong lĩnh vực logistics sẽ được ưu tiên."
         },
         {
           "q": "The brochure, ____ was printed last week, contains errors in the price list.",
@@ -135,7 +145,8 @@
           ],
           "a": 2,
           "e": "Có dấu phẩy (mệnh đề quan hệ không xác định) và chỉ vật → which. “that” không dùng sau dấu phẩy; who chỉ người.",
-          "topic": "relative"
+          "topic": "relative",
+          "vi": "Tờ quảng cáo, được in vào tuần trước, có lỗi trong bảng giá."
         },
         {
           "q": "Employees must ____ with all safety regulations while working in the laboratory.",
@@ -147,7 +158,8 @@
           ],
           "a": 3,
           "e": "comply with regulations = tuân thủ quy định. cooperate with someone, correspond with, compete with đi với người/tổ chức chứ không với quy định.",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Nhân viên phải tuân thủ mọi quy định an toàn khi làm việc trong phòng thí nghiệm."
         },
         {
           "q": "Mr. Dubois is in charge ____ the overseas sales division.",
@@ -159,7 +171,8 @@
           ],
           "a": 0,
           "e": "in charge of = phụ trách (cụm cố định).",
-          "topic": "preposition"
+          "topic": "preposition",
+          "vi": "Ông Dubois phụ trách bộ phận kinh doanh nước ngoài."
         },
         {
           "q": "The company plans ____ a second plant in Vietnam next year.",
@@ -171,7 +184,8 @@
           ],
           "a": 1,
           "e": "plan + to V = dự định làm gì.",
-          "topic": "verbform"
+          "topic": "verbform",
+          "vi": "Công ty dự định mở nhà máy thứ hai tại Việt Nam vào năm tới."
         },
         {
           "q": "____ the printer was repaired yesterday, it has jammed again this morning.",
@@ -183,7 +197,8 @@
           ],
           "a": 1,
           "e": "Hai vế đối lập (vừa sửa xong mà lại kẹt giấy) → Although. Because chỉ nguyên nhân, unless = trừ khi, so that = để mà.",
-          "topic": "conjunction"
+          "topic": "conjunction",
+          "vi": "Mặc dù máy in đã được sửa hôm qua, sáng nay nó lại bị kẹt giấy."
         },
         {
           "q": "Several customers have commented on the ____ of use of the new mobile app.",
@@ -195,7 +210,8 @@
           ],
           "a": 3,
           "e": "Sau “the” và trước “of use” cần danh từ → ease (ease of use = sự dễ sử dụng).",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Nhiều khách hàng đã nhận xét về sự dễ sử dụng của ứng dụng di động mới."
         },
         {
           "q": "The warranty ____ all repairs for a period of two years.",
@@ -207,7 +223,8 @@
           ],
           "a": 2,
           "e": "a warranty covers repairs = bảo hành bao gồm việc sửa chữa. supplies/shares/fits không hợp nghĩa.",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Chế độ bảo hành chi trả mọi khoản sửa chữa trong thời hạn hai năm."
         },
         {
           "q": "Of the three candidates, Ms. Gomez has the ____ experience in international marketing.",
@@ -219,7 +236,8 @@
           ],
           "a": 0,
           "e": "“Of the three” → so sánh nhất: the most experience.",
-          "topic": "comparison"
+          "topic": "comparison",
+          "vi": "Trong ba ứng viên, cô Gomez có nhiều kinh nghiệm nhất về marketing quốc tế."
         },
         {
           "q": "Each of the new employees ____ required to attend the orientation.",
@@ -231,7 +249,8 @@
           ],
           "a": 1,
           "e": "“Each of + danh từ số nhiều” đi với động từ số ít → is.",
-          "topic": "verb"
+          "topic": "verb",
+          "vi": "Mỗi nhân viên mới đều phải tham dự buổi định hướng."
         },
         {
           "q": "Mr. Alba is a highly ____ salesperson who exceeds his targets every quarter.",
@@ -243,7 +262,8 @@
           ],
           "a": 2,
           "e": "Sau trạng từ “highly” và trước danh từ “salesperson” cần tính từ → successful.",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Ông Alba là một nhân viên bán hàng rất thành công, quý nào cũng vượt chỉ tiêu."
         },
         {
           "q": "Please keep your login details ____ and do not share them with anyone.",
@@ -255,7 +275,8 @@
           ],
           "a": 1,
           "e": "keep something confidential = giữ bí mật. confident (tự tin) chỉ người; conclusive, confused không hợp nghĩa.",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Vui lòng giữ bí mật thông tin đăng nhập và không chia sẻ với bất kỳ ai."
         },
         {
           "q": "Ms. Hall has been working at this company ____ 2018.",
@@ -267,7 +288,8 @@
           ],
           "a": 3,
           "e": "Hiện tại hoàn thành tiếp diễn + mốc thời gian (2018) → since. “for” đi với khoảng thời gian (for six years).",
-          "topic": "preposition"
+          "topic": "preposition",
+          "vi": "Cô Hall đã làm việc ở công ty này từ năm 2018."
         },
         {
           "q": "The two departments share an office, and ____ often hold joint meetings.",
@@ -279,7 +301,8 @@
           ],
           "a": 2,
           "e": "Cần đại từ làm chủ ngữ thay cho “the two departments” → they.",
-          "topic": "pronoun"
+          "topic": "pronoun",
+          "vi": "Hai phòng ban dùng chung một văn phòng và họ thường tổ chức họp chung."
         },
         {
           "q": "Employees are required ____ their ID badges at all times.",
@@ -291,7 +314,8 @@
           ],
           "a": 0,
           "e": "be required + to V → to wear.",
-          "topic": "verbform"
+          "topic": "verbform",
+          "vi": "Nhân viên phải đeo thẻ nhân viên mọi lúc."
         },
         {
           "q": "____ the budget is approved, the renovation work will start immediately.",
@@ -303,7 +327,8 @@
           ],
           "a": 3,
           "e": "Sau chỗ trống là mệnh đề → cần liên từ; Once = khi/ngay khi. Despite, During, Rather than đi với danh từ/V-ing.",
-          "topic": "conjunction"
+          "topic": "conjunction",
+          "vi": "Ngay khi ngân sách được duyệt, công việc cải tạo sẽ bắt đầu ngay."
         },
         {
           "q": "Guests are kindly asked to ____ the room by 11 A.M. on the day of departure.",
@@ -315,7 +340,8 @@
           ],
           "a": 2,
           "e": "vacate a room = trả phòng, rời phòng. occupy (chiếm giữ), request, rent không hợp nghĩa.",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Quý khách vui lòng trả phòng trước 11 giờ sáng vào ngày khởi hành."
         },
         {
           "q": "The ____ of the conference was changed because of a scheduling conflict.",
@@ -327,7 +353,8 @@
           ],
           "a": 0,
           "e": "Sau “The” và trước “of” cần danh từ → location (địa điểm).",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Địa điểm hội nghị đã được thay đổi vì trùng lịch."
         },
         {
           "q": "The manager decided to ____ the deadline by two days so the team could finish testing.",
@@ -339,7 +366,8 @@
           ],
           "a": 1,
           "e": "extend a deadline = gia hạn thời hạn. expand (mở rộng), expire (hết hạn), extract (chiết xuất) không đi với deadline.",
-          "topic": "vocabulary"
+          "topic": "vocabulary",
+          "vi": "Quản lý quyết định gia hạn thời hạn thêm hai ngày để nhóm có thể hoàn tất việc kiểm thử."
         },
         {
           "q": "If the shipment ____ by Friday, we will cancel the order.",
@@ -351,7 +379,8 @@
           ],
           "a": 0,
           "e": "Câu điều kiện loại 1: If + hiện tại đơn, will + V → does not arrive.",
-          "topic": "verb"
+          "topic": "verb",
+          "vi": "Nếu lô hàng không đến trước thứ Sáu, chúng tôi sẽ hủy đơn hàng."
         },
         {
           "q": "Our ____ policy allows staff to work from home two days a week.",
@@ -363,7 +392,8 @@
           ],
           "a": 3,
           "e": "Trước danh từ “policy” cần tính từ → flexible (linh hoạt).",
-          "topic": "wordform"
+          "topic": "wordform",
+          "vi": "Chính sách linh hoạt của chúng tôi cho phép nhân viên làm việc tại nhà hai ngày mỗi tuần."
         }
       ]
     },

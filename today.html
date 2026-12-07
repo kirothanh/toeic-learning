@@ -107,6 +107,8 @@
       core.push(item(5, 'Luyện đề Part 5', '30 câu ngữ pháp & từ vựng · mục tiêu ~11 phút'));
       core.push(item(6, 'Luyện đề Part 6', '2 đoạn văn, 8 câu · ~5 phút'));
       core.push(item(7, 'Luyện đề Part 7', 'Đọc hiểu, có đoạn đôi/ba · ~12 phút'));
+      const co = pr.sections.find(s => s.part === 'C');
+      if (co) { const s = sc[co.id]; core.push({ ic: '🔗', t: 'Collocation: 10 câu' + old, d: 'Chọn từ đi đúng cụm (make a decision, meet a deadline…) · ~4 phút', href: `practice.html#${co.id}`, done: !!s, st: s ? `${s.last}%` : '' }); }
     }
 
     // 4. review story (hard words in context)

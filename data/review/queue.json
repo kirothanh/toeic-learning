@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:57:17.070Z",
+ "updated": "2026-12-07T13:57:58.541Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -26,11 +26,11 @@
    "ex": "A degree in finance is the minimum qualification for this job."
   },
   "2:17": {
-   "lapses": 3,
+   "lapses": 4,
    "hard": 0,
-   "good": 0,
    "added": 1796477687259,
-   "t": 1796477687259,
+   "good": 0,
+   "t": 1796651862234,
    "w": "probation",
    "pos": "n.",
    "vi": "thời gian thử việc",

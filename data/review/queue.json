@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:05:52.706Z",
+ "updated": "2026-12-07T14:06:28.587Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -452,6 +452,21 @@
    "chosen": 1,
    "src": "2026-12-07-1",
    "t": 1796652291812
+  },
+  "pr:2026-12-07:5:6": {
+   "topic": "vocabulary",
+   "part": 5,
+   "q": "The company offers a generous ____ package, including health insurance and paid leave.",
+   "o": [
+    "compensation",
+    "admission",
+    "permission",
+    "reservation"
+   ],
+   "a": 0,
+   "chosen": 1,
+   "src": "2026-12-07-1",
+   "t": 1796652372849
   }
  },
  "stats": {
@@ -462,7 +477,7 @@
    },
    "vocabulary": {
     "c": 5,
-    "t": 10
+    "t": 11
    },
    "verb": {
     "c": 5,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:11:41.379Z",
+ "updated": "2026-12-07T14:13:12.769Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -542,29 +542,44 @@
    "chosen": 0,
    "src": "2026-12-07-1",
    "t": 1796652601302
+  },
+  "pr:2026-12-07:5:23": {
+   "topic": "verb",
+   "part": 5,
+   "q": "Ms. Alvarez ____ the quarterly report to the director every Monday morning.",
+   "o": [
+    "send",
+    "sending",
+    "have sent",
+    "sends"
+   ],
+   "a": 3,
+   "chosen": 0,
+   "src": "2026-12-07-1",
+   "t": 1796652759019
   }
  },
  "stats": {
   "o8ikik77": {
    "wordform": {
-    "c": 10,
-    "t": 14
+    "c": 12,
+    "t": 16
    },
    "vocabulary": {
-    "c": 7,
-    "t": 14
+    "c": 9,
+    "t": 16
    },
    "verb": {
-    "c": 5,
-    "t": 6
+    "c": 6,
+    "t": 8
    },
    "preposition": {
-    "c": 2,
-    "t": 4
+    "c": 3,
+    "t": 5
    },
    "conjunction": {
-    "c": 4,
-    "t": 5
+    "c": 5,
+    "t": 6
    },
    "pronoun": {
     "c": 2,

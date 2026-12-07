@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:14:18.416Z",
+ "updated": "2026-12-07T14:14:35.343Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -557,6 +557,21 @@
    "chosen": 0,
    "src": "2026-12-07-1",
    "t": 1796652759019
+  },
+  "pr:2026-12-07:5:29": {
+   "topic": "preposition",
+   "part": 5,
+   "q": "Please submit your expense report ____ e-mail no later than Friday.",
+   "o": [
+    "with",
+    "on",
+    "by",
+    "in"
+   ],
+   "a": 2,
+   "chosen": 3,
+   "src": "2026-12-07-1",
+   "t": 1796652859735
   }
  },
  "stats": {
@@ -575,7 +590,7 @@
    },
    "preposition": {
     "c": 3,
-    "t": 5
+    "t": 6
    },
    "conjunction": {
     "c": 6,

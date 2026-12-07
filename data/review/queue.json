@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:56:32.658Z",
+ "updated": "2026-12-07T13:57:17.070Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -242,6 +242,18 @@
    "ex": "You can reach me at extension 205.",
    "good": 0,
    "t": 1796651709545
+  },
+  "2:10": {
+   "lapses": 0,
+   "hard": 1,
+   "added": 1796651820872,
+   "w": "reference",
+   "pos": "n.",
+   "vi": "người/thư giới thiệu; sự tham khảo",
+   "def": "with reference to = về việc",
+   "ex": "Applicants must provide two professional references.",
+   "good": 0,
+   "t": 1796651820872
   }
  },
  "gone": {},

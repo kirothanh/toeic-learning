@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:59:38.777Z",
+ "updated": "2026-12-07T14:02:10.647Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -407,13 +407,28 @@
    "chosen": 2,
    "src": "2026-12-05-2",
    "t": 1796485927924
+  },
+  "pr:2026-12-07:5:0": {
+   "topic": "wordform",
+   "part": 5,
+   "q": "The hotel's ____ to sustainability has earned it several environmental awards.",
+   "o": [
+    "commit",
+    "committed",
+    "committing",
+    "commitment"
+   ],
+   "a": 3,
+   "chosen": 1,
+   "src": "2026-12-07-1",
+   "t": 1796652114927
   }
  },
  "stats": {
   "o8ikik77": {
    "wordform": {
     "c": 8,
-    "t": 9
+    "t": 10
    },
    "vocabulary": {
     "c": 5,

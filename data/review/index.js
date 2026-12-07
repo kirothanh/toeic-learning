@@ -1,5 +1,51 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-08",
+  "stories": [
+   {
+    "id": "2026-12-08-1",
+    "title": "A Cold Monday at Cedar Falls",
+    "genre": "Short story",
+    "n": 19,
+    "keys": [
+     "2:17",
+     "1:9",
+     "2:2",
+     "2:10",
+     "1:12",
+     "1:8",
+     "sp:keep the change",
+     "sp:go on then",
+     "sp:what can i get for you",
+     "pr:output",
+     "pr:recruitment",
+     "pr:workforce",
+     "pr:reimbursement",
+     "pr:eligible",
+     "pr:direct deposit",
+     "pr:ergonomic",
+     "pr:upgrade",
+     "pr:shuttle",
+     "pr:maintenance"
+    ]
+   }
+  ],
+  "drill": {
+   "id": "2026-12-08-drill",
+   "n": 42,
+   "wrong": 12,
+   "cutoff": 1796653226043,
+   "topics": [
+    "So sánh",
+    "Giới từ",
+    "Mệnh đề quan hệ",
+    "Thì & thể động từ",
+    "Từ vựng & collocation",
+    "Từ loại"
+   ]
+  }
+ },
+ {
   "date": "2026-12-06",
   "stories": [
    {

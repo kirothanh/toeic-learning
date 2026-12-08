@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-09",
+  "sections": [
+   {
+    "id": "2026-12-09-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-09-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "E-mail: Thử nghiệm giờ làm việc linh hoạt",
+     "Web page: Thuê phòng hội nghị tại Lakeside Business Center"
+    ]
+   },
+   {
+    "id": "2026-12-09-3",
+    "part": 7,
+    "n": 12,
+    "titles": [
+     "Bài báo: Công ty giao hàng bằng xe đạp điện phát triển nhanh",
+     "Thông báo: Đợt kiểm tra phòng cháy chữa cháy khu văn phòng",
+     "Memo + lịch trình: Đào tạo phần mềm CRM mới"
+    ]
+   },
+   {
+    "id": "2026-12-09-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-08",
   "sections": [
    {

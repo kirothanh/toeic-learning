@@ -1,5 +1,43 @@
 window.STORY_INDEX=[
  {
+  "date": "2026-12-09",
+  "stories": [
+   {
+    "id": "2026-12-09-1",
+    "title": "The Last Bus on Marlow Street",
+    "field": "Society",
+    "fieldVi": "Xã hội",
+    "genre": "Short story",
+    "level": "B2",
+    "summaryVi": "Một tài xế xe buýt và sáu hành khách quen cùng nhau đấu tranh để giữ lại tuyến xe số 14 sắp bị cắt.",
+    "words": 382,
+    "vocab": 10
+   },
+   {
+    "id": "2026-12-09-2",
+    "title": "The Summer London Could Not Escape",
+    "field": "History",
+    "fieldVi": "Lịch sử",
+    "genre": "Explainer",
+    "level": "B2",
+    "summaryVi": "Mùa hè 1858, mùi hôi thối từ sông Thames buộc London phải xây hệ thống cống ngầm khổng lồ của kỹ sư Bazalgette.",
+    "words": 364,
+    "vocab": 10
+   },
+   {
+    "id": "2026-12-09-3",
+    "title": "Renting Our Way into Dependence",
+    "field": "Economics",
+    "fieldVi": "Kinh tế",
+    "genre": "Opinion",
+    "level": "C1",
+    "summaryVi": "Quan điểm cho rằng mô hình thuê bao tiện lợi đang âm thầm nghiêng quyền lực về phía người bán, nên ta cần chọn lựa có chủ đích.",
+    "words": 381,
+    "vocab": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-07",
   "stories": [
    {

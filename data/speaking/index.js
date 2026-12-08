@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-09",
+  "dialogues": [
+   {
+    "id": "2026-12-09-1",
+    "title": "Trying to Reach Ms. Alvarez",
+    "field": "Phone calls",
+    "fieldVi": "Gọi điện thoại",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Ken gọi điện đến một công ty và hỏi gặp một người ở phòng kế toán.",
+    "lines": 7,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-09-2",
+    "title": "A Password Problem",
+    "field": "Technology",
+    "fieldVi": "Công nghệ",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Sam nhờ nhân viên IT giúp vì anh không mở được email công việc.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-09-3",
+    "title": "A Customer Support Interview",
+    "field": "Job interview",
+    "fieldVi": "Phỏng vấn xin việc",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Raj phỏng vấn với Helen, quản lý tuyển dụng, cho vị trí trưởng nhóm hỗ trợ khách hàng.",
+    "lines": 16,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-09-4",
+    "title": "Cramming for the Stats Exam",
+    "field": "Education",
+    "fieldVi": "Học tập",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Hai bạn cùng lớp gặp nhau ở hành lang một ngày trước kỳ thi thống kê.",
+    "lines": 12,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-09-5",
+    "title": "Takeaway or Cook?",
+    "field": "Daily life",
+    "fieldVi": "Đời sống hằng ngày",
+    "length": "long",
+    "level": "B1",
+    "settingVi": "Hai bạn cùng phòng nói về việc nhà và quyết định ăn gì vào tối thứ Bảy.",
+    "lines": 24,
+    "phrases": 8
+   }
+  ]
+ },
+ {
   "date": "2026-12-08",
   "dialogues": [
    {

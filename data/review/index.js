@@ -1,5 +1,35 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-09",
+  "stories": [
+   {
+    "id": "2026-12-09-1",
+    "title": "My First Week at Harbor Print",
+    "genre": "Letter",
+    "n": 17,
+    "keys": [
+     "2:17",
+     "1:9",
+     "2:2",
+     "2:10",
+     "1:12",
+     "1:8",
+     "sp:keep the change",
+     "sp:go on then",
+     "sp:what can i get for you",
+     "sp:do you have a minute",
+     "sp:i was wondering if",
+     "sp:to be honest",
+     "sp:i see what you mean",
+     "sp:how about",
+     "sp:that works for me",
+     "sp:i'll get back to you",
+     "sp:no worries"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-08",
   "stories": [
    {

@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-09",
+ "stories": [
+  {
+   "id": "2026-12-09-1",
+   "title": "My First Week at Harbor Print",
+   "genre": "Letter",
+   "summaryVi": "Mai viết thư kể cho bạn về tuần đầu đi làm trong thời gian thử việc: máy in hỏng, thiếu vật tư, nhờ sếp hướng dẫn và cách giao tiếp lịch sự ở công ty và quán cà phê.",
+   "paragraphs": [
+    "Dear Linh, you asked how my first week at Harbor Print went, so here is the full story. I am still in my three-month [[probation|2:17]], which means every small mistake feels enormous. My manager, Mr. Tran, says my [[qualifications|2:2]] are strong, and my old professor was happy to be my [[reference|2:10]], but on Monday morning none of that seemed to matter. I was just a nervous newcomer standing next to a very noisy printer, and I kept wondering whether I had made a terrible mistake by accepting the job.",
+    "The first problem was [[equipment|1:8]]. The shop had new machines, but nobody had shown me how to use them, and the paper jammed twice before nine o'clock. Then I opened the cabinet to look for [[supplies|1:9]] and found only one box of ink. I did not want to bother anyone, so I stood there for a long time. Finally I took a breath and knocked on Mr. Tran's door. \"[[Do you have a minute?|sp:do you have a minute]]\" I asked. He smiled and said, \"Of course. Come in.\"",
+    "I tried to sound polite. \"[[To be honest|sp:to be honest]], I am not sure how the new machine works. [[I was wondering if I could|sp:i was wondering if]] get a short lesson.\" He did not seem angry at all. \"[[I see what you mean|sp:i see what you mean]],\" he said. \"Nobody trained you properly, and that is our fault. [[How about|sp:how about]] Wednesday morning?\" I told him that [[worked for me|sp:that works for me]], and I thanked him for being so understanding about my first difficult morning. He also gave me his [[extension|1:12]], number 305, and said I could call whenever something broke.",
+    "At lunch I walked to the small café across the street, because I needed fresh air and a short break from the noise of the machines. The young man behind the counter asked, \"[[What can I get for you?|sp:what can i get for you]]\" and I ordered a sandwich and a coffee. When he gave me the receipt I handed him a larger note by mistake, and he began to look for coins. \"[[Keep the change|sp:keep the change]],\" I said, a little embarrassed. Later a colleague offered me a slice of cake. \"[[Go on then|sp:go on then]],\" I answered, laughing, \"just a small piece.\"",
+    "On Wednesday the lesson went well, and I even fixed a jam by myself. That afternoon Mr. Tran asked whether I could finish a big order by Friday. I was not certain, because the order needed more ink than we had. \"Let me check with the supplier first, and [[I'll get back to you|sp:i'll get back to you]],\" I told him. When I called back an hour later, the supplier had agreed to deliver on Thursday. \"[[No worries|sp:no worries]],\" Mr. Tran said when I apologized for the delay. I think the first week was a success. Write soon and tell me about your new job too. Love, Mai."
+   ],
+   "words": [
+    {
+     "key": "2:17",
+     "w": "probation",
+     "pos": "n.",
+     "ipa": "/prəˈbeɪ.ʃən/",
+     "def": "a period at the start of a new job when your employer checks that you are suitable",
+     "vi": "thời gian thử việc"
+    },
+    {
+     "key": "1:9",
+     "w": "supplies",
+     "pos": "n.",
+     "ipa": "/səˈplaɪz/",
+     "def": "things such as paper, pens or ink that are needed to do a job",
+     "vi": "đồ dùng, vật tư"
+    },
+    {
+     "key": "2:2",
+     "w": "qualification",
+     "pos": "n.",
+     "ipa": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+     "def": "a degree, certificate or skill that shows you can do a job",
+     "vi": "bằng cấp, năng lực"
+    },
+    {
+     "key": "2:10",
+     "w": "reference",
+     "pos": "n.",
+     "ipa": "/ˈref.ər.əns/",
+     "def": "a person or letter that says you are suitable for a job",
+     "vi": "người/thư giới thiệu"
+    },
+    {
+     "key": "1:12",
+     "w": "extension",
+     "pos": "n.",
+     "ipa": "/ɪkˈsten.ʃən/",
+     "def": "a number you dial to reach one person inside a company's phone system",
+     "vi": "số máy lẻ"
+    },
+    {
+     "key": "1:8",
+     "w": "equipment",
+     "pos": "n.",
+     "ipa": "/ɪˈkwɪp.mənt/",
+     "def": "the machines and tools needed for a job (never plural)",
+     "vi": "thiết bị (không đếm được)"
+    },
+    {
+     "key": "sp:keep the change",
+     "w": "Keep the change.",
+     "pos": "Thân mật",
+     "def": "Khi trả dư và muốn để lại tiền thừa làm tiền boa.",
+     "vi": "Cứ giữ tiền thừa nhé."
+    },
+    {
+     "key": "sp:go on then",
+     "w": "Go on then.",
+     "pos": "Thân mật",
+     "def": "Đồng ý một cách vui vẻ sau khi được mời hoặc gợi ý.",
+     "vi": "Thôi được, chiều bạn vậy."
+    },
+    {
+     "key": "sp:what can i get for you",
+     "w": "What can I get for you?",
+     "pos": "Trung tính",
+     "def": "Nhân viên quán hỏi khách muốn gọi gì.",
+     "vi": "Bạn muốn dùng gì?"
+    },
+    {
+     "key": "sp:do you have a minute",
+     "w": "Do you have a minute?",
+     "pos": "Trung tính",
+     "def": "Mở lời lịch sự khi muốn nói chuyện với ai đó đang bận.",
+     "vi": "Anh/chị có rảnh một chút không?"
+    },
+    {
+     "key": "sp:i was wondering if",
+     "w": "I was wondering if I could…",
+     "pos": "Trang trọng",
+     "def": "Cách nhờ vả rất lịch sự và nhẹ nhàng.",
+     "vi": "Tôi muốn hỏi liệu tôi có thể…"
+    },
+    {
+     "key": "sp:to be honest",
+     "w": "To be honest,",
+     "pos": "Trung tính",
+     "def": "Mở đầu khi nói thật một điều.",
+     "vi": "Thật lòng mà nói,"
+    },
+    {
+     "key": "sp:i see what you mean",
+     "w": "I see what you mean.",
+     "pos": "Trung tính",
+     "def": "Cho thấy bạn hiểu điều người kia nói.",
+     "vi": "Tôi hiểu ý bạn."
+    },
+    {
+     "key": "sp:how about",
+     "w": "How about + V-ing / noun?",
+     "pos": "Trung tính",
+     "def": "Đưa ra gợi ý hoặc một phương án khác.",
+     "vi": "Hay là…? / … thì sao?"
+    },
+    {
+     "key": "sp:that works for me",
+     "w": "That works for me.",
+     "pos": "Trung tính",
+     "def": "Đồng ý với một đề xuất về thời gian, kế hoạch.",
+     "vi": "Vậy là ổn với tôi."
+    },
+    {
+     "key": "sp:i'll get back to you",
+     "w": "I'll get back to you.",
+     "pos": "Trung tính",
+     "def": "Hứa sẽ trả lời sau khi kiểm tra thông tin.",
+     "vi": "Tôi sẽ báo lại cho bạn sau."
+    },
+    {
+     "key": "sp:no worries",
+     "w": "No worries.",
+     "pos": "Thân mật",
+     "def": "Đáp lại lời cảm ơn hoặc xin lỗi một cách thân thiện.",
+     "vi": "Không sao đâu."
+    }
+   ],
+   "fill": [
+    {
+     "s": "New staff are on ____ for three months before they get a permanent contract.",
+     "key": "2:17",
+     "a": [
+      "probation"
+     ],
+     "e": "on probation = đang trong thời gian thử việc."
+    },
+    {
+     "s": "Please order more office ____ because we are almost out of paper and pens.",
+     "key": "1:9",
+     "a": [
+      "supplies"
+     ],
+     "e": "office supplies = đồ dùng văn phòng; danh từ số nhiều."
+    },
+    {
+     "s": "A master's degree is an important ____ for this senior position.",
+     "key": "2:2",
+     "a": [
+      "qualification"
+     ],
+     "e": "qualification = bằng cấp; sau mạo từ an cần danh từ số ít."
+    },
+    {
+     "s": "The candidate asked her former boss to write a ____ for her.",
+     "key": "2:10",
+     "a": [
+      "reference"
+     ],
+     "e": "write a reference = viết thư giới thiệu."
+    },
+    {
+     "s": "If you need help, call me at ____ 410.",
+     "key": "1:12",
+     "a": [
+      "extension"
+     ],
+     "e": "extension 410 = số máy lẻ 410."
+    },
+    {
+     "s": "The factory bought new ____ to increase production.",
+     "key": "1:8",
+     "a": [
+      "equipment"
+     ],
+     "e": "equipment là danh từ không đếm được, không thêm -s."
+    }
+   ]
+  }
+ ]
+}

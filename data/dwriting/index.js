@@ -1,5 +1,43 @@
 window.DWRITING_INDEX=[
  {
+  "date": "2026-12-09",
+  "pieces": [
+   {
+    "id": "2026-12-09-1",
+    "title": "Inviting Relatives to a Surprise Party",
+    "type": "Email",
+    "typeVi": "Email",
+    "topic": "Family: surprise birthday party",
+    "level": "B2",
+    "summaryVi": "Email mời họ hàng dự tiệc sinh nhật bất ngờ cho bà: giải thích kế hoạch, kể việc đã làm, nhờ giúp đỡ và hẹn hồi âm.",
+    "words": 225,
+    "linkers": 10
+   },
+   {
+    "id": "2026-12-09-2",
+    "title": "A Weekend at Ban Ho Homestay",
+    "type": "Review",
+    "typeVi": "Bài đánh giá",
+    "topic": "Travel: mountain homestay review",
+    "level": "B2",
+    "summaryVi": "Bài đánh giá một homestay vùng núi: mở đầu bằng điểm nổi bật, nhận xét phòng và cảnh, bàn về đồ ăn và nhược điểm, rồi kết luận khuyên đặt phòng.",
+    "words": 190,
+    "linkers": 9
+   },
+   {
+    "id": "2026-12-09-3",
+    "title": "Staff Canteen Survey Findings",
+    "type": "Report",
+    "typeVi": "Báo cáo ngắn",
+    "topic": "Workplace: canteen survey",
+    "level": "B2",
+    "summaryVi": "Báo cáo ngắn về khảo sát căng-tin công ty: mục đích, kết quả chính, nguyên nhân của vấn đề và các đề xuất.",
+    "words": 175,
+    "linkers": 11
+   }
+  ]
+ },
+ {
   "date": "2026-12-07",
   "pieces": [
    {

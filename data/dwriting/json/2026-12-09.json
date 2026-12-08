@@ -1,0 +1,681 @@
+{
+ "date": "2026-12-09",
+ "pieces": [
+  {
+   "id": "2026-12-09-1",
+   "title": "Inviting Relatives to a Surprise Party",
+   "type": "Email",
+   "topic": "Family: surprise birthday party",
+   "level": "B2",
+   "summaryVi": "Email mời họ hàng dự tiệc sinh nhật bất ngờ cho bà: giải thích kế hoạch, kể việc đã làm, nhờ giúp đỡ và hẹn hồi âm.",
+   "context": "You are organising a surprise 80th birthday party for your grandmother. Write an email to your aunt and uncle inviting them, explaining the plan and asking for their help.",
+   "paragraphs": [
+    "Dear Aunt Lan and Uncle Hung,",
+    "I am writing to invite you to a surprise party for Grandma's 80th birthday on Saturday, 20 December. [[To start with,|to start with]] I should explain that the party will be at our house in Hue rather than at a restaurant, because Grandma feels more relaxed at home. Nobody has told her anything yet, so please keep it a secret.",
+    "The whole family is already helping. [[So far,|so far]] my cousins have ordered the cake and my parents have bought most of the food. [[On top of that,|on top of that]] my brother is making a short video about Grandma's life, using old photographs from every branch of the family. If you have any pictures of her as a young woman, please send them to me.",
+    "[[What we still need is|what we still need is]] someone to bring Grandma to our house at four o'clock without telling her why. [[Since|since]] you live closest to her apartment, we hoped you could do it. [[This small favour|this + noun]] would make the whole surprise possible. Please arrive by half past three; [[that way,|that way]] we can hide before she walks in.",
+    "Could you bring her yourselves, or would you prefer us to send a taxi? [[Either way,|either way]] [[I would be grateful if|i would be grateful if]] you could reply by Friday so that we can finalise the numbers. [[Thank you in advance for|thank you in advance for]] your help.",
+    "With love, Thao"
+   ],
+   "structure": [
+    "Lời chào thân mật nhưng lịch sự: 'Dear + tên'.",
+    "Mở bài: nêu mục đích (mời dự tiệc) rồi dùng 'To start with,' để mở đầu phần giải thích đầu tiên (địa điểm).",
+    "Kể những việc đã làm: 'So far,' tóm tắt tiến độ đến hiện tại; 'On top of that,' thêm một việc nữa cùng hướng.",
+    "Nêu điều cần giúp: 'What we still need is' dẫn vào yêu cầu; 'Since' giải thích lý do chọn người nhận; 'This small favour' nhắc lại yêu cầu; 'that way,' nêu lợi ích của việc đến sớm.",
+    "Kết thư: đưa hai lựa chọn rồi 'Either way,' dẫn tới yêu cầu chung; 'I would be grateful if' và 'Thank you in advance for' làm lời nhờ vả lịch sự.",
+    "Lời kết thân mật: 'With love' cho người thân."
+   ],
+   "linkers": [
+    {
+     "key": "to start with",
+     "phrase": "To start with,",
+     "func": "sequence",
+     "vi": "trước hết, để bắt đầu",
+     "usage": "Đứng đầu câu + dấu phẩy để mở đầu ý đầu tiên trong một chuỗi. Thường kèm 'Then', 'Also' hoặc 'Finally' ở các ý sau.",
+     "alternatives": [
+      "To begin with,",
+      "First of all,",
+      "Firstly,"
+     ]
+    },
+    {
+     "key": "so far",
+     "phrase": "So far,",
+     "func": "sequence",
+     "vi": "cho đến nay",
+     "usage": "Dùng với thì hiện tại hoàn thành (have/has + V3) để tóm tắt những gì đã làm tới thời điểm viết. Không dùng với thì quá khứ đơn.",
+     "alternatives": [
+      "Up to now,",
+      "Until now,",
+      "Up to this point,"
+     ]
+    },
+    {
+     "key": "on top of that",
+     "phrase": "On top of that,",
+     "func": "addition",
+     "vi": "hơn nữa, thêm vào đó",
+     "usage": "Hơi thân mật hơn 'In addition'. Đứng đầu câu + dấu phẩy để thêm một ý, thường là ý bổ sung thuận chiều.",
+     "alternatives": [
+      "In addition,",
+      "What is more,",
+      "Besides,"
+     ]
+    },
+    {
+     "key": "what we still need is",
+     "phrase": "What we still need is…",
+     "func": "emphasis",
+     "vi": "điều chúng tôi vẫn cần là…",
+     "usage": "Cấu trúc nhấn mạnh: What + S + V + is + danh từ/cụm to-V. Dùng để đưa ra yêu cầu cụ thể một cách rõ ràng, lịch sự.",
+     "alternatives": [
+      "What I would like is…",
+      "The one thing we lack is…"
+     ]
+    },
+    {
+     "key": "since",
+     "phrase": "Since",
+     "func": "cause",
+     "vi": "vì, bởi vì",
+     "usage": "Since + S + V, S + V. Nêu lý do đã biết rõ với người đọc. Đừng nhầm với 'since' chỉ mốc thời gian.",
+     "alternatives": [
+      "As",
+      "Because",
+      "Given that"
+     ]
+    },
+    {
+     "key": "this + noun",
+     "phrase": "This + danh từ (this small favour)",
+     "func": "reference",
+     "vi": "(việc/điều) này",
+     "usage": "Dùng 'this + danh từ' để nhắc lại ý vừa nói mà không lặp nguyên câu. Danh từ tóm tắt ý (favour, change, problem…).",
+     "alternatives": [
+      "That request",
+      "Such a favour"
+     ]
+    },
+    {
+     "key": "that way",
+     "phrase": "That way,",
+     "func": "cause",
+     "vi": "bằng cách đó, như vậy thì",
+     "usage": "Đứng đầu mệnh đề sau, nêu lợi ích hoặc kết quả của hành động vừa nói; sau đó là mệnh đề đầy đủ. Thường dùng sau dấu chấm hoặc dấu chấm phẩy.",
+     "alternatives": [
+      "In this way,",
+      "This way,",
+      "So that"
+     ]
+    },
+    {
+     "key": "either way",
+     "phrase": "Either way,",
+     "func": "contrast",
+     "vi": "dù thế nào đi nữa",
+     "usage": "Dùng sau khi nêu hai lựa chọn; ý tiếp theo đúng với cả hai. Đứng đầu câu + dấu phẩy.",
+     "alternatives": [
+      "In either case,",
+      "Whichever you choose,",
+      "Regardless,"
+     ]
+    },
+    {
+     "key": "i would be grateful if",
+     "phrase": "I would be grateful if you could…",
+     "func": "emphasis",
+     "vi": "tôi rất biết ơn nếu bạn có thể…",
+     "usage": "Cách nhờ vả lịch sự. Sau 'if you could' là động từ nguyên mẫu không 'to'.",
+     "alternatives": [
+      "I would appreciate it if you could…",
+      "Could you please…"
+     ]
+    },
+    {
+     "key": "thank you in advance for",
+     "phrase": "Thank you in advance for…",
+     "func": "conclusion",
+     "vi": "cảm ơn trước vì…",
+     "usage": "Câu kết khi bạn đang nhờ giúp. Theo sau là danh từ hoặc V-ing.",
+     "alternatives": [
+      "Many thanks for…",
+      "Thanks in advance for…"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "You can pay by card or in cash. ____, you will receive a receipt.",
+     "o": [
+      "On top of that",
+      "So far",
+      "Either way",
+      "Since"
+     ],
+     "a": 2,
+     "e": "Hai lựa chọn (thẻ hoặc tiền mặt) đều dẫn tới cùng một kết quả → Either way,"
+    },
+    {
+     "q": "____ our team has finished three of the five modules.",
+     "o": [
+      "So far",
+      "That way",
+      "Either way",
+      "What we still need is"
+     ],
+     "a": 0,
+     "e": "Thì hiện tại hoàn thành 'has finished' đi với 'So far,' (cho đến nay)."
+    },
+    {
+     "q": "____ more volunteers to help on the day.",
+     "o": [
+      "Since",
+      "To start with",
+      "Either way",
+      "What we still need is"
+     ],
+     "a": 3,
+     "e": "What we still need is + danh từ: cấu trúc nhấn mạnh điều đang thiếu."
+    },
+    {
+     "q": "The hotel has a pool and a gym. ____, it offers free breakfast to all guests.",
+     "o": [
+      "So far",
+      "On top of that",
+      "Either way",
+      "Since"
+     ],
+     "a": 1,
+     "e": "Thêm một ưu điểm cùng hướng → On top of that,"
+    }
+   ],
+   "combine": [
+    {
+     "a": "We will arrive early.",
+     "b": "We can help set up the room.",
+     "use": "That way",
+     "answers": [
+      "We will arrive early. That way, we can help set up the room.",
+      "We will arrive early; that way, we can help set up the room."
+     ],
+     "e": "'That way,' đứng đầu mệnh đề thứ hai, có dấu phẩy theo sau; nối bằng dấu chấm hoặc dấu chấm phẩy (khi dùng dấu chấm phẩy thì viết thường 'that')."
+    },
+    {
+     "a": "The train was late.",
+     "b": "It was crowded.",
+     "use": "On top of that",
+     "answers": [
+      "The train was late. On top of that, it was crowded.",
+      "The train was late; on top of that, it was crowded."
+     ],
+     "e": "'On top of that,' đứng đầu câu thứ hai và luôn có dấu phẩy phía sau."
+    }
+   ],
+   "task": {
+    "prompt": "Write an email inviting your colleagues to a farewell party for a co-worker who is leaving. Say where and when it will be, explain what is already arranged, say what help you still need and ask them to reply.",
+    "promptVi": "Viết email mời đồng nghiệp dự tiệc chia tay một người sắp nghỉ việc: nêu địa điểm, thời gian, những việc đã chuẩn bị, việc bạn còn cần giúp và yêu cầu họ hồi âm.",
+    "words": [
+     150,
+     220
+    ],
+    "targets": [
+     "To start with,",
+     "So far,",
+     "On top of that,",
+     "What we still need is",
+     "Either way,",
+     "I would be grateful if"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-2",
+   "title": "A Weekend at Ban Ho Homestay",
+   "type": "Review",
+   "topic": "Travel: mountain homestay review",
+   "level": "B2",
+   "summaryVi": "Bài đánh giá một homestay vùng núi: mở đầu bằng điểm nổi bật, nhận xét phòng và cảnh, bàn về đồ ăn và nhược điểm, rồi kết luận khuyên đặt phòng.",
+   "context": "You stayed at a homestay in the mountains for a weekend. Write a review for a travel website describing the good points, one problem and whether you recommend it.",
+   "paragraphs": [
+    "We spent two nights at Ban Ho Homestay in the hills near Sa Pa last month, and it was one of the best trips we have taken as a family. [[What really stood out was|what really stood out was]] the welcome: the owners met us at the bus stop, carried our bags and had hot ginger tea waiting in the kitchen.",
+    "The rooms are basic. [[That said,|that said]] they are spotless, and the wooden beds are surprisingly comfortable. [[Needless to say,|needless to say]] the view from the balcony is spectacular: at sunrise, the rice terraces turn gold and mist fills the valley.",
+    "[[As for|as for]] the food, the family cooks everything from fresh ingredients grown on the farm, [[including|including]] the sticky rice and pickled vegetables served at breakfast. [[On the downside,|on the downside]] the Wi-Fi is weak. [[Owing to|owing to]] the remote location, it disappeared completely for several hours on our second day.",
+    "[[These small problems|these]] did not spoil our stay. [[To sum up,|to sum up]] Ban Ho is ideal for travellers who want comfort, good food and a warm welcome rather than luxury. I would happily go back, and I recommend booking at least a month ahead because it fills up quickly."
+   ],
+   "structure": [
+    "Mở bài: nêu nơi ở, thời gian và ấn tượng chung; 'What really stood out was' nhấn mạnh điều gây ấn tượng nhất.",
+    "Nhận xét phòng và cảnh: 'That said,' đổi hướng từ nhược điểm nhỏ sang ưu điểm; 'Needless to say,' nhấn mạnh điều hiển nhiên là tuyệt vời.",
+    "Bàn về đồ ăn và nhược điểm: 'As for' đổi chủ đề; 'including' đưa ví dụ; 'On the downside,' báo hiệu điểm trừ; 'Owing to' giải thích nguyên nhân.",
+    "Kết bài: 'These small problems' nhắc lại các điểm trừ vừa nêu; 'To sum up,' tổng kết và đưa lời khuyên."
+   ],
+   "linkers": [
+    {
+     "key": "what really stood out was",
+     "phrase": "What really stood out was…",
+     "func": "emphasis",
+     "vi": "điều thực sự nổi bật là…",
+     "usage": "Mở đầu phần nêu điểm ấn tượng nhất. Sau 'was' thường là danh từ hoặc mệnh đề. Dùng trong bài đánh giá hoặc kể chuyện.",
+     "alternatives": [
+      "What impressed me most was…",
+      "The thing that stood out was…"
+     ]
+    },
+    {
+     "key": "that said",
+     "phrase": "That said,",
+     "func": "contrast",
+     "vi": "tuy vậy, dù nói thế",
+     "usage": "Đứng đầu câu + dấu phẩy, sau một nhận xét tiêu cực hoặc trung tính để đưa ra ý ngược lại. Ít trang trọng hơn 'However'.",
+     "alternatives": [
+      "However,",
+      "Even so,",
+      "Nevertheless,"
+     ]
+    },
+    {
+     "key": "needless to say",
+     "phrase": "Needless to say,",
+     "func": "emphasis",
+     "vi": "không cần phải nói",
+     "usage": "Dùng khi ý tiếp theo là điều rất rõ ràng. Đứng đầu câu + dấu phẩy. Đừng dùng cho điều người đọc chưa biết.",
+     "alternatives": [
+      "Obviously,",
+      "Of course,",
+      "Naturally,"
+     ]
+    },
+    {
+     "key": "as for",
+     "phrase": "As for",
+     "func": "reference",
+     "vi": "còn về…, đối với…",
+     "usage": "Đổi sang chủ đề mới. Theo sau là danh từ, sau đó dấu phẩy rồi mệnh đề. Không đi với động từ trực tiếp.",
+     "alternatives": [
+      "Regarding",
+      "As far as … is concerned,",
+      "When it comes to"
+     ]
+    },
+    {
+     "key": "including",
+     "phrase": "including",
+     "func": "example",
+     "vi": "bao gồm",
+     "usage": "Đứng giữa câu, theo sau là danh từ để liệt kê một vài ví dụ (không phải tất cả).",
+     "alternatives": [
+      "such as",
+      "for example"
+     ]
+    },
+    {
+     "key": "on the downside",
+     "phrase": "On the downside,",
+     "func": "contrast",
+     "vi": "mặt trái là, điểm trừ là",
+     "usage": "Dùng khi chuyển sang nhược điểm, thường sau phần ưu điểm. Đứng đầu câu + dấu phẩy.",
+     "alternatives": [
+      "Unfortunately,",
+      "The drawback is that",
+      "However,"
+     ]
+    },
+    {
+     "key": "owing to",
+     "phrase": "Owing to",
+     "func": "cause",
+     "vi": "do, bởi vì",
+     "usage": "Owing to + danh từ/cụm danh từ (không theo sau là mệnh đề S + V). Có thể đứng đầu câu (có dấu phẩy) hoặc cuối câu.",
+     "alternatives": [
+      "Due to",
+      "Because of",
+      "Thanks to"
+     ]
+    },
+    {
+     "key": "these",
+     "phrase": "These + danh từ (these small problems)",
+     "func": "reference",
+     "vi": "những… này",
+     "usage": "Dùng 'these + danh từ số nhiều' để nhắc lại nhiều ý vừa nói. Danh từ phải khái quát hóa các ý đó (problems, changes, reasons…).",
+     "alternatives": [
+      "Such problems",
+      "Those drawbacks"
+     ]
+    },
+    {
+     "key": "to sum up",
+     "phrase": "To sum up,",
+     "func": "conclusion",
+     "vi": "tóm lại",
+     "usage": "Đứng đầu câu kết, có dấu phẩy. Chỉ dùng để tổng kết những gì đã nói, không đưa ý mới hoàn toàn.",
+     "alternatives": [
+      "In short,",
+      "All in all,",
+      "Overall,"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "The phone is expensive. ____, it has an excellent camera and a long battery life.",
+     "o": [
+      "To sum up",
+      "As for",
+      "That said",
+      "Owing to"
+     ],
+     "a": 2,
+     "e": "Câu sau nêu ưu điểm, ngược hướng với 'expensive' → That said,"
+    },
+    {
+     "q": "____ the heavy rain, the match was cancelled.",
+     "o": [
+      "Owing to",
+      "That said",
+      "On the downside",
+      "Needless to say"
+     ],
+     "a": 0,
+     "e": "Owing to + cụm danh từ (the heavy rain) chỉ nguyên nhân."
+    },
+    {
+     "q": "The restaurant has lovely food. ____, the service can be very slow.",
+     "o": [
+      "Thanks to",
+      "As a result",
+      "Needless to say",
+      "On the downside"
+     ],
+     "a": 3,
+     "e": "Chuyển từ ưu điểm sang nhược điểm → On the downside,"
+    },
+    {
+     "q": "____, our trip was a success: we saw everything on our list and stayed within budget.",
+     "o": [
+      "That said",
+      "To sum up",
+      "On the downside",
+      "Owing to"
+     ],
+     "a": 1,
+     "e": "Câu kết tổng kết cả chuyến đi → To sum up,"
+    }
+   ],
+   "combine": [
+    {
+     "a": "The hotel is small.",
+     "b": "The rooms are very clean.",
+     "use": "That said",
+     "answers": [
+      "The hotel is small. That said, the rooms are very clean.",
+      "The hotel is small; that said, the rooms are very clean."
+     ],
+     "e": "'That said,' đứng đầu mệnh đề thứ hai và có dấu phẩy sau. Dùng sau dấu chấm hoặc dấu chấm phẩy; khi theo sau dấu chấm phẩy, viết thường 'that'."
+    },
+    {
+     "a": "The hotel has a lovely garden.",
+     "b": "It is far from the city centre.",
+     "use": "On the downside",
+     "answers": [
+      "The hotel has a lovely garden. On the downside, it is far from the city centre.",
+      "The hotel has a lovely garden; on the downside, it is far from the city centre."
+     ],
+     "e": "'On the downside,' chuyển sang điểm trừ; luôn có dấu phẩy theo sau."
+    }
+   ],
+   "task": {
+    "prompt": "Write a review of a hotel, café or tour that you enjoyed recently. Describe what impressed you most, mention one problem and say whether you recommend it.",
+    "promptVi": "Viết bài đánh giá một khách sạn, quán cà phê hoặc tour bạn vừa trải nghiệm: nêu điều ấn tượng nhất, một vấn đề còn tồn tại và có giới thiệu hay không.",
+    "words": [
+     150,
+     220
+    ],
+    "targets": [
+     "What really stood out was",
+     "That said,",
+     "Needless to say,",
+     "On the downside,",
+     "Owing to",
+     "To sum up,"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-3",
+   "title": "Staff Canteen Survey Findings",
+   "type": "Report",
+   "topic": "Workplace: canteen survey",
+   "level": "B2",
+   "summaryVi": "Báo cáo ngắn về khảo sát căng-tin công ty: mục đích, kết quả chính, nguyên nhân của vấn đề và các đề xuất.",
+   "context": "You are a human resources officer. Write a short report on a survey about the staff canteen, presenting the main results and recommending improvements.",
+   "paragraphs": [
+    "[[The aim of this report is to|the aim of this report is to]] present the results of a survey about the staff canteen and to suggest improvements. Eighty-two employees, roughly half of our staff, completed an online questionnaire in November.",
+    "[[The findings show that|the findings show that]] opinions are divided. [[On the positive side,|on the positive side]] 74 per cent of respondents like the quality of the food, [[whereas|whereas]] only 40 per cent are satisfied with the prices. [[By far|by far]] the most common complaint is the long queue at lunchtime, which was mentioned by 58 per cent of staff.",
+    "[[This queue|this + noun]] is mainly caused by the fact that all departments take their break at 12:00. [[As a consequence,|as a consequence]] many employees leave the building to eat elsewhere, and the canteen's income has fallen by 15 per cent this year.",
+    "[[In order to|in order to]] solve these problems, [[it is recommended that|it is recommended that]] the company introduces two lunch periods, at 11:45 and 12:45. [[In addition,|in addition]] a weekly discount for regular customers should be considered. [[Taken together,|taken together]] these changes should shorten the queue and bring staff back to the canteen."
+   ],
+   "structure": [
+    "Đoạn mục đích: 'The aim of this report is to' là mở đầu chuẩn của báo cáo; sau đó nêu quy mô khảo sát.",
+    "Đoạn kết quả: 'The findings show that' giới thiệu phát hiện; 'On the positive side,' và 'whereas' đối chiếu ưu – nhược; 'By far' nhấn mạnh vấn đề lớn nhất.",
+    "Đoạn nguyên nhân: 'This queue' nhắc lại vấn đề vừa nêu; 'As a consequence,' dẫn tới hệ quả.",
+    "Đoạn đề xuất: 'In order to' nêu mục đích; 'it is recommended that' đưa giải pháp; 'In addition,' thêm đề xuất; 'Taken together,' tổng kết tác dụng."
+   ],
+   "linkers": [
+    {
+     "key": "the aim of this report is to",
+     "phrase": "The aim of this report is to…",
+     "func": "emphasis",
+     "vi": "mục đích của báo cáo này là…",
+     "usage": "Câu mở đầu quen thuộc của báo cáo. Sau 'to' là động từ nguyên mẫu. Dùng cho văn bản trang trọng.",
+     "alternatives": [
+      "The purpose of this report is to…",
+      "This report aims to…"
+     ]
+    },
+    {
+     "key": "the findings show that",
+     "phrase": "The findings show that…",
+     "func": "emphasis",
+     "vi": "kết quả cho thấy…",
+     "usage": "Giới thiệu kết quả khảo sát hoặc nghiên cứu; sau 'that' là một mệnh đề đầy đủ. Trang trọng, phù hợp với báo cáo.",
+     "alternatives": [
+      "The results indicate that…",
+      "The survey reveals that…"
+     ]
+    },
+    {
+     "key": "on the positive side",
+     "phrase": "On the positive side,",
+     "func": "contrast",
+     "vi": "mặt tích cực là",
+     "usage": "Thường mở đầu cho ưu điểm, sau đó đối chiếu với nhược điểm bằng 'whereas', 'however' hoặc 'on the negative side'.",
+     "alternatives": [
+      "On the bright side,",
+      "The advantage is that",
+      "Positively,"
+     ]
+    },
+    {
+     "key": "whereas",
+     "phrase": "whereas",
+     "func": "contrast",
+     "vi": "trong khi (đối lập)",
+     "usage": "Nối hai mệnh đề có nội dung trái ngược, đứng giữa câu với dấu phẩy phía trước; không dùng cho hai việc cùng chiều.",
+     "alternatives": [
+      "while",
+      "but",
+      "in contrast,"
+     ]
+    },
+    {
+     "key": "by far",
+     "phrase": "By far",
+     "func": "emphasis",
+     "vi": "cho đến nay là, vượt xa",
+     "usage": "Dùng trước dạng so sánh nhất (the most, the biggest…) để nhấn mạnh sự vượt trội. Đặt trước 'the most/the + so sánh nhất'.",
+     "alternatives": [
+      "Easily",
+      "Much the most",
+      "Far and away"
+     ]
+    },
+    {
+     "key": "this + noun",
+     "phrase": "This + danh từ (this queue)",
+     "func": "reference",
+     "vi": "(vấn đề) này",
+     "usage": "Nhắc lại ý ở câu trước bằng 'this + danh từ' để tránh lặp lại và tạo liên kết giữa hai câu.",
+     "alternatives": [
+      "That issue",
+      "This problem"
+     ]
+    },
+    {
+     "key": "as a consequence",
+     "phrase": "As a consequence,",
+     "func": "cause",
+     "vi": "do đó, hậu quả là",
+     "usage": "Đứng đầu câu + dấu phẩy, nêu kết quả của ý trước. Trang trọng hơn 'So'.",
+     "alternatives": [
+      "As a result,",
+      "Consequently,",
+      "Therefore,"
+     ]
+    },
+    {
+     "key": "in order to",
+     "phrase": "In order to",
+     "func": "cause",
+     "vi": "để (chỉ mục đích)",
+     "usage": "In order to + V nguyên mẫu, mệnh đề chính. Không dùng với mệnh đề có chủ ngữ riêng (dùng 'so that').",
+     "alternatives": [
+      "To",
+      "So as to",
+      "So that"
+     ]
+    },
+    {
+     "key": "it is recommended that",
+     "phrase": "It is recommended that…",
+     "func": "emphasis",
+     "vi": "đề xuất rằng…",
+     "usage": "Cấu trúc trang trọng trong báo cáo; sau 'that' là S + (should) + V nguyên mẫu.",
+     "alternatives": [
+      "I would recommend that…",
+      "We suggest that…"
+     ]
+    },
+    {
+     "key": "in addition",
+     "phrase": "In addition,",
+     "func": "addition",
+     "vi": "ngoài ra",
+     "usage": "Đứng đầu câu + dấu phẩy để thêm một ý cùng hướng. Trang trọng.",
+     "alternatives": [
+      "Moreover,",
+      "Furthermore,",
+      "Also,"
+     ]
+    },
+    {
+     "key": "taken together",
+     "phrase": "Taken together,",
+     "func": "conclusion",
+     "vi": "xét tổng thể, kết hợp lại",
+     "usage": "Dùng để tổng kết tác dụng của nhiều ý hoặc biện pháp vừa nêu. Đứng đầu câu + dấu phẩy.",
+     "alternatives": [
+      "Overall,",
+      "All in all,",
+      "In summary,"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "____ the new system saves around ten hours of work each week.",
+     "o": [
+      "As a consequence of",
+      "Instead",
+      "The findings show that",
+      "In order to"
+     ],
+     "a": 2,
+     "e": "'The findings show that' + mệnh đề đầy đủ (S + V)."
+    },
+    {
+     "q": "Cost is ____ the most important factor for most customers.",
+     "o": [
+      "by far",
+      "in order to",
+      "as a consequence",
+      "on the positive side"
+     ],
+     "a": 0,
+     "e": "'By far' đứng trước dạng so sánh nhất để nhấn mạnh."
+    },
+    {
+     "q": "The office was too noisy. ____, productivity fell.",
+     "o": [
+      "In order to",
+      "The aim is to",
+      "By far",
+      "As a consequence"
+     ],
+     "a": 3,
+     "e": "Câu sau là hậu quả của câu trước → As a consequence,"
+    },
+    {
+     "q": "____ reduce waste, the company will stop using plastic cups.",
+     "o": [
+      "On the positive side",
+      "In order to",
+      "As a consequence",
+      "Taken together"
+     ],
+     "a": 1,
+     "e": "In order to + động từ nguyên mẫu để chỉ mục đích."
+    }
+   ],
+   "combine": [
+    {
+     "a": "Fewer staff use the canteen.",
+     "b": "Its income has fallen.",
+     "use": "As a consequence",
+     "answers": [
+      "Fewer staff use the canteen. As a consequence, its income has fallen.",
+      "Fewer staff use the canteen; as a consequence, its income has fallen."
+     ],
+     "e": "'As a consequence,' đứng đầu mệnh đề kết quả và có dấu phẩy sau; có thể nối bằng dấu chấm hoặc chấm phẩy."
+    },
+    {
+     "a": "We want to reduce queues.",
+     "b": "We will open a second counter.",
+     "use": "In order to",
+     "answers": [
+      "In order to reduce queues, we will open a second counter.",
+      "We will open a second counter in order to reduce queues."
+     ],
+     "e": "'In order to' + V nguyên mẫu, không có chủ ngữ riêng. Nếu đứng đầu câu thì cần dấu phẩy sau mệnh đề mục đích."
+    }
+   ],
+   "task": {
+    "prompt": "Write a short report on a survey about a facility in your school or company (for example the library, parking area or gym). Present the main results, explain one problem and recommend improvements.",
+    "promptVi": "Viết một báo cáo ngắn về khảo sát một tiện ích ở trường hoặc công ty bạn (thư viện, bãi xe, phòng gym…): nêu kết quả chính, giải thích một vấn đề và đề xuất cải thiện.",
+    "words": [
+     150,
+     220
+    ],
+    "targets": [
+     "The aim of this report is to",
+     "The findings show that",
+     "On the positive side,",
+     "By far",
+     "As a consequence,",
+     "In order to",
+     "It is recommended that",
+     "Taken together,"
+    ]
+   }
+  }
+ ]
+}

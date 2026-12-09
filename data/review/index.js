@@ -1,5 +1,27 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-10",
+  "stories": [
+   {
+    "id": "2026-12-10-1",
+    "title": "Diary of a Temporary Barista",
+    "genre": "Diary",
+    "n": 9,
+    "keys": [
+     "2:17",
+     "2:10",
+     "2:2",
+     "1:9",
+     "1:12",
+     "1:8",
+     "sp:what can i get for you",
+     "sp:go on then",
+     "sp:keep the change"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-09",
   "stories": [
    {

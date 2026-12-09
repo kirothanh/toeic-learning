@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-10",
+ "stories": [
+  {
+   "id": "2026-12-10-1",
+   "title": "Diary of a Temporary Barista",
+   "genre": "Diary",
+   "summaryVi": "Nhật ký ba ngày của Hoa, một nhân viên thử việc ở quán cà phê Lakeside: thiếu vật tư, máy pha cà phê hỏng, xin gia hạn thử việc và một vị khách boa bằng câu nói quen thuộc.",
+   "paragraphs": [
+    "Monday. I am writing this on the tram home because my feet hurt too much to do anything else. Today was my first day at Lakeside Café, and I am officially on [[probation|2:17]] for two months. The owner, Ms. Park, told me that she would decide at the end of that time whether I could stay. She also asked for a [[reference|2:10]] from my last job, so I called my old manager, who kindly wrote a warm letter for me. I do not have a fancy [[qualification|2:2]] in hospitality, only a short course certificate, but Ms. Park said a friendly attitude matters more than a diploma.",
+    "Tuesday. Everything went wrong before breakfast. When I opened the storeroom, there were almost no [[supplies|1:9]]: no paper cups, no napkins and only half a bag of coffee beans. Ms. Park called the supplier from her office, and she asked me to dial her [[extension|1:12]], number 14, whenever I needed her. I wrote it on my hand so I would not forget. By nine o'clock the queue was out of the door, and I was shaking so much that I dropped a spoon.",
+    "The worst part came at ten. The espresso machine stopped working, and a loud hissing noise filled the room. Our old [[equipment|1:8]] had finally given up. I felt like crying, but a regular customer, a tall man in a grey coat, simply leaned over the counter and said, \"Take your time.\" I called the repair company, and the technician arrived within an hour. He was so quick that I almost forgot how stressful the morning had been.",
+    "Later that day the same customer came back. \"[[What can I get for you?|sp:what can i get for you]]\" I asked, using the sentence I had practised in the mirror. He ordered a small black coffee and a slice of lemon cake. I told him the cake was the last one, and he laughed and said, \"[[Go on then.|sp:go on then]] I cannot say no to the last slice.\" When he paid with a ten-pound note, he waved his hand and said, \"[[Keep the change.|sp:keep the change]]\" It was the first tip of my career, and I smiled all the way to the kitchen.",
+    "Wednesday. Ms. Park called me into her office after lunch. I expected bad news, but she told me that the first two days had been so busy that she wanted to see how I would handle a calmer week. She offered an [[extension|1:12]] of my probation by one month, which gave me more time to learn, and she promised to order new [[equipment|1:8]] and fresh [[supplies|1:9]] by Friday. I said yes at once. Tonight I am tired, but for the first time since Monday I feel I am in the right place."
+   ],
+   "words": [
+    {
+     "key": "2:17",
+     "w": "probation",
+     "pos": "n.",
+     "ipa": "/prəˈbeɪ.ʃən/",
+     "def": "a short period at the start of a job when your employer checks if you are suitable",
+     "vi": "thời gian thử việc"
+    },
+    {
+     "key": "2:10",
+     "w": "reference",
+     "pos": "n.",
+     "ipa": "/ˈref.rəns/",
+     "def": "a letter or person that tells a new employer about your character and work",
+     "vi": "người/thư giới thiệu"
+    },
+    {
+     "key": "2:2",
+     "w": "qualification",
+     "pos": "n.",
+     "ipa": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+     "def": "an exam you have passed or a course you have finished that shows you can do a job",
+     "vi": "bằng cấp, năng lực"
+    },
+    {
+     "key": "1:9",
+     "w": "supplies",
+     "pos": "n.",
+     "ipa": "/səˈplaɪz/",
+     "def": "the things, such as paper or food, that a place needs to work every day",
+     "vi": "đồ dùng, vật tư"
+    },
+    {
+     "key": "1:12",
+     "w": "extension",
+     "pos": "n.",
+     "ipa": "/ɪkˈsten.ʃən/",
+     "def": "1) a phone line inside a building with its own number; 2) extra time that is added to a period",
+     "vi": "số máy lẻ; sự gia hạn"
+    },
+    {
+     "key": "1:8",
+     "w": "equipment",
+     "pos": "n.",
+     "ipa": "/ɪˈkwɪp.mənt/",
+     "def": "the machines and tools you need for a job (never used in the plural)",
+     "vi": "thiết bị (không đếm được)"
+    },
+    {
+     "key": "sp:what can i get for you",
+     "w": "What can I get for you?",
+     "pos": "Trung tính",
+     "def": "what a café worker says to ask a customer what they would like to order",
+     "vi": "Bạn muốn dùng gì?"
+    },
+    {
+     "key": "sp:go on then",
+     "w": "Go on then.",
+     "pos": "Thân mật",
+     "def": "a friendly way to say yes after someone has offered or suggested something",
+     "vi": "Thôi được, chiều bạn vậy."
+    },
+    {
+     "key": "sp:keep the change",
+     "w": "Keep the change.",
+     "pos": "Thân mật",
+     "def": "what you say when you give more money than the price and let the other person keep the extra",
+     "vi": "Cứ giữ tiền thừa nhé."
+    }
+   ],
+   "fill": [
+    {
+     "s": "New employees must pass a three-month ____ before they get a permanent contract.",
+     "key": "2:17",
+     "a": [
+      "probation"
+     ],
+     "e": "probation = thời gian thử việc."
+    },
+    {
+     "s": "The company bought new laboratory ____ for the research team.",
+     "key": "1:8",
+     "a": [
+      "equipment"
+     ],
+     "e": "equipment không đếm được, không có dạng 'equipments'."
+    },
+    {
+     "s": "Please call me on ____ 305 if you need help with the printer.",
+     "key": "1:12",
+     "a": [
+      "extension"
+     ],
+     "e": "extension + số = số máy lẻ."
+    },
+    {
+     "s": "We have run out of office ____, so please order more paper and pens.",
+     "key": "1:9",
+     "a": [
+      "supplies"
+     ],
+     "e": "office supplies = đồ dùng văn phòng."
+    },
+    {
+     "s": "Her main ____ for this job is a master's degree in accounting.",
+     "key": "2:2",
+     "a": [
+      "qualification"
+     ],
+     "e": "qualification = bằng cấp, năng lực cho công việc."
+    },
+    {
+     "s": "The applicant listed his former supervisor as a professional ____.",
+     "key": "2:10",
+     "a": [
+      "reference"
+     ],
+     "e": "a professional reference = người giới thiệu."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1066 @@
+{
+ "date": "2026-12-10",
+ "dialogues": [
+  {
+   "id": "2026-12-10-1",
+   "title": "A Sore Back",
+   "field": "Health",
+   "length": "short",
+   "level": "B1",
+   "setting": "Daniel has been in pain since the weekend, and his colleague Mai notices.",
+   "settingVi": "Daniel bị đau lưng từ cuối tuần và đồng nghiệp Mai nhận ra điều đó.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Mai",
+     "role": "colleague",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Daniel",
+     "role": "colleague",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Daniel, [[you don't look so good|you don't look so good]]. Are you okay?",
+     "vi": "Daniel, trông cậu không được khỏe lắm. Cậu ổn không?"
+    },
+    {
+     "s": "B",
+     "t": "My back has been killing me since Sunday. I think I pulled something at the gym.",
+     "vi": "Lưng mình đau kinh khủng từ Chủ nhật. Chắc mình bị căng cơ khi tập gym."
+    },
+    {
+     "s": "A",
+     "t": "Ouch. Have you seen a doctor?",
+     "vi": "Ôi. Cậu đi khám chưa?"
+    },
+    {
+     "s": "B",
+     "t": "Not yet. I think [[it's nothing serious|it's nothing serious]], just sore.",
+     "vi": "Chưa. Mình nghĩ không có gì nghiêm trọng, chỉ là đau nhức thôi."
+    },
+    {
+     "s": "A",
+     "t": "Still, I'd [[get it checked out|get it checked out]] if it lasts more than a few days.",
+     "vi": "Dù vậy, nếu kéo dài quá vài ngày thì cậu nên đi kiểm tra."
+    },
+    {
+     "s": "B",
+     "t": "Yeah, you're right. For now I'll [[take it easy|take it easy]] and skip the gym this week.",
+     "vi": "Ừ, cậu nói đúng. Tạm thời mình sẽ nghỉ ngơi và bỏ gym tuần này."
+    },
+    {
+     "s": "A",
+     "t": "Good plan. And tell me if you'd like to work from home tomorrow.",
+     "vi": "Kế hoạch hay đấy. Mà nếu mai cậu muốn làm việc ở nhà thì cứ nói nhé."
+    },
+    {
+     "s": "B",
+     "t": "Thanks. I'll [[keep an eye on it|keep an eye on it]] and book an appointment if it gets worse.",
+     "vi": "Cảm ơn cậu. Mình sẽ theo dõi và đặt lịch khám nếu nặng hơn."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "you don't look so good",
+     "phrase": "You don't look so good.",
+     "vi": "Trông bạn không được khỏe.",
+     "use": "Nói với người quen khi thấy họ xanh xao, mệt mỏi, trước khi hỏi thăm.",
+     "register": "informal",
+     "alternatives": [
+      "You look a bit pale.",
+      "Are you feeling OK?"
+     ]
+    },
+    {
+     "key": "it's nothing serious",
+     "phrase": "It's nothing serious.",
+     "vi": "Không có gì nghiêm trọng đâu.",
+     "use": "Trấn an người khác về một vấn đề nhỏ (sức khỏe, sự cố).",
+     "register": "neutral",
+     "alternatives": [
+      "It's not a big deal.",
+      "It's just a minor thing."
+     ]
+    },
+    {
+     "key": "get it checked out",
+     "phrase": "get it checked out",
+     "vi": "đi kiểm tra / khám",
+     "use": "Cấu trúc get + vật + V3: nhờ người khác kiểm tra. Hay dùng khi khuyên ai đi khám hoặc sửa đồ.",
+     "register": "neutral",
+     "alternatives": [
+      "have it looked at",
+      "get it examined"
+     ]
+    },
+    {
+     "key": "take it easy",
+     "phrase": "Take it easy.",
+     "vi": "Cứ thong thả, nghỉ ngơi đi.",
+     "use": "Khuyên nghỉ ngơi, đừng làm việc quá sức; cũng dùng như lời chào tạm biệt thân mật.",
+     "register": "informal",
+     "alternatives": [
+      "Get some rest.",
+      "Don't overdo it."
+     ]
+    },
+    {
+     "key": "keep an eye on it",
+     "phrase": "I'll keep an eye on it.",
+     "vi": "Tôi sẽ để mắt theo dõi.",
+     "use": "Nói sẽ theo dõi một tình trạng hay sự việc xem có thay đổi không.",
+     "register": "neutral",
+     "alternatives": [
+      "I'll monitor it.",
+      "I'll watch it."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "Your friend looks very tired and pale. What do you say?",
+     "o": [
+      "You not look good so.",
+      "You don't look so good. Are you okay?",
+      "Your face is bad, really.",
+      "Why you are so ugly today?"
+     ],
+     "a": 1,
+     "e": "'You don't look so good. Are you okay?' là cách hỏi thăm quan tâm. Các câu khác sai ngữ pháp hoặc thô lỗ."
+    },
+    {
+     "q": "A colleague has a strange pain in his knee for two weeks. You advise him:",
+     "o": [
+      "You should get it checked out.",
+      "You should check out it get.",
+      "You should make it checking out.",
+      "You should go it check."
+     ],
+     "a": 0,
+     "e": "'get it checked out' = đi kiểm tra/khám."
+    },
+    {
+     "q": "Your friend asks about your sprained ankle, and it isn't a big problem. You say:",
+     "o": [
+      "It's nothing seriously, just a little sore.",
+      "It isn't nothing serious.",
+      "It has nothing of serious.",
+      "It's nothing serious, just a little sore."
+     ],
+     "a": 3,
+     "e": "'It's nothing serious.' dùng tính từ 'serious', không phải trạng từ."
+    }
+   ],
+   "fill": [
+    {
+     "s": "I'm a bit worn out this week, so I'm going to ____ it easy at the weekend.",
+     "phrase": "take it easy",
+     "a": [
+      "take"
+     ],
+     "e": "'take it easy' = nghỉ ngơi, thong thả."
+    },
+    {
+     "s": "The rash looks small, but I'll ____ an eye on it for a few days.",
+     "phrase": "keep an eye on it",
+     "a": [
+      "keep"
+     ],
+     "e": "'keep an eye on' = theo dõi."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-2",
+   "title": "Turning Down an Invitation",
+   "field": "Socialising",
+   "length": "short",
+   "level": "B1",
+   "setting": "Ken invites his neighbour Lisa to a barbecue, but she already has plans.",
+   "settingVi": "Ken mời hàng xóm Lisa đến tiệc nướng nhưng cô ấy đã có kế hoạch khác.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Ken",
+     "role": "neighbour",
+     "gender": "male"
+    },
+    {
+     "id": "B",
+     "name": "Lisa",
+     "role": "neighbour",
+     "gender": "female"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hey Lisa, we're having a barbecue at our place on Saturday. Do you want to come?",
+     "vi": "Chào Lisa, thứ Bảy nhà mình có tiệc nướng. Bạn đến chơi nhé?"
+    },
+    {
+     "s": "B",
+     "t": "Oh, [[thanks for the invite|thanks for the invite]]! What time does it start?",
+     "vi": "Ồ, cảm ơn bạn đã mời! Mấy giờ bắt đầu vậy?"
+    },
+    {
+     "s": "A",
+     "t": "Around four. Feel free to bring your partner too.",
+     "vi": "Khoảng bốn giờ. Bạn cứ dẫn người yêu theo cũng được."
+    },
+    {
+     "s": "B",
+     "t": "Oh no, I think [[I can't make it|i can't make it]]. [[Something came up|something came up]]: my cousin is moving house that day.",
+     "vi": "Ôi không, chắc mình không đến được rồi. Mình có việc đột xuất: hôm đó anh họ mình chuyển nhà."
+    },
+    {
+     "s": "A",
+     "t": "That's a shame. We'll do it again soon, though.",
+     "vi": "Tiếc quá. Nhưng chắc mình sẽ tổ chức lại sớm thôi."
+    },
+    {
+     "s": "B",
+     "t": "Yes, [[maybe next time|maybe next time]]! [[Have fun|have fun]], and say hi to everyone for me.",
+     "vi": "Ừ, để dịp sau nhé! Chúc mọi người vui, và gửi lời hỏi thăm của mình đến mọi người nhé."
+    },
+    {
+     "s": "A",
+     "t": "Will do. See you around, Lisa!",
+     "vi": "Mình sẽ nhắn lại. Hẹn gặp bạn nhé, Lisa!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "thanks for the invite",
+     "phrase": "Thanks for the invite!",
+     "vi": "Cảm ơn bạn đã mời!",
+     "use": "Cảm ơn ngay khi được mời đi chơi, dự tiệc, dù sau đó nhận lời hay từ chối.",
+     "register": "informal",
+     "alternatives": [
+      "Thanks for inviting me.",
+      "That's very kind of you to invite me."
+     ]
+    },
+    {
+     "key": "i can't make it",
+     "phrase": "I can't make it.",
+     "vi": "Mình không đến được.",
+     "use": "Từ chối lời mời hoặc báo không tham dự được một buổi hẹn, cuộc họp.",
+     "register": "neutral",
+     "alternatives": [
+      "I won't be able to come.",
+      "I'm not going to be able to make it."
+     ]
+    },
+    {
+     "key": "something came up",
+     "phrase": "Something came up.",
+     "vi": "Mình có việc đột xuất.",
+     "use": "Giải thích ngắn gọn, lịch sự khi hủy hẹn hoặc không đến được mà không cần kể chi tiết.",
+     "register": "neutral",
+     "alternatives": [
+      "I have a conflict.",
+      "Something unexpected happened."
+     ]
+    },
+    {
+     "key": "maybe next time",
+     "phrase": "Maybe next time.",
+     "vi": "Để lần sau nhé.",
+     "use": "Từ chối nhẹ nhàng và cho thấy bạn vẫn muốn tham gia vào dịp khác.",
+     "register": "informal",
+     "alternatives": [
+      "Let's do it another time.",
+      "Rain check?"
+     ]
+    },
+    {
+     "key": "have fun",
+     "phrase": "Have fun!",
+     "vi": "Chúc vui vẻ nhé!",
+     "use": "Chúc ai đó đi chơi, dự tiệc, đi du lịch vui vẻ.",
+     "register": "informal",
+     "alternatives": [
+      "Enjoy yourself!",
+      "Have a good time!"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "A coworker invites you to a party, but you have another plan. What is the most natural reply?",
+     "o": [
+      "I don't come, it's not my interest.",
+      "Thanks for invite, but no can go.",
+      "Thanks for the invite, but I can't make it.",
+      "Why you invite me? I am busy."
+     ],
+     "a": 2,
+     "e": "'Thanks for the invite, but I can't make it.' vừa lịch sự vừa tự nhiên."
+    },
+    {
+     "q": "You cancel lunch with a friend because of an urgent matter, and you don't want to explain. You say:",
+     "o": [
+      "Sorry, something came up. Can we reschedule?",
+      "Sorry, I came something up.",
+      "Sorry, up something has come.",
+      "Sorry, it came something to me."
+     ],
+     "a": 0,
+     "e": "Cụm cố định: 'Something came up.'"
+    },
+    {
+     "q": "Your friend is going on a weekend trip. You say goodbye with:",
+     "o": [
+      "Fun you have!",
+      "Have fun!",
+      "Be fun!",
+      "Make fun!"
+     ],
+     "a": 1,
+     "e": "'Have fun!' = chúc vui vẻ."
+    }
+   ],
+   "fill": [
+    {
+     "s": "I'd love to join, but I'm busy tonight. Maybe ____ time!",
+     "phrase": "maybe next time",
+     "a": [
+      "next"
+     ],
+     "e": "'Maybe next time' = để lần sau."
+    },
+    {
+     "s": "Sorry, I can't ____ it to the meeting. I'm stuck in traffic.",
+     "phrase": "i can't make it",
+     "a": [
+      "make"
+     ],
+     "e": "'make it' = có mặt, đến kịp."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-3",
+   "title": "Covering for a Colleague on Leave",
+   "field": "Workplace",
+   "length": "medium",
+   "level": "B2",
+   "setting": "Priya is going on holiday next week and asks her colleague Tom to handle her tasks.",
+   "settingVi": "Priya sắp nghỉ phép tuần tới và nhờ đồng nghiệp Tom xử lý công việc của mình.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Priya",
+     "role": "purchasing officer",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Tom",
+     "role": "colleague",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Tom, got a minute? I'm off on leave next week, and I need someone to [[cover for me|cover for me]].",
+     "vi": "Tom, anh rảnh chút không? Tuần sau em nghỉ phép, em cần người làm thay."
+    },
+    {
+     "s": "B",
+     "t": "Sure. What do you need me to do?",
+     "vi": "Được chứ. Em cần anh làm gì?"
+    },
+    {
+     "s": "A",
+     "t": "Mainly the supplier orders. Mr Cruz usually emails on Mondays, and the orders have to go out by Wednesday.",
+     "vi": "Chủ yếu là đơn đặt hàng nhà cung cấp. Ông Cruz thường gửi email vào thứ Hai và đơn phải được gửi đi trước thứ Tư."
+    },
+    {
+     "s": "B",
+     "t": "Okay. I haven't used the new ordering system much, though.",
+     "vi": "Được. Nhưng anh chưa dùng hệ thống đặt hàng mới nhiều."
+    },
+    {
+     "s": "A",
+     "t": "No problem. I'll [[fill you in|fill you in]] on the basics this afternoon. It's pretty simple once you've done it once.",
+     "vi": "Không sao. Chiều nay em sẽ chỉ cho anh những điều cơ bản. Làm một lần là quen thôi."
+    },
+    {
+     "s": "B",
+     "t": "Great. And who's going to [[take over|take over]] the monthly report?",
+     "vi": "Tốt. Còn ai sẽ tiếp quản báo cáo hàng tháng?"
+    },
+    {
+     "s": "A",
+     "t": "Nobody needs to. It's not due until the twentieth, so I'll finish it when I'm back.",
+     "vi": "Không cần ai cả. Đến ngày hai mươi mới đến hạn nên em sẽ làm xong khi về."
+    },
+    {
+     "s": "B",
+     "t": "Perfect. What if a customer calls with a complaint?",
+     "vi": "Tuyệt. Nếu có khách gọi khiếu nại thì sao?"
+    },
+    {
+     "s": "A",
+     "t": "Send them to Linda. She knows the whole history. And [[in case anything comes up|in case anything comes up]], my phone will be on.",
+     "vi": "Chuyển cho Linda. Chị ấy nắm rõ toàn bộ vụ việc. Và phòng khi có chuyện gì phát sinh thì điện thoại em vẫn mở."
+    },
+    {
+     "s": "B",
+     "t": "Are you sure? You're supposed to be relaxing on the beach.",
+     "vi": "Em chắc chứ? Em đang nghỉ ngơi trên bãi biển mà."
+    },
+    {
+     "s": "A",
+     "t": "Only for emergencies. If something is really urgent, [[get in touch|get in touch]] by text and I'll call you back.",
+     "vi": "Chỉ khi khẩn cấp thôi. Nếu thật sự gấp thì anh cứ nhắn tin liên lạc, em sẽ gọi lại."
+    },
+    {
+     "s": "B",
+     "t": "Got it. Don't worry, everything will be fine here.",
+     "vi": "Hiểu rồi. Đừng lo, ở đây mọi thứ sẽ ổn."
+    },
+    {
+     "s": "A",
+     "t": "Thanks, Tom. [[I'm counting on you|i'm counting on you]].",
+     "vi": "Cảm ơn anh Tom. Em trông cậy vào anh đấy."
+    },
+    {
+     "s": "B",
+     "t": "You can. [[Enjoy your break|enjoy your break]], Priya!",
+     "vi": "Em cứ yên tâm. Chúc em nghỉ phép vui vẻ nhé, Priya!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "cover for me",
+     "phrase": "Could you cover for me?",
+     "vi": "Anh/chị làm thay tôi được không?",
+     "use": "Nhờ đồng nghiệp làm thay việc khi bạn vắng mặt (nghỉ phép, ốm, ra ngoài).",
+     "register": "neutral",
+     "alternatives": [
+      "Could you take my shift?",
+      "Could you fill in for me?"
+     ]
+    },
+    {
+     "key": "fill you in",
+     "phrase": "I'll fill you in (on…).",
+     "vi": "Tôi sẽ cho bạn biết tình hình/chi tiết.",
+     "use": "Cập nhật thông tin cho người chưa nắm rõ. Cấu trúc: fill someone in on something.",
+     "register": "neutral",
+     "alternatives": [
+      "I'll bring you up to speed.",
+      "I'll update you."
+     ]
+    },
+    {
+     "key": "take over",
+     "phrase": "take over (something)",
+     "vi": "tiếp quản, đảm nhận",
+     "use": "Nhận lại công việc hoặc trách nhiệm từ người khác. Có thể dùng không có tân ngữ: 'Who's taking over?'",
+     "register": "neutral",
+     "alternatives": [
+      "take charge of",
+      "be responsible for"
+     ]
+    },
+    {
+     "key": "in case anything comes up",
+     "phrase": "in case anything comes up",
+     "vi": "phòng khi có chuyện gì phát sinh",
+     "use": "Giải thích lý do chuẩn bị trước (để lại số điện thoại, mang theo đồ). 'In case' + mệnh đề, không dùng 'will'.",
+     "register": "neutral",
+     "alternatives": [
+      "just in case",
+      "in case something happens"
+     ]
+    },
+    {
+     "key": "get in touch",
+     "phrase": "get in touch (with someone)",
+     "vi": "liên lạc",
+     "use": "Nói về việc liên hệ qua điện thoại, tin nhắn, email. Rất hay dùng ở cuối email.",
+     "register": "neutral",
+     "alternatives": [
+      "contact",
+      "reach out"
+     ]
+    },
+    {
+     "key": "i'm counting on you",
+     "phrase": "I'm counting on you.",
+     "vi": "Tôi trông cậy vào bạn.",
+     "use": "Thể hiện sự tin tưởng khi giao việc quan trọng.",
+     "register": "neutral",
+     "alternatives": [
+      "I'm relying on you.",
+      "I know I can trust you."
+     ]
+    },
+    {
+     "key": "enjoy your break",
+     "phrase": "Enjoy your break!",
+     "vi": "Chúc bạn nghỉ ngơi vui vẻ!",
+     "use": "Chúc ai đó trước kỳ nghỉ phép, nghỉ giải lao hoặc kỳ nghỉ ngắn.",
+     "register": "neutral",
+     "alternatives": [
+      "Have a great holiday!",
+      "Enjoy your time off!"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You'll be out sick tomorrow and need a colleague to handle your meeting. You ask:",
+     "o": [
+      "Could you cover me for tomorrow to?",
+      "Could you cover of me tomorrow?",
+      "Do you cover tomorrow me?",
+      "Could you cover for me tomorrow?"
+     ],
+     "a": 3,
+     "e": "'cover for someone' = làm thay ai."
+    },
+    {
+     "q": "A new employee joins mid-project. What does his manager say?",
+     "o": [
+      "I'll fill on you in where we are.",
+      "I'll fill you in on where we are.",
+      "I'll fill in you of where we are.",
+      "I fill you in at where we are."
+     ],
+     "a": 1,
+     "e": "'fill someone in on…' = cập nhật tình hình cho ai."
+    },
+    {
+     "q": "You hand over an important task and want to show trust. You say:",
+     "o": [
+      "I'm counting for you.",
+      "I count you on.",
+      "I'm counting on you.",
+      "I'm counted on you."
+     ],
+     "a": 2,
+     "e": "'I'm counting on you.' = tôi trông cậy vào bạn."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Here's my number. Feel free to ____ in touch if you have any questions.",
+     "phrase": "get in touch",
+     "a": [
+      "get"
+     ],
+     "e": "'get in touch' = liên lạc."
+    },
+    {
+     "s": "Take an umbrella ____ case it rains later.",
+     "phrase": "in case anything comes up",
+     "a": [
+      "in"
+     ],
+     "e": "'in case' + mệnh đề = phòng khi."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-4",
+   "title": "A Delayed Flight",
+   "field": "Travel",
+   "length": "medium",
+   "level": "B2",
+   "setting": "Hugo's flight is delayed four hours, and he asks a check-in agent for another option.",
+   "settingVi": "Chuyến bay của Hugo bị hoãn bốn tiếng và anh hỏi nhân viên sân bay về phương án khác.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Maria",
+     "role": "airline agent",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Hugo",
+     "role": "passenger",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Next, please. Hello, sir. What can I do for you?",
+     "vi": "Mời người tiếp theo. Chào anh. Tôi có thể giúp gì cho anh?"
+    },
+    {
+     "s": "B",
+     "t": "Hi. I just saw that my flight to Singapore is delayed by four hours. [[I'm supposed to|i'm supposed to]] be at a conference by nine tomorrow morning.",
+     "vi": "Chào chị. Tôi vừa thấy chuyến bay đi Singapore bị hoãn bốn tiếng. Sáng mai chín giờ tôi phải có mặt ở một hội nghị."
+    },
+    {
+     "s": "A",
+     "t": "I'm sorry about that. There's a technical problem with the aircraft. It should be ready by seven this evening.",
+     "vi": "Tôi xin lỗi về việc này. Máy bay có sự cố kỹ thuật. Dự kiến sẽ sẵn sàng lúc bảy giờ tối nay."
+    },
+    {
+     "s": "B",
+     "t": "That's too late for me. [[What are my options|what are my options]]?",
+     "vi": "Muộn quá với tôi. Tôi có những lựa chọn nào?"
+    },
+    {
+     "s": "A",
+     "t": "Let me check. There's another flight at four, but it's almost full.",
+     "vi": "Để tôi kiểm tra. Có một chuyến khác lúc bốn giờ nhưng gần như đã đầy."
+    },
+    {
+     "s": "B",
+     "t": "[[Is there any chance|is there any chance]] I could get a seat on that one?",
+     "vi": "Có khả năng nào tôi có chỗ trên chuyến đó không?"
+    },
+    {
+     "s": "A",
+     "t": "Let me see… I can put you on standby, but I can't guarantee anything.",
+     "vi": "Để tôi xem… Tôi có thể đưa anh vào danh sách chờ, nhưng không thể đảm bảo gì."
+    },
+    {
+     "s": "B",
+     "t": "Hmm. What happens if I don't get a seat?",
+     "vi": "Hừm. Nếu tôi không có chỗ thì sao?"
+    },
+    {
+     "s": "A",
+     "t": "Then you'd stay on the delayed flight, and we'd give you a meal voucher for the wait.",
+     "vi": "Khi đó anh sẽ đi chuyến bị hoãn và chúng tôi sẽ tặng anh phiếu ăn trong lúc chờ."
+    },
+    {
+     "s": "B",
+     "t": "[[In that case|in that case]], please put me on standby. It's worth a try.",
+     "vi": "Vậy thì làm ơn cho tôi vào danh sách chờ. Cũng đáng thử."
+    },
+    {
+     "s": "A",
+     "t": "Of course. Please wait near gate twelve. I know it's not ideal, but [[that's the best I can do|that's the best i can do]] for now.",
+     "vi": "Dĩ nhiên. Xin anh chờ gần cổng mười hai. Tôi biết như vậy không lý tưởng nhưng hiện giờ tôi chỉ làm được vậy."
+    },
+    {
+     "s": "B",
+     "t": "I understand. [[It can't be helped|it can't be helped]]. Thanks for trying.",
+     "vi": "Tôi hiểu. Đành chịu thôi. Cảm ơn chị đã cố gắng."
+    },
+    {
+     "s": "A",
+     "t": "Not at all. I'll call your name if a seat comes up.",
+     "vi": "Không có gì. Nếu có chỗ, tôi sẽ gọi tên anh."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "i'm supposed to",
+     "phrase": "I'm supposed to + V",
+     "vi": "Lẽ ra tôi phải… / Tôi được cho là…",
+     "use": "Nói về kế hoạch, nghĩa vụ hoặc việc được mong đợi, thường khi kế hoạch bị ảnh hưởng.",
+     "register": "neutral",
+     "alternatives": [
+      "I'm meant to",
+      "I'm due to"
+     ]
+    },
+    {
+     "key": "what are my options",
+     "phrase": "What are my options?",
+     "vi": "Tôi có những lựa chọn nào?",
+     "use": "Hỏi các phương án khi gặp sự cố (chuyến bay, đơn hàng, hợp đồng).",
+     "register": "neutral",
+     "alternatives": [
+      "What can I do?",
+      "What are the alternatives?"
+     ]
+    },
+    {
+     "key": "is there any chance",
+     "phrase": "Is there any chance (that) I could…?",
+     "vi": "Có khả năng nào tôi có thể… không?",
+     "use": "Hỏi điều khó nhưng vẫn hy vọng; lịch sự và không đòi hỏi.",
+     "register": "neutral",
+     "alternatives": [
+      "Is there a possibility…?",
+      "Would it be possible…?"
+     ]
+    },
+    {
+     "key": "in that case",
+     "phrase": "In that case,…",
+     "vi": "Nếu vậy thì…",
+     "use": "Đưa ra quyết định dựa trên thông tin vừa nghe.",
+     "register": "neutral",
+     "alternatives": [
+      "If so,…",
+      "Then,…"
+     ]
+    },
+    {
+     "key": "that's the best i can do",
+     "phrase": "That's the best I can do.",
+     "vi": "Đó là điều tốt nhất tôi làm được.",
+     "use": "Nói khi bạn đã cố hết sức và không thể làm hơn; hay dùng trong dịch vụ và đàm phán.",
+     "register": "neutral",
+     "alternatives": [
+      "I can't do any better.",
+      "That's all I can offer."
+     ]
+    },
+    {
+     "key": "it can't be helped",
+     "phrase": "It can't be helped.",
+     "vi": "Đành chịu thôi.",
+     "use": "Chấp nhận một tình huống không thể thay đổi, thường sau khi hơi thất vọng.",
+     "register": "informal",
+     "alternatives": [
+      "Nothing we can do.",
+      "That's life."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "Your train is cancelled and you want to know what you can do. You ask the staff:",
+     "o": [
+      "What my options are?",
+      "What are my options?",
+      "Which are options of me?",
+      "How many option I have?"
+     ],
+     "a": 1,
+     "e": "'What are my options?' = tôi có những lựa chọn nào?"
+    },
+    {
+     "q": "You'd like a window seat, but it's a long shot. You say:",
+     "o": [
+      "Is there any chance for to have a window seat?",
+      "Has there any chance a window seat?",
+      "There is any chance I have a window seat?",
+      "Is there any chance I could have a window seat?"
+     ],
+     "a": 3,
+     "e": "'Is there any chance (that) I could…?' lịch sự, nhẹ nhàng."
+    },
+    {
+     "q": "A friend tells you a meeting is moved to Saturday and you have no choice. You say:",
+     "o": [
+      "It can't be helped.",
+      "It can't helped.",
+      "It isn't help.",
+      "It doesn't helped."
+     ],
+     "a": 0,
+     "e": "'It can't be helped.' = đành chịu thôi."
+    }
+   ],
+   "fill": [
+    {
+     "s": "I ____ to be at the airport by six, but the taxi is late.",
+     "phrase": "i'm supposed to",
+     "a": [
+      "am supposed"
+     ],
+     "e": "'be supposed to' = lẽ ra phải."
+    },
+    {
+     "s": "You've confirmed they're sold out? ____ that case, I'll try another shop.",
+     "phrase": "in that case",
+     "a": [
+      "in"
+     ],
+     "e": "'In that case,…' = nếu vậy thì…"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-5",
+   "title": "Negotiating a Freelance Fee",
+   "field": "Negotiation",
+   "length": "long",
+   "level": "B2",
+   "setting": "Robert, a marketing manager, and Elena, a freelance designer, negotiate the price of a website redesign.",
+   "settingVi": "Robert, trưởng phòng marketing, và Elena, nhà thiết kế tự do, thương lượng giá thiết kế lại trang web.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Robert",
+     "role": "marketing manager",
+     "gender": "male"
+    },
+    {
+     "id": "B",
+     "name": "Elena",
+     "role": "freelance designer",
+     "gender": "female"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Thanks for coming in, Elena. I really liked your proposal. I just have a few questions about the price.",
+     "vi": "Cảm ơn Elena đã đến. Tôi rất thích đề xuất của cô. Tôi chỉ có vài câu hỏi về giá."
+    },
+    {
+     "s": "B",
+     "t": "Of course. What would you like to ask?",
+     "vi": "Dĩ nhiên. Anh muốn hỏi gì?"
+    },
+    {
+     "s": "A",
+     "t": "Your quote is 4,800 dollars. Honestly, that's a bit [[out of our range|out of our range]].",
+     "vi": "Báo giá của cô là 4.800 đô. Nói thật là hơi vượt quá khả năng của chúng tôi."
+    },
+    {
+     "s": "B",
+     "t": "I understand. It includes five pages, a logo update and two rounds of changes. What did you have in mind?",
+     "vi": "Tôi hiểu. Giá đó gồm năm trang, cập nhật logo và hai lần chỉnh sửa. Anh dự định mức nào?"
+    },
+    {
+     "s": "A",
+     "t": "We were thinking around 3,500.",
+     "vi": "Chúng tôi nghĩ khoảng 3.500."
+    },
+    {
+     "s": "B",
+     "t": "That's quite a gap. I can't go that low, because the logo work alone takes a week.",
+     "vi": "Chênh lệch khá lớn. Tôi không thể hạ thấp đến vậy vì riêng phần logo đã mất một tuần."
+    },
+    {
+     "s": "A",
+     "t": "I see. Could you do the pages for less if we skip the logo update?",
+     "vi": "Tôi hiểu. Nếu bỏ phần cập nhật logo thì cô có thể giảm giá không?"
+    },
+    {
+     "s": "B",
+     "t": "[[I'd be willing to|i'd be willing to]] reduce the price if we reduce the work. But the logo is what makes the whole site look consistent.",
+     "vi": "Tôi sẵn lòng giảm giá nếu giảm khối lượng công việc. Nhưng logo là phần làm cho cả trang web đồng bộ."
+    },
+    {
+     "s": "A",
+     "t": "Fair enough. What if we keep the logo and you take 4,000?",
+     "vi": "Cũng có lý. Vậy nếu giữ logo và cô nhận 4.000 thì sao?"
+    },
+    {
+     "s": "B",
+     "t": "4,000 is still low for that scope. How about we [[split the difference|split the difference]] and say 4,200?",
+     "vi": "4.000 vẫn thấp so với phạm vi đó. Hay là mình chia đôi chênh lệch và chốt 4.200?"
+    },
+    {
+     "s": "A",
+     "t": "Hmm, 4,200. I'd need to check with my director first.",
+     "vi": "Hừm, 4.200. Tôi cần hỏi giám đốc trước."
+    },
+    {
+     "s": "B",
+     "t": "I can also [[throw in|throw in]] a short style guide at no extra charge. It would help your team keep the design consistent later.",
+     "vi": "Tôi cũng có thể tặng thêm một bản hướng dẫn phong cách ngắn, không tính phí. Nó sẽ giúp nhóm anh giữ thiết kế nhất quán sau này."
+    },
+    {
+     "s": "A",
+     "t": "That's tempting. A style guide would save us a lot of time.",
+     "vi": "Nghe hấp dẫn đấy. Bản hướng dẫn đó sẽ giúp chúng tôi tiết kiệm nhiều thời gian."
+    },
+    {
+     "s": "B",
+     "t": "There's one more thing. I'd like fifty percent upfront [[in exchange for|in exchange for]] the lower price.",
+     "vi": "Còn một điều nữa. Tôi muốn nhận trước năm mươi phần trăm để đổi lấy mức giá thấp hơn."
+    },
+    {
+     "s": "A",
+     "t": "Half upfront is normal for us, so that's fine. Can you finish by the end of January?",
+     "vi": "Trả trước một nửa là bình thường với chúng tôi nên không vấn đề. Cô có thể xong trước cuối tháng Một không?"
+    },
+    {
+     "s": "B",
+     "t": "Yes, as long as I get your text and photos by the fifteenth.",
+     "vi": "Được, miễn là tôi nhận được nội dung và hình ảnh của anh trước ngày mười lăm."
+    },
+    {
+     "s": "A",
+     "t": "We can do that. So the price is 4,200, with the style guide included?",
+     "vi": "Chúng tôi làm được. Vậy giá là 4.200, đã gồm bản hướng dẫn phong cách?"
+    },
+    {
+     "s": "B",
+     "t": "Yes. [[That's my best offer|that's my best offer]], and I'm happy with it if you are.",
+     "vi": "Vâng. Đó là mức tốt nhất tôi đưa ra, và tôi hài lòng nếu anh cũng vậy."
+    },
+    {
+     "s": "A",
+     "t": "Then [[it's a deal|it's a deal]].",
+     "vi": "Vậy chốt nhé."
+    },
+    {
+     "s": "B",
+     "t": "Wonderful. I'll [[draw up|draw up]] the contract tonight and email it to you tomorrow morning.",
+     "vi": "Tuyệt vời. Tối nay tôi sẽ soạn hợp đồng và gửi email cho anh sáng mai."
+    },
+    {
+     "s": "A",
+     "t": "Perfect. Please send a copy to my director as well.",
+     "vi": "Tốt. Cô gửi thêm một bản cho giám đốc của tôi nhé."
+    },
+    {
+     "s": "B",
+     "t": "Will do. Thanks, Robert. I'm looking forward to working with you.",
+     "vi": "Tôi sẽ làm vậy. Cảm ơn Robert. Tôi rất mong được làm việc cùng anh."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "out of our range",
+     "phrase": "out of our range / out of my price range",
+     "vi": "vượt quá khả năng chi trả",
+     "use": "Nói một cách nhẹ nhàng rằng giá quá cao so với ngân sách.",
+     "register": "neutral",
+     "alternatives": [
+      "too expensive for us",
+      "beyond our budget"
+     ]
+    },
+    {
+     "key": "i'd be willing to",
+     "phrase": "I'd be willing to + V",
+     "vi": "Tôi sẵn lòng…",
+     "use": "Đưa ra nhượng bộ trong thương lượng, thường kèm điều kiện (if…).",
+     "register": "formal",
+     "alternatives": [
+      "I'm prepared to",
+      "I'd be happy to"
+     ]
+    },
+    {
+     "key": "split the difference",
+     "phrase": "split the difference",
+     "vi": "chia đôi phần chênh lệch",
+     "use": "Đề xuất mỗi bên nhượng bộ một nửa để chốt giá.",
+     "register": "neutral",
+     "alternatives": [
+      "meet in the middle",
+      "find a middle ground"
+     ]
+    },
+    {
+     "key": "throw in",
+     "phrase": "throw in (something)",
+     "vi": "tặng thêm, kèm thêm",
+     "use": "Thêm một thứ miễn phí để hấp dẫn khách hoặc chốt thỏa thuận.",
+     "register": "informal",
+     "alternatives": [
+      "include for free",
+      "add as a bonus"
+     ]
+    },
+    {
+     "key": "in exchange for",
+     "phrase": "in exchange for + N",
+     "vi": "đổi lại, để đổi lấy",
+     "use": "Nêu điều kiện trao đổi: bạn cho cái này, bạn nhận cái kia.",
+     "register": "formal",
+     "alternatives": [
+      "in return for",
+      "on condition that"
+     ]
+    },
+    {
+     "key": "that's my best offer",
+     "phrase": "That's my best offer.",
+     "vi": "Đó là mức tốt nhất tôi đưa ra.",
+     "use": "Báo hiệu bạn gần như không thể nhượng bộ thêm.",
+     "register": "neutral",
+     "alternatives": [
+      "That's as low as I can go.",
+      "That's my final offer."
+     ]
+    },
+    {
+     "key": "it's a deal",
+     "phrase": "It's a deal.",
+     "vi": "Chốt nhé! / Đồng ý!",
+     "use": "Đồng ý và chốt thỏa thuận sau khi thương lượng.",
+     "register": "neutral",
+     "alternatives": [
+      "Deal.",
+      "We have an agreement."
+     ]
+    },
+    {
+     "key": "draw up",
+     "phrase": "draw up a contract",
+     "vi": "soạn thảo (hợp đồng)",
+     "use": "Chuẩn bị bản hợp đồng hoặc kế hoạch sau khi hai bên đồng ý.",
+     "register": "formal",
+     "alternatives": [
+      "prepare",
+      "write up"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "The seller's price is too high for you, and you want to say it politely. You say:",
+     "o": [
+      "That is out from my range of the price.",
+      "That cost too much to me, no.",
+      "That's a bit out of my price range.",
+      "Your price is not good for my money."
+     ],
+     "a": 2,
+     "e": "'out of my price range' = vượt quá khả năng chi trả."
+    },
+    {
+     "q": "You both are stuck between 100 and 120 dollars. You suggest:",
+     "o": [
+      "Let's divide difference and say 110.",
+      "Let's split the differences for say 110.",
+      "We splitting difference 110.",
+      "Let's split the difference and say 110."
+     ],
+     "a": 3,
+     "e": "'split the difference' = chia đôi chênh lệch."
+    },
+    {
+     "q": "After a long negotiation, you agree to the final price. You say:",
+     "o": [
+      "Fine, it a deal is.",
+      "Fine, it's a deal.",
+      "Fine, deal it's.",
+      "Fine, that deals."
+     ],
+     "a": 1,
+     "e": "'It's a deal.' = chốt nhé."
+    }
+   ],
+   "fill": [
+    {
+     "s": "If you sign a two-year contract, I'll ____ in free installation.",
+     "phrase": "throw in",
+     "a": [
+      "throw"
+     ],
+     "e": "'throw in' = tặng thêm."
+    },
+    {
+     "s": "We'll lower the rent ____ exchange for a longer lease.",
+     "phrase": "in exchange for",
+     "a": [
+      "in"
+     ],
+     "e": "'in exchange for' = đổi lại."
+    }
+   ]
+  }
+ ]
+}

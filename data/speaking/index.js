@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-10",
+  "dialogues": [
+   {
+    "id": "2026-12-10-1",
+    "title": "A Sore Back",
+    "field": "Health",
+    "fieldVi": "Sức khỏe",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Daniel bị đau lưng từ cuối tuần và đồng nghiệp Mai nhận ra điều đó.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-10-2",
+    "title": "Turning Down an Invitation",
+    "field": "Socialising",
+    "fieldVi": "Giao tiếp xã giao",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Ken mời hàng xóm Lisa đến tiệc nướng nhưng cô ấy đã có kế hoạch khác.",
+    "lines": 7,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-10-3",
+    "title": "Covering for a Colleague on Leave",
+    "field": "Workplace",
+    "fieldVi": "Công sở",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Priya sắp nghỉ phép tuần tới và nhờ đồng nghiệp Tom xử lý công việc của mình.",
+    "lines": 14,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-10-4",
+    "title": "A Delayed Flight",
+    "field": "Travel",
+    "fieldVi": "Du lịch",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Chuyến bay của Hugo bị hoãn bốn tiếng và anh hỏi nhân viên sân bay về phương án khác.",
+    "lines": 13,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-10-5",
+    "title": "Negotiating a Freelance Fee",
+    "field": "Negotiation",
+    "fieldVi": "Thương lượng",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Robert, trưởng phòng marketing, và Elena, nhà thiết kế tự do, thương lượng giá thiết kế lại trang web.",
+    "lines": 22,
+    "phrases": 8
+   }
+  ]
+ },
+ {
   "date": "2026-12-09",
   "dialogues": [
    {

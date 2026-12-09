@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-10",
+  "sections": [
+   {
+    "id": "2026-12-10-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-10-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Article: Chợ nông sản mới ở trung tâm thị trấn",
+     "Memo: Quy định dùng thẻ tín dụng công ty khi đi công tác"
+    ]
+   },
+   {
+    "id": "2026-12-10-3",
+    "part": 7,
+    "n": 13,
+    "titles": [
+     "Tin nhắn: Đặt cơm trưa cho buổi hội thảo khách hàng",
+     "Thư: Khách sạn thông báo thay đổi đặt phòng",
+     "Trang web + e-mail: Khiếu nại phí thuê xe"
+    ]
+   },
+   {
+    "id": "2026-12-10-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-09",
   "sections": [
    {

@@ -1,5 +1,43 @@
 window.STORY_INDEX=[
  {
+  "date": "2026-12-11",
+  "stories": [
+   {
+    "id": "2026-12-11-1",
+    "title": "The Starter",
+    "field": "Food",
+    "fieldVi": "Ẩm thực",
+    "genre": "Short story",
+    "level": "B2",
+    "summaryVi": "Một cô gái trẻ miễn cưỡng nhận tiệm bánh của ông nội và dần học cách trân trọng nó nhờ hũ men bột chua.",
+    "words": 429,
+    "vocab": 11
+   },
+   {
+    "id": "2026-12-11-2",
+    "title": "How Your Phone Knows Where You Are",
+    "field": "Technology",
+    "fieldVi": "Công nghệ",
+    "genre": "Explainer",
+    "level": "B2",
+    "summaryVi": "Giải thích cách GPS dùng vệ tinh, đồng hồ nguyên tử và phép tính thời gian để xác định vị trí điện thoại của bạn.",
+    "words": 430,
+    "vocab": 11
+   },
+   {
+    "id": "2026-12-11-3",
+    "title": "In Defence of Struggle",
+    "field": "Education",
+    "fieldVi": "Giáo dục",
+    "genre": "Opinion",
+    "level": "C1",
+    "summaryVi": "Quan điểm cho rằng giáo viên nên để học sinh tự vật lộn với bài khó thay vì giải thay quá sớm.",
+    "words": 395,
+    "vocab": 11
+   }
+  ]
+ },
+ {
   "date": "2026-12-09",
   "stories": [
    {

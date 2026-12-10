@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:49:15.821Z",
+ "updated": "2026-12-10T15:24:01.740Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -424,6 +424,136 @@
    "vi": "Không sao đâu.",
    "def": "Đáp lại lời cảm ơn hoặc xin lỗi một cách thân thiện. · ≈ No problem., Don't worry about it.",
    "ex": "No worries."
+  },
+  "co:withdraw money": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796916225132,
+   "t": 1796916225132,
+   "fresh": 1,
+   "w": "withdraw money",
+   "pos": "collocation",
+   "vi": "rút tiền",
+   "def": "",
+   "ex": "The bank allows customers to withdraw money from any of its machines without extra fees."
+  },
+  "co:file a complaint": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796916225132,
+   "t": 1796916225132,
+   "fresh": 1,
+   "w": "file a complaint",
+   "pos": "collocation",
+   "vi": "nộp đơn khiếu nại",
+   "def": "",
+   "ex": "Ms. Chen will file a complaint with the airline about her lost luggage."
+  },
+  "co:severe shortage": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796916225132,
+   "t": 1796916225132,
+   "fresh": 1,
+   "w": "severe shortage",
+   "pos": "collocation",
+   "vi": "tình trạng thiếu hụt nghiêm trọng",
+   "def": "",
+   "ex": "The factory has been struggling because of a severe shortage of skilled workers."
+  },
+  "co:fully equipped": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796916225132,
+   "t": 1796916225132,
+   "fresh": 1,
+   "w": "fully equipped",
+   "pos": "collocation",
+   "vi": "được trang bị đầy đủ",
+   "def": "",
+   "ex": "The conference center is fully equipped with modern audiovisual systems."
+  },
+  "co:increase in demand": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796916225132,
+   "t": 1796916225132,
+   "fresh": 1,
+   "w": "increase in demand",
+   "pos": "collocation",
+   "vi": "tăng về nhu cầu",
+   "def": "",
+   "ex": "There has been a sharp increase in demand for electric vehicles this year."
+  },
+  "co:compatible with": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796916225132,
+   "t": 1796916225132,
+   "fresh": 1,
+   "w": "compatible with",
+   "pos": "collocation",
+   "vi": "tương thích với",
+   "def": "",
+   "ex": "The new tablet is compatible with most operating systems on the market."
+  },
+  "co:keep a close eye on": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796916225132,
+   "t": 1796916225132,
+   "fresh": 1,
+   "w": "keep a close eye on",
+   "pos": "collocation",
+   "vi": "theo dõi sát sao",
+   "def": "",
+   "ex": "The manager asked the staff to keep a close eye on inventory levels during the holiday rush."
+  },
+  "co:on-the-job training": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796916225132,
+   "t": 1796916225132,
+   "fresh": 1,
+   "w": "on-the-job training",
+   "pos": "collocation",
+   "vi": "đào tạo tại chỗ",
+   "def": "",
+   "ex": "The new hires will receive training on the job during their first two weeks."
+  },
+  "co:make a decision": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796916225132,
+   "t": 1796916225132,
+   "fresh": 1,
+   "w": "make a decision",
+   "pos": "collocation",
+   "vi": "đưa ra quyết định",
+   "def": "",
+   "ex": "The committee will make a decision on the proposal by the end of the week."
+  },
+  "co:competitive salary": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1796916225132,
+   "t": 1796916225132,
+   "fresh": 1,
+   "w": "competitive salary",
+   "pos": "collocation",
+   "vi": "mức lương cạnh tranh",
+   "def": "",
+   "ex": "The company offers competitive salaries to attract skilled workers from other firms."
   }
  },
  "gone": {

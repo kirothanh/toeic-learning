@@ -1,0 +1,915 @@
+{
+ "date": "2026-12-11",
+ "stories": [
+  {
+   "id": "2026-12-11-1",
+   "title": "The Shuttle to Cedar Falls",
+   "genre": "Short story",
+   "summaryVi": "Lan nhận việc tại một nhà máy thực phẩm đang thiếu người, bắt đầu ngày làm đầu tiên và kết thúc bằng buổi cà phê vui cùng đồng nghiệp.",
+   "paragraphs": [
+    "When the factory in Cedar Falls announced a [[severe shortage|co:severe shortage]] of line workers, Lan read the advertisement three times. An [[increase in demand|co:increase in demand]] for its frozen meals had left the plant struggling, and the [[recruitment|pr:recruitment]] team was offering a [[competitive salary|co:competitive salary]] to anyone who could start quickly. The company wanted to enlarge its [[workforce|pr:workforce]] before the winter rush. Lan had spent two years in a bakery, and she decided to apply.",
+    "Her interview took place on a rainy Tuesday. The manager, Mr. Osei, asked for a [[reference|2:10]] from her last employer, so she handed him a warm letter from the bakery owner. \"The job begins with three months of [[probation|2:17]],\" he explained, \"and you will get [[on-the-job training|co:on-the-job training]] from the first day. Nobody is left alone.\" Two days later the plant offered her the position. She did not need long to [[make a decision|co:make a decision]]: she said yes.",
+    "On her first morning Lan took the free [[shuttle|pr:shuttle]] from the station. The plant was [[fully equipped|co:fully equipped]] with new machines, and her supervisor, Ines, showed her the storeroom where [[supplies|1:9]] such as gloves and hairnets were kept. \"All the [[equipment|1:8]] is checked every Monday,\" Ines said. \"The scanners are even [[compatible with|co:compatible with]] the tablets we use for orders. If something breaks, call me on [[extension|1:12]] 205.\"",
+    "After lunch, the human resources office explained the paperwork. Wages would be paid by [[direct deposit|pr:direct deposit]], and the cost of her training courses would come back to her as [[reimbursement|pr:reimbursement]] within two weeks. Ines also asked Lan to [[keep a close eye on|co:keep a close eye on]] the packing line, because a single mistake could ruin a whole batch of meals.",
+    "By the end of the first week Lan's feet ached, but she was surprised by how much she enjoyed the work. The hum of the machines, the smell of warm tomato sauce and the jokes shouted across the line made the long hours pass quickly. Ines told her that most newcomers felt lost at first, and that the feeling usually disappeared once they learned everyone's name.",
+    "The shuttle was late that evening, and a tired colleague grumbled that he would [[file a complaint|co:file a complaint]] with the transport office. Lan only laughed. She wanted a coffee more than an argument, so she walked to the bank machine beside the station to [[withdraw money|co:withdraw money]] and then went into the café across the road with Ines.",
+    "\"[[What can I get for you|sp:what can i get for you]]?\" asked the young man behind the counter. Lan ordered two lattes and handed over a twenty-dollar bill. \"[[Keep the change|sp:keep the change]],\" she said, feeling rich for the first time in months. When Ines pointed at a slice of lemon cake, Lan hesitated, then smiled. \"[[Go on then|sp:go on then]], but only a small piece.\"",
+    "They sat by the window and watched the last shuttle roll away. \"[[How about|sp:how about]] having coffee here every Friday?\" Ines suggested. \"We could call it our reward for surviving the week.\" Lan raised her cup and thought about the bakery she had left, the early mornings and the flour on her sleeves. She did not miss them as much as she had expected. Three months of probation suddenly seemed like a very short time."
+   ],
+   "words": [
+    {
+     "key": "co:severe shortage",
+     "w": "severe shortage",
+     "pos": "collocation",
+     "def": "a situation in which there is much too little of something that is needed",
+     "vi": "tình trạng thiếu hụt nghiêm trọng"
+    },
+    {
+     "key": "co:increase in demand",
+     "w": "increase in demand",
+     "pos": "collocation",
+     "def": "a rise in the number of people who want to buy something",
+     "vi": "tăng về nhu cầu"
+    },
+    {
+     "key": "pr:recruitment",
+     "w": "recruitment",
+     "pos": "noun",
+     "ipa": "/rɪˈkruːt.mənt/",
+     "def": "the process of finding new people to work for a company",
+     "vi": "việc tuyển dụng"
+    },
+    {
+     "key": "co:competitive salary",
+     "w": "competitive salary",
+     "pos": "collocation",
+     "def": "pay that is as high as, or higher than, what other companies offer",
+     "vi": "mức lương cạnh tranh"
+    },
+    {
+     "key": "pr:workforce",
+     "w": "workforce",
+     "pos": "noun",
+     "ipa": "/ˈwɜːk.fɔːs/",
+     "def": "all the people who work for a company or in an area",
+     "vi": "lực lượng lao động"
+    },
+    {
+     "key": "2:10",
+     "w": "reference",
+     "pos": "n.",
+     "ipa": "/ˈref.ər.əns/",
+     "def": "a letter from a former employer saying what you are like as a worker",
+     "vi": "người/thư giới thiệu"
+    },
+    {
+     "key": "2:17",
+     "w": "probation",
+     "pos": "n.",
+     "ipa": "/prəˈbeɪ.ʃən/",
+     "def": "a period at the start of a new job when your work is tested",
+     "vi": "thời gian thử việc"
+    },
+    {
+     "key": "co:on-the-job training",
+     "w": "on-the-job training",
+     "pos": "collocation",
+     "def": "learning how to do a job while you are actually doing it",
+     "vi": "đào tạo tại chỗ"
+    },
+    {
+     "key": "co:make a decision",
+     "w": "make a decision",
+     "pos": "collocation",
+     "def": "to choose what to do after thinking about it",
+     "vi": "đưa ra quyết định"
+    },
+    {
+     "key": "pr:shuttle",
+     "w": "shuttle",
+     "pos": "noun",
+     "ipa": "/ˈʃʌt.əl/",
+     "def": "a bus or train that goes regularly between two places",
+     "vi": "xe đưa đón"
+    },
+    {
+     "key": "co:fully equipped",
+     "w": "fully equipped",
+     "pos": "collocation",
+     "def": "having all the machines and tools that are needed",
+     "vi": "được trang bị đầy đủ"
+    },
+    {
+     "key": "1:9",
+     "w": "supplies",
+     "pos": "n.",
+     "ipa": "/səˈplaɪz/",
+     "def": "the things, such as paper or gloves, that you need to do a job",
+     "vi": "đồ dùng, vật tư"
+    },
+    {
+     "key": "1:8",
+     "w": "equipment",
+     "pos": "n.",
+     "ipa": "/ɪˈkwɪp.mənt/",
+     "def": "the machines and tools used for a job (not countable)",
+     "vi": "thiết bị"
+    },
+    {
+     "key": "co:compatible with",
+     "w": "compatible with",
+     "pos": "collocation",
+     "def": "able to work together with another machine or system",
+     "vi": "tương thích với"
+    },
+    {
+     "key": "1:12",
+     "w": "extension",
+     "pos": "n.",
+     "ipa": "/ɪkˈsten.ʃən/",
+     "def": "a number you dial to reach one phone inside a large building",
+     "vi": "số máy lẻ"
+    },
+    {
+     "key": "pr:direct deposit",
+     "w": "direct deposit",
+     "pos": "noun",
+     "def": "a way of paying money straight into someone's bank account",
+     "vi": "chuyển khoản trực tiếp"
+    },
+    {
+     "key": "pr:reimbursement",
+     "w": "reimbursement",
+     "pos": "noun",
+     "ipa": "/ˌriː.ɪmˈbɜːs.mənt/",
+     "def": "money that is paid back to you for something you spent",
+     "vi": "sự hoàn chi phí"
+    },
+    {
+     "key": "co:keep a close eye on",
+     "w": "keep a close eye on",
+     "pos": "collocation",
+     "def": "to watch something very carefully",
+     "vi": "theo dõi sát sao"
+    },
+    {
+     "key": "co:file a complaint",
+     "w": "file a complaint",
+     "pos": "collocation",
+     "def": "to officially tell an organization that you are unhappy about something",
+     "vi": "nộp đơn khiếu nại"
+    },
+    {
+     "key": "co:withdraw money",
+     "w": "withdraw money",
+     "pos": "collocation",
+     "def": "to take money out of your bank account",
+     "vi": "rút tiền"
+    },
+    {
+     "key": "sp:what can i get for you",
+     "w": "What can I get for you?",
+     "pos": "Trung tính",
+     "def": "what a server says to ask a customer what they want to order",
+     "vi": "Bạn muốn dùng gì?"
+    },
+    {
+     "key": "sp:keep the change",
+     "w": "Keep the change.",
+     "pos": "Thân mật",
+     "def": "what you say when you give extra money and do not want the small coins back",
+     "vi": "Cứ giữ tiền thừa nhé."
+    },
+    {
+     "key": "sp:go on then",
+     "w": "Go on then.",
+     "pos": "Thân mật",
+     "def": "a friendly way to say yes after someone has offered you something",
+     "vi": "Thôi được, chiều bạn vậy."
+    },
+    {
+     "key": "sp:how about",
+     "w": "How about + V-ing / noun?",
+     "pos": "Trung tính",
+     "def": "used to suggest an idea or an alternative",
+     "vi": "Hay là…? / … thì sao?"
+    }
+   ],
+   "fill": [
+    {
+     "s": "The finance office promised full ____ for all travel costs within ten days.",
+     "key": "pr:reimbursement",
+     "a": [
+      "reimbursement"
+     ],
+     "e": "reimbursement = sự hoàn chi phí; danh từ sau full."
+    },
+    {
+     "s": "New staff are on ____ for the first three months, after which they receive a permanent contract.",
+     "key": "2:17",
+     "a": [
+      "probation"
+     ],
+     "e": "on probation = đang trong thời gian thử việc."
+    },
+    {
+     "s": "A free ____ runs between the train station and the factory every fifteen minutes.",
+     "key": "pr:shuttle",
+     "a": [
+      "shuttle"
+     ],
+     "e": "shuttle = xe đưa đón chạy theo tuyến cố định."
+    },
+    {
+     "s": "The company hopes to double its ____ by hiring two hundred more people.",
+     "key": "pr:workforce",
+     "a": [
+      "workforce"
+     ],
+     "e": "workforce = lực lượng lao động của công ty."
+    },
+    {
+     "s": "If the printer jams, please dial ____ 310 to reach the maintenance desk.",
+     "key": "1:12",
+     "a": [
+      "extension"
+     ],
+     "e": "extension 310 = số máy lẻ 310."
+    }
+   ]
+  }
+ ],
+ "drill": {
+  "cutoff": 1796914147347,
+  "mistakes": [
+   {
+    "key": "pr:2026-12-10:5:0",
+    "topic": "wordform",
+    "part": 5,
+    "q": "Ms. Tanaka's ____ to regional sales director was announced at Monday's meeting.",
+    "o": [
+     "appoint",
+     "appointed",
+     "appointing",
+     "appointment"
+    ],
+    "a": 3,
+    "chosen": 1
+   },
+   {
+    "key": "pr:2026-12-10:5:1",
+    "topic": "wordform",
+    "part": 5,
+    "q": "Mr. Lim is known for his ____ approach to solving customer complaints.",
+    "o": [
+     "systematic",
+     "system",
+     "systems",
+     "systematically"
+    ],
+    "a": 0,
+    "chosen": 1
+   },
+   {
+    "key": "pr:2026-12-10:5:2",
+    "topic": "wordform",
+    "part": 5,
+    "q": "The workshop will help participants communicate more ____ with clients from other countries.",
+    "o": [
+     "effective",
+     "effect",
+     "effectively",
+     "effectiveness"
+    ],
+    "a": 2,
+    "chosen": 0
+   },
+   {
+    "key": "pr:2026-12-10:5:4",
+    "topic": "wordform",
+    "part": 5,
+    "q": "Delays in the delivery of raw materials have made it ____ to meet our production targets.",
+    "o": [
+     "difficulty",
+     "difficult",
+     "difficultly",
+     "difficulties"
+    ],
+    "a": 1,
+    "chosen": 0
+   },
+   {
+    "key": "pr:2026-12-10:5:6",
+    "topic": "wordform",
+    "part": 5,
+    "q": "Employees who wish to change their work schedules must first obtain written ____ from their supervisors.",
+    "o": [
+     "approval",
+     "approve",
+     "approved",
+     "approving"
+    ],
+    "a": 0,
+    "chosen": 2
+   },
+   {
+    "key": "pr:2026-12-10:5:7",
+    "topic": "wordform",
+    "part": 5,
+    "q": "The newly renovated lobby looks far more ____ than it did before the work began.",
+    "o": [
+     "space",
+     "spaciously",
+     "spacious",
+     "spaciousness"
+    ],
+    "a": 2,
+    "chosen": 0
+   },
+   {
+    "key": "pr:2026-12-10:5:9",
+    "topic": "vocabulary",
+    "part": 5,
+    "q": "The company is ____ to hiring twenty new technicians before the end of the year.",
+    "o": [
+     "decided",
+     "proposed",
+     "committed",
+     "contributed"
+    ],
+    "a": 2,
+    "chosen": 0
+   },
+   {
+    "key": "pr:2026-12-10:5:10",
+    "topic": "vocabulary",
+    "part": 5,
+    "q": "A ____ of the contract is attached to this e-mail for your records.",
+    "o": [
+     "reply",
+     "figure",
+     "speech",
+     "copy"
+    ],
+    "a": 3,
+    "chosen": 1
+   },
+   {
+    "key": "pr:2026-12-10:5:12",
+    "topic": "vocabulary",
+    "part": 5,
+    "q": "The company will ____ its latest smartphone at a press conference next week.",
+    "o": [
+     "uncover",
+     "unveil",
+     "unload",
+     "unpack"
+    ],
+    "a": 1,
+    "chosen": 3
+   },
+   {
+    "key": "pr:2026-12-10:5:13",
+    "topic": "vocabulary",
+    "part": 5,
+    "q": "Due to a ____ in the supply chain, some items may take up to three weeks to arrive.",
+    "o": [
+     "disposal",
+     "distraction",
+     "discipline",
+     "disruption"
+    ],
+    "a": 3,
+    "chosen": 2
+   },
+   {
+    "key": "pr:2026-12-10:5:14",
+    "topic": "vocabulary",
+    "part": 5,
+    "q": "Visitors must obtain ____ from the security office before taking photographs inside the plant.",
+    "o": [
+     "admission",
+     "transmission",
+     "permission",
+     "submission"
+    ],
+    "a": 2,
+    "chosen": 3
+   },
+   {
+    "key": "pr:2026-12-10:5:15",
+    "topic": "vocabulary",
+    "part": 5,
+    "q": "The consultant will ____ the company's current marketing strategy and suggest improvements.",
+    "o": [
+     "evaluate",
+     "associate",
+     "indicate",
+     "appoint"
+    ],
+    "a": 0,
+    "chosen": 2
+   },
+   {
+    "key": "pr:2026-12-10:5:17",
+    "topic": "verb",
+    "part": 5,
+    "q": "The conference rooms ____ every evening by the cleaning crew.",
+    "o": [
+     "clean",
+     "are cleaning",
+     "are cleaned",
+     "cleaning"
+    ],
+    "a": 2,
+    "chosen": 0
+   },
+   {
+    "key": "pr:2026-12-10:5:18",
+    "topic": "verb",
+    "part": 5,
+    "q": "Each of the new employees ____ required to attend a one-day orientation session.",
+    "o": [
+     "is",
+     "are",
+     "have",
+     "be"
+    ],
+    "a": 0,
+    "chosen": 1
+   },
+   {
+    "key": "pr:2026-12-10:5:23",
+    "topic": "conjunction",
+    "part": 5,
+    "q": "____ the office will be closed on Friday, all invoices must be processed by Thursday afternoon.",
+    "o": [
+     "Despite",
+     "Unless",
+     "Instead",
+     "Because"
+    ],
+    "a": 3,
+    "chosen": 0
+   },
+   {
+    "key": "pr:2026-12-10:5:29",
+    "topic": "verbform",
+    "part": 5,
+    "q": "The board is considering ____ a second distribution center in the northern region.",
+    "o": [
+     "to build",
+     "building",
+     "build",
+     "built"
+    ],
+    "a": 1,
+    "chosen": 0
+   }
+  ],
+  "tips": [
+   {
+    "topic": "wordform",
+    "text": "Sau a/the/tính từ sở hữu cần danh từ; trước danh từ cần tính từ; bổ nghĩa cho động từ cần trạng từ (-ly). Nhìn từ đứng trước và sau chỗ trống để chọn đúng từ loại."
+   },
+   {
+    "topic": "vocabulary",
+    "text": "Đọc cả câu để xác định nghĩa, và học theo cụm (collocation): dedicated to, admission fee, a shortage of, assess qualifications. Cẩn thận các từ có hình thức giống nhau nhưng nghĩa khác."
+   },
+   {
+    "topic": "verb",
+    "text": "Chủ ngữ là vật bị tác động → bị động (be + V3). Each of/The number of + N số nhiều vẫn chia số ít. Neither... nor chia theo chủ ngữ gần nhất. By the time + hiện tại → will have + V3."
+   },
+   {
+    "topic": "conjunction",
+    "text": "Sau chỗ trống là mệnh đề (S + V) → liên từ (although, because, if, until); là cụm danh từ → giới từ (despite, due to, during). Rồi kiểm tra nghĩa: đối lập, nguyên nhân, điều kiện hay mục đích."
+   },
+   {
+    "topic": "verbform",
+    "text": "Gerund (V-ing) sau: consider, suggest, avoid, enjoy, và giới từ (look forward to, committed to). To V sau: plan, want, decide, be encouraged. Nhận ra to là giới từ hay không là chìa khóa."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Mr. Park's ____ for a new supplier was accepted by the board.",
+    "o": [
+     "recommend",
+     "recommended",
+     "recommending",
+     "recommendation"
+    ],
+    "a": 3,
+    "topic": "wordform",
+    "e": "Sau sở hữu cách Mr. Park's cần danh từ (chủ ngữ), và \"for a new supplier\" bổ nghĩa cho danh từ. Dạng động từ (recommended) không đứng làm chủ ngữ như vậy."
+   },
+   {
+    "q": "The firm is looking for a ____ employee who can work under pressure.",
+    "o": [
+     "rely",
+     "reliable",
+     "reliably",
+     "reliance"
+    ],
+    "a": 1,
+    "topic": "wordform",
+    "e": "a + ____ + employee (danh từ) → cần tính từ: reliable. Trạng từ reliably bổ nghĩa cho động từ, danh từ reliance không đứng trước danh từ khác."
+   },
+   {
+    "q": "Sales have grown ____ since the new advertising campaign began.",
+    "o": [
+     "steady",
+     "steadiness",
+     "steadily",
+     "steadied"
+    ],
+    "a": 2,
+    "topic": "wordform",
+    "e": "have grown là động từ → cần trạng từ bổ nghĩa: steadily. Tính từ steady hay danh từ steadiness không bổ nghĩa cho động từ."
+   },
+   {
+    "q": "It is ____ that all visitors wear identification badges inside the factory.",
+    "o": [
+     "essential",
+     "essence",
+     "essentially",
+     "essentials"
+    ],
+    "a": 0,
+    "topic": "wordform",
+    "e": "It is + ____ + that... → cần tính từ sau động từ to be. Trạng từ essentially hay danh từ không đứng ở vị trí bổ ngữ này."
+   },
+   {
+    "q": "The ____ of the new accounting system will be completed by the end of March.",
+    "o": [
+     "install",
+     "installation",
+     "installing",
+     "installed"
+    ],
+    "a": 1,
+    "topic": "wordform",
+    "e": "The + ____ + of → cần danh từ làm chủ ngữ: installation. Dạng động từ (install, installed) không đứng sau The làm chủ ngữ."
+   },
+   {
+    "q": "Our technicians are highly ____ in repairing industrial printers.",
+    "o": [
+     "skill",
+     "skills",
+     "skilled",
+     "skillfully"
+    ],
+    "a": 2,
+    "topic": "wordform",
+    "e": "are highly + ____ → cần tính từ làm bổ ngữ: skilled (lành nghề). Danh từ skill/skills hay trạng từ skillfully không hợp sau \"highly\" ở đây."
+   },
+   {
+    "q": "Please submit your expense report ____ after returning from a business trip.",
+    "o": [
+     "prompt",
+     "promptness",
+     "prompted",
+     "promptly"
+    ],
+    "a": 3,
+    "topic": "wordform",
+    "e": "Bổ nghĩa cho động từ submit → cần trạng từ: promptly (ngay lập tức). Tính từ prompt hay danh từ promptness không làm trạng ngữ."
+   },
+   {
+    "q": "The firm is ____ to protecting its customers' personal data.",
+    "o": [
+     "dedicated",
+     "decided",
+     "suggested",
+     "hoped"
+    ],
+    "a": 0,
+    "topic": "vocabulary",
+    "e": "be dedicated to + V-ing = tận tâm với. Decided/suggested/hoped không đi với giới từ to + V-ing theo nghĩa này."
+   },
+   {
+    "q": "Please keep your ____ as proof of purchase if you wish to return an item.",
+    "o": [
+     "recipe",
+     "reception",
+     "receipt",
+     "recipient"
+    ],
+    "a": 2,
+    "topic": "vocabulary",
+    "e": "proof of purchase = bằng chứng đã mua → receipt (hóa đơn). Các từ còn lại chỉ công thức, lễ tân, người nhận, nhìn giống nhưng khác nghĩa."
+   },
+   {
+    "q": "The designer will ____ the autumn collection at the fashion show in Milan.",
+    "o": [
+     "unload",
+     "unpack",
+     "unveil",
+     "unfold"
+    ],
+    "a": 2,
+    "topic": "vocabulary",
+    "e": "unveil = công bố/ra mắt lần đầu một sản phẩm. Unload/unpack là dỡ hàng, mở đồ; unfold là mở ra, không dùng cho ra mắt bộ sưu tập."
+   },
+   {
+    "q": "The heavy snowstorm caused a major ____ to train services this morning.",
+    "o": [
+     "disruption",
+     "distribution",
+     "discount",
+     "discussion"
+    ],
+    "a": 0,
+    "topic": "vocabulary",
+    "e": "a major disruption to train services = sự gián đoạn. Distribution, discount, discussion có hình thức gần giống nhưng không hợp nghĩa."
+   },
+   {
+    "q": "The ____ fee for the trade fair is $15, payable at the door.",
+    "o": [
+     "admission",
+     "permission",
+     "submission",
+     "commission"
+    ],
+    "a": 0,
+    "topic": "vocabulary",
+    "e": "admission fee = phí vào cửa. Permission là sự cho phép, submission là sự nộp, commission là hoa hồng."
+   },
+   {
+    "q": "The panel will ____ each candidate's qualifications before choosing a finalist.",
+    "o": [
+     "assume",
+     "assess",
+     "assist",
+     "assign"
+    ],
+    "a": 1,
+    "topic": "vocabulary",
+    "e": "assess qualifications = đánh giá trình độ. Assume (cho rằng), assist (giúp), assign (giao) không hợp với tân ngữ qualifications."
+   },
+   {
+    "q": "The company is facing a ____ of qualified engineers, so it has raised salaries.",
+    "o": [
+     "shortcut",
+     "shortness",
+     "shortlist",
+     "shortage"
+    ],
+    "a": 3,
+    "topic": "vocabulary",
+    "e": "a shortage of + N = sự thiếu hụt. Shortcut là đường tắt, shortness là sự ngắn, shortlist là danh sách rút gọn."
+   },
+   {
+    "q": "The new product catalog ____ to all clients by e-mail yesterday.",
+    "o": [
+     "sent",
+     "was sent",
+     "has sent",
+     "sending"
+    ],
+    "a": 1,
+    "topic": "verb",
+    "e": "Catalog là vật được gửi (bị động) và có mốc quá khứ yesterday → was sent. Sent (chủ động) cần tân ngữ phía sau."
+   },
+   {
+    "q": "The results of the survey ____ posted on the company website next week.",
+    "o": [
+     "will",
+     "has been",
+     "will be",
+     "is"
+    ],
+    "a": 2,
+    "topic": "verb",
+    "e": "next week → tương lai; results được đăng (bị động) → will be posted. Will + posted thiếu be, has been/is không hợp thì tương lai."
+   },
+   {
+    "q": "The number of applicants for the position ____ increased since last year.",
+    "o": [
+     "have",
+     "has",
+     "are",
+     "were"
+    ],
+    "a": 1,
+    "topic": "verb",
+    "e": "The number of + N số nhiều vẫn chia số ít (chủ ngữ chính là number); since last year → hiện tại hoàn thành: has increased."
+   },
+   {
+    "q": "Neither the manager nor the assistants ____ aware of the schedule change.",
+    "o": [
+     "was",
+     "is",
+     "were",
+     "has been"
+    ],
+    "a": 2,
+    "topic": "verb",
+    "e": "Neither... nor: động từ chia theo chủ ngữ gần nhất là assistants (số nhiều); câu ở quá khứ nên chọn were."
+   },
+   {
+    "q": "By the time the auditors arrive tomorrow, we ____ all the files.",
+    "o": [
+     "finished",
+     "finish",
+     "are finishing",
+     "will have finished"
+    ],
+    "a": 3,
+    "topic": "verb",
+    "e": "By the time + hiện tại (tương lai) → mệnh đề chính dùng tương lai hoàn thành: will have finished."
+   },
+   {
+    "q": "The old printers should ____ before the new ones are installed.",
+    "o": [
+     "remove",
+     "be removed",
+     "removing",
+     "have removed"
+    ],
+    "a": 1,
+    "topic": "verb",
+    "e": "Printers bị gỡ bỏ (bị động) sau should → be removed. Should remove (chủ động) cần tân ngữ."
+   },
+   {
+    "q": "Each of the departments ____ its own budget.",
+    "o": [
+     "have",
+     "are",
+     "has",
+     "having"
+    ],
+    "a": 2,
+    "topic": "verb",
+    "e": "Each of + N số nhiều vẫn chia số ít: has. Have/are là dạng số nhiều, having không phải động từ chia."
+   },
+   {
+    "q": "____ the train was delayed, most passengers arrived at the meeting on time.",
+    "o": [
+     "Despite",
+     "Although",
+     "Due to",
+     "Instead of"
+    ],
+    "a": 1,
+    "topic": "conjunction",
+    "e": "Sau chỗ trống là một mệnh đề (the train was delayed) → cần liên từ nhượng bộ Although. Despite/Due to/Instead of là giới từ, theo sau là danh từ."
+   },
+   {
+    "q": "Please call me ____ you have any questions about the schedule.",
+    "o": [
+     "during",
+     "if",
+     "whereas",
+     "because of"
+    ],
+    "a": 1,
+    "topic": "conjunction",
+    "e": "Chỗ trống nối mệnh đề điều kiện → if. During và because of là giới từ; whereas chỉ sự đối lập nên sai nghĩa."
+   },
+   {
+    "q": "____ the heavy rain, the outdoor event went ahead as planned.",
+    "o": [
+     "Although",
+     "Even though",
+     "Because",
+     "Despite"
+    ],
+    "a": 3,
+    "topic": "conjunction",
+    "e": "Sau chỗ trống là cụm danh từ (the heavy rain) → dùng giới từ Despite. Although/Even though/Because cần một mệnh đề đầy đủ."
+   },
+   {
+    "q": "Employees must submit their time sheets ____ they can be paid on schedule.",
+    "o": [
+     "so that",
+     "even if",
+     "in spite of",
+     "as though"
+    ],
+    "a": 0,
+    "topic": "conjunction",
+    "e": "so that = để mà (chỉ mục đích) + mệnh đề. Even if/as though sai nghĩa, in spite of là giới từ."
+   },
+   {
+    "q": "The store will remain open ____ the renovation is finished.",
+    "o": [
+     "until",
+     "during",
+     "despite",
+     "since"
+    ],
+    "a": 0,
+    "topic": "conjunction",
+    "e": "until + mệnh đề = cho đến khi. During và despite là giới từ, không đi với mệnh đề; since sai nghĩa."
+   },
+   {
+    "q": "Mr. Ito was promoted ____ he had been with the firm for only two years.",
+    "o": [
+     "because of",
+     "in order to",
+     "even though",
+     "as if"
+    ],
+    "a": 2,
+    "topic": "conjunction",
+    "e": "Hai vế đối lập (mới 2 năm nhưng vẫn được thăng chức) → even though + mệnh đề. Because of là giới từ, in order to + V."
+   },
+   {
+    "q": "____ the new policy takes effect on March 1, staff should read the memo carefully.",
+    "o": [
+     "During",
+     "Despite",
+     "Whether",
+     "Because"
+    ],
+    "a": 3,
+    "topic": "conjunction",
+    "e": "Hai vế có quan hệ nguyên nhân – kết quả và sau chỗ trống là một mệnh đề → Because. During/Despite là giới từ, Whether sai nghĩa."
+   },
+   {
+    "q": "The committee is considering ____ the deadline until next month.",
+    "o": [
+     "to extend",
+     "extending",
+     "extend",
+     "extended"
+    ],
+    "a": 1,
+    "topic": "verbform",
+    "e": "consider + V-ing (động từ đi với gerund). Không dùng to V hay nguyên mẫu sau consider."
+   },
+   {
+    "q": "We look forward to ____ you at the conference in Boston.",
+    "o": [
+     "see",
+     "to see",
+     "seeing",
+     "seen"
+    ],
+    "a": 2,
+    "topic": "verbform",
+    "e": "look forward to có to là giới từ → theo sau là V-ing: seeing. Không dùng nguyên mẫu see."
+   },
+   {
+    "q": "The company plans ____ a new branch in Osaka next spring.",
+    "o": [
+     "opening",
+     "to open",
+     "open",
+     "opened"
+    ],
+    "a": 1,
+    "topic": "verbform",
+    "e": "plan + to V (kế hoạch làm gì). Plan không đi với V-ing."
+   },
+   {
+    "q": "Ms. Kim suggested ____ the meeting to Thursday.",
+    "o": [
+     "to move",
+     "move",
+     "moved",
+     "moving"
+    ],
+    "a": 3,
+    "topic": "verbform",
+    "e": "suggest + V-ing. Không dùng to V sau suggest."
+   },
+   {
+    "q": "Employees are encouraged ____ their ideas for reducing costs.",
+    "o": [
+     "sharing",
+     "share",
+     "to share",
+     "shared"
+    ],
+    "a": 2,
+    "topic": "verbform",
+    "e": "be encouraged + to V (khuyến khích làm gì). Không dùng V-ing sau encouraged ở dạng bị động này."
+   },
+   {
+    "q": "The firm is committed to ____ its carbon emissions by 2030.",
+    "o": [
+     "reducing",
+     "reduce",
+     "reduced",
+     "have reduced"
+    ],
+    "a": 0,
+    "topic": "verbform",
+    "e": "be committed to: to là giới từ → V-ing: reducing. Dạng nguyên mẫu reduce là bẫy phổ biến."
+   },
+   {
+    "q": "Mr. Evans avoided ____ the contract until his lawyer had reviewed it.",
+    "o": [
+     "sign",
+     "to sign",
+     "signing",
+     "signed"
+    ],
+    "a": 2,
+    "topic": "verbform",
+    "e": "avoid + V-ing (tránh làm gì). Không dùng to V hay nguyên mẫu sau avoid."
+   }
+  ]
+ }
+}

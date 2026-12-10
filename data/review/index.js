@@ -1,5 +1,55 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-11",
+  "stories": [
+   {
+    "id": "2026-12-11-1",
+    "title": "The Shuttle to Cedar Falls",
+    "genre": "Short story",
+    "n": 24,
+    "keys": [
+     "co:severe shortage",
+     "co:increase in demand",
+     "pr:recruitment",
+     "co:competitive salary",
+     "pr:workforce",
+     "2:10",
+     "2:17",
+     "co:on-the-job training",
+     "co:make a decision",
+     "pr:shuttle",
+     "co:fully equipped",
+     "1:9",
+     "1:8",
+     "co:compatible with",
+     "1:12",
+     "pr:direct deposit",
+     "pr:reimbursement",
+     "co:keep a close eye on",
+     "co:file a complaint",
+     "co:withdraw money",
+     "sp:what can i get for you",
+     "sp:keep the change",
+     "sp:go on then",
+     "sp:how about"
+    ]
+   }
+  ],
+  "drill": {
+   "id": "2026-12-11-drill",
+   "n": 35,
+   "wrong": 16,
+   "cutoff": 1796914147347,
+   "topics": [
+    "Liên từ & từ nối",
+    "Thì & thể động từ",
+    "To V / V-ing",
+    "Từ vựng & collocation",
+    "Từ loại"
+   ]
+  }
+ },
+ {
   "date": "2026-12-10",
   "stories": [
    {

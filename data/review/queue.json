@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:33:13.655Z",
+ "updated": "2026-12-10T14:34:01.388Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -29,8 +29,8 @@
    "lapses": 4,
    "hard": 1,
    "added": 1796477687259,
-   "good": 0,
-   "t": 1796651974081,
+   "good": 1,
+   "t": 1796913203469,
    "w": "probation",
    "pos": "n.",
    "vi": "thời gian thử việc",
@@ -41,8 +41,8 @@
    "lapses": 0,
    "hard": 1,
    "added": 1796488880530,
-   "good": 0,
-   "t": 1796651470792,
+   "good": 1,
+   "t": 1796913218213,
    "fresh": 1,
    "w": "What can I get for you?",
    "pos": "Trung tính",
@@ -91,10 +91,10 @@
   },
   "sp:go on then": {
    "lapses": 0,
-   "hard": 1,
+   "hard": 2,
    "added": 1796488880530,
    "good": 0,
-   "t": 1796651492273,
+   "t": 1796913225272,
    "fresh": 1,
    "w": "Go on then.",
    "pos": "Thân mật",
@@ -252,8 +252,8 @@
    "vi": "người/thư giới thiệu; sự tham khảo",
    "def": "with reference to = về việc",
    "ex": "Applicants must provide two professional references.",
-   "good": 0,
-   "t": 1796651820872
+   "good": 1,
+   "t": 1796913193665
   },
   "pr:output": {
    "lapses": 0,

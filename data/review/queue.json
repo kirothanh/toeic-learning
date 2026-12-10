@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:35:00.596Z",
+ "updated": "2026-12-10T14:36:01.454Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -12,18 +12,6 @@
    "vi": "đồ dùng, vật tư",
    "def": "supply (v) cung cấp; supplier (n)",
    "ex": "Office supplies are stored in the cabinet next to the printer."
-  },
-  "2:2": {
-   "lapses": 1,
-   "hard": 0,
-   "good": 1,
-   "added": 1796477687259,
-   "t": 1796651775885,
-   "w": "qualification",
-   "pos": "n.",
-   "vi": "bằng cấp, năng lực",
-   "def": "qualified (adj) for; qualify (v)",
-   "ex": "A degree in finance is the minimum qualification for this job."
   },
   "2:17": {
    "lapses": 4,
@@ -439,6 +427,7 @@
   }
  },
  "gone": {
+  "2:2": 1796913345598,
   "sp:that'll be": 1796913249250,
   "sp:what have you been up to": 1796913269502,
   "sp:this and that": 1796913276577,

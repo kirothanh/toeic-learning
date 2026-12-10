@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:41:25.758Z",
+ "updated": "2026-12-10T14:42:03.761Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -853,6 +853,21 @@
    "chosen": 0,
    "src": "2026-12-10-1",
    "t": 1796913669422
+  },
+  "pr:2026-12-10:5:9": {
+   "topic": "vocabulary",
+   "part": 5,
+   "q": "The company is ____ to hiring twenty new technicians before the end of the year.",
+   "o": [
+    "decided",
+    "proposed",
+    "committed",
+    "contributed"
+   ],
+   "a": 2,
+   "chosen": 0,
+   "src": "2026-12-10-1",
+   "t": 1796913707048
   }
  },
  "stats": {
@@ -862,8 +877,8 @@
     "t": 33
    },
    "vocabulary": {
-    "c": 17,
-    "t": 25
+    "c": 18,
+    "t": 27
    },
    "verb": {
     "c": 14,

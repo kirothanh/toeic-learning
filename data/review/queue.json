@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:28:59.072Z",
+ "updated": "2026-12-10T14:29:31.811Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -283,10 +283,10 @@
   },
   "pr:workforce": {
    "lapses": 2,
-   "hard": 0,
+   "hard": 1,
    "added": 1796660538097,
    "good": 0,
-   "t": 1796912899558,
+   "t": 1796912955838,
    "fresh": 1,
    "w": "workforce",
    "pos": "noun",
@@ -295,11 +295,11 @@
    "ex": "We chose Cedar Falls because of its skilled workforce and its easy access to the national rail network."
   },
   "pr:reimbursement": {
-   "lapses": 2,
+   "lapses": 3,
    "hard": 0,
    "added": 1796660538097,
    "good": 0,
-   "t": 1796912907294,
+   "t": 1796912971110,
    "fresh": 1,
    "w": "reimbursement",
    "pos": "noun",
@@ -401,9 +401,9 @@
   "sp:i was wondering if": {
    "lapses": 0,
    "hard": 0,
-   "good": 0,
+   "good": 1,
    "added": 1796665191968,
-   "t": 1796665191968,
+   "t": 1796912948306,
    "fresh": 1,
    "w": "I was wondering if I could…",
    "pos": "Trang trọng",

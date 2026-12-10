@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:44:28.180Z",
+ "updated": "2026-12-10T14:45:17.121Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -928,6 +928,21 @@
    "chosen": 3,
    "src": "2026-12-10-1",
    "t": 1796913852165
+  },
+  "pr:2026-12-10:5:15": {
+   "topic": "vocabulary",
+   "part": 5,
+   "q": "The consultant will ____ the company's current marketing strategy and suggest improvements.",
+   "o": [
+    "evaluate",
+    "associate",
+    "indicate",
+    "appoint"
+   ],
+   "a": 0,
+   "chosen": 2,
+   "src": "2026-12-10-1",
+   "t": 1796913900599
   }
  },
  "stats": {
@@ -938,7 +953,7 @@
    },
    "vocabulary": {
     "c": 19,
-    "t": 32
+    "t": 33
    },
    "verb": {
     "c": 14,

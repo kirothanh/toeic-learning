@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:40:38.366Z",
+ "updated": "2026-12-10T14:41:25.758Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -838,13 +838,28 @@
    "chosen": 2,
    "src": "2026-12-10-1",
    "t": 1796913621850
+  },
+  "pr:2026-12-10:5:7": {
+   "topic": "wordform",
+   "part": 5,
+   "q": "The newly renovated lobby looks far more ____ than it did before the work began.",
+   "o": [
+    "space",
+    "spaciously",
+    "spacious",
+    "spaciousness"
+   ],
+   "a": 2,
+   "chosen": 0,
+   "src": "2026-12-10-1",
+   "t": 1796913669422
   }
  },
  "stats": {
   "o8ikik77": {
    "wordform": {
     "c": 22,
-    "t": 32
+    "t": 33
    },
    "vocabulary": {
     "c": 17,

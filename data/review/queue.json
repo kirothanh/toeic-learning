@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:42:52.131Z",
+ "updated": "2026-12-10T14:43:28.625Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -883,6 +883,21 @@
    "chosen": 1,
    "src": "2026-12-10-1",
    "t": 1796913728937
+  },
+  "pr:2026-12-10:5:12": {
+   "topic": "vocabulary",
+   "part": 5,
+   "q": "The company will ____ its latest smartphone at a press conference next week.",
+   "o": [
+    "uncover",
+    "unveil",
+    "unload",
+    "unpack"
+   ],
+   "a": 1,
+   "chosen": 3,
+   "src": "2026-12-10-1",
+   "t": 1796913796540
   }
  },
  "stats": {
@@ -893,7 +908,7 @@
    },
    "vocabulary": {
     "c": 19,
-    "t": 29
+    "t": 30
    },
    "verb": {
     "c": 14,

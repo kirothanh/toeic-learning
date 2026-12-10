@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:26:44.204Z",
+ "updated": "2026-12-10T14:27:21.135Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -270,10 +270,10 @@
   },
   "pr:recruitment": {
    "lapses": 0,
-   "hard": 0,
-   "good": 0,
+   "hard": 1,
    "added": 1796660538097,
-   "t": 1796660538097,
+   "good": 0,
+   "t": 1796912824965,
    "fresh": 1,
    "w": "recruitment",
    "pos": "noun",

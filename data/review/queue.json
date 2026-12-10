@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:45:36.670Z",
+ "updated": "2026-12-10T14:46:27.244Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -943,6 +943,36 @@
    "chosen": 2,
    "src": "2026-12-10-1",
    "t": 1796913900599
+  },
+  "pr:2026-12-10:5:17": {
+   "topic": "verb",
+   "part": 5,
+   "q": "The conference rooms ____ every evening by the cleaning crew.",
+   "o": [
+    "clean",
+    "are cleaning",
+    "are cleaned",
+    "cleaning"
+   ],
+   "a": 2,
+   "chosen": 0,
+   "src": "2026-12-10-1",
+   "t": 1796913956798
+  },
+  "pr:2026-12-10:5:18": {
+   "topic": "verb",
+   "part": 5,
+   "q": "Each of the new employees ____ required to attend a one-day orientation session.",
+   "o": [
+    "is",
+    "are",
+    "have",
+    "be"
+   ],
+   "a": 0,
+   "chosen": 1,
+   "src": "2026-12-10-1",
+   "t": 1796913971022
   }
  },
  "stats": {
@@ -957,7 +987,7 @@
    },
    "verb": {
     "c": 15,
-    "t": 17
+    "t": 19
    },
    "preposition": {
     "c": 6,

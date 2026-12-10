@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:42:03.761Z",
+ "updated": "2026-12-10T14:42:24.878Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -868,6 +868,21 @@
    "chosen": 0,
    "src": "2026-12-10-1",
    "t": 1796913707048
+  },
+  "pr:2026-12-10:5:10": {
+   "topic": "vocabulary",
+   "part": 5,
+   "q": "A ____ of the contract is attached to this e-mail for your records.",
+   "o": [
+    "reply",
+    "figure",
+    "speech",
+    "copy"
+   ],
+   "a": 3,
+   "chosen": 1,
+   "src": "2026-12-10-1",
+   "t": 1796913728937
   }
  },
  "stats": {
@@ -878,7 +893,7 @@
    },
    "vocabulary": {
     "c": 18,
-    "t": 27
+    "t": 28
    },
    "verb": {
     "c": 14,

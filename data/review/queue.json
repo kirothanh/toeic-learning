@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:37:42.516Z",
+ "updated": "2026-12-10T14:38:34.770Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -793,13 +793,28 @@
    "chosen": 1,
    "src": "2026-12-10-1",
    "t": 1796913446505
+  },
+  "pr:2026-12-10:5:2": {
+   "topic": "wordform",
+   "part": 5,
+   "q": "The workshop will help participants communicate more ____ with clients from other countries.",
+   "o": [
+    "effective",
+    "effect",
+    "effectively",
+    "effectiveness"
+   ],
+   "a": 2,
+   "chosen": 0,
+   "src": "2026-12-10-1",
+   "t": 1796913498142
   }
  },
  "stats": {
   "o8ikik77": {
    "wordform": {
-    "c": 20,
-    "t": 27
+    "c": 21,
+    "t": 29
    },
    "vocabulary": {
     "c": 17,

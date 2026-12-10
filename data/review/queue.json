@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:36:01.454Z",
+ "updated": "2026-12-10T14:37:42.516Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -763,13 +763,43 @@
    "chosen": 0,
    "src": "2026-12-07-2",
    "t": 1796653226043
+  },
+  "pr:2026-12-10:5:0": {
+   "topic": "wordform",
+   "part": 5,
+   "q": "Ms. Tanaka's ____ to regional sales director was announced at Monday's meeting.",
+   "o": [
+    "appoint",
+    "appointed",
+    "appointing",
+    "appointment"
+   ],
+   "a": 3,
+   "chosen": 1,
+   "src": "2026-12-10-1",
+   "t": 1796913433447
+  },
+  "pr:2026-12-10:5:1": {
+   "topic": "wordform",
+   "part": 5,
+   "q": "Mr. Lim is known for his ____ approach to solving customer complaints.",
+   "o": [
+    "systematic",
+    "system",
+    "systems",
+    "systematically"
+   ],
+   "a": 0,
+   "chosen": 1,
+   "src": "2026-12-10-1",
+   "t": 1796913446505
   }
  },
  "stats": {
   "o8ikik77": {
    "wordform": {
     "c": 20,
-    "t": 25
+    "t": 27
    },
    "vocabulary": {
     "c": 17,

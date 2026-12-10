@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:29:31.811Z",
+ "updated": "2026-12-10T14:30:12.594Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -360,11 +360,11 @@
    "ex": "However, if you upgrade to the Full-Time Desk at any time, the fees you have already paid that month will be credited toward the higher price."
   },
   "pr:shuttle": {
-   "lapses": 1,
+   "lapses": 2,
    "hard": 0,
    "added": 1796660538097,
    "good": 0,
-   "t": 1796912913327,
+   "t": 1796912981731,
    "fresh": 1,
    "w": "shuttle",
    "pos": "noun",
@@ -414,9 +414,9 @@
   "sp:to be honest": {
    "lapses": 0,
    "hard": 0,
-   "good": 0,
+   "good": 1,
    "added": 1796665191968,
-   "t": 1796665191968,
+   "t": 1796912988611,
    "fresh": 1,
    "w": "To be honest,",
    "pos": "Trung tính",
@@ -427,9 +427,9 @@
   "sp:i see what you mean": {
    "lapses": 0,
    "hard": 0,
-   "good": 0,
+   "good": 1,
    "added": 1796665191968,
-   "t": 1796665191968,
+   "t": 1796912996267,
    "fresh": 1,
    "w": "I see what you mean.",
    "pos": "Trung tính",

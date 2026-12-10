@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:46:27.244Z",
+ "updated": "2026-12-10T14:47:17.283Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -973,6 +973,21 @@
    "chosen": 1,
    "src": "2026-12-10-1",
    "t": 1796913971022
+  },
+  "pr:2026-12-10:5:23": {
+   "topic": "conjunction",
+   "part": 5,
+   "q": "____ the office will be closed on Friday, all invoices must be processed by Thursday afternoon.",
+   "o": [
+    "Despite",
+    "Unless",
+    "Instead",
+    "Because"
+   ],
+   "a": 3,
+   "chosen": 0,
+   "src": "2026-12-10-1",
+   "t": 1796914020956
   }
  },
  "stats": {
@@ -986,16 +1001,16 @@
     "t": 33
    },
    "verb": {
-    "c": 15,
-    "t": 19
+    "c": 16,
+    "t": 20
    },
    "preposition": {
-    "c": 6,
-    "t": 9
+    "c": 9,
+    "t": 12
    },
    "conjunction": {
     "c": 11,
-    "t": 12
+    "t": 13
    },
    "pronoun": {
     "c": 3,

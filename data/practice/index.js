@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-11",
+  "sections": [
+   {
+    "id": "2026-12-11-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-11-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Letter: Thư thông báo phòng khám nha khoa chuyển địa điểm",
+     "Advertisement: Quảng cáo khóa học ngoại ngữ buổi tối"
+    ]
+   },
+   {
+    "id": "2026-12-11-3",
+    "part": 7,
+    "n": 11,
+    "titles": [
+     "Lịch trình: Chuyến tham quan nhà máy của đoàn khách",
+     "Chat nhóm: Máy in nhãn mới chưa cài được",
+     "Trang web + e-mail: Thuê phòng họp thư viện"
+    ]
+   },
+   {
+    "id": "2026-12-11-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "sections": [
    {

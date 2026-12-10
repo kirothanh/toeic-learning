@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-11",
+  "dialogues": [
+   {
+    "id": "2026-12-11-1",
+    "title": "Trying on a Jacket",
+    "field": "Shopping",
+    "fieldVi": "Mua sắm",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Mei thử một chiếc áo khoác ở cửa hàng quần áo nhưng chưa tìm được cái ưng ý.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-11-2",
+    "title": "A Parcel That Never Came",
+    "field": "Customer service",
+    "fieldVi": "Chăm sóc khách hàng",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Ravi gọi cho công ty giao hàng vì bưu kiện của anh đã trễ một tuần.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-11-3",
+    "title": "Planning the Newsletter",
+    "field": "Meetings",
+    "fieldVi": "Họp hành",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Priya và Ben bàn xem nên đưa gì vào bản tin khách hàng tháng Một của công ty.",
+    "lines": 14,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-11-4",
+    "title": "A Table by the Window",
+    "field": "Restaurant & Food",
+    "fieldVi": "Nhà hàng – Ẩm thực",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Hana đến một nhà hàng Ý và nhờ người phục vụ giúp chọn món.",
+    "lines": 14,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-11-5",
+    "title": "A Word About the Noise",
+    "field": "Housing",
+    "fieldVi": "Nhà ở",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Tuan gõ cửa nhà hàng xóm Claire vào buổi tối muộn để nói về chuyện tiếng nhạc quá to.",
+    "lines": 22,
+    "phrases": 8
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "dialogues": [
    {

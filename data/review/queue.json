@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:43:28.625Z",
+ "updated": "2026-12-10T14:43:58.596Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -898,6 +898,21 @@
    "chosen": 3,
    "src": "2026-12-10-1",
    "t": 1796913796540
+  },
+  "pr:2026-12-10:5:13": {
+   "topic": "vocabulary",
+   "part": 5,
+   "q": "Due to a ____ in the supply chain, some items may take up to three weeks to arrive.",
+   "o": [
+    "disposal",
+    "distraction",
+    "discipline",
+    "disruption"
+   ],
+   "a": 3,
+   "chosen": 2,
+   "src": "2026-12-10-1",
+   "t": 1796913822908
   }
  },
  "stats": {
@@ -908,7 +923,7 @@
    },
    "vocabulary": {
     "c": 19,
-    "t": 30
+    "t": 31
    },
    "verb": {
     "c": 14,

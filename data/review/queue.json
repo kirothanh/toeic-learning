@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:30:12.594Z",
+ "updated": "2026-12-10T14:30:54.668Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -295,11 +295,11 @@
    "ex": "We chose Cedar Falls because of its skilled workforce and its easy access to the national rail network."
   },
   "pr:reimbursement": {
-   "lapses": 3,
+   "lapses": 4,
    "hard": 0,
    "added": 1796660538097,
    "good": 0,
-   "t": 1796912971110,
+   "t": 1796913052894,
    "fresh": 1,
    "w": "reimbursement",
    "pos": "noun",
@@ -439,10 +439,10 @@
   },
   "sp:how about": {
    "lapses": 0,
-   "hard": 0,
-   "good": 0,
+   "hard": 1,
    "added": 1796665191968,
-   "t": 1796665191968,
+   "good": 0,
+   "t": 1796913029168,
    "fresh": 1,
    "w": "How about + V-ing / noun?",
    "pos": "Trung tính",
@@ -453,9 +453,9 @@
   "sp:that works for me": {
    "lapses": 0,
    "hard": 0,
-   "good": 0,
+   "good": 1,
    "added": 1796665191968,
-   "t": 1796665191968,
+   "t": 1796913037729,
    "fresh": 1,
    "w": "That works for me.",
    "pos": "Trung tính",

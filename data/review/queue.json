@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:43:58.596Z",
+ "updated": "2026-12-10T14:44:28.180Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -913,6 +913,21 @@
    "chosen": 2,
    "src": "2026-12-10-1",
    "t": 1796913822908
+  },
+  "pr:2026-12-10:5:14": {
+   "topic": "vocabulary",
+   "part": 5,
+   "q": "Visitors must obtain ____ from the security office before taking photographs inside the plant.",
+   "o": [
+    "admission",
+    "transmission",
+    "permission",
+    "submission"
+   ],
+   "a": 2,
+   "chosen": 3,
+   "src": "2026-12-10-1",
+   "t": 1796913852165
   }
  },
  "stats": {
@@ -923,7 +938,7 @@
    },
    "vocabulary": {
     "c": 19,
-    "t": 31
+    "t": 32
    },
    "verb": {
     "c": 14,

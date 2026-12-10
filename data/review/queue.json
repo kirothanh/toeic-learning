@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:31:36.652Z",
+ "updated": "2026-12-10T14:32:05.660Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -295,11 +295,11 @@
    "ex": "We chose Cedar Falls because of its skilled workforce and its easy access to the national rail network."
   },
   "pr:reimbursement": {
-   "lapses": 4,
+   "lapses": 5,
    "hard": 0,
    "added": 1796660538097,
    "good": 0,
-   "t": 1796913052894,
+   "t": 1796913109746,
    "fresh": 1,
    "w": "reimbursement",
    "pos": "noun",

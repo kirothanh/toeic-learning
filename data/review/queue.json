@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:48:44.214Z",
+ "updated": "2026-12-10T14:49:15.821Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -988,6 +988,21 @@
    "chosen": 0,
    "src": "2026-12-10-1",
    "t": 1796914020956
+  },
+  "pr:2026-12-10:5:29": {
+   "topic": "verbform",
+   "part": 5,
+   "q": "The board is considering ____ a second distribution center in the northern region.",
+   "o": [
+    "to build",
+    "building",
+    "build",
+    "built"
+   ],
+   "a": 1,
+   "chosen": 0,
+   "src": "2026-12-10-1",
+   "t": 1796914147347
   }
  },
  "stats": {
@@ -1017,16 +1032,16 @@
     "t": 4
    },
    "relative": {
-    "c": 2,
-    "t": 3
+    "c": 3,
+    "t": 4
    },
    "comparison": {
-    "c": 1,
-    "t": 3
+    "c": 2,
+    "t": 4
    },
    "verbform": {
     "c": 4,
-    "t": 6
+    "t": 7
    }
   }
  }

@@ -1,5 +1,43 @@
 window.DWRITING_INDEX=[
  {
+  "date": "2026-12-11",
+  "pieces": [
+   {
+    "id": "2026-12-11-1",
+    "title": "The Presentation That Almost Failed",
+    "type": "Narrative",
+    "typeVi": "Kể chuyện",
+    "topic": "Work: a presentation goes wrong",
+    "level": "B2",
+    "summaryVi": "Kể lại một buổi thuyết trình suýt thất bại: dẫn dắt bối cảnh, diễn biến theo thời gian, bước ngoặt bất ngờ và bài học rút ra.",
+    "words": 179,
+    "linkers": 9
+   },
+   {
+    "id": "2026-12-11-2",
+    "title": "Charged Twice for My Gym Membership",
+    "type": "Complaint letter",
+    "typeVi": "Thư phàn nàn",
+    "topic": "Services: gym billing error",
+    "level": "B2",
+    "summaryVi": "Thư phàn nàn về việc bị trừ tiền hai lần: nêu vấn đề, nhấn mạnh sự thất vọng, đưa ra yêu cầu cụ thể kèm phương án dự phòng và kết thư lịch sự.",
+    "words": 179,
+    "linkers": 7
+   },
+   {
+    "id": "2026-12-11-3",
+    "title": "A Morning Market in My Town",
+    "type": "Description",
+    "typeVi": "Mô tả",
+    "topic": "Food: a street market at dawn",
+    "level": "B2",
+    "summaryVi": "Bài mô tả một khu chợ buổi sáng: đi từ cái nhìn chung, lần lượt qua từng khu vực, nhấn mạnh điểm đặc biệt nhất và kết bằng cảm xúc cá nhân.",
+    "words": 225,
+    "linkers": 9
+   }
+  ]
+ },
+ {
   "date": "2026-12-09",
   "pieces": [
    {

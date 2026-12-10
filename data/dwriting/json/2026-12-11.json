@@ -1,0 +1,614 @@
+{
+ "date": "2026-12-11",
+ "pieces": [
+  {
+   "id": "2026-12-11-1",
+   "title": "The Presentation That Almost Failed",
+   "type": "Narrative",
+   "topic": "Work: a presentation goes wrong",
+   "level": "B2",
+   "summaryVi": "Kể lại một buổi thuyết trình suýt thất bại: dẫn dắt bối cảnh, diễn biến theo thời gian, bước ngoặt bất ngờ và bài học rút ra.",
+   "context": "Write a short story about a time when something went wrong during an important presentation at work and explain how you dealt with it and what you learned.",
+   "paragraphs": [
+    "Last March, my manager asked me to present our quarterly results to the whole company. [[Until then,|until then]] I had only spoken in small team meetings, so I felt proud and terrified at the same time.",
+    "I prepared for two weeks. [[The night before,|the night before]] I rehearsed my slides until midnight, [[and yet|and yet]] I woke up at five o'clock with a dry throat and shaking hands.",
+    "I walked on to the stage, smiled at the audience and pressed the button. Nothing happened: the projector had gone dark. [[Just then,|just then]] my mind went blank, and I forgot the first sentence of my speech.",
+    "[[Rather than|rather than]] panic, I put my notes down and began to explain the figures from memory. [[To my surprise,|to my surprise]] the audience leaned forward and listened more closely than I had expected. When the technician finally fixed the projector ten minutes later, nobody seemed to mind.",
+    "[[What I took away from that day was that|what i took away from that day was that]] a calm voice matters more than perfect slides. [[That experience|that + noun]] taught me to stay flexible, and [[ever since,|ever since]] I have always prepared a plan B."
+   ],
+   "structure": [
+    "Mở bài: đặt bối cảnh bằng 'Until then,' để so sánh quá khứ trước đó với sự kiện chính, giúp người đọc hiểu vì sao nhân vật lo lắng.",
+    "Diễn biến chuẩn bị: 'The night before,' đánh dấu mốc thời gian; 'and yet' tạo bất ngờ vì kết quả trái với mong đợi (đã tập kỹ nhưng vẫn run).",
+    "Sự cố xảy ra: 'Just then,' đưa người đọc đến đúng khoảnh khắc căng thẳng nhất của câu chuyện.",
+    "Bước ngoặt: 'Rather than' cho thấy lựa chọn khác với phản ứng thông thường; 'To my surprise,' báo hiệu kết quả ngoài dự đoán.",
+    "Kết bài: 'What I took away… was that' nêu bài học; 'That experience' nhắc lại cả câu chuyện bằng một cụm danh từ; 'Ever since,' nối quá khứ với hiện tại."
+   ],
+   "linkers": [
+    {
+     "key": "until then",
+     "phrase": "Until then,",
+     "func": "sequence",
+     "vi": "cho đến lúc đó",
+     "usage": "Đứng đầu câu, có dấu phẩy; thường dùng với thì quá khứ hoàn thành (had only spoken) để nói về điều đúng cho đến một mốc trong quá khứ. Đừng nhầm với 'until' + mệnh đề.",
+     "alternatives": [
+      "Up to that point,",
+      "Before that,"
+     ]
+    },
+    {
+     "key": "the night before",
+     "phrase": "The night before,",
+     "func": "sequence",
+     "vi": "tối hôm trước",
+     "usage": "Đứng đầu câu, có dấu phẩy, dùng khi đã nói rõ ngày diễn ra sự kiện. Cùng nhóm: 'The day before,', 'The week before,'.",
+     "alternatives": [
+      "The previous evening,",
+      "The evening before,"
+     ]
+    },
+    {
+     "key": "and yet",
+     "phrase": "and yet",
+     "func": "contrast",
+     "vi": "vậy mà, thế nhưng",
+     "usage": "Đứng giữa câu, nối hai mệnh đề trái ngược với mong đợi; mạnh hơn 'but', thường có dấu phẩy phía trước. Không viết 'and yet but'.",
+     "alternatives": [
+      "but still",
+      "even so,"
+     ]
+    },
+    {
+     "key": "just then",
+     "phrase": "Just then,",
+     "func": "sequence",
+     "vi": "đúng lúc đó",
+     "usage": "Đứng đầu câu, có dấu phẩy; dùng trong truyện kể để nói điều bất ngờ xảy ra vào đúng một thời điểm, thường với thì quá khứ đơn.",
+     "alternatives": [
+      "At that very moment,",
+      "Suddenly,"
+     ]
+    },
+    {
+     "key": "rather than",
+     "phrase": "Rather than",
+     "func": "contrast",
+     "vi": "thay vì (làm gì)",
+     "usage": "Rather than + động từ nguyên mẫu (hoặc V-ing), + mệnh đề chính. Có thể đứng giữa câu: 'I walked rather than take a taxi'. Không thêm 'to' sau 'rather than' trong cấu trúc này.",
+     "alternatives": [
+      "Instead of",
+      "Not"
+     ]
+    },
+    {
+     "key": "to my surprise",
+     "phrase": "To my surprise,",
+     "func": "emphasis",
+     "vi": "trước sự ngạc nhiên của tôi",
+     "usage": "Đứng đầu câu, có dấu phẩy; báo hiệu một kết quả bất ngờ. Có thể đổi thành 'To his / her / our surprise'. Không viết 'In my surprise'.",
+     "alternatives": [
+      "Surprisingly,",
+      "Unexpectedly,"
+     ]
+    },
+    {
+     "key": "what i took away from that day was that",
+     "phrase": "What I took away from that day was that",
+     "func": "conclusion",
+     "vi": "điều tôi rút ra được từ hôm đó là",
+     "usage": "Mở đầu đoạn kết để nêu bài học; theo sau là mệnh đề đầy đủ (S + V). Cấu trúc 'What … was that …' giúp nhấn mạnh bài học.",
+     "alternatives": [
+      "The lesson I learned was that",
+      "What I learned from this was that"
+     ]
+    },
+    {
+     "key": "that + noun",
+     "phrase": "That / This + noun",
+     "func": "reference",
+     "vi": "cái đó / điều đó + danh từ",
+     "usage": "Dùng 'that' hoặc 'this' cộng danh từ tóm tắt (experience, situation, problem) để quy chiếu cả ý trước, tránh lặp lại. Danh từ phải khớp nội dung vừa nhắc.",
+     "alternatives": [
+      "Such an experience",
+      "The whole event"
+     ]
+    },
+    {
+     "key": "ever since",
+     "phrase": "ever since",
+     "func": "sequence",
+     "vi": "kể từ đó đến nay",
+     "usage": "Thường dùng với thì hiện tại hoàn thành (have always prepared) để nói điều bắt đầu trong quá khứ và còn đúng hiện nay. Đứng đầu câu có dấu phẩy, hoặc giữa câu.",
+     "alternatives": [
+      "Since then,",
+      "From that day on,"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "____, I had only cooked for myself, so cooking for twenty guests was a real challenge.",
+     "o": [
+      "Until then",
+      "Ever since",
+      "Rather than",
+      "Just then"
+     ],
+     "a": 0,
+     "e": "Nói về điều đúng cho đến một mốc trong quá khứ (had only cooked) → Until then,. 'Ever since' đi với hiện tại hoàn thành."
+    },
+    {
+     "q": "Minh started jogging in June. ____, he has not missed a single morning.",
+     "o": [
+      "To my surprise",
+      "Ever since",
+      "The night before",
+      "Rather than"
+     ],
+     "a": 1,
+     "e": "Điều bắt đầu trong quá khứ và còn đúng đến nay (has not missed) → Ever since,."
+    },
+    {
+     "q": "We were about to start the meeting. ____, the lights went out.",
+     "o": [
+      "Rather than",
+      "What I took away was that",
+      "Just then",
+      "Until then"
+     ],
+     "a": 2,
+     "e": "Sự việc bất ngờ xảy ra đúng lúc đó → Just then,."
+    },
+    {
+     "q": "____ complain about the delay, Tom calmly asked for a new ticket.",
+     "o": [
+      "Rather than",
+      "Ever since",
+      "Just then",
+      "Until then"
+     ],
+     "a": 0,
+     "e": "Rather than + động từ nguyên mẫu: thay vì làm A, anh ấy làm B. Các lựa chọn còn lại không đi với động từ nguyên mẫu."
+    }
+   ],
+   "combine": [
+    {
+     "a": "I studied all night.",
+     "b": "I failed the test.",
+     "use": "and yet",
+     "answers": [
+      "I studied all night, and yet I failed the test.",
+      "I studied all night, and yet I still failed the test."
+     ],
+     "e": "'and yet' nối hai mệnh đề trong một câu, đặt dấu phẩy trước 'and yet'; kết quả trái với mong đợi."
+    },
+    {
+     "a": "He did not wait for a taxi.",
+     "b": "He walked home.",
+     "use": "Rather than",
+     "answers": [
+      "Rather than wait for a taxi, he walked home.",
+      "He walked home rather than wait for a taxi."
+     ],
+     "e": "Rather than + động từ nguyên mẫu (không 'to'). Nếu đứng đầu câu thì có dấu phẩy sau cụm; đứng cuối câu thì không cần dấu phẩy."
+    }
+   ],
+   "task": {
+    "prompt": "Write a short story about a time when something went wrong during an important event (an interview, a performance or a trip). Explain how you dealt with the problem and what you learned from it.",
+    "promptVi": "Viết một câu chuyện ngắn về lần có điều gì đó trục trặc trong một sự kiện quan trọng (phỏng vấn, buổi biểu diễn hoặc chuyến đi). Hãy kể bạn đã xử lý ra sao và học được điều gì.",
+    "words": [
+     150,
+     220
+    ],
+    "targets": [
+     "Until then,",
+     "The night before,",
+     "and yet",
+     "Just then,",
+     "Rather than",
+     "To my surprise,",
+     "What I took away from that day was that",
+     "Ever since,"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-11-2",
+   "title": "Charged Twice for My Gym Membership",
+   "type": "Complaint letter",
+   "topic": "Services: gym billing error",
+   "level": "B2",
+   "summaryVi": "Thư phàn nàn về việc bị trừ tiền hai lần: nêu vấn đề, nhấn mạnh sự thất vọng, đưa ra yêu cầu cụ thể kèm phương án dự phòng và kết thư lịch sự.",
+   "context": "You were charged twice for your monthly gym membership and the company has not refunded you. Write a formal letter of complaint to the manager.",
+   "paragraphs": [
+    "Dear Sir or Madam,",
+    "I am writing to complain about the way my membership at your City Centre branch has been handled. [[First and foremost,|first and foremost]] I was charged twice in October: once on the 1st and again on the 15th, which means that I have paid $40 more than I should have.",
+    "[[What is worse,|what is worse]] the response from your staff has been very disappointing. When I phoned customer service, I was told that the second payment was a system error and would be refunded within five working days. [[As yet,|as yet]] I have received nothing, and nobody has replied to the two emails I sent last week.",
+    "[[In view of this,|in view of this]] I would like to ask you to refund the extra $40 into my bank account within seven days. [[Failing that,|failing that]] I will have to dispute the payment with my bank and cancel my membership.",
+    "[[This situation|this + noun]] has seriously damaged my trust in your billing system. [[I trust that|i trust that]] you will treat the matter with the urgency it deserves, and I look forward to your reply.",
+    "Yours faithfully,",
+    "Linh Tran"
+   ],
+   "structure": [
+    "Lời chào trang trọng khi không biết tên người nhận: 'Dear Sir or Madam,'.",
+    "Mở bài: nêu mục đích viết thư rồi dùng 'First and foremost,' để đưa ra vấn đề quan trọng nhất (bị trừ tiền hai lần).",
+    "Thân bài 1: 'What is worse,' thêm một vấn đề còn nặng hơn (thái độ của nhân viên); 'As yet,' cho thấy đến giờ vẫn chưa có kết quả.",
+    "Thân bài 2: 'In view of this,' chuyển từ vấn đề sang yêu cầu cụ thể; 'Failing that,' đưa phương án dự phòng nếu yêu cầu không được đáp ứng.",
+    "Kết bài: 'This situation' quy chiếu lại toàn bộ sự việc; 'I trust that' là cách lịch sự nhưng cứng rắn để mong đối phương hành động.",
+    "Lời chào cuối thư: dùng 'Yours faithfully,' khi mở đầu bằng 'Dear Sir or Madam,'.",
+    "Tên người viết."
+   ],
+   "linkers": [
+    {
+     "key": "first and foremost",
+     "phrase": "First and foremost,",
+     "func": "emphasis",
+     "vi": "trước hết và quan trọng nhất",
+     "usage": "Đứng đầu câu, có dấu phẩy; dùng để nêu ý quan trọng nhất hoặc đầu tiên. Mạnh hơn 'First,'. Không cần 'Second' phải đi kèm nhưng thường theo sau là 'What is worse,' hoặc 'Moreover,'.",
+     "alternatives": [
+      "Above all,",
+      "Most importantly,"
+     ]
+    },
+    {
+     "key": "what is worse",
+     "phrase": "What is worse,",
+     "func": "addition",
+     "vi": "tệ hơn nữa là",
+     "usage": "Đứng đầu câu, có dấu phẩy; thêm một vấn đề còn nghiêm trọng hơn vấn đề vừa nêu. Chỉ dùng khi ý thêm vào tiêu cực hơn ý trước. Cũng có thể nói 'What is more' (trung tính) hoặc 'To make matters worse,'.",
+     "alternatives": [
+      "To make matters worse,",
+      "Even worse,"
+     ]
+    },
+    {
+     "key": "as yet",
+     "phrase": "As yet,",
+     "func": "sequence",
+     "vi": "cho đến nay vẫn (chưa)",
+     "usage": "Đứng đầu câu hoặc trước động từ; thường đi với câu phủ định hoặc hiện tại hoàn thành (I have received nothing). Trang trọng, hay dùng trong thư và báo cáo.",
+     "alternatives": [
+      "So far,",
+      "Up to now,"
+     ]
+    },
+    {
+     "key": "in view of this",
+     "phrase": "In view of this,",
+     "func": "cause",
+     "vi": "xét tình hình này, do đó",
+     "usage": "Đứng đầu câu, có dấu phẩy; 'this' quy chiếu ý ngay trước đó, sau đó là yêu cầu hoặc quyết định. Dạng đầy đủ: 'In view of + danh từ'.",
+     "alternatives": [
+      "Given this,",
+      "For this reason,"
+     ]
+    },
+    {
+     "key": "failing that",
+     "phrase": "Failing that,",
+     "func": "contrast",
+     "vi": "nếu không được thì",
+     "usage": "Đứng đầu câu, có dấu phẩy; đưa phương án thay thế khi yêu cầu trước không được đáp ứng. 'that' chỉ yêu cầu ở câu trước. Không dùng cho tình huống đã xảy ra.",
+     "alternatives": [
+      "If not,",
+      "Otherwise,"
+     ]
+    },
+    {
+     "key": "this + noun",
+     "phrase": "This + noun",
+     "func": "reference",
+     "vi": "tình huống này (This + danh từ)",
+     "usage": "'This' + danh từ tóm tắt (situation, problem, delay…) để quy chiếu cả ý trước mà không lặp lại. Danh từ phải khái quát đúng nội dung vừa nói.",
+     "alternatives": [
+      "Such a situation",
+      "The whole matter"
+     ]
+    },
+    {
+     "key": "i trust that",
+     "phrase": "I trust that",
+     "func": "emphasis",
+     "vi": "tôi tin rằng (và mong)",
+     "usage": "Dùng ở cuối thư để mong người nhận hành động; theo sau là mệnh đề (S + V). Lịch sự nhưng mang tính kỳ vọng, mạnh hơn 'I hope'.",
+     "alternatives": [
+      "I am confident that",
+      "I hope that"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "The room was dirty and the service was slow. ____, the manager refused to apologise.",
+     "o": [
+      "First and foremost",
+      "What is worse",
+      "Failing that",
+      "I trust that"
+     ],
+     "a": 1,
+     "e": "Thêm một điều còn tệ hơn những điều đã nêu → What is worse,."
+    },
+    {
+     "q": "I have written to the company three times. ____, I have not received a reply.",
+     "o": [
+      "Failing that",
+      "I trust that",
+      "As yet",
+      "In view of this"
+     ],
+     "a": 2,
+     "e": "Đến thời điểm hiện tại vẫn chưa có kết quả → As yet, (đi với hiện tại hoàn thành, nghĩa phủ định)."
+    },
+    {
+     "q": "The product arrived damaged. ____, I would like a full refund.",
+     "o": [
+      "What is worse",
+      "In view of this",
+      "As yet",
+      "First and foremost"
+     ],
+     "a": 1,
+     "e": "Câu sau là yêu cầu đưa ra dựa trên tình huống ở câu trước → In view of this,."
+    },
+    {
+     "q": "Please send me a replacement by Friday. ____, I will ask for my money back.",
+     "o": [
+      "I trust that",
+      "As yet",
+      "Failing that",
+      "What is worse"
+     ],
+     "a": 2,
+     "e": "Phương án dự phòng nếu yêu cầu đầu không được đáp ứng → Failing that,."
+    }
+   ],
+   "combine": [
+    {
+     "a": "The soup was cold.",
+     "b": "The waiter was rude to us.",
+     "use": "What is worse",
+     "answers": [
+      "The soup was cold. What is worse, the waiter was rude to us.",
+      "The soup was cold; what is worse, the waiter was rude to us."
+     ],
+     "e": "'What is worse,' đứng đầu câu (hoặc sau dấu chấm phẩy) và luôn có dấu phẩy phía sau; ý sau phải tệ hơn ý trước."
+    },
+    {
+     "a": "Please repair the heater by Monday.",
+     "b": "We will ask for a rent reduction.",
+     "use": "Failing that",
+     "answers": [
+      "Please repair the heater by Monday. Failing that, we will ask for a rent reduction.",
+      "Please repair the heater by Monday; failing that, we will ask for a rent reduction."
+     ],
+     "e": "'Failing that,' đứng đầu câu thứ hai, có dấu phẩy, chỉ phương án dự phòng nếu yêu cầu ở câu đầu không được thực hiện."
+    }
+   ],
+   "task": {
+    "prompt": "Your home internet has stopped working three times this month and the company has not fixed the problem. Write a formal letter of complaint to the customer service manager. Describe the problems, say what you want them to do and what you will do if they refuse.",
+    "promptVi": "Internet nhà bạn đã mất kết nối ba lần trong tháng và công ty chưa khắc phục. Hãy viết thư phàn nàn trang trọng gửi quản lý chăm sóc khách hàng: mô tả sự cố, nêu điều bạn yêu cầu và điều bạn sẽ làm nếu họ từ chối.",
+    "words": [
+     150,
+     220
+    ],
+    "targets": [
+     "First and foremost,",
+     "What is worse,",
+     "As yet,",
+     "In view of this,",
+     "Failing that,",
+     "This situation",
+     "I trust that"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-11-3",
+   "title": "A Morning Market in My Town",
+   "type": "Description",
+   "topic": "Food: a street market at dawn",
+   "level": "B2",
+   "summaryVi": "Bài mô tả một khu chợ buổi sáng: đi từ cái nhìn chung, lần lượt qua từng khu vực, nhấn mạnh điểm đặc biệt nhất và kết bằng cảm xúc cá nhân.",
+   "context": "Describe a busy place in your town at one particular time of day. Help the reader see, hear and smell it by moving through the place in a clear order.",
+   "paragraphs": [
+    "Every morning before sunrise, the narrow lane behind my grandmother's house turns into the liveliest market in our town. If you arrive early enough, you will see the whole place wake up.",
+    "[[At the entrance,|at the entrance]] you are met by the smell of fresh herbs and wet leaves. Women in conical hats arrange piles of mint, basil and water spinach on plastic sheets, [[while|while]] their husbands weigh the heavier vegetables on old metal scales.",
+    "[[Further along,|further along]] the lane becomes narrower and much noisier. Fish sellers call out their prices, and a man grills pork over charcoal beside them. [[These sounds and smells|this + noun]] mix together until the whole street feels alive. [[Unlike|unlike]] the supermarkets in the city centre, which are silent and cold, this market is warm, crowded and full of conversation.",
+    "[[Best of all,|best of all]] there is a tiny stall at the far end of the lane. An old woman sells steaming rice rolls there, filled with minced pork and mushrooms. [[As a result of|as a result of]] her fresh ingredients and thirty years of practice, people queue patiently for twenty minutes just to taste one.",
+    "[[By eight o'clock,|by eight o'clock]] the crowd has thinned and the sellers have started to pack up. [[All that remains is|all that remains is]] a few cabbage leaves on the ground and the memory of the noise. For me, that busy hour is the true heart of my town."
+   ],
+   "structure": [
+    "Mở bài: giới thiệu địa điểm và thời điểm một cách tổng quát, tạo sự tò mò để người đọc muốn 'đi cùng' vào khu chợ.",
+    "Khu vực thứ nhất: 'At the entrance,' đặt người đọc vào đúng vị trí; 'while' nối hai hoạt động diễn ra song song.",
+    "Khu vực thứ hai: 'Further along,' dẫn người đọc đi tiếp; 'These sounds and smells' tóm lại chi tiết vừa tả; 'Unlike' tạo đối lập với siêu thị để làm nổi bật chợ.",
+    "Điểm nhấn: 'Best of all,' giới thiệu điều đặc biệt nhất; 'As a result of' giải thích nguyên nhân khiến quán đông khách.",
+    "Kết bài: 'By eight o'clock,' đánh dấu thời gian chợ tan; 'All that remains is' tạo hình ảnh cuối rồi kết bằng cảm xúc cá nhân."
+   ],
+   "linkers": [
+    {
+     "key": "at the entrance",
+     "phrase": "At the entrance,",
+     "func": "sequence",
+     "vi": "ở lối vào",
+     "usage": "Cụm chỉ vị trí đứng đầu câu, có dấu phẩy; mở đầu cho một chuỗi mô tả theo không gian (At the entrance → Further along → At the far end). Sau dấu phẩy thường là mệnh đề đầy đủ.",
+     "alternatives": [
+      "At the front,",
+      "As you walk in,"
+     ]
+    },
+    {
+     "key": "while",
+     "phrase": "while",
+     "func": "contrast",
+     "vi": "trong khi đó",
+     "usage": "Nối hai hành động diễn ra song song hoặc đối lập trong cùng một câu; có thể đứng giữa câu (sau dấu phẩy) hoặc đầu câu. Không dùng 'while' với 'but' trong cùng một câu.",
+     "alternatives": [
+      "whereas",
+      "and at the same time"
+     ]
+    },
+    {
+     "key": "further along",
+     "phrase": "Further along,",
+     "func": "sequence",
+     "vi": "đi xa hơn một chút",
+     "usage": "Đứng đầu câu, có dấu phẩy; chuyển sang khu vực kế tiếp theo hướng người đọc đang đi. Dùng cho mô tả không gian, không dùng cho thời gian.",
+     "alternatives": [
+      "Further on,",
+      "Beyond that,"
+     ]
+    },
+    {
+     "key": "this + noun",
+     "phrase": "These + noun",
+     "func": "reference",
+     "vi": "những … này",
+     "usage": "'This / These' + danh từ gom lại ý ở câu trước (These sounds and smells). Danh từ ở số nhiều thì dùng 'these'. Giúp câu sau nối liền với câu trước mà không lặp lại.",
+     "alternatives": [
+      "Such sounds",
+      "All of this"
+     ]
+    },
+    {
+     "key": "unlike",
+     "phrase": "Unlike",
+     "func": "contrast",
+     "vi": "không giống như",
+     "usage": "Unlike + danh từ / cụm danh từ, + mệnh đề chính. Chỉ so sánh hai danh từ; không dùng 'Unlike' + mệnh đề đầy đủ. Dấu phẩy sau cụm danh từ.",
+     "alternatives": [
+      "In contrast to",
+      "Compared with"
+     ]
+    },
+    {
+     "key": "best of all",
+     "phrase": "Best of all,",
+     "func": "emphasis",
+     "vi": "tuyệt nhất là",
+     "usage": "Đứng đầu câu, có dấu phẩy; giới thiệu điểm hay nhất sau khi đã kể nhiều điểm tốt. Chỉ dùng sau những ý tích cực trước đó.",
+     "alternatives": [
+      "Most of all,",
+      "Above all,"
+     ]
+    },
+    {
+     "key": "as a result of",
+     "phrase": "As a result of",
+     "func": "cause",
+     "vi": "do, bởi vì",
+     "usage": "As a result of + danh từ / cụm danh từ, + mệnh đề chính. Không dùng với mệnh đề đầy đủ (không viết 'as a result of she cooks'). Khác với 'As a result,' (có dấu phẩy, đứng một mình).",
+     "alternatives": [
+      "Because of",
+      "Owing to"
+     ]
+    },
+    {
+     "key": "by eight o'clock",
+     "phrase": "By eight o'clock,",
+     "func": "sequence",
+     "vi": "đến tám giờ thì",
+     "usage": "By + mốc giờ đứng đầu câu, có dấu phẩy; nói điều đã xảy ra xong vào hoặc trước mốc đó. Thường dùng thì hiện tại hoàn thành hoặc quá khứ hoàn thành.",
+     "alternatives": [
+      "By then,",
+      "By the end of the morning,"
+     ]
+    },
+    {
+     "key": "all that remains is",
+     "phrase": "All that remains is",
+     "func": "conclusion",
+     "vi": "điều còn lại chỉ là",
+     "usage": "Dùng ở cuối đoạn để tả hình ảnh cuối cùng sau khi mọi thứ kết thúc. Động từ 'is / are' hợp với danh từ phía sau; theo sau là cụm danh từ.",
+     "alternatives": [
+      "The only thing left is",
+      "What is left is"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "____ the city centre, which is very quiet at night, the old quarter never sleeps.",
+     "o": [
+      "Unlike",
+      "Because of",
+      "Such as",
+      "Best of all"
+     ],
+     "a": 0,
+     "e": "So sánh hai danh từ có đặc điểm trái ngược → Unlike + cụm danh từ."
+    },
+    {
+     "q": "The match was cancelled ____ the heavy rain.",
+     "o": [
+      "as a result of",
+      "unlike",
+      "best of all",
+      "further along"
+     ],
+     "a": 0,
+     "e": "Nguyên nhân + danh từ (the heavy rain) → as a result of."
+    },
+    {
+     "q": "We left the station and walked past the bakery. ____, there is a small park with a fountain.",
+     "o": [
+      "As a result of",
+      "Unlike",
+      "Further along",
+      "All that remains is"
+     ],
+     "a": 2,
+     "e": "Tả vị trí kế tiếp theo hướng đi → Further along,."
+    },
+    {
+     "q": "The festival is over. ____ a pile of paper decorations and some empty cups.",
+     "o": [
+      "Unlike",
+      "All that remains is",
+      "At the entrance,",
+      "As a result of"
+     ],
+     "a": 1,
+     "e": "Hình ảnh còn lại sau khi sự kiện kết thúc → All that remains is + cụm danh từ."
+    }
+   ],
+   "combine": [
+    {
+     "a": "The city centre is quiet at night.",
+     "b": "The old quarter is full of life.",
+     "use": "Unlike",
+     "answers": [
+      "Unlike the city centre, which is quiet at night, the old quarter is full of life.",
+      "Unlike the quiet city centre, the old quarter is full of life at night."
+     ],
+     "e": "Unlike + cụm danh từ, + mệnh đề chính. Có thể dùng mệnh đề 'which' để giữ thông tin về the city centre, đừng viết 'Unlike the city centre is quiet'."
+    },
+    {
+     "a": "My mother buys the vegetables.",
+     "b": "My father chooses the fish.",
+     "use": "while",
+     "answers": [
+      "My mother buys the vegetables, while my father chooses the fish.",
+      "While my mother buys the vegetables, my father chooses the fish."
+     ],
+     "e": "'while' nối hai hành động song song. Nếu 'while' ở giữa câu thì có dấu phẩy trước; nếu ở đầu câu thì có dấu phẩy giữa hai mệnh đề."
+    }
+   ],
+   "task": {
+    "prompt": "Describe a place in your town that is busy at a particular time of day (for example a night food street or a bus station at rush hour). Take the reader through the place in a clear order and explain what makes it special.",
+    "promptVi": "Mô tả một nơi trong thị trấn/thành phố của bạn đông đúc vào một thời điểm nhất định trong ngày (ví dụ phố ẩm thực buổi tối hoặc bến xe giờ cao điểm). Hãy dẫn người đọc đi qua từng khu vực theo thứ tự rõ ràng và giải thích điều làm nơi đó đặc biệt.",
+    "words": [
+     150,
+     220
+    ],
+    "targets": [
+     "At the entrance,",
+     "Further along,",
+     "Unlike",
+     "Best of all,",
+     "As a result of",
+     "All that remains is"
+    ]
+   }
+  }
+ ]
+}

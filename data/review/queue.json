@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:38:34.770Z",
+ "updated": "2026-12-10T14:39:23.785Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -808,13 +808,28 @@
    "chosen": 0,
    "src": "2026-12-10-1",
    "t": 1796913498142
+  },
+  "pr:2026-12-10:5:4": {
+   "topic": "wordform",
+   "part": 5,
+   "q": "Delays in the delivery of raw materials have made it ____ to meet our production targets.",
+   "o": [
+    "difficulty",
+    "difficult",
+    "difficultly",
+    "difficulties"
+   ],
+   "a": 1,
+   "chosen": 0,
+   "src": "2026-12-10-1",
+   "t": 1796913547631
   }
  },
  "stats": {
   "o8ikik77": {
    "wordform": {
     "c": 21,
-    "t": 29
+    "t": 30
    },
    "vocabulary": {
     "c": 17,

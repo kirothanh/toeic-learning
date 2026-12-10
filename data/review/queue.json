@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:27:37.943Z",
+ "updated": "2026-12-10T14:28:59.072Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -282,11 +282,11 @@
    "ex": "Recruitment will begin in May, and the company has already partnered with Cedar Falls Technical College to train new assembly workers."
   },
   "pr:workforce": {
-   "lapses": 1,
+   "lapses": 2,
    "hard": 0,
    "added": 1796660538097,
    "good": 0,
-   "t": 1796912842069,
+   "t": 1796912899558,
    "fresh": 1,
    "w": "workforce",
    "pos": "noun",
@@ -295,11 +295,11 @@
    "ex": "We chose Cedar Falls because of its skilled workforce and its easy access to the national rail network."
   },
   "pr:reimbursement": {
-   "lapses": 0,
+   "lapses": 2,
    "hard": 0,
-   "good": 0,
    "added": 1796660538097,
-   "t": 1796660538097,
+   "good": 0,
+   "t": 1796912907294,
    "fresh": 1,
    "w": "reimbursement",
    "pos": "noun",
@@ -310,9 +310,9 @@
   "pr:eligible": {
    "lapses": 0,
    "hard": 0,
-   "good": 0,
+   "good": 1,
    "added": 1796660538097,
-   "t": 1796660538097,
+   "t": 1796912872462,
    "fresh": 1,
    "w": "eligible",
    "pos": "adj",
@@ -322,10 +322,10 @@
   },
   "pr:direct deposit": {
    "lapses": 0,
-   "hard": 0,
-   "good": 0,
+   "hard": 1,
    "added": 1796660538097,
-   "t": 1796660538097,
+   "good": 0,
+   "t": 1796912880131,
    "fresh": 1,
    "w": "direct deposit",
    "pos": "noun",
@@ -336,9 +336,9 @@
   "pr:ergonomic": {
    "lapses": 0,
    "hard": 0,
-   "good": 0,
+   "good": 1,
    "added": 1796660538097,
-   "t": 1796660538097,
+   "t": 1796912883425,
    "fresh": 1,
    "w": "ergonomic",
    "pos": "adj",
@@ -349,9 +349,9 @@
   "pr:upgrade": {
    "lapses": 0,
    "hard": 0,
-   "good": 0,
+   "good": 1,
    "added": 1796660538097,
-   "t": 1796660538097,
+   "t": 1796912886311,
    "fresh": 1,
    "w": "upgrade",
    "pos": "verb",
@@ -360,11 +360,11 @@
    "ex": "However, if you upgrade to the Full-Time Desk at any time, the fees you have already paid that month will be credited toward the higher price."
   },
   "pr:shuttle": {
-   "lapses": 0,
+   "lapses": 1,
    "hard": 0,
-   "good": 0,
    "added": 1796660538097,
-   "t": 1796660538097,
+   "good": 0,
+   "t": 1796912913327,
    "fresh": 1,
    "w": "shuttle",
    "pos": "noun",
@@ -375,9 +375,9 @@
   "pr:maintenance": {
    "lapses": 0,
    "hard": 0,
-   "good": 0,
+   "good": 1,
    "added": 1796660538097,
-   "t": 1796660538097,
+   "t": 1796912916301,
    "fresh": 1,
    "w": "maintenance",
    "pos": "noun",
@@ -388,9 +388,9 @@
   "sp:do you have a minute": {
    "lapses": 0,
    "hard": 0,
-   "good": 0,
+   "good": 1,
    "added": 1796665191968,
-   "t": 1796665191968,
+   "t": 1796912922895,
    "fresh": 1,
    "w": "Do you have a minute?",
    "pos": "Trung tính",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:30:54.668Z",
+ "updated": "2026-12-10T14:31:36.652Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -361,10 +361,10 @@
   },
   "pr:shuttle": {
    "lapses": 2,
-   "hard": 0,
+   "hard": 1,
    "added": 1796660538097,
    "good": 0,
-   "t": 1796912981731,
+   "t": 1796913066588,
    "fresh": 1,
    "w": "shuttle",
    "pos": "noun",
@@ -466,9 +466,9 @@
   "sp:i'll get back to you": {
    "lapses": 0,
    "hard": 0,
-   "good": 0,
+   "good": 1,
    "added": 1796665191968,
-   "t": 1796665191968,
+   "t": 1796913077938,
    "fresh": 1,
    "w": "I'll get back to you.",
    "pos": "Trung tính",
@@ -479,9 +479,9 @@
   "sp:no worries": {
    "lapses": 0,
    "hard": 0,
-   "good": 0,
+   "good": 1,
    "added": 1796665191968,
-   "t": 1796665191968,
+   "t": 1796913080138,
    "fresh": 1,
    "w": "No worries.",
    "pos": "Thân mật",

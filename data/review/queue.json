@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:27:21.135Z",
+ "updated": "2026-12-10T14:27:37.943Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -282,11 +282,11 @@
    "ex": "Recruitment will begin in May, and the company has already partnered with Cedar Falls Technical College to train new assembly workers."
   },
   "pr:workforce": {
-   "lapses": 0,
+   "lapses": 1,
    "hard": 0,
-   "good": 0,
    "added": 1796660538097,
-   "t": 1796660538097,
+   "good": 0,
+   "t": 1796912842069,
    "fresh": 1,
    "w": "workforce",
    "pos": "noun",

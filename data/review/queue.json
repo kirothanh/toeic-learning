@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:34:01.388Z",
+ "updated": "2026-12-10T14:35:00.596Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -102,25 +102,12 @@
    "def": "Đồng ý một cách vui vẻ sau khi được mời hoặc gợi ý (thân mật, hay dùng ở Anh). · ≈ Why not?, Sure, I'll have one.",
    "ex": "Ooh, go on then, I'll have one."
   },
-  "sp:that'll be": {
-   "lapses": 0,
-   "hard": 0,
-   "good": 1,
-   "added": 1796488880530,
-   "t": 1796651502163,
-   "fresh": 1,
-   "w": "That'll be + số tiền",
-   "pos": "Trung tính",
-   "vi": "Của bạn hết…",
-   "def": "Nhân viên thông báo tổng số tiền cần trả. · ≈ That comes to…, Your total is…",
-   "ex": "Great. That'll be seven fifty."
-  },
   "sp:keep the change": {
    "lapses": 0,
    "hard": 1,
    "added": 1796488880530,
-   "good": 0,
-   "t": 1796651513784,
+   "good": 1,
+   "t": 1796913255746,
    "fresh": 1,
    "w": "Keep the change.",
    "pos": "Thân mật",
@@ -141,32 +128,6 @@
    "def": "Chào một người quen lâu ngày mới gặp lại (thân mật). · ≈ It's been ages!, It's been a while!",
    "ex": "Wow, long time no see!"
   },
-  "sp:what have you been up to": {
-   "lapses": 0,
-   "hard": 0,
-   "good": 1,
-   "added": 1796489413048,
-   "t": 1796651529981,
-   "fresh": 1,
-   "w": "What have you been up to?",
-   "pos": "Thân mật",
-   "vi": "Dạo này bạn làm gì?",
-   "def": "Hỏi thăm ai đó đã làm gì trong thời gian gần đây. · ≈ What's new with you?, What are you up to these days?",
-   "ex": "I've been good, thanks. What have you been up to?"
-  },
-  "sp:this and that": {
-   "lapses": 0,
-   "hard": 0,
-   "good": 1,
-   "added": 1796489413048,
-   "t": 1796651538898,
-   "fresh": 1,
-   "w": "This and that.",
-   "pos": "Thân mật",
-   "vi": "Đủ thứ linh tinh.",
-   "def": "Trả lời chung chung khi không muốn kể chi tiết. · ≈ Not much., The usual.",
-   "ex": "Oh, this and that."
-  },
   "sp:good for you": {
    "lapses": 0,
    "hard": 0,
@@ -179,19 +140,6 @@
    "vi": "Tốt quá! / Mừng cho bạn!",
    "def": "Khen, chúc mừng khi ai đó kể tin vui hoặc thành tích. · ≈ That's great!, Congratulations!, Well done!",
    "ex": "Really? Good for you!"
-  },
-  "sp:we should catch up": {
-   "lapses": 0,
-   "hard": 0,
-   "good": 1,
-   "added": 1796489413048,
-   "t": 1796651611184,
-   "fresh": 1,
-   "w": "We should catch up (sometime).",
-   "pos": "Thân mật",
-   "vi": "Hôm nào mình gặp nhau nói chuyện nhé.",
-   "def": "Gợi ý gặp lại để trò chuyện lâu hơn, hay dùng khi chia tay. · ≈ Let's get together sometime., We should grab a coffee.",
-   "ex": "Listen, I'm in a bit of a hurry right now, but we should catch up properly sometime."
   },
   "sp:let me grab your number": {
    "lapses": 0,
@@ -233,7 +181,7 @@
   },
   "1:12": {
    "lapses": 1,
-   "hard": 1,
+   "hard": 2,
    "added": 1796651709545,
    "w": "extension",
    "pos": "n.",
@@ -241,7 +189,7 @@
    "def": "extend (v), extensive (adj) rộng",
    "ex": "You can reach me at extension 205.",
    "good": 0,
-   "t": 1796913177818
+   "t": 1796913243189
   },
   "2:10": {
    "lapses": 0,
@@ -490,7 +438,12 @@
    "ex": "No worries."
   }
  },
- "gone": {},
+ "gone": {
+  "sp:that'll be": 1796913249250,
+  "sp:what have you been up to": 1796913269502,
+  "sp:this and that": 1796913276577,
+  "sp:we should catch up": 1796913284651
+ },
  "mistakes": {
   "pr:2026-12-05:5:0": {
    "topic": "wordform",

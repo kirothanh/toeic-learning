@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-12",
+  "sections": [
+   {
+    "id": "2026-12-12-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-12-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Press release: Chuỗi điện máy Voltmart ra mắt chương trình thu cũ đổi mới",
+     "Letter: Thư xin lỗi về đơn hàng nội thất giao chậm"
+    ]
+   },
+   {
+    "id": "2026-12-12-3",
+    "part": 7,
+    "n": 12,
+    "titles": [
+     "Tin nhắn: Xe giao kệ trưng bày bị trễ trước ngày khai trương",
+     "Bài báo: Hãng xe đạp Ridgeline mở rộng chương trình học nghề",
+     "Quảng cáo + e-mail: Đặt in băng-rôn cho giải chạy cộng đồng"
+    ]
+   },
+   {
+    "id": "2026-12-12-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "sections": [
    {

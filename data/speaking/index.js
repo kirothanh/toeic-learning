@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-12",
+  "dialogues": [
+   {
+    "id": "2026-12-12-1",
+    "title": "Changing a Salon Appointment",
+    "field": "Phone calls",
+    "fieldVi": "Gọi điện thoại",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Khoa gọi điện đến tiệm làm tóc để dời lịch hẹn thứ Năm sang ngày khác.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-12-2",
+    "title": "A Slow Laptop",
+    "field": "Technology",
+    "fieldVi": "Công nghệ",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Priya than phiền với đồng nghiệp Jack rằng chiếc laptop cũ của cô chạy rất chậm.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-12-3",
+    "title": "A Card Declined at the Supermarket",
+    "field": "Banking & Money",
+    "fieldVi": "Ngân hàng – Tiền bạc",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Daniel đến chi nhánh ngân hàng vì thẻ ghi nợ của anh bị từ chối ở siêu thị.",
+    "lines": 14,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-12-4",
+    "title": "Joining a Study Group",
+    "field": "Education",
+    "fieldVi": "Học tập",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Mai ngồi xuống cạnh bạn cùng lớp Ben ở thư viện và hai người lên kế hoạch cho bài thuyết trình nhóm.",
+    "lines": 12,
+    "phrases": 8
+   },
+   {
+    "id": "2026-12-12-5",
+    "title": "Interview for a Project Coordinator",
+    "field": "Job interview",
+    "fieldVi": "Phỏng vấn xin việc",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Hùng tham dự buổi phỏng vấn vị trí điều phối dự án với quản lý tuyển dụng, cô Carter.",
+    "lines": 24,
+    "phrases": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "dialogues": [
    {

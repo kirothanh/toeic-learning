@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-13",
+  "dialogues": [
+   {
+    "id": "2026-12-13-1",
+    "title": "Checking In Late at a Hotel",
+    "field": "Travel",
+    "fieldVi": "Du lịch",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Mai đến khách sạn khá muộn vào buổi tối và làm thủ tục nhận phòng ở quầy lễ tân.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-13-2",
+    "title": "Asking for More Time",
+    "field": "Workplace",
+    "fieldVi": "Công sở",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Carlos nói với quản lý rằng anh bị chậm báo cáo và xin thêm một chút thời gian.",
+    "lines": 7,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-13-3",
+    "title": "Bumping into an Old Classmate",
+    "field": "Socialising",
+    "fieldVi": "Giao tiếp xã giao",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Hana tình cờ gặp lại Ben, bạn học cũ, ở ga tàu.",
+    "lines": 13,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-13-4",
+    "title": "At the Pharmacy with a Cough",
+    "field": "Health",
+    "fieldVi": "Sức khỏe",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Kenji bị ho vài ngày nay và hỏi dược sĩ xin lời khuyên.",
+    "lines": 13,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-13-5",
+    "title": "A Rainy Sunday Plan",
+    "field": "Daily life",
+    "fieldVi": "Đời sống hằng ngày",
+    "length": "long",
+    "level": "B1",
+    "settingVi": "Hai người bạn cùng nhà không đi leo núi được vì trời mưa, nên họ lên kế hoạch cho một ngày ở nhà ấm cúng.",
+    "lines": 22,
+    "phrases": 9
+   }
+  ]
+ },
+ {
   "date": "2026-12-12",
   "dialogues": [
    {

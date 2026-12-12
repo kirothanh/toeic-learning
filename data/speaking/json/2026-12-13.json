@@ -1,0 +1,1080 @@
+{
+ "date": "2026-12-13",
+ "dialogues": [
+  {
+   "title": "Checking In Late at a Hotel",
+   "field": "Travel",
+   "length": "short",
+   "level": "B1",
+   "setting": "Mai arrives at a hotel late in the evening and checks in at the front desk.",
+   "settingVi": "Mai đến khách sạn khá muộn vào buổi tối và làm thủ tục nhận phòng ở quầy lễ tân.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Daniel",
+     "role": "receptionist",
+     "gender": "male"
+    },
+    {
+     "id": "B",
+     "name": "Mai",
+     "role": "guest",
+     "gender": "female"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Good evening. Welcome to the Harbor Hotel.",
+     "vi": "Chào buổi tối. Chào mừng bạn đến khách sạn Harbor."
+    },
+    {
+     "s": "B",
+     "t": "Hi. [[I'd like to check in|i'd like to check in]], please. The booking's under Nguyen.",
+     "vi": "Chào anh. Tôi muốn nhận phòng. Phòng đặt dưới tên Nguyen."
+    },
+    {
+     "s": "A",
+     "t": "Let me see... Yes, two nights. [[Just sign here|just sign here]], please.",
+     "vi": "Để tôi xem... Vâng, hai đêm. Bạn ký vào đây giúp tôi nhé."
+    },
+    {
+     "s": "B",
+     "t": "Done. Quick question: [[is breakfast included|is breakfast included]]?",
+     "vi": "Xong rồi. Cho tôi hỏi nhanh: bữa sáng có bao gồm không?"
+    },
+    {
+     "s": "A",
+     "t": "It is. It's served from six thirty to ten on the second floor.",
+     "vi": "Có ạ. Bữa sáng phục vụ từ 6 giờ 30 đến 10 giờ ở tầng hai."
+    },
+    {
+     "s": "B",
+     "t": "Perfect. And where's my room?",
+     "vi": "Tuyệt. Còn phòng của tôi ở đâu?"
+    },
+    {
+     "s": "A",
+     "t": "[[Your room is on|your room is on]] the fifth floor, at the end of the hall. If anything's wrong, [[give us a call|give us a call]] from the room phone.",
+     "vi": "Phòng của bạn ở tầng năm, cuối hành lang. Nếu có gì trục trặc, bạn cứ gọi cho chúng tôi bằng điện thoại trong phòng."
+    },
+    {
+     "s": "B",
+     "t": "Will do. Thanks a lot.",
+     "vi": "Vâng, tôi sẽ gọi. Cảm ơn anh nhiều."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "i'd like to check in",
+     "phrase": "I'd like to check in.",
+     "vi": "Tôi muốn nhận phòng.",
+     "use": "Nói với lễ tân khi đến khách sạn. Cũng dùng được ở sân bay: 'I'd like to check in for my flight.'",
+     "register": "neutral",
+     "alternatives": [
+      "I'm here to check in.",
+      "I have a booking."
+     ]
+    },
+    {
+     "key": "just sign here",
+     "phrase": "Just sign here, please.",
+     "vi": "Bạn ký vào đây nhé.",
+     "use": "Nhân viên nhờ khách ký giấy tờ, hóa đơn. 'Just' làm câu nhẹ nhàng, đơn giản hơn.",
+     "register": "neutral",
+     "alternatives": [
+      "Could you sign here?",
+      "Sign here, please."
+     ]
+    },
+    {
+     "key": "is breakfast included",
+     "phrase": "Is breakfast included?",
+     "vi": "Bữa sáng có bao gồm không?",
+     "use": "Hỏi xem một khoản có nằm trong giá không: 'Is Wi-Fi included?', 'Is tax included?'. Chủ ngữ + included.",
+     "register": "neutral",
+     "alternatives": [
+      "Does the price include breakfast?"
+     ]
+    },
+    {
+     "key": "your room is on",
+     "phrase": "Your room is on the + tầng.",
+     "vi": "Phòng của bạn ở tầng…",
+     "use": "Nhân viên cho biết vị trí phòng. Dùng giới từ 'on' với tầng: on the fifth floor.",
+     "register": "neutral",
+     "alternatives": [
+      "You're in room 502, on the fifth floor."
+     ]
+    },
+    {
+     "key": "give us a call",
+     "phrase": "Give us a call.",
+     "vi": "Hãy gọi cho chúng tôi nhé.",
+     "use": "Mời khách liên lạc khi cần. 'Give someone a call' thân thiện hơn 'phone'.",
+     "register": "informal",
+     "alternatives": [
+      "Call us.",
+      "Ring us."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You arrive at the hotel and the receptionist is ready to help you. What do you say?",
+     "o": [
+      "I want to enter my room now.",
+      "I'd like to check in, please.",
+      "I am checking in you.",
+      "Please you check me in the hotel."
+     ],
+     "a": 1,
+     "e": "'I'd like to check in, please.' là câu chuẩn khi nhận phòng. Các câu còn lại sai ngữ pháp hoặc không tự nhiên."
+    },
+    {
+     "q": "You want to know whether the room price covers the Wi-Fi. You ask:",
+     "o": [
+      "Is Wi-Fi including?",
+      "Does Wi-Fi included?",
+      "Wi-Fi is include?",
+      "Is Wi-Fi included?"
+     ],
+     "a": 3,
+     "e": "'Is Wi-Fi included?' – dùng quá khứ phân từ 'included' sau 'be'."
+    },
+    {
+     "q": "A guest needs help during the night, and you are the receptionist. What can you tell them?",
+     "o": [
+      "You called us if you need anything.",
+      "Give us a call if you need anything.",
+      "Giving us a call, anything need.",
+      "Gave a call to us you need."
+     ],
+     "a": 1,
+     "e": "'Give us a call if you need anything' là cách mời khách liên lạc, tự nhiên và thân thiện."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Receptionist: ____ sign here, please. – Guest: Of course.",
+     "phrase": "just sign here",
+     "a": [
+      "Just"
+     ],
+     "e": "'Just sign here' = bạn ký vào đây nhé. Trả lời bằng 'Just' (viết hoa cũng được)."
+    },
+    {
+     "s": "Guest: Is breakfast ____ in the price? – Receptionist: Yes, it is.",
+     "phrase": "is breakfast included",
+     "a": [
+      "included"
+     ],
+     "e": "'Is breakfast included?' – dùng 'included' (quá khứ phân từ)."
+    }
+   ],
+   "id": "2026-12-13-1"
+  },
+  {
+   "title": "Asking for More Time",
+   "field": "Workplace",
+   "length": "short",
+   "level": "B1",
+   "setting": "Carlos tells his manager he is behind on a report and asks for a little more time.",
+   "settingVi": "Carlos nói với quản lý rằng anh bị chậm báo cáo và xin thêm một chút thời gian.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Priya",
+     "role": "manager",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Carlos",
+     "role": "analyst",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "B",
+     "t": "Hi Priya, got a second? [[I'm running behind|i'm running behind]] on the sales report.",
+     "vi": "Chào Priya, chị rảnh một chút không? Em đang bị chậm báo cáo doanh số."
+    },
+    {
+     "s": "A",
+     "t": "Oh? It's due this afternoon, isn't it?",
+     "vi": "Vậy à? Hạn là chiều nay đúng không?"
+    },
+    {
+     "s": "B",
+     "t": "Yes, it is. [[Any chance you could|any chance you could]] give me until tomorrow morning?",
+     "vi": "Dạ đúng. Chị có thể cho em đến sáng mai được không?"
+    },
+    {
+     "s": "A",
+     "t": "Hmm. The client call is at ten, so I need it before that.",
+     "vi": "Hmm. Cuộc gọi với khách hàng là lúc 10 giờ, nên chị cần có nó trước đó."
+    },
+    {
+     "s": "B",
+     "t": "Understood. [[I'll have it to you by|i'll have it to you by]] eight tomorrow, I promise.",
+     "vi": "Em hiểu ạ. Em sẽ gửi chị trước 8 giờ sáng mai, em hứa."
+    },
+    {
+     "s": "A",
+     "t": "Okay. [[Don't worry about it|don't worry about it]]. These things happen.",
+     "vi": "Được rồi. Đừng lo chuyện đó. Việc như vậy ai cũng gặp mà."
+    },
+    {
+     "s": "B",
+     "t": "[[Thanks for being flexible|thanks for being flexible]]. I really appreciate it.",
+     "vi": "Cảm ơn chị đã linh hoạt. Em rất biết ơn."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "i'm running behind",
+     "phrase": "I'm running behind on + việc.",
+     "vi": "Tôi đang bị chậm tiến độ…",
+     "use": "Báo rằng công việc đang trễ so với kế hoạch. Với người: 'I'm running late'; với công việc: 'running behind on'.",
+     "register": "neutral",
+     "alternatives": [
+      "I'm falling behind on…",
+      "I'm a bit behind schedule."
+     ]
+    },
+    {
+     "key": "any chance you could",
+     "phrase": "Any chance you could + V?",
+     "vi": "Có thể nào bạn…được không?",
+     "use": "Nhờ vả nhẹ nhàng, hơi thân mật, dùng với đồng nghiệp. Sau 'could' là động từ nguyên mẫu.",
+     "register": "informal",
+     "alternatives": [
+      "Is there any way you could…?",
+      "Could you possibly…?"
+     ]
+    },
+    {
+     "key": "i'll have it to you by",
+     "phrase": "I'll have it to you by + thời điểm.",
+     "vi": "Tôi sẽ gửi bạn trước…",
+     "use": "Hứa nộp hoặc gửi thứ gì vào một mốc thời gian. 'by' = không muộn hơn.",
+     "register": "neutral",
+     "alternatives": [
+      "You'll have it by…",
+      "I'll get it to you by…"
+     ]
+    },
+    {
+     "key": "don't worry about it",
+     "phrase": "Don't worry about it.",
+     "vi": "Đừng bận tâm chuyện đó.",
+     "use": "Trấn an khi ai đó xin lỗi hoặc lo lắng. Thân thiện, hơi thoải mái.",
+     "register": "informal",
+     "alternatives": [
+      "It's fine.",
+      "No need to apologise."
+     ]
+    },
+    {
+     "key": "thanks for being flexible",
+     "phrase": "Thanks for being flexible.",
+     "vi": "Cảm ơn bạn đã linh hoạt.",
+     "use": "Cảm ơn khi ai đó thay đổi kế hoạch hoặc cho thêm thời gian. Lịch sự trong công việc.",
+     "register": "neutral",
+     "alternatives": [
+      "Thanks for being so understanding.",
+      "I appreciate your flexibility."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You will finish a file late and want to promise it by 9 a.m. tomorrow. You say:",
+     "o": [
+      "I have it to you at nine tomorrow yesterday.",
+      "I'll had it for you by nine.",
+      "I'll have it to you by nine tomorrow.",
+      "I give you it until nine tomorrow."
+     ],
+     "a": 2,
+     "e": "'I'll have it to you by + giờ' là cách hứa nộp đúng hạn. Các câu khác sai ngữ pháp."
+    },
+    {
+     "q": "You want to politely ask a colleague to cover your shift. Which sounds most natural?",
+     "o": [
+      "Any chance you could cover my shift?",
+      "You cover my shift now.",
+      "Any chance you cover my shift could?",
+      "Is any chance you covering?"
+     ],
+     "a": 0,
+     "e": "'Any chance you could + V?' là câu nhờ vả nhẹ nhàng, tự nhiên."
+    },
+    {
+     "q": "A colleague apologises for a small mistake. You want to reassure them. You say:",
+     "o": [
+      "Don't worrying about it.",
+      "Not worry for it.",
+      "Don't worry about it.",
+      "You are worrying me."
+     ],
+     "a": 2,
+     "e": "'Don't worry about it.' = đừng bận tâm. Dạng phủ định dùng động từ nguyên mẫu."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Sorry, I'm ____ behind on the budget. Can I send it tomorrow?",
+     "phrase": "i'm running behind",
+     "a": [
+      "running"
+     ],
+     "e": "'I'm running behind on…' = tôi đang bị chậm việc…"
+    },
+    {
+     "s": "Thanks for being ____. I know the deadline was tight.",
+     "phrase": "thanks for being flexible",
+     "a": [
+      "flexible"
+     ],
+     "e": "'Thanks for being flexible' = cảm ơn bạn đã linh hoạt."
+    }
+   ],
+   "id": "2026-12-13-2"
+  },
+  {
+   "title": "Bumping into an Old Classmate",
+   "field": "Socialising",
+   "length": "medium",
+   "level": "B1",
+   "setting": "Hana runs into Ben, an old school friend, at a train station.",
+   "settingVi": "Hana tình cờ gặp lại Ben, bạn học cũ, ở ga tàu.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Hana",
+     "role": "old classmate",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Ben",
+     "role": "old classmate",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Ben? [[No way|no way]]! Is that really you?",
+     "vi": "Ben à? Không thể tin được! Thật sự là cậu sao?"
+    },
+    {
+     "s": "B",
+     "t": "Hana! Wow. [[You haven't changed a bit|you haven't changed a bit]].",
+     "vi": "Hana! Trời ơi. Cậu chẳng thay đổi chút nào."
+    },
+    {
+     "s": "A",
+     "t": "Ha, I don't believe that. It's been, what, six years?",
+     "vi": "Ha, tớ không tin đâu. Đã, để xem, sáu năm rồi nhỉ?"
+    },
+    {
+     "s": "B",
+     "t": "At least. So, [[what are you up to these days|what are you up to these days]]?",
+     "vi": "Ít nhất là vậy. Thế dạo này cậu đang làm gì?"
+    },
+    {
+     "s": "A",
+     "t": "I'm working at a design studio downtown. What about you?",
+     "vi": "Tớ đang làm ở một studio thiết kế ở trung tâm. Còn cậu thì sao?"
+    },
+    {
+     "s": "B",
+     "t": "I moved to Da Nang for work. I'm only back for my cousin's wedding.",
+     "vi": "Tớ chuyển vào Đà Nẵng làm việc. Tớ chỉ về đây dự đám cưới của anh họ."
+    },
+    {
+     "s": "A",
+     "t": "Really? [[It's a small world|it's a small world]]. My sister's getting married in Da Nang next spring.",
+     "vi": "Thật á? Thế giới nhỏ thật. Chị tớ sẽ cưới ở Đà Nẵng vào mùa xuân năm sau."
+    },
+    {
+     "s": "B",
+     "t": "Ha! Maybe we'll see each other there. [[Speaking of|speaking of]] weddings, do you remember Minh from our class?",
+     "vi": "Ha! Có thể mình sẽ gặp nhau ở đó. Nhắc đến đám cưới, cậu còn nhớ Minh cùng lớp mình không?"
+    },
+    {
+     "s": "A",
+     "t": "Of course! Didn't he marry Lan?",
+     "vi": "Tất nhiên rồi! Chẳng phải cậu ấy cưới Lan sao?"
+    },
+    {
+     "s": "B",
+     "t": "Yes, last year. They have a baby now.",
+     "vi": "Đúng rồi, năm ngoái. Giờ họ có em bé rồi."
+    },
+    {
+     "s": "A",
+     "t": "That's great news. Oh, that's my train. [[I'd better get going|i'd better get going]].",
+     "vi": "Tin vui quá. Ồ, chuyến tàu của tớ kìa. Tớ phải đi thôi."
+    },
+    {
+     "s": "B",
+     "t": "Sure. [[Let's keep in touch|let's keep in touch]]. Give me your number.",
+     "vi": "Ừ. Giữ liên lạc nhé. Cho tớ số của cậu đi."
+    },
+    {
+     "s": "A",
+     "t": "Okay, here. Text me when you're back in town.",
+     "vi": "Được, đây này. Nhắn cho tớ khi cậu về lại thành phố nhé."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "no way",
+     "phrase": "No way!",
+     "vi": "Không thể nào!",
+     "use": "Phản ứng ngạc nhiên (thường là vui) với tin bất ngờ. Rất thân mật; 'No way' cũng có thể là 'không đời nào' khi từ chối.",
+     "register": "informal",
+     "alternatives": [
+      "Really?",
+      "You're kidding!",
+      "Get out of here!"
+     ]
+    },
+    {
+     "key": "you haven't changed a bit",
+     "phrase": "You haven't changed a bit.",
+     "vi": "Bạn chẳng thay đổi chút nào.",
+     "use": "Nói với người lâu ngày không gặp, như một lời khen. 'a bit' = một chút (nhấn mạnh phủ định).",
+     "register": "informal",
+     "alternatives": [
+      "You look exactly the same.",
+      "You haven't changed at all."
+     ]
+    },
+    {
+     "key": "what are you up to these days",
+     "phrase": "What are you up to these days?",
+     "vi": "Dạo này bạn đang làm gì?",
+     "use": "Hỏi thăm cuộc sống, công việc gần đây của người lâu không gặp. 'be up to' = đang làm.",
+     "register": "informal",
+     "alternatives": [
+      "What have you been doing lately?",
+      "How's life treating you?"
+     ]
+    },
+    {
+     "key": "it's a small world",
+     "phrase": "It's a small world.",
+     "vi": "Thế giới nhỏ thật.",
+     "use": "Nói khi tình cờ gặp người quen hoặc phát hiện sự trùng hợp bất ngờ.",
+     "register": "informal",
+     "alternatives": [
+      "What a coincidence!",
+      "That's funny."
+     ]
+    },
+    {
+     "key": "speaking of",
+     "phrase": "Speaking of + danh từ, …",
+     "vi": "Nhắc đến…thì…",
+     "use": "Chuyển chủ đề dựa trên điều vừa được nhắc tới. Sau 'speaking of' là danh từ hoặc V-ing.",
+     "register": "neutral",
+     "alternatives": [
+      "Talking of…",
+      "That reminds me,…"
+     ]
+    },
+    {
+     "key": "i'd better get going",
+     "phrase": "I'd better get going.",
+     "vi": "Tôi phải đi đây.",
+     "use": "Kết thúc cuộc trò chuyện lịch sự vì sắp trễ. 'I'd better' = I had better + V (không 'to').",
+     "register": "neutral",
+     "alternatives": [
+      "I should get going.",
+      "I've got to run."
+     ]
+    },
+    {
+     "key": "let's keep in touch",
+     "phrase": "Let's keep in touch.",
+     "vi": "Giữ liên lạc nhé.",
+     "use": "Lời chia tay khi hai người muốn duy trì liên lạc. Rất phổ biến.",
+     "register": "neutral",
+     "alternatives": [
+      "Let's stay in touch.",
+      "Don't be a stranger."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You see an old friend you haven't met for years and you are very surprised. What is the most natural reaction?",
+     "o": [
+      "Not possible way! You are you?",
+      "No ways! I surprise!",
+      "It is surprising me!",
+      "No way! Is that really you?"
+     ],
+     "a": 3,
+     "e": "'No way!' là phản ứng ngạc nhiên rất tự nhiên giữa bạn bè."
+    },
+    {
+     "q": "You're talking about holidays, and then you want to change the topic to flights. You say:",
+     "o": [
+      "Speak about holidays, have you booked?",
+      "Speaking of holidays, have you booked your flight?",
+      "Speaking holidays of, you book?",
+      "About speaking holidays, booked flight?"
+     ],
+     "a": 1,
+     "e": "'Speaking of + danh từ, …' dùng để chuyển chủ đề liên quan."
+    },
+    {
+     "q": "You're at a party and must leave because your last bus is soon. You say:",
+     "o": [
+      "I'd better to go. My bus leaves soon.",
+      "I better going now bus.",
+      "I had better going home.",
+      "I'd better get going. My bus leaves soon."
+     ],
+     "a": 3,
+     "e": "'I'd better + V nguyên mẫu (không 'to')': 'I'd better get going.'"
+    }
+   ],
+   "fill": [
+    {
+     "s": "Nice to see you! Let's keep in ____.",
+     "phrase": "let's keep in touch",
+     "a": [
+      "touch"
+     ],
+     "e": "'Keep in touch' = giữ liên lạc."
+    },
+    {
+     "s": "Hey, what are you ____ to these days? Still working at the bank?",
+     "phrase": "what are you up to these days",
+     "a": [
+      "up"
+     ],
+     "e": "'What are you up to?' = bạn đang làm gì? 'be up to' là cụm cố định."
+    }
+   ],
+   "id": "2026-12-13-3"
+  },
+  {
+   "title": "At the Pharmacy with a Cough",
+   "field": "Health",
+   "length": "medium",
+   "level": "B1",
+   "setting": "Kenji has had a cough for a few days and asks a pharmacist for advice.",
+   "settingVi": "Kenji bị ho vài ngày nay và hỏi dược sĩ xin lời khuyên.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Olivia",
+     "role": "pharmacist",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Kenji",
+     "role": "customer",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hi there. Are you being looked after?",
+     "vi": "Chào anh. Đã có ai tiếp anh chưa?"
+    },
+    {
+     "s": "B",
+     "t": "Not yet. [[What do you have for|what do you have for]] a cough? It's been bothering me since Monday.",
+     "vi": "Chưa ạ. Bên chị có thuốc gì trị ho không? Tôi bị ho từ hôm thứ Hai."
+    },
+    {
+     "s": "A",
+     "t": "Do you have a fever or a sore throat as well?",
+     "vi": "Anh có sốt hoặc đau họng không?"
+    },
+    {
+     "s": "B",
+     "t": "A bit of a sore throat, but no fever.",
+     "vi": "Hơi đau họng, nhưng không sốt."
+    },
+    {
+     "s": "A",
+     "t": "Okay. This cough syrup is good for that.",
+     "vi": "Được rồi. Siro ho này phù hợp với triệu chứng đó."
+    },
+    {
+     "s": "B",
+     "t": "[[Do I need a prescription|do i need a prescription]] for it?",
+     "vi": "Tôi có cần đơn thuốc không?"
+    },
+    {
+     "s": "A",
+     "t": "No, it's [[over the counter|over the counter]]. You can just buy it here.",
+     "vi": "Không, đó là thuốc không cần kê đơn. Anh cứ mua ở đây là được."
+    },
+    {
+     "s": "B",
+     "t": "Great. [[Is it safe to|is it safe to]] take it with my allergy tablets? I take one every morning.",
+     "vi": "Tốt quá. Uống cùng thuốc dị ứng của tôi có an toàn không? Sáng nào tôi cũng uống một viên."
+    },
+    {
+     "s": "A",
+     "t": "Yes, that's fine. Take two teaspoons, [[three times a day|three times a day]].",
+     "vi": "Vâng, không sao đâu. Anh uống hai muỗng cà phê, ba lần một ngày."
+    },
+    {
+     "s": "B",
+     "t": "Got it. Is there anything else I should do?",
+     "vi": "Tôi hiểu rồi. Tôi còn nên làm gì nữa không?"
+    },
+    {
+     "s": "A",
+     "t": "[[Drink plenty of|drink plenty of]] water and get some rest.",
+     "vi": "Hãy uống thật nhiều nước và nghỉ ngơi nhé."
+    },
+    {
+     "s": "B",
+     "t": "Will do. Thank you so much.",
+     "vi": "Vâng, tôi sẽ làm vậy. Cảm ơn chị nhiều."
+    },
+    {
+     "s": "A",
+     "t": "And [[if it gets worse|if it gets worse]], or you still have a cough after a week, see your doctor.",
+     "vi": "Và nếu bệnh nặng hơn, hoặc sau một tuần anh vẫn còn ho, hãy đi khám bác sĩ nhé."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "what do you have for",
+     "phrase": "What do you have for + triệu chứng?",
+     "vi": "Bạn có thuốc gì cho…?",
+     "use": "Hỏi dược sĩ hoặc nhân viên cửa hàng về sản phẩm cho một vấn đề. Cũng dùng khi hỏi món: 'What do you have for dessert?'",
+     "register": "neutral",
+     "alternatives": [
+      "Do you have anything for…?",
+      "What would you recommend for…?"
+     ]
+    },
+    {
+     "key": "do i need a prescription",
+     "phrase": "Do I need a prescription (for it)?",
+     "vi": "Tôi có cần đơn thuốc không?",
+     "use": "Hỏi ở hiệu thuốc xem thuốc có cần bác sĩ kê đơn không.",
+     "register": "neutral",
+     "alternatives": [
+      "Is a prescription required?"
+     ]
+    },
+    {
+     "key": "over the counter",
+     "phrase": "over the counter",
+     "vi": "không cần kê đơn",
+     "use": "Mô tả thuốc mua tự do ở hiệu thuốc. Thường đi với 'be': 'It's over the counter.' Nếu là tính từ: 'over-the-counter medicine'.",
+     "register": "neutral",
+     "alternatives": [
+      "without a prescription"
+     ]
+    },
+    {
+     "key": "is it safe to",
+     "phrase": "Is it safe to + V?",
+     "vi": "Có an toàn khi…không?",
+     "use": "Hỏi về độ an toàn khi dùng, làm gì đó. Sau 'to' là động từ nguyên mẫu.",
+     "register": "neutral",
+     "alternatives": [
+      "Can I take it with…?",
+      "Is it okay to…?"
+     ]
+    },
+    {
+     "key": "three times a day",
+     "phrase": "three times a day",
+     "vi": "ba lần một ngày",
+     "use": "Chỉ tần suất uống thuốc. Mẫu: số lần + times a day (once/twice a day cho 1–2 lần).",
+     "register": "neutral",
+     "alternatives": [
+      "every eight hours",
+      "three times daily"
+     ]
+    },
+    {
+     "key": "drink plenty of",
+     "phrase": "Drink plenty of + danh từ.",
+     "vi": "Hãy uống thật nhiều…",
+     "use": "Lời khuyên sức khỏe quen thuộc: 'Drink plenty of water/fluids.' 'Plenty of' đi với danh từ không đếm được hoặc số nhiều.",
+     "register": "neutral",
+     "alternatives": [
+      "Make sure you drink lots of…",
+      "Stay well hydrated."
+     ]
+    },
+    {
+     "key": "if it gets worse",
+     "phrase": "If it gets worse, …",
+     "vi": "Nếu bệnh nặng hơn thì…",
+     "use": "Dùng khi dặn dò: nếu triệu chứng tệ đi thì làm gì. 'Get + tính từ so sánh hơn' = trở nên…hơn.",
+     "register": "neutral",
+     "alternatives": [
+      "If it doesn't improve,…",
+      "If it gets any worse,…"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You have a headache and want to ask the pharmacist for help. You say:",
+     "o": [
+      "What do you have for a headache?",
+      "What you have for headache?",
+      "Which have you headache?",
+      "You have what to a headache?"
+     ],
+     "a": 0,
+     "e": "'What do you have for + triệu chứng?' là cách hỏi tự nhiên."
+    },
+    {
+     "q": "The pharmacist says you should take the tablet in the morning, at noon and in the evening. That means:",
+     "o": [
+      "three times of day",
+      "three time a days",
+      "three times a day",
+      "by three day"
+     ],
+     "a": 2,
+     "e": "'three times a day' = ba lần một ngày."
+    },
+    {
+     "q": "You want to give advice to a friend who has the flu. Which is most natural?",
+     "o": [
+      "Drink plenty of water and get some rest.",
+      "Drinking many of water and rest.",
+      "Drink plenty water of and rest.",
+      "You should drink plenty from water."
+     ],
+     "a": 0,
+     "e": "'Drink plenty of water and get some rest' là lời khuyên chuẩn."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Pharmacist: It's ____ the counter, so you don't need a prescription.",
+     "phrase": "over the counter",
+     "a": [
+      "over"
+     ],
+     "e": "'over the counter' = bán không cần kê đơn."
+    },
+    {
+     "s": "If it ____ worse, come back and see me.",
+     "phrase": "if it gets worse",
+     "a": [
+      "gets"
+     ],
+     "e": "'If it gets worse' = nếu nặng hơn. Hiện tại đơn sau 'if', chủ ngữ 'it' → 'gets'."
+    }
+   ],
+   "id": "2026-12-13-4"
+  },
+  {
+   "title": "A Rainy Sunday Plan",
+   "field": "Daily life",
+   "length": "long",
+   "level": "B1",
+   "setting": "Two flatmates can't go hiking because of the rain, so they plan a cosy day at home.",
+   "settingVi": "Hai người bạn cùng nhà không đi leo núi được vì trời mưa, nên họ lên kế hoạch cho một ngày ở nhà ấm cúng.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Jun",
+     "role": "flatmate",
+     "gender": "male"
+    },
+    {
+     "id": "B",
+     "name": "Thao",
+     "role": "flatmate",
+     "gender": "female"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Ugh, [[it's pouring|it's pouring]] again. So much for our hike.",
+     "vi": "Chán thật, trời lại mưa như trút nước. Thế là xong chuyến đi bộ của mình."
+    },
+    {
+     "s": "B",
+     "t": "I know. Our whole Sunday is ruined.",
+     "vi": "Tớ biết. Cả ngày Chủ nhật coi như hỏng."
+    },
+    {
+     "s": "A",
+     "t": "Not necessarily. [[What do you feel like|what do you feel like]] doing instead?",
+     "vi": "Chưa chắc đâu. Thế cậu muốn làm gì thay vào đó?"
+    },
+    {
+     "s": "B",
+     "t": "Honestly? Something lazy. A movie, maybe?",
+     "vi": "Nói thật nhé? Làm gì đó thật lười biếng. Có thể là xem phim?"
+    },
+    {
+     "s": "A",
+     "t": "[[I'm up for|i'm up for]] that. Any ideas?",
+     "vi": "Tớ đồng ý. Cậu có ý tưởng nào không?"
+    },
+    {
+     "s": "B",
+     "t": "[[It's up to you|it's up to you]]. You picked last time.",
+     "vi": "Tùy cậu thôi. Lần trước cậu chọn rồi."
+    },
+    {
+     "s": "A",
+     "t": "Okay, how about that new sci-fi film everyone's talking about?",
+     "vi": "Được, vậy bộ phim khoa học viễn tưởng mới mà ai cũng nhắc tới thì sao?"
+    },
+    {
+     "s": "B",
+     "t": "Sounds good. We could watch it at two and cook something afterwards.",
+     "vi": "Nghe hay đấy. Mình xem lúc hai giờ rồi sau đó nấu gì đó."
+    },
+    {
+     "s": "A",
+     "t": "Perfect. Actually, [[I'm starving|i'm starving]] already. Have you had breakfast?",
+     "vi": "Tuyệt. Thật ra tớ đói lả rồi. Cậu ăn sáng chưa?"
+    },
+    {
+     "s": "B",
+     "t": "Only a coffee. Let me check the fridge... Oh no, we've [[run out of|run out of]] eggs.",
+     "vi": "Mới uống mỗi cà phê. Để tớ xem tủ lạnh... Ôi không, mình hết trứng rồi."
+    },
+    {
+     "s": "A",
+     "t": "And I think we're low on rice too.",
+     "vi": "Và tớ nghĩ mình cũng sắp hết gạo."
+    },
+    {
+     "s": "B",
+     "t": "Yeah. Could you [[pop out|pop out]] to the shop? It's only five minutes away.",
+     "vi": "Ừ. Cậu chạy ra cửa hàng một chút được không? Chỉ cách năm phút thôi."
+    },
+    {
+     "s": "A",
+     "t": "In this rain? You're kidding.",
+     "vi": "Trong cơn mưa này á? Cậu đùa chắc."
+    },
+    {
+     "s": "B",
+     "t": "Take my big umbrella. It's by the door. And get some tomatoes, please.",
+     "vi": "Cầm cây dù lớn của tớ đi. Nó ở cạnh cửa. Và mua giúp tớ ít cà chua nhé."
+    },
+    {
+     "s": "A",
+     "t": "Fine. Anything else? Snacks for the movie?",
+     "vi": "Được rồi. Còn gì nữa không? Đồ ăn vặt cho buổi xem phim?"
+    },
+    {
+     "s": "B",
+     "t": "Popcorn! Definitely popcorn.",
+     "vi": "Bỏng ngô! Chắc chắn phải có bỏng ngô."
+    },
+    {
+     "s": "A",
+     "t": "Ha, okay. I'll be back in ten minutes.",
+     "vi": "Ha, được rồi. Mười phút nữa tớ về."
+    },
+    {
+     "s": "B",
+     "t": "Thanks! Honestly, we should [[make the most of|make the most of]] days like this. No work, no rush.",
+     "vi": "Cảm ơn nhé! Thật lòng thì mình nên tận dụng những ngày như thế này. Không công việc, không vội vã."
+    },
+    {
+     "s": "A",
+     "t": "Agreed. A cosy day in is the best kind of day.",
+     "vi": "Đồng ý. Một ngày ở nhà ấm cúng là kiểu ngày tuyệt nhất."
+    },
+    {
+     "s": "B",
+     "t": "Tomorrow it's back to the office, though.",
+     "vi": "Nhưng ngày mai lại phải đi làm rồi."
+    },
+    {
+     "s": "A",
+     "t": "Don't remind me! [[I can't wait|i can't wait]] for our holiday in March.",
+     "vi": "Đừng nhắc nữa! Tớ nóng lòng chờ kỳ nghỉ vào tháng Ba rồi."
+    },
+    {
+     "s": "B",
+     "t": "Same here. Now go, before I eat the last of the bread!",
+     "vi": "Tớ cũng vậy. Giờ đi đi, trước khi tớ ăn hết chỗ bánh mì cuối cùng!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "it's pouring",
+     "phrase": "It's pouring.",
+     "vi": "Trời đang mưa như trút nước.",
+     "use": "Nói về mưa rất to. Cũng nói 'It's pouring down' hoặc 'It's pouring with rain'.",
+     "register": "informal",
+     "alternatives": [
+      "It's raining cats and dogs.",
+      "It's coming down hard."
+     ]
+    },
+    {
+     "key": "what do you feel like",
+     "phrase": "What do you feel like + V-ing / danh từ?",
+     "vi": "Bạn muốn làm / ăn gì?",
+     "use": "Hỏi sở thích tức thời của bạn bè. 'Feel like' + V-ing hoặc danh từ.",
+     "register": "informal",
+     "alternatives": [
+      "What are you in the mood for?",
+      "What would you like to do?"
+     ]
+    },
+    {
+     "key": "i'm up for",
+     "phrase": "I'm up for + danh từ / V-ing.",
+     "vi": "Tôi đồng ý, tôi sẵn sàng…",
+     "use": "Chấp nhận lời đề nghị một cách thoải mái. 'Are you up for it?' = bạn có hứng không?",
+     "register": "informal",
+     "alternatives": [
+      "I'm game.",
+      "Sounds fun, I'm in."
+     ]
+    },
+    {
+     "key": "it's up to you",
+     "phrase": "It's up to you.",
+     "vi": "Tùy bạn.",
+     "use": "Để người kia quyết định. Thân thiện; đừng nói giọng cộc lốc kẻo nghe như không quan tâm.",
+     "register": "neutral",
+     "alternatives": [
+      "You decide.",
+      "I don't mind either way."
+     ]
+    },
+    {
+     "key": "i'm starving",
+     "phrase": "I'm starving.",
+     "vi": "Tôi đói lả.",
+     "use": "Cách nói cường điệu 'rất đói'. Dùng với bạn bè, người thân.",
+     "register": "informal",
+     "alternatives": [
+      "I'm famished.",
+      "I'm really hungry."
+     ]
+    },
+    {
+     "key": "run out of",
+     "phrase": "run out of + danh từ",
+     "vi": "hết (cái gì)",
+     "use": "Diễn tả đã dùng hết. 'We've run out of milk.' Chủ ngữ là người dùng, không phải đồ vật.",
+     "register": "neutral",
+     "alternatives": [
+      "be out of",
+      "We're out of…"
+     ]
+    },
+    {
+     "key": "pop out",
+     "phrase": "pop out (to + nơi)",
+     "vi": "chạy ra ngoài một lát",
+     "use": "Đi ra ngoài nhanh, ngắn: 'pop out to the shop'. Rất phổ biến trong tiếng Anh-Anh.",
+     "register": "informal",
+     "alternatives": [
+      "nip out",
+      "go out for a minute"
+     ]
+    },
+    {
+     "key": "make the most of",
+     "phrase": "make the most of + danh từ",
+     "vi": "tận dụng tối đa",
+     "use": "Dùng khi muốn tận hưởng, khai thác trọn vẹn một cơ hội hoặc khoảng thời gian.",
+     "register": "neutral",
+     "alternatives": [
+      "take advantage of",
+      "enjoy… while it lasts"
+     ]
+    },
+    {
+     "key": "i can't wait",
+     "phrase": "I can't wait for + danh từ / to + V.",
+     "vi": "Tôi nóng lòng chờ…",
+     "use": "Diễn tả mong đợi. 'for + danh từ' hoặc 'to + V'.",
+     "register": "neutral",
+     "alternatives": [
+      "I'm looking forward to…",
+      "I'm so excited about…"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "Your friend asks where to eat. You have no preference and want them to choose. You say:",
+     "o": [
+      "It's up on you.",
+      "It's up to you.",
+      "It's you up.",
+      "Up to be you."
+     ],
+     "a": 1,
+     "e": "'It's up to you' = tùy bạn quyết định."
+    },
+    {
+     "q": "You open the cupboard and there's no more sugar. What do you tell your housemate?",
+     "o": [
+      "We've run off sugar.",
+      "We're out from sugar.",
+      "Sugar is run out.",
+      "We've run out of sugar."
+     ],
+     "a": 3,
+     "e": "'run out of + danh từ' = hết cái gì."
+    },
+    {
+     "q": "You've had no lunch and you're extremely hungry. What would a native speaker say?",
+     "o": [
+      "I'm hunger!",
+      "I'm starving!",
+      "I'm starve!",
+      "My stomach is hungering!"
+     ],
+     "a": 1,
+     "e": "'I'm starving' = đói lả."
+    }
+   ],
+   "fill": [
+    {
+     "s": "I'm ____ for a walk if the rain stops.",
+     "phrase": "i'm up for",
+     "a": [
+      "up"
+     ],
+     "e": "'I'm up for + danh từ/V-ing' = tôi sẵn lòng làm gì."
+    },
+    {
+     "s": "We should make the ____ of this sunny weekend.",
+     "phrase": "make the most of",
+     "a": [
+      "most"
+     ],
+     "e": "'make the most of' = tận dụng tối đa."
+    }
+   ],
+   "id": "2026-12-13-5"
+  }
+ ]
+}

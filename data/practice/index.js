@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-13",
+  "sections": [
+   {
+    "id": "2026-12-13-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-13-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Memo: Chuyển sang hóa đơn điện tử cho nhà cung cấp",
+     "Article: Bảo tàng Riverton khai mạc triển lãm robot"
+    ]
+   },
+   {
+    "id": "2026-12-13-3",
+    "part": 7,
+    "n": 11,
+    "titles": [
+     "E-mail: Thư mời phỏng vấn vị trí điều phối viên logistics",
+     "Quảng cáo: Dịch vụ kho lưu trữ tự phục vụ SafeKeep",
+     "Biểu mẫu + e-mail: Thuê phòng tại trung tâm cộng đồng Hillcrest"
+    ]
+   },
+   {
+    "id": "2026-12-13-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-12",
   "sections": [
    {

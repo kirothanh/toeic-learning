@@ -1,5 +1,32 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-13",
+  "stories": [
+   {
+    "id": "2026-12-13-1",
+    "title": "Three Months on Probation",
+    "genre": "Short story",
+    "n": 14,
+    "keys": [
+     "2:17",
+     "pr:workforce",
+     "1:9",
+     "1:12",
+     "pr:reimbursement",
+     "pr:direct deposit",
+     "pr:recruitment",
+     "2:10",
+     "sp:what can i get for you",
+     "sp:keep the change",
+     "sp:go on then",
+     "pr:shuttle",
+     "sp:how about",
+     "1:8"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-12",
   "stories": [
    {

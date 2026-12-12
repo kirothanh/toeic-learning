@@ -1,0 +1,179 @@
+{
+ "date": "2026-12-13",
+ "stories": [
+  {
+   "id": "2026-12-13-1",
+   "title": "Three Months on Probation",
+   "genre": "Short story",
+   "summaryVi": "Một nhân viên mới sắp hết thời gian thử việc được đồng nghiệp rủ đi uống cà phê và nhận ra mình đã làm tốt hơn mình nghĩ.",
+   "paragraphs": [
+    "On the last Friday of her [[probation|2:17]], Nora Tran arrived at the Harbor Logistics office with a knot in her stomach. For three months she had been the newest member of a small team that planned deliveries for the company's growing [[workforce|pr:workforce]] of drivers and warehouse staff. Her manager, Mr. Okafor, had said they would talk about her future that afternoon, and she had spent the whole week wondering what he would decide.",
+    "She started the morning by checking the supply cupboard. The team's [[supplies|1:9]] were running low, so she wrote a list of pens, folders and printer paper. The new copier was also making a strange noise, and she wanted the technician to look at it. She picked up the phone and dialed [[extension|1:12]] 205, the number for the building's maintenance desk. While she waited, she noticed an email asking her to send her travel receipts. She had paid for a taxi and two train tickets on a client visit, and the accountant needed the papers before she could process the [[reimbursement|pr:reimbursement]]. Nora also remembered that the company paid everyone by [[direct deposit|pr:direct deposit]], so she had to confirm that her bank details were still correct.",
+    "At ten o'clock Mr. Okafor stopped at her desk. \"Nora, the [[recruitment|pr:recruitment]] team needs a favor,\" he said. \"We are hiring four drivers, and they want someone to explain our delivery system to the candidates. Could you join the interviews this afternoon? One of the applicants has already sent two [[references|2:10]], and both of them praised his reliability.\" Nora was surprised. Asking a new employee to help with interviews seemed like a very serious responsibility. She agreed at once.",
+    "Before the first interview, she went to the building's small café to calm her nerves. A friendly barista smiled at her. \"[[What can I get for you?|sp:what can i get for you]]\" he asked. \"Just a small coffee, please,\" Nora said, and she handed him a ten-dollar note. The coffee cost only four dollars, but the café was so busy that she did not want him to search for change. \"[[Keep the change|sp:keep the change]],\" she told him, and he thanked her with a big grin.",
+    "As she turned around, her colleague Hamid called her over to his table. \"I'm having a slice of lemon cake,\" he said. \"Would you like some?\" Nora hesitated for a second. \"[[Go on then|sp:go on then]],\" she laughed. \"I haven't eaten anything today.\" They talked about the afternoon, and she admitted that she was afraid Mr. Okafor might say her work was not good enough. Hamid shook his head. \"Everyone on the team says you are the best person we have hired in years,\" he told her. \"You only have to be a little more confident.\"",
+    "The interviews went better than she expected. The new drivers needed to reach the depot every morning, and one of them asked how he would get there without a car. Nora remembered that a free [[shuttle|pr:shuttle]] stopped near the main gate every thirty minutes, and she explained the schedule clearly. Another candidate said he could not start the following Monday. \"[[How about|sp:how about]] starting on Wednesday instead?\" Nora suggested, and the man happily accepted.",
+    "At five o'clock Mr. Okafor called her into his office. He did not even need the folder on his desk. \"The [[equipment|1:8]] you need for your own projects will arrive next week,\" he said, \"because from Monday you will be a permanent member of the team.\" Nora felt the knot in her stomach disappear. She walked out of the office smiling, ready to enjoy the weekend."
+   ],
+   "words": [
+    {
+     "key": "2:17",
+     "w": "probation",
+     "pos": "n.",
+     "ipa": "/prəˈbeɪ.ʃən/",
+     "def": "a period when a new employee is tested to see if they are suitable for the job",
+     "vi": "thời gian thử việc"
+    },
+    {
+     "key": "pr:workforce",
+     "w": "workforce",
+     "pos": "n.",
+     "ipa": "/ˈwɜːk.fɔːs/",
+     "def": "all the people who work for a company or in an area",
+     "vi": "lực lượng lao động"
+    },
+    {
+     "key": "1:9",
+     "w": "supplies",
+     "pos": "n.",
+     "ipa": "/səˈplaɪz/",
+     "def": "the things, such as paper or pens, that are needed for an activity",
+     "vi": "đồ dùng, vật tư"
+    },
+    {
+     "key": "1:12",
+     "w": "extension",
+     "pos": "n.",
+     "ipa": "/ɪkˈsten.ʃən/",
+     "def": "a telephone number inside a large building that connects to one person or office",
+     "vi": "số máy lẻ"
+    },
+    {
+     "key": "pr:reimbursement",
+     "w": "reimbursement",
+     "pos": "n.",
+     "ipa": "/ˌriː.ɪmˈbɜːs.mənt/",
+     "def": "money that is paid back to you after you have spent it for work",
+     "vi": "sự hoàn chi phí"
+    },
+    {
+     "key": "pr:direct deposit",
+     "w": "direct deposit",
+     "pos": "n.",
+     "def": "a way of paying money straight into someone's bank account",
+     "vi": "chuyển khoản trực tiếp"
+    },
+    {
+     "key": "pr:recruitment",
+     "w": "recruitment",
+     "pos": "n.",
+     "ipa": "/rɪˈkruːt.mənt/",
+     "def": "the process of finding new people to work for a company",
+     "vi": "việc tuyển dụng"
+    },
+    {
+     "key": "2:10",
+     "w": "reference",
+     "pos": "n.",
+     "ipa": "/ˈref.rəns/",
+     "def": "a letter or statement from someone who says what you are like as a worker",
+     "vi": "người/thư giới thiệu"
+    },
+    {
+     "key": "sp:what can i get for you",
+     "w": "What can I get for you?",
+     "pos": "phrase",
+     "def": "what a worker in a café asks a customer who is ready to order",
+     "vi": "Bạn muốn dùng gì?"
+    },
+    {
+     "key": "sp:keep the change",
+     "w": "[[Keep the change.|sp:keep the change]]",
+     "pos": "phrase",
+     "def": "what you say when you give more money than needed and do not want the rest back",
+     "vi": "Cứ giữ tiền thừa nhé."
+    },
+    {
+     "key": "sp:go on then",
+     "w": "[[Go on then.|sp:go on then]]",
+     "pos": "phrase",
+     "def": "a friendly way of saying yes after someone offers you something",
+     "vi": "Thôi được, chiều bạn vậy."
+    },
+    {
+     "key": "pr:shuttle",
+     "w": "shuttle",
+     "pos": "n.",
+     "ipa": "/ˈʃʌt.əl/",
+     "def": "a bus or train that travels regularly between two places",
+     "vi": "xe đưa đón"
+    },
+    {
+     "key": "sp:how about",
+     "w": "How about + V-ing / noun?",
+     "pos": "phrase",
+     "def": "words you use to suggest something or offer a different idea",
+     "vi": "Hay là…? / … thì sao?"
+    },
+    {
+     "key": "1:8",
+     "w": "equipment",
+     "pos": "n.",
+     "ipa": "/ɪˈkwɪp.mənt/",
+     "def": "the tools and machines needed for a job (not used in the plural)",
+     "vi": "thiết bị (không đếm được)"
+    }
+   ],
+   "fill": [
+    {
+     "s": "Employees can ask for ____ of travel costs if they keep their receipts.",
+     "key": "pr:reimbursement",
+     "a": [
+      "reimbursement"
+     ],
+     "e": "reimbursement = sự hoàn chi phí; sau \"for\" cần danh từ."
+    },
+    {
+     "s": "New staff are on ____ for three months before they get a permanent contract.",
+     "key": "2:17",
+     "a": [
+      "probation"
+     ],
+     "e": "on probation = đang trong thời gian thử việc."
+    },
+    {
+     "s": "A free ____ runs between the train station and the factory every morning.",
+     "key": "pr:shuttle",
+     "a": [
+      "shuttle"
+     ],
+     "e": "shuttle = xe đưa đón giữa hai địa điểm."
+    },
+    {
+     "s": "The company is proud of its skilled and loyal ____.",
+     "key": "pr:workforce",
+     "a": [
+      "workforce"
+     ],
+     "e": "workforce = lực lượng lao động của công ty."
+    },
+    {
+     "s": "Please call me on ____ 310 if you have any questions.",
+     "key": "1:12",
+     "a": [
+      "extension"
+     ],
+     "e": "extension + số = số máy lẻ."
+    },
+    {
+     "s": "All the office ____ are kept in the cabinet next to the printer.",
+     "key": "1:9",
+     "a": [
+      "supplies"
+     ],
+     "e": "office supplies = đồ dùng văn phòng; chủ ngữ số nhiều nên cần \"supplies\"."
+    }
+   ]
+  }
+ ]
+}

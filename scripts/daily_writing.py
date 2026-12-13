@@ -32,6 +32,11 @@ class DailyWriting(Kind):
     js_index = "DWRITING_INDEX"
     list_key = "pieces"
     count = 3
+    ONE_FROM = "2026-12-14"   # learner asked for a single piece per set (Mon/Wed/Fri)
+
+    def check_header(self, data, path_name, E):
+        self.count = 1 if str(data.get("date", "")) >= self.ONE_FROM else 3
+        return super().check_header(data, path_name, E)
 
     def taught(self, date):
         c = Counter()
@@ -47,10 +52,15 @@ class DailyWriting(Kind):
         date = data["date"]
         taught = self.taught(date)
         pieces = data["pieces"]
-        if len({p.get("type") for p in pieces}) != 3:
-            E("the 3 pieces need 3 different types")
-        if len({str(p.get("topic", "")).lower() for p in pieces}) != 3:
-            E("the 3 pieces need 3 different topics")
+        n = len(pieces)
+        if len({p.get("type") for p in pieces}) != n:
+            E(f"the {n} pieces need {n} different types")
+        if len({str(p.get("topic", "")).lower() for p in pieces}) != n:
+            E(f"the {n} pieces need {n} different topics")
+        if n == 1:
+            prev = self.days_before(date)[-1:]
+            if prev and pieces[0].get("type") in {p.get("type") for p in prev[0]["pieces"][-1:]}:
+                E(f"type {pieces[0].get('type')} was used in the previous set ({prev[0]['date']}); pick another")
         for i, p in enumerate(pieces, 1):
             P = f"piece {i}"
             for k in ("title", "topic", "summaryVi", "context"):

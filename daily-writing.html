@@ -29,7 +29,7 @@
 <body>
 <main>
   <h1 class="page-title">🖊️ Viết mỗi ngày</h1>
-  <p class="subtitle">Mỗi ngày 3 bài viết mẫu ở các chủ đề khác nhau · <b>cụm liên kết</b> được tô màu theo chức năng, bấm vào để xem cách dùng · luyện nối câu · rồi tự viết bài của bạn.</p>
+  <p class="subtitle">Thứ 2, 4, 6 mỗi ngày 1 bài viết mẫu, mỗi lần một dạng bài và chủ đề khác · <b>cụm liên kết</b> được tô màu theo chức năng, bấm vào để xem cách dùng · luyện nối câu · rồi tự viết bài của bạn.</p>
   <div class="layout-side">
     <div>
       <div id="dayPick"></div>
@@ -92,7 +92,7 @@
     const d = drafts(), day = INDEX.find(x => picker && x.date === picker.get()) || INDEX[0];
     const mine = META.filter(m => d[m.id] && d[m.id].text);
     el.innerHTML = `<div class="card"><h2 style="margin:0">Bài ngày ${Daily.fmtDay(day.date)}</h2>
-        <span class="small muted">Đã viết ${day.pieces.filter(p => d[p.id] && d[p.id].done).length}/3 trong ngày · tổng ${META.filter(m => d[m.id] && d[m.id].done).length}/${META.length} bài</span></div>
+        <span class="small muted">Đã viết ${day.pieces.filter(p => d[p.id] && d[p.id].done).length}/${day.pieces.length} trong ngày · tổng ${META.filter(m => d[m.id] && d[m.id].done).length}/${META.length} bài</span></div>
       <div class="day-cards">${day.pieces.map(p => `<button class="card scard" data-go="${p.id}">
         <div class="row"><span class="badge pri">${esc(p.typeVi)}</span><span class="badge">${p.level}</span>${d[p.id] && d[p.id].done ? '<span class="badge ok">✔ Đã viết</span>' : ''}</div>
         <h3>${esc(p.title)}</h3>

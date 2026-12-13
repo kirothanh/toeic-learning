@@ -1,6 +1,6 @@
 # Daily reading stories — generation guide
 
-This file is the full brief for the scheduled task that writes **3 new reading stories every day** for the
+This file is the full brief for the scheduled task that writes **1 new reading story** every Monday, Wednesday and Friday for the
 "📰 Đọc mở rộng" tab (`stories.html`). The learner is Vietnamese, around TOEIC 600–800 (CEFR B1+/B2), and
 wants to read widely beyond TOEIC and grow vocabulary that lasts.
 
@@ -17,17 +17,18 @@ wants to read widely beyond TOEIC and grow vocabulary that lasts.
 4. Run `python3 scripts/stories.py validate data/stories/json/DATE.json`. Fix every ERROR and run it again
    until it prints `OK`. Treat WARN lines as things to fix when reasonable.
 5. Run `python3 scripts/stories.py build` (it must exit 0).
-6. Re-read all 3 stories once as an editor: facts correct, answers correct, Vietnamese natural.
+6. Re-read the story once as an editor: facts correct, answers correct, Vietnamese natural.
 7. Commit only `data/stories/` with the message `Add daily stories DATE` and push to `main`.
    If the push is rejected because the remote moved, `git pull --rebase` and push again.
 
 ## What to write
 
-- **3 stories, 3 different fields.** Fields: Science, Technology, History, Psychology, Health, Environment,
-  Economics, Culture & Arts, Travel & Geography, Sports, Education, Space, Food, Biography, Society.
-  Prefer fields that did not appear in the last 7 days.
-- **Mix genres** across the day: Short story, News article, Explainer, Opinion, Biography (3 different genres).
-- **Levels:** stories 1–2 at **B2**, story 3 at **C1** (the "challenge" story).
+- **1 story per set** (sets are written on Monday, Wednesday and Friday; days before 2026-12-14 had 3–5).
+- **Field:** one of Science, Technology, History, Psychology, Health, Environment, Economics, Culture & Arts,
+  Travel & Geography, Sports, Education, Space, Food, Biography, Society. It **must not** be a field used in the
+  previous set, and should preferably not appear in the last 7 sets (see `context`).
+- **Genre:** Short story, News article, Explainer, Opinion or Biography. Rotate: avoid the genre of the previous set.
+- **Level:** **B2** on Monday and Wednesday, **C1** on Friday (the weekly "challenge" story).
 - **Length:** 350–550 words each, in 4–7 paragraphs. Engaging, specific, with a clear point; avoid
   generic textbook tone. Real facts must be accurate; fiction must be clearly a story (named characters,
   a plot). Do not invent fake statistics or quotes from real people.
@@ -123,6 +124,6 @@ generic English-only online dictionary, so be generous.
 }
 ```
 
-The validator enforces the structure (3 stories, ids `DATE-1`…`DATE-3`, levels B2, B2, C1, word counts, 8–12 vocab, every
+The validator enforces the structure (1 story, id `DATE-1`, level B2 on Mon/Wed and C1 on Fri, field different from the previous set, word counts, 8–12 vocab, every
 marked word has an entry and vice versa, no word reused from earlier days, 15–100 `extra` entries whose
 forms all appear in the text, 4 mcq, 4 fill).

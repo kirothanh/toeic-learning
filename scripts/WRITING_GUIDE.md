@@ -1,6 +1,6 @@
 # Daily writing models: generation guide
 
-This file is the full brief for the scheduled task that writes **3 model texts every day** for the
+This file is the full brief for the scheduled task that writes **1 model text** every Monday, Wednesday and Friday for the
 "🖊️ Viết mỗi ngày" tab (`daily-writing.html`). The learner is Vietnamese, around TOEIC 600–800 (CEFR B1+/B2).
 Their goal: learn **how sentences and paragraphs connect**: linking words, transition phrases and
 reference words, and which ones are used together. Then they write their own text below each model.
@@ -18,7 +18,7 @@ reference words, and which ones are used together. Then they write their own tex
 5. Run `python3 scripts/daily_writing.py validate data/dwriting/json/DATE.json`. Fix every ERROR and run it
    again until it prints `OK`. Fix WARN lines when reasonable.
 6. Run `python3 scripts/daily_writing.py build` (it must exit 0).
-7. Re-read the 3 texts as an editor: natural English, every marked phrase used correctly with correct
+7. Re-read the text as an editor: natural English, every marked phrase used correctly with correct
    punctuation, exactly one correct answer per question, natural Vietnamese.
 8. Commit only `data/dwriting/` with the message `Add daily writing DATE` and push to `main`
    (`git push origin HEAD:main`). If the push is rejected because main moved, `git pull --rebase origin main`
@@ -26,9 +26,9 @@ reference words, and which ones are used together. Then they write their own tex
 
 ## What to write
 
-- **3 pieces, 3 different `type`s and 3 different topics.** Types: Email, Opinion essay, Narrative,
-  Description, Review, Complaint letter, Blog post, Report, Advice letter, Comparison. Prefer types and
-  topics not used in the last 7 days. Topics should vary widely: work, study, travel, technology, health,
+- **1 piece per set** (days before 2026-12-14 had 3). Types: Email, Opinion essay, Narrative,
+  Description, Review, Complaint letter, Blog post, Report, Advice letter, Comparison. The type **must differ**
+  from the previous set's last piece; prefer types and topics not used in the last 7 sets. Topics should vary widely: work, study, travel, technology, health,
   environment, city life, family, money, hobbies, culture, food and so on.
 - **Level** B1 or B2 (mostly B2). **Length** 180–280 words, 3–7 paragraphs (an email may have a greeting
   and a sign-off as their own short paragraphs).
@@ -70,5 +70,5 @@ reference words, and which ones are used together. Then they write their own tex
   automatically when the learner's text contains it (case-insensitive; use "..." for split patterns, e.g.
   `The main reason ... is that`).
 
-The validator enforces the structure (3 pieces, ids `DATE-1`…`DATE-3`, word counts, every marked key has a
+The validator enforces the structure (1 piece, id `DATE-1`, type different from the previous set, word counts, every marked key has a
 linker entry and vice versa, 3+ new linkers, 4 choose + 2 combine, task fields).

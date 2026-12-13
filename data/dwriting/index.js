@@ -1,5 +1,21 @@
 window.DWRITING_INDEX=[
  {
+  "date": "2026-12-14",
+  "pieces": [
+   {
+    "id": "2026-12-14-1",
+    "title": "Phones in the Classroom: Ban or Guide?",
+    "type": "Opinion essay",
+    "typeVi": "Bài nêu quan điểm",
+    "topic": "Technology: smartphones in school",
+    "level": "B2",
+    "summaryVi": "Bài luận nêu quan điểm về việc cấm điện thoại trong lớp: nêu vấn đề, đưa lợi ích kèm ví dụ, thừa nhận rủi ro, nhấn mạnh điều quan trọng nhất rồi kết luận cân bằng.",
+    "words": 219,
+    "linkers": 9
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "pieces": [
    {

@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-14",
+ "pieces": [
+  {
+   "id": "2026-12-14-1",
+   "title": "Phones in the Classroom: Ban or Guide?",
+   "type": "Opinion essay",
+   "topic": "Technology: smartphones in school",
+   "level": "B2",
+   "summaryVi": "Bài luận nêu quan điểm về việc cấm điện thoại trong lớp: nêu vấn đề, đưa lợi ích kèm ví dụ, thừa nhận rủi ro, nhấn mạnh điều quan trọng nhất rồi kết luận cân bằng.",
+   "context": "Some schools ban smartphones completely. Others let students use them in class. Write an essay giving your opinion on whether schools should ban smartphones.",
+   "paragraphs": [
+    "Smartphones are now part of daily life, so many schools are debating whether students should be allowed to use them in class. [[There is no doubt that|there is no doubt that]] phones can be distracting, but I believe that a complete ban is not the best answer.",
+    "[[In the first place,|in the first place]] a phone is a powerful learning tool. Students can look up a word in a dictionary, record a teacher's explanation or practise a language with a free app. [[A case in point is|a case in point is]] my own English class, where we use our phones to take short vocabulary quizzes. [[This approach|this + noun]] keeps lessons active and gives students instant feedback.",
+    "[[Nonetheless,|nonetheless]] the risks are real. A student who checks social media during a lesson learns less, and [[this habit|this + noun]] can also disturb classmates. [[For this reason,|for this reason]] schools need clear rules about when phones may be used and when they must stay in a bag.",
+    "[[What matters most is that|what matters most is that]] young people learn self-control. A ban only hides the problem, whereas guided use teaches them to decide when a device helps and when it harms. [[This skill|this + noun]] will be useful long after they leave school.",
+    "[[On balance,|on balance]] I support a flexible policy: phones stay in bags unless the teacher asks students to use them. [[Such a rule|such]] protects concentration while still allowing technology to support learning."
+   ],
+   "structure": [
+    "Mở bài: giới thiệu vấn đề, rồi dùng 'There is no doubt that' để thừa nhận mặt trái trước khi nêu quan điểm riêng ('but I believe…').",
+    "Luận điểm 1 (lợi ích): 'In the first place' mở ý đầu tiên; 'A case in point is' đưa ví dụ cụ thể; 'This approach' (this + danh từ) tóm lại ví dụ vừa nêu để câu sau nối liền mạch.",
+    "Thừa nhận rủi ro: 'Nonetheless' quay sang ý tương phản; 'this habit' nhắc lại ý trước; 'For this reason' chuyển từ vấn đề sang giải pháp (nguyên nhân → kết quả).",
+    "Luận điểm chính: 'What matters most is that' nhấn mạnh điều quan trọng nhất; 'whereas' so sánh hai cách làm; 'This skill' gói lại ý của câu trước.",
+    "Kết bài: 'On balance' đưa ra kết luận sau khi cân nhắc hai phía; 'Such a rule' nhắc lại chính sách vừa đề xuất."
+   ],
+   "linkers": [
+    {
+     "key": "there is no doubt that",
+     "phrase": "There is no doubt that…",
+     "func": "emphasis",
+     "vi": "không còn nghi ngờ gì nữa, chắc chắn là…",
+     "usage": "Đứng đầu câu, theo sau là một mệnh đề đầy đủ (S + V). Thường dùng để thừa nhận một điều hiển nhiên trước khi đưa ý kiến riêng với 'but'. Không viết 'There is no doubt about that + mệnh đề'.",
+     "alternatives": ["Undoubtedly,", "It is certain that…", "Without a doubt,"]
+    },
+    {
+     "key": "in the first place",
+     "phrase": "In the first place,",
+     "func": "sequence",
+     "vi": "trước hết, ngay từ đầu",
+     "usage": "Đứng đầu câu, có dấu phẩy, dùng để mở ý đầu tiên trong một đoạn hoặc bài. Thường đi cùng 'In the second place' hoặc 'Besides' cho ý tiếp theo.",
+     "alternatives": ["To begin with,", "First of all,", "To start with,"]
+    },
+    {
+     "key": "a case in point is",
+     "phrase": "A case in point is…",
+     "func": "example",
+     "vi": "một ví dụ điển hình là…",
+     "usage": "Theo sau là danh từ hoặc cụm danh từ (không phải mệnh đề): 'A case in point is my English class'. Dùng sau một nhận định chung để đưa ví dụ cụ thể.",
+     "alternatives": ["A good example is…", "For instance,", "Take … for example."]
+    },
+    {
+     "key": "this + noun",
+     "phrase": "This / These + noun",
+     "func": "reference",
+     "vi": "this/these + danh từ (nhắc lại ý đã nói)",
+     "usage": "Dùng 'this/these' cùng một danh từ tóm tắt (approach, habit, skill) để gói ý câu trước vào một cụm. Danh từ phải khái quát đúng ý; 'this' số ít, 'these' số nhiều. Tránh dùng 'this' đứng một mình khi không rõ chỉ gì.",
+     "alternatives": ["Such + noun", "That + noun", "The latter"]
+    },
+    {
+     "key": "nonetheless",
+     "phrase": "Nonetheless,",
+     "func": "contrast",
+     "vi": "tuy nhiên, dù vậy",
+     "usage": "Đứng đầu câu (có dấu phẩy) hoặc sau dấu chấm phẩy, thể hiện ý trái với điều vừa nói dù điều đó đúng. Trang trọng hơn 'but'. Không dùng 'but' cùng lúc với 'nonetheless'.",
+     "alternatives": ["Nevertheless,", "Even so,", "However,"]
+    },
+    {
+     "key": "for this reason",
+     "phrase": "For this reason,",
+     "func": "cause",
+     "vi": "vì lý do này, do đó",
+     "usage": "Đứng đầu câu, có dấu phẩy; 'this reason' chỉ nguyên nhân ở câu trước, mệnh đề sau là kết quả hoặc hành động. Đừng nhầm với 'for the reason that' (= because).",
+     "alternatives": ["Therefore,", "That is why…", "As a result,"]
+    },
+    {
+     "key": "what matters most is that",
+     "phrase": "What matters most is that…",
+     "func": "emphasis",
+     "vi": "điều quan trọng nhất là…",
+     "usage": "Đứng đầu câu, dùng để nhấn mạnh ý then chốt; sau 'is that' là mệnh đề đầy đủ. Động từ 'matters' chia số ít với 'what'. Có thể đứng giữa câu sau 'but': 'but what matters most is that…'.",
+     "alternatives": ["The key point is that…", "Above all,", "What is most important is that…"]
+    },
+    {
+     "key": "on balance",
+     "phrase": "On balance,",
+     "func": "conclusion",
+     "vi": "xét cả hai mặt, nhìn chung",
+     "usage": "Đứng đầu đoạn kết, có dấu phẩy, dùng sau khi đã cân nhắc ưu và nhược điểm. Theo sau là quan điểm cuối cùng của bạn. Không dùng khi chưa trình bày hai phía.",
+     "alternatives": ["All things considered,", "Overall,", "All in all,"]
+    },
+    {
+     "key": "such",
+     "phrase": "Such a/an + noun",
+     "func": "reference",
+     "vi": "một… như vậy",
+     "usage": "Đứng trước danh từ để nhắc lại điều vừa nêu: 'Such a rule' = quy định như thế. Cấu trúc: such + a/an + danh từ đếm được số ít. Không nói 'such a rules'.",
+     "alternatives": ["This kind of…", "A rule like this", "That sort of…"]
+    }
+   ],
+   "choose": [
+    {
+     "q": "The museum was crowded and noisy. ____ we left after twenty minutes.",
+     "o": ["Nonetheless,", "For this reason,", "In the first place,", "A case in point is"],
+     "a": 1,
+     "e": "Việc rời đi là kết quả của việc đông và ồn → For this reason,. 'Nonetheless' diễn đạt sự tương phản nên không hợp."
+    },
+    {
+     "q": "Many cafés now offer extra services. ____ the Blue Door, which has charging points at every table.",
+     "o": ["A case in point is", "On balance,", "Nonetheless,", "For this reason,"],
+     "a": 0,
+     "e": "Cần đưa ví dụ cụ thể và theo sau là danh từ (the Blue Door) → A case in point is…"
+    },
+    {
+     "q": "The plan has some weaknesses. ____ I think it is the best option we have.",
+     "o": ["In the first place,", "On balance,", "There is no doubt that", "A case in point is"],
+     "a": 1,
+     "e": "Sau khi nêu điểm yếu, người viết cân nhắc và đưa kết luận chung → On balance,."
+    },
+    {
+     "q": "Salary is important, but ____ employees feel respected at work.",
+     "o": ["what matters most is that", "on balance,", "nonetheless,", "for this reason,"],
+     "a": 0,
+     "e": "Cần nhấn mạnh điều quan trọng nhất, theo sau là một mệnh đề (employees feel…) → what matters most is that."
+    }
+   ],
+   "combine": [
+    {
+     "a": "The test was difficult.",
+     "b": "Most students passed it.",
+     "use": "Nonetheless",
+     "answers": [
+      "The test was difficult. Nonetheless, most students passed it.",
+      "The test was difficult; nonetheless, most students passed it."
+     ],
+     "e": "'Nonetheless,' đứng đầu câu thứ hai (sau dấu chấm hoặc dấu chấm phẩy) và có dấu phẩy theo sau. Không dùng thêm 'but'."
+    },
+    {
+     "a": "Many things affect a team's success.",
+     "b": "Members trust one another.",
+     "use": "What matters most is that",
+     "answers": [
+      "Many things affect a team's success, but what matters most is that members trust one another.",
+      "Many things affect a team's success. What matters most is that members trust one another."
+     ],
+     "e": "'What matters most is that' + mệnh đề đầy đủ. Có thể đứng đầu câu mới hoặc sau 'but' với dấu phẩy."
+    }
+   ],
+   "task": {
+    "prompt": "Some people think universities should replace most lectures with online videos. Write an opinion essay saying whether you agree. Give reasons and at least one example, admit one risk, and end with a balanced conclusion.",
+    "promptVi": "Một số người cho rằng đại học nên thay phần lớn bài giảng bằng video trực tuyến. Viết bài luận nêu quan điểm của bạn: đưa lý do và ít nhất một ví dụ, thừa nhận một rủi ro và kết luận cân bằng.",
+    "words": [150, 230],
+    "targets": [
+      "There is no doubt that",
+      "In the first place,",
+      "A case in point is",
+      "Nonetheless,",
+      "For this reason,",
+      "What matters most is that",
+      "On balance,"
+    ]
+   }
+  }
+ ]
+}

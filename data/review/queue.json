@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:24:01.740Z",
+ "updated": "2026-12-13T16:10:33.387Z",
  "words": {
   "1:9": {
    "lapses": 1,
@@ -554,6 +554,136 @@
    "vi": "mức lương cạnh tranh",
    "def": "",
    "ex": "The company offers competitive salaries to attract skilled workers from other firms."
+  },
+  "co:break even": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1797178217794,
+   "t": 1797178217794,
+   "fresh": 1,
+   "w": "break even",
+   "pos": "collocation",
+   "vi": "hòa vốn",
+   "def": "",
+   "ex": "The new café does not expect to break even until the end of its second year of operation."
+  },
+  "co:raise funds": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1797178217794,
+   "t": 1797178217794,
+   "fresh": 1,
+   "w": "raise funds",
+   "pos": "collocation",
+   "vi": "gây quỹ",
+   "def": "",
+   "ex": "The community center is hosting a charity dinner to raise funds for the new children's library."
+  },
+  "co:wide range of": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1797178217794,
+   "t": 1797178217794,
+   "fresh": 1,
+   "w": "wide range of",
+   "pos": "collocation",
+   "vi": "nhiều loại, đa dạng",
+   "def": "",
+   "ex": "The hardware store carries a wide range of tools for both professional builders and home users."
+  },
+  "co:under construction": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1797178217794,
+   "t": 1797178217794,
+   "fresh": 1,
+   "w": "under construction",
+   "pos": "collocation",
+   "vi": "đang được xây dựng",
+   "def": "",
+   "ex": "The city's new bridge is currently under construction and is expected to open to traffic next spring."
+  },
+  "co:abide by": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1797178217794,
+   "t": 1797178217794,
+   "fresh": 1,
+   "w": "abide by",
+   "pos": "collocation",
+   "vi": "tuân thủ",
+   "def": "",
+   "ex": "All contractors working on the site must abide by the safety regulations set out in the handbook."
+  },
+  "co:sharp decline": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1797178217794,
+   "t": 1797178217794,
+   "fresh": 1,
+   "w": "sharp decline",
+   "pos": "collocation",
+   "vi": "sự sụt giảm mạnh",
+   "def": "",
+   "ex": "Sales of printed encyclopedias experienced a sharp decline after online reference sites became popular."
+  },
+  "co:make a profit": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1797178217794,
+   "t": 1797178217794,
+   "fresh": 1,
+   "w": "make a profit",
+   "pos": "collocation",
+   "vi": "có lãi",
+   "def": "",
+   "ex": "The company hopes to make a profit within two years of launching its mobile app."
+  },
+  "co:be familiar with": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1797178217794,
+   "t": 1797178217794,
+   "fresh": 1,
+   "w": "be familiar with",
+   "pos": "collocation",
+   "vi": "quen thuộc với",
+   "def": "",
+   "ex": "Applicants should be familiar with spreadsheet software and basic database tools."
+  },
+  "co:carry out": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1797178217794,
+   "t": 1797178217794,
+   "fresh": 1,
+   "w": "carry out",
+   "pos": "collocation",
+   "vi": "thực hiện",
+   "def": "",
+   "ex": "The maintenance crew will carry out the necessary repairs over the weekend so the lobby can reopen Monday."
+  },
+  "co:deeply grateful": {
+   "lapses": 0,
+   "hard": 0,
+   "good": 0,
+   "added": 1797178217794,
+   "t": 1797178217794,
+   "fresh": 1,
+   "w": "deeply grateful",
+   "pos": "collocation",
+   "vi": "vô cùng biết ơn",
+   "def": "",
+   "ex": "We are deeply grateful to all the volunteers who helped us during the flood relief effort."
   }
  },
  "gone": {

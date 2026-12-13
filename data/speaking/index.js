@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-14",
+  "dialogues": [
+   {
+    "id": "2026-12-14-1",
+    "title": "Haggling Over Office Chairs",
+    "field": "Negotiation",
+    "fieldVi": "Thương lượng",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Priya, quản lý mua hàng, thương lượng giá hai mươi chiếc ghế văn phòng với nhân viên bán đồ nội thất.",
+    "lines": 22,
+    "phrases": 8
+   },
+   {
+    "id": "2026-12-14-2",
+    "title": "What the Survey Told Us",
+    "field": "Meetings",
+    "fieldVi": "Họp hành",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Trưởng nhóm marketing và một chuyên viên phân tích xem lại kết quả khảo sát khách hàng.",
+    "lines": 14,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-14-3",
+    "title": "A Dripping Kitchen Tap",
+    "field": "Housing",
+    "fieldVi": "Nhà ở",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Một người thuê nhà gọi điện cho bà chủ nhà về vòi nước nhà bếp bị rỉ.",
+    "lines": 7,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-14-4",
+    "title": "Cancelling a Gym Membership",
+    "field": "Customer service",
+    "fieldVi": "Chăm sóc khách hàng",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Một hội viên đến quầy lễ tân phòng gym để hủy thẻ vì cô sắp chuyển nhà.",
+    "lines": 13,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-14-5",
+    "title": "Reporting a Lost Debit Card",
+    "field": "Banking & Money",
+    "fieldVi": "Ngân hàng – Tiền bạc",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Ken gọi điện đến ngân hàng sau khi làm mất ví.",
+    "lines": 8,
+    "phrases": 5
+   }
+  ]
+ },
+ {
   "date": "2026-12-13",
   "dialogues": [
    {

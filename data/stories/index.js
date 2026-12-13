@@ -1,5 +1,21 @@
 window.STORY_INDEX=[
  {
+  "date": "2026-12-14",
+  "stories": [
+   {
+    "id": "2026-12-14-1",
+    "title": "First, Learn to Wait",
+    "field": "Culture & Arts",
+    "fieldVi": "Văn hóa – Nghệ thuật",
+    "genre": "Short story",
+    "level": "B2",
+    "summaryVi": "Cô gái Lan học nghề làm đàn violin từ ông nội ở phố cổ Hà Nội và hiểu giá trị của sự kiên nhẫn.",
+    "words": 426,
+    "vocab": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "stories": [
    {

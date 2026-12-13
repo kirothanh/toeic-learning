@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-14",
+  "sections": [
+   {
+    "id": "2026-12-14-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-14-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Notice: Khách sạn Marlowe đóng cửa hồ bơi để bảo trì",
+     "E-mail: Công ty du lịch xác nhận chuyến đi của đoàn nhân viên"
+    ]
+   },
+   {
+    "id": "2026-12-14-3",
+    "part": 7,
+    "n": 12,
+    "titles": [
+     "Tin nhắn: Khách sạn hỏng phòng họp trước buổi hội thảo khách hàng",
+     "Bài báo: Thành phố Dunmore thử nghiệm xe buýt điện",
+     "Memo + biểu mẫu + e-mail: Khoản trợ cấp sức khỏe cho nhân viên"
+    ]
+   },
+   {
+    "id": "2026-12-14-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-13",
   "sections": [
    {

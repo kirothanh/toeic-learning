@@ -1,0 +1,944 @@
+{
+  "date": "2026-12-14",
+  "sections": [
+    {
+      "id": "2026-12-14-1",
+      "part": 5,
+      "questions": [
+        {
+          "q": "The new employee handbook provides ____ instructions for requesting time off.",
+          "o": [
+            "clearly",
+            "clarity",
+            "clear",
+            "clarify"
+          ],
+          "a": 2,
+          "topic": "wordform",
+          "e": "Trước danh từ instructions cần tính từ → clear. clearly là trạng từ, clarity là danh từ, clarify là động từ.",
+          "vi": "Sổ tay nhân viên mới đưa ra hướng dẫn rõ ràng về cách xin nghỉ phép."
+        },
+        {
+          "q": "Fifty ____ attended the workshop on time management last Saturday.",
+          "o": [
+            "participants",
+            "participate",
+            "participant",
+            "participation"
+          ],
+          "a": 0,
+          "topic": "wordform",
+          "e": "Sau số 50 cần danh từ đếm được số nhiều → participants. participant là số ít, participation không đếm được, participate là động từ.",
+          "vi": "Năm mươi người tham gia đã dự hội thảo về quản lý thời gian hôm thứ Bảy vừa rồi."
+        },
+        {
+          "q": "The supplier offered a ____ discount on orders of more than 500 units.",
+          "o": [
+            "spacious",
+            "dependable",
+            "eager",
+            "substantial"
+          ],
+          "a": 3,
+          "topic": "vocabulary",
+          "e": "substantial discount = khoản giảm giá đáng kể. spacious (rộng rãi), dependable (đáng tin cậy), eager (háo hức) không đi với discount.",
+          "vi": "Nhà cung cấp đưa ra mức giảm giá đáng kể cho các đơn hàng trên 500 sản phẩm."
+        },
+        {
+          "q": "Since 2015, Greenleaf Café ____ to five locations across the city.",
+          "o": [
+            "expands",
+            "has expanded",
+            "is expanding",
+            "will expand"
+          ],
+          "a": 1,
+          "topic": "verb",
+          "e": "Since + mốc thời gian trong quá khứ → hiện tại hoàn thành has expanded. Các thì còn lại không đi với since + năm.",
+          "vi": "Từ năm 2015, Greenleaf Café đã mở rộng lên năm chi nhánh trong thành phố."
+        },
+        {
+          "q": "The store will stay open ____ midnight every Friday during the holiday season.",
+          "o": [
+            "by",
+            "since",
+            "until",
+            "among"
+          ],
+          "a": 2,
+          "topic": "preposition",
+          "e": "until midnight = cho đến nửa đêm (hành động kéo dài). by = chậm nhất vào (không đi với stay open), since + mốc quá khứ, among + nhóm người/vật.",
+          "vi": "Cửa hàng sẽ mở cửa đến nửa đêm vào mỗi thứ Sáu trong mùa lễ."
+        },
+        {
+          "q": "The committee will ____ announce the winner of the design contest on Friday.",
+          "o": [
+            "official",
+            "officially",
+            "officials",
+            "officiate"
+          ],
+          "a": 1,
+          "topic": "wordform",
+          "e": "Giữa will và động từ announce cần trạng từ → officially. official là tính từ, officials là danh từ, officiate là động từ.",
+          "vi": "Ủy ban sẽ chính thức công bố người thắng cuộc thi thiết kế vào thứ Sáu."
+        },
+        {
+          "q": "The board plans to ____ a new regional manager for the Asia-Pacific office next month.",
+          "o": [
+            "appoint",
+            "appeal",
+            "appear",
+            "apply"
+          ],
+          "a": 0,
+          "topic": "vocabulary",
+          "e": "appoint someone = bổ nhiệm ai. appeal, appear, apply không nhận tân ngữ trực tiếp là người với nghĩa này.",
+          "vi": "Hội đồng quản trị dự định bổ nhiệm một giám đốc khu vực mới cho văn phòng châu Á–Thái Bình Dương vào tháng tới."
+        },
+        {
+          "q": "All supplier invoices ____ by the accounting department within five business days.",
+          "o": [
+            "process",
+            "processing",
+            "have processed",
+            "are processed"
+          ],
+          "a": 3,
+          "topic": "verb",
+          "e": "invoices là vật bị xử lý, có “by the accounting department” → bị động are processed. process và have processed là chủ động thiếu tân ngữ; processing thiếu trợ động từ.",
+          "vi": "Tất cả hóa đơn của nhà cung cấp được bộ phận kế toán xử lý trong vòng năm ngày làm việc."
+        },
+        {
+          "q": "Mr. Hwang's careful ____ of the project budget saved the company over $30,000.",
+          "o": [
+            "manage",
+            "manager",
+            "management",
+            "managed"
+          ],
+          "a": 2,
+          "topic": "wordform",
+          "e": "Sau tính từ careful và trước of cần danh từ chỉ hành động → management (việc quản lý). manager chỉ người nên sai nghĩa.",
+          "vi": "Việc quản lý cẩn thận ngân sách dự án của ông Hwang đã giúp công ty tiết kiệm hơn 30.000 đô la."
+        },
+        {
+          "q": "Passengers must ____ their boarding passes at the gate before boarding the aircraft.",
+          "o": [
+            "pretend",
+            "present",
+            "preserve",
+            "prevent"
+          ],
+          "a": 1,
+          "topic": "vocabulary",
+          "e": "present a boarding pass = xuất trình thẻ lên máy bay. pretend = giả vờ, preserve = bảo tồn, prevent = ngăn ngừa.",
+          "vi": "Hành khách phải xuất trình thẻ lên máy bay tại cổng trước khi lên tàu bay."
+        },
+        {
+          "q": "Please call the help desk ____ you have trouble logging in to the system.",
+          "o": [
+            "unless",
+            "nor",
+            "whereas",
+            "if"
+          ],
+          "a": 3,
+          "topic": "conjunction",
+          "e": "if = nếu (điều kiện). unless = trừ khi nên ngược nghĩa; nor và whereas không dùng để nêu điều kiện.",
+          "vi": "Vui lòng gọi bộ phận hỗ trợ nếu bạn gặp khó khăn khi đăng nhập vào hệ thống."
+        },
+        {
+          "q": "Ms. Kowalski is an ____ candidate for the senior accountant position.",
+          "o": [
+            "experienced",
+            "experience",
+            "experiencing",
+            "experiences"
+          ],
+          "a": 0,
+          "topic": "wordform",
+          "e": "Trước danh từ candidate cần tính từ; experienced = giàu kinh nghiệm. experience/experiences là danh từ, experiencing = đang trải qua nên sai nghĩa.",
+          "vi": "Cô Kowalski là ứng viên giàu kinh nghiệm cho vị trí kế toán cao cấp."
+        },
+        {
+          "q": "The two firms signed a ____ agreement to share research costs and new technology.",
+          "o": [
+            "vacant",
+            "hesitant",
+            "mutual",
+            "spacious"
+          ],
+          "a": 2,
+          "topic": "vocabulary",
+          "e": "mutual agreement = thỏa thuận chung, đôi bên cùng có. vacant (trống), hesitant (do dự), spacious (rộng rãi) không đi với agreement.",
+          "vi": "Hai công ty đã ký thỏa thuận chung để chia sẻ chi phí nghiên cứu và công nghệ mới."
+        },
+        {
+          "q": "The list of approved vendors ____ available on the company intranet.",
+          "o": [
+            "are",
+            "is",
+            "were",
+            "have been"
+          ],
+          "a": 1,
+          "topic": "verb",
+          "e": "Chủ ngữ chính là list (số ít), vendors chỉ nằm trong cụm of → is. are/were/have been dùng cho chủ ngữ số nhiều.",
+          "vi": "Danh sách nhà cung cấp được phê duyệt có trên mạng nội bộ của công ty."
+        },
+        {
+          "q": "Visitors must wear ____ safety equipment while touring the factory floor.",
+          "o": [
+            "appropriate",
+            "appropriately",
+            "appropriateness",
+            "appropriating"
+          ],
+          "a": 0,
+          "topic": "wordform",
+          "e": "Trước danh từ equipment cần tính từ → appropriate (phù hợp). appropriately là trạng từ, appropriateness là danh từ, appropriating = chiếm đoạt.",
+          "vi": "Khách tham quan phải mang thiết bị an toàn phù hợp khi đi xem khu vực sản xuất của nhà máy."
+        },
+        {
+          "q": "Ms. Lopez has been ____ for the accounts payable department since she joined the firm in 2019.",
+          "o": [
+            "eligible",
+            "available",
+            "familiar",
+            "responsible"
+          ],
+          "a": 3,
+          "topic": "vocabulary",
+          "e": "be responsible for = chịu trách nhiệm về. eligible (đủ điều kiện), available (sẵn có), familiar (đi với with) không hợp.",
+          "vi": "Cô Lopez đã phụ trách bộ phận công nợ phải trả kể từ khi vào công ty năm 2019."
+        },
+        {
+          "q": "Ms. Alvarez was transferred ____ the Singapore office after the company opened its new branch there.",
+          "o": [
+            "at",
+            "to",
+            "of",
+            "over"
+          ],
+          "a": 1,
+          "topic": "preposition",
+          "e": "be transferred to + nơi = được chuyển đến. at, of, over không đi với transferred theo nghĩa này.",
+          "vi": "Cô Alvarez được chuyển đến văn phòng Singapore sau khi công ty mở chi nhánh mới ở đó."
+        },
+        {
+          "q": "Our primary goal is to ensure complete customer ____ with every purchase.",
+          "o": [
+            "satisfy",
+            "satisfied",
+            "satisfaction",
+            "satisfactory"
+          ],
+          "a": 2,
+          "topic": "wordform",
+          "e": "customer satisfaction = sự hài lòng của khách hàng (danh từ ghép). satisfy là động từ, satisfied/satisfactory là tính từ.",
+          "vi": "Mục tiêu hàng đầu của chúng tôi là đảm bảo khách hàng hoàn toàn hài lòng với mỗi lần mua hàng."
+        },
+        {
+          "q": "The workshop will give participants a ____ understanding of digital marketing tools.",
+          "o": [
+            "thorough",
+            "tough",
+            "tight",
+            "thick"
+          ],
+          "a": 0,
+          "topic": "vocabulary",
+          "e": "thorough understanding = hiểu biết thấu đáo. tough, tight, thick không đi với understanding.",
+          "vi": "Hội thảo sẽ giúp người tham gia hiểu thấu đáo các công cụ tiếp thị số."
+        },
+        {
+          "q": "The department's budget was cut by twenty percent; ____, the manager had to postpone the training program.",
+          "o": [
+            "nevertheless",
+            "for example",
+            "otherwise",
+            "as a result"
+          ],
+          "a": 3,
+          "topic": "conjunction",
+          "e": "Ngân sách bị cắt là nguyên nhân dẫn đến việc hoãn đào tạo → as a result (do đó). nevertheless = tuy nhiên (đối lập), for example = ví dụ, otherwise = nếu không thì.",
+          "vi": "Ngân sách của phòng bị cắt giảm hai mươi phần trăm; do đó, quản lý phải hoãn chương trình đào tạo."
+        },
+        {
+          "q": "The renovation was completed ____ the approved budget, so no additional funds were requested.",
+          "o": [
+            "beyond",
+            "toward",
+            "within",
+            "except"
+          ],
+          "a": 2,
+          "topic": "preposition",
+          "e": "within the budget = trong phạm vi ngân sách, hợp với vế sau “no additional funds”. beyond = vượt quá (ngược nghĩa), toward và except sai nghĩa.",
+          "vi": "Việc cải tạo hoàn thành trong phạm vi ngân sách đã duyệt nên không cần xin thêm kinh phí."
+        },
+        {
+          "q": "The board decided to ____ the merger until the independent audit is completed.",
+          "o": [
+            "dismiss",
+            "delay",
+            "discard",
+            "deny"
+          ],
+          "a": 1,
+          "topic": "vocabulary",
+          "e": "delay + N = trì hoãn, hợp với until the audit is completed. dismiss (sa thải/bác bỏ), discard (vứt bỏ), deny (phủ nhận) không hợp nghĩa.",
+          "vi": "Hội đồng quyết định hoãn việc sáp nhập cho đến khi cuộc kiểm toán độc lập hoàn tất."
+        },
+        {
+          "q": "If the shipment ____ by Wednesday, we will have to cancel the order and request a refund.",
+          "o": [
+            "will not arrive",
+            "would not arrive",
+            "not arriving",
+            "does not arrive"
+          ],
+          "a": 3,
+          "topic": "verb",
+          "e": "Mệnh đề if (điều kiện loại 1) dùng hiện tại đơn, không dùng will/would → does not arrive. not arriving thiếu trợ động từ.",
+          "vi": "Nếu lô hàng không đến trước thứ Tư, chúng tôi sẽ phải hủy đơn và yêu cầu hoàn tiền."
+        },
+        {
+          "q": "Ms. Ito asked the interns to submit ____ time sheets to the payroll office by noon.",
+          "o": [
+            "their",
+            "them",
+            "they",
+            "theirs"
+          ],
+          "a": 0,
+          "topic": "pronoun",
+          "e": "Trước danh từ time sheets cần tính từ sở hữu → their. them là tân ngữ, they là chủ ngữ, theirs là đại từ sở hữu đứng một mình.",
+          "vi": "Cô Ito yêu cầu các thực tập sinh nộp bảng chấm công của họ cho phòng lương trước buổi trưa."
+        },
+        {
+          "q": "The consultant ____ proposal was selected will begin work on the project next Monday.",
+          "o": [
+            "who",
+            "whose",
+            "whom",
+            "which"
+          ],
+          "a": 1,
+          "topic": "relative",
+          "e": "whose + danh từ (proposal) = của người đó. who/whom thay cho người và không đứng trước danh từ này; which thay cho vật.",
+          "vi": "Nhà tư vấn có đề xuất được chọn sẽ bắt đầu làm việc cho dự án vào thứ Hai tuần tới."
+        },
+        {
+          "q": "____ demand for electric bikes has risen significantly, the factory has not increased its output.",
+          "o": [
+            "Because",
+            "Unless",
+            "Although",
+            "So that"
+          ],
+          "a": 2,
+          "topic": "conjunction",
+          "e": "Hai vế đối lập (nhu cầu tăng nhưng chưa tăng sản lượng) → Although. Because (vì), Unless (trừ khi), So that (để) đều phi logic.",
+          "vi": "Mặc dù nhu cầu xe đạp điện tăng đáng kể, nhà máy vẫn chưa tăng sản lượng."
+        },
+        {
+          "q": "The ____ of the new accounting software has been delayed until the end of next month.",
+          "o": [
+            "installation",
+            "install",
+            "installed",
+            "installs"
+          ],
+          "a": 0,
+          "topic": "wordform",
+          "e": "Sau The cần danh từ làm chủ ngữ → installation (việc cài đặt). install/installs là động từ, installed là phân từ.",
+          "vi": "Việc cài đặt phần mềm kế toán mới đã bị hoãn đến cuối tháng sau."
+        },
+        {
+          "q": "Mr. Reyes has maintained a ____ record of on-time deliveries for the past five years.",
+          "o": [
+            "persistent",
+            "insistent",
+            "resistant",
+            "consistent"
+          ],
+          "a": 3,
+          "topic": "vocabulary",
+          "e": "a consistent record = thành tích ổn định, nhất quán. persistent (dai dẳng), insistent (khăng khăng), resistant (kháng cự) không đi với record.",
+          "vi": "Ông Reyes duy trì thành tích giao hàng đúng hạn ổn định trong suốt năm năm qua."
+        },
+        {
+          "q": "Among the three candidates, Mr. Diaz has the ____ experience in international sales.",
+          "o": [
+            "more",
+            "much",
+            "most",
+            "very"
+          ],
+          "a": 2,
+          "topic": "comparison",
+          "e": "Trong nhóm ba người → so sánh nhất: the most. more dùng khi so sánh hai đối tượng; much/very không đứng sau the.",
+          "vi": "Trong ba ứng viên, ông Diaz có nhiều kinh nghiệm bán hàng quốc tế nhất."
+        },
+        {
+          "q": "Employees are encouraged ____ their vacation requests at least two weeks before the holiday season.",
+          "o": [
+            "submitting",
+            "to submit",
+            "submit",
+            "submitted"
+          ],
+          "a": 1,
+          "topic": "verbform",
+          "e": "be encouraged + to V. submitting, submit, submitted không theo sau encouraged trong cấu trúc này.",
+          "vi": "Nhân viên được khuyến khích nộp đơn xin nghỉ phép ít nhất hai tuần trước mùa lễ."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-2",
+      "part": 6,
+      "passages": [
+        {
+          "title": "Notice: Khách sạn Marlowe đóng cửa hồ bơi để bảo trì",
+          "label": "Notice",
+          "paragraphs": [
+            "NOTICE TO ALL GUESTS\nHotel Marlowe, Front Desk",
+            "Beginning Monday, March 3, the rooftop swimming pool will be closed for maintenance. During this time, workers will [1] the pool deck and install a new heating system. The work is scheduled to be finished by Friday, March 14.",
+            "[2], the pool will remain closed until it passes a safety inspection, so reopening may be delayed by several days. We will post the exact reopening date at the front desk and on our Web site.",
+            "Guests who would like to swim during their stay are welcome to use the Parkview Aquatic Center, located two blocks from the hotel. [3] Please show your room key at the entrance.",
+            "We appreciate your [4] while this work is under way."
+          ],
+          "questions": [
+            {
+              "o": [
+                "repair",
+                "repaired",
+                "repairing",
+                "repairs"
+              ],
+              "a": 0,
+              "kind": "grammar",
+              "topic": "verb",
+              "e": "Sau trợ động từ will cần động từ nguyên mẫu → repair. repaired, repairing và repairs không đứng sau will."
+            },
+            {
+              "o": [
+                "Therefore",
+                "However",
+                "For example",
+                "Similarly"
+              ],
+              "a": 1,
+              "kind": "vocabulary",
+              "topic": "conjunction",
+              "e": "Câu trước nói công việc dự kiến xong, câu sau nói hồ bơi vẫn đóng cho đến khi qua kiểm tra an toàn → quan hệ đối lập: However. Therefore (vì vậy), For example (ví dụ), Similarly (tương tự) không hợp logic."
+            },
+            {
+              "o": [
+                "The hotel's restaurant will close at 10 P.M. on weekdays.",
+                "Several guests have asked about the new heating system.",
+                "Admission there is free of charge for all Hotel Marlowe guests.",
+                "Pool towels may be returned to the front desk."
+              ],
+              "a": 2,
+              "kind": "sentence",
+              "e": "Câu trước giới thiệu Parkview Aquatic Center; câu sau yêu cầu xuất trình thẻ phòng ở lối vào, nên câu cần điền nói về việc vào cửa miễn phí cho khách (there = tại trung tâm đó). Các câu khác lạc đề hoặc không nối với “room key at the entrance”."
+            },
+            {
+              "o": [
+                "patient",
+                "patiently",
+                "patients",
+                "patience"
+              ],
+              "a": 3,
+              "kind": "word",
+              "topic": "wordform",
+              "e": "Sau tính từ sở hữu your cần danh từ; “appreciate your patience” = cảm ơn sự kiên nhẫn của quý khách. patient là tính từ/bệnh nhân, patiently là trạng từ, patients (bệnh nhân) sai nghĩa."
+            }
+          ]
+        },
+        {
+          "title": "E-mail: Công ty du lịch xác nhận chuyến đi của đoàn nhân viên",
+          "label": "E-mail",
+          "paragraphs": [
+            "To: Karen Whitfield\nFrom: Omar Haddad, Coastline Tours\nDate: September 12\nSubject: Your team trip to Lisbon",
+            "Dear Ms. Whitfield,",
+            "Thank you for choosing Coastline Tours. Your deposit of $2,400 [1] on September 10, and your reservation for the October 18 trip is now secured. The itinerary is attached to this message. It lists all flights, hotels, and guided tours.",
+            "Because the group size is [2] to thirty-two travelers, we cannot add more participants after October 1. [3] We must have this information by October 1 so that the airline tickets can be issued.",
+            "If you have any questions about the itinerary, please let me know. I look forward to [4] from you soon.",
+            "Sincerely,\nOmar Haddad\nCoastline Tours"
+          ],
+          "questions": [
+            {
+              "o": [
+                "received",
+                "is receiving",
+                "was received",
+                "will receive"
+              ],
+              "a": 2,
+              "kind": "grammar",
+              "topic": "verb",
+              "e": "Có mốc quá khứ “on September 10” và tiền đặt cọc là vật được nhận → bị động quá khứ was received. received thiếu trợ động từ; is receiving/will receive sai thì."
+            },
+            {
+              "o": [
+                "limit",
+                "limited",
+                "limiting",
+                "limitation"
+              ],
+              "a": 1,
+              "kind": "word",
+              "topic": "wordform",
+              "e": "Sau is cần tính từ/quá khứ phân từ; be limited to = bị giới hạn ở. limit là động từ/danh từ, limiting mang nghĩa chủ động, limitation là danh từ."
+            },
+            {
+              "o": [
+                "Please also send me the full names of all travelers exactly as they appear on their passports.",
+                "Lisbon is known for its historic trams and seafood restaurants.",
+                "Some travelers may prefer a vegetarian meal on the flight.",
+                "Our office will be closed on September 30 for a public holiday."
+              ],
+              "a": 0,
+              "kind": "sentence",
+              "e": "Câu sau nói “this information” cần có ngay trước nó một thông tin được yêu cầu (tên đầy đủ để xuất vé). Các câu khác không có thông tin nào mà “this information” có thể chỉ tới để phát hành vé máy bay."
+            },
+            {
+              "o": [
+                "hear",
+                "heard",
+                "hears",
+                "hearing"
+              ],
+              "a": 3,
+              "kind": "grammar",
+              "topic": "verbform",
+              "e": "look forward to + V-ing (to là giới từ) → hearing from you. hear, heard, hears không theo sau giới từ to."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-3",
+      "part": 7,
+      "passages": [
+        {
+          "title": "Tin nhắn: Khách sạn hỏng phòng họp trước buổi hội thảo khách hàng",
+          "type": "single",
+          "texts": [
+            {
+              "label": "Text-message chain",
+              "paragraphs": [
+                "Priya Nair (10:02 A.M.)\nTom, the Greenfield Hotel just called. A pipe burst last night, and the Oak Room is unusable for Thursday's client seminar.",
+                "Tom Becker (10:04 A.M.)\nThat's a problem. We have sixty registered guests. Did they offer another room?",
+                "Priya Nair (10:06 A.M.)\nThe Birch Room, but it holds only forty-five. Their sister property, the Lakeview Inn, has a ballroom for eighty. It's about ten minutes farther from the station, though.",
+                "Tom Becker (10:09 A.M.)\nLet's go with the Lakeview. I can arrange a shuttle from the station if the budget allows.",
+                "Priya Nair (10:11 A.M.)\nThe hotel will cover the room fee since the problem was theirs. I'll ask about the shuttle too. Can you notify the guests about the new location?",
+                "Tom Becker (10:13 A.M.)\nConsider it done. I'll send an e-mail this afternoon.",
+                "Priya Nair (10:14 A.M.)\nThanks. I'll confirm the Lakeview booking before noon."
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why does Ms. Nair contact Mr. Becker?",
+              "o": [
+                "To tell him that the planned venue cannot be used",
+                "To ask him to cancel a client seminar",
+                "To request a refund from a hotel",
+                "To invite him to tour a new ballroom"
+              ],
+              "a": 0,
+              "e": "Tin đầu tiên: ống nước vỡ nên Oak Room không dùng được cho buổi hội thảo. Hội thảo không bị hủy, chưa nói đến hoàn tiền và việc tham quan phòng khiêu vũ không phải mục đích."
+            },
+            {
+              "q": "What is suggested about the Birch Room?",
+              "o": [
+                "It is farther from the station than the Lakeview Inn",
+                "It is too small for the expected number of guests",
+                "It will be repaired by Thursday",
+                "It costs more than the Oak Room"
+              ],
+              "a": 1,
+              "e": "Birch Room chứa tối đa 45 người trong khi có 60 khách đăng ký → quá nhỏ. Khoảng cách xa hơn là của Lakeview, không có thông tin về sửa chữa hay giá."
+            },
+            {
+              "q": "At 10:13 A.M., what does Mr. Becker most likely mean when he writes, “Consider it done”?",
+              "o": [
+                "He has already booked the shuttle.",
+                "He thinks the hotel will pay the room fee.",
+                "He will inform the guests about the new location.",
+                "He has confirmed the Lakeview booking."
+              ],
+              "a": 2,
+              "e": "Ngay trước đó bà Nair nhờ ông thông báo cho khách về địa điểm mới; ông đáp “Consider it done” (tôi sẽ lo) và nói sẽ gửi e-mail chiều nay."
+            }
+          ]
+        },
+        {
+          "title": "Bài báo: Thành phố Dunmore thử nghiệm xe buýt điện",
+          "type": "single",
+          "texts": [
+            {
+              "label": "Article",
+              "paragraphs": [
+                "DUNMORE (June 4) — The Dunmore Transit Authority announced Tuesday that it will begin a six-month trial of five electric buses on Route 12, which connects the city center with the Eastgate Industrial Park. [1] If the trial is successful, the authority plans to replace its entire fleet of forty diesel buses within eight years.",
+                "Each bus can travel 280 kilometers on a single charge and recovers 80 percent of its battery in under two hours. [2] Charging stations are being installed at the Eastgate depot, and the work is expected to be completed by the end of this month.",
+                "Transit director Helen Okafor said the trial will focus on reliability and operating costs. “Electric buses are quieter and produce no exhaust,” she said, “but we must be sure they can handle our hills and cold winters before we commit to such a large purchase.” [3] The authority will collect data on energy use, repair needs, and passenger satisfaction. [4]",
+                "Fares on Route 12 will remain unchanged during the trial. Riders are invited to share their opinions through a short survey on the authority's Web site or on the buses themselves."
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is the purpose of the article?",
+              "o": [
+                "To report on a trial of a new kind of vehicle",
+                "To announce an increase in bus fares",
+                "To advertise a charging station",
+                "To describe a plan to close Route 12"
+              ],
+              "a": 0,
+              "e": "Đoạn 1: cơ quan giao thông sẽ thử nghiệm sáu tháng năm xe buýt điện trên tuyến 12. Các đáp án khác không được nhắc đến."
+            },
+            {
+              "q": "What is NOT stated about the trial?",
+              "o": [
+                "It will last six months.",
+                "It will involve five buses.",
+                "Repair needs will be studied.",
+                "Fares on Route 12 will be raised."
+              ],
+              "a": 3,
+              "e": "Đoạn 4: giá vé sẽ giữ nguyên trong thời gian thử nghiệm → câu “giá vé tăng” là sai. Sáu tháng, năm xe và dữ liệu về nhu cầu sửa chữa đều được nêu."
+            },
+            {
+              "q": "The word “handle” in paragraph 3 is closest in meaning to",
+              "o": [
+                "touch",
+                "manage",
+                "carry",
+                "repair"
+              ],
+              "a": 1,
+              "e": "“can handle our hills and cold winters” = có thể vận hành tốt trong điều kiện đồi dốc và mùa đông lạnh → manage (đối phó được). touch (chạm), carry (mang), repair (sửa) không hợp nghĩa."
+            },
+            {
+              "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n“The findings will be reported to the city council in January.”",
+              "o": [
+                "[1]",
+                "[2]",
+                "[3]",
+                "[4]"
+              ],
+              "a": 3,
+              "e": "Câu cần điền nói về “findings” (kết quả), nên phải đứng sau câu nói về việc thu thập dữ liệu → vị trí [4]. Các vị trí khác đứng trước khi dữ liệu được nhắc đến."
+            }
+          ]
+        },
+        {
+          "title": "Memo + biểu mẫu + e-mail: Khoản trợ cấp sức khỏe cho nhân viên",
+          "type": "triple",
+          "texts": [
+            {
+              "label": "Memo",
+              "paragraphs": [
+                "To: All employees\nFrom: Rosa Delgado, Human Resources\nDate: April 2\nSubject: Wellness stipend",
+                "Starting this month, Harlan Print Solutions will offer every full-time employee a wellness stipend of up to $300 per year. The stipend may be used for gym memberships, fitness classes, or sports equipment. It cannot be used for nutrition products or personal-care services.",
+                "To receive payment, employees must complete a Wellness Claim Form and attach a receipt showing the date and amount. Claims must be submitted within 30 days of the purchase date. Approved claims will be added to the next paycheck."
+              ]
+            },
+            {
+              "label": "Form",
+              "paragraphs": [
+                "WELLNESS CLAIM FORM\nEmployee: Jamal Whitaker\nDepartment: Shipping\nDate submitted: May 20",
+                "Purchases\n1. April 12 – Riverside Fitness, six-month gym membership – $180\n2. May 3 – TrailPro Sports, running shoes – $95\n3. May 9 – GreenLeaf Nutrition, protein powder – $60",
+                "Total claimed: $335\nReceipts attached: Yes (all three purchases)\nEmployee signature: J. Whitaker"
+              ]
+            },
+            {
+              "label": "E-mail",
+              "paragraphs": [
+                "To: Jamal Whitaker\nFrom: Rosa Delgado\nDate: May 22\nSubject: Your wellness claim",
+                "Dear Mr. Whitaker,",
+                "Thank you for your claim. Unfortunately, only one of the three items can be approved. The gym membership was purchased more than 30 days before you submitted the form, and nutrition products are not covered by the stipend. The running shoes have been approved and will appear in your next paycheck. Please contact me if you have any questions.",
+                "Rosa Delgado\nHuman Resources"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is the purpose of the memo?",
+              "o": [
+                "To introduce a new employee benefit",
+                "To announce a change in paycheck dates",
+                "To ask employees to join a gym",
+                "To explain how to buy sports equipment"
+              ],
+              "a": 0,
+              "e": "Memo thông báo công ty bắt đầu trợ cấp sức khỏe tối đa 300 đô la mỗi năm và cách nhận → giới thiệu một phúc lợi mới."
+            },
+            {
+              "q": "What is NOT mentioned as a requirement for a claim?",
+              "o": [
+                "Approval from a supervisor",
+                "A completed claim form",
+                "A receipt showing the date and amount",
+                "Submission within 30 days of purchase"
+              ],
+              "a": 0,
+              "e": "Memo yêu cầu điền Wellness Claim Form, đính kèm biên lai có ngày và số tiền, và nộp trong 30 ngày. Không nhắc đến sự đồng ý của cấp trên."
+            },
+            {
+              "q": "Why was Mr. Whitaker's gym membership claim not approved?",
+              "o": [
+                "The receipt was not attached.",
+                "It was submitted too long after the purchase.",
+                "The amount was over the yearly limit.",
+                "Gym memberships are not covered."
+              ],
+              "a": 1,
+              "e": "Biểu mẫu: mua ngày April 12, nộp ngày May 20 (hơn 30 ngày); memo quy định nộp trong 30 ngày; e-mail xác nhận. Biên lai có đính kèm và gym membership nằm trong danh mục hợp lệ."
+            },
+            {
+              "q": "How much money will Mr. Whitaker receive in his next paycheck for the claim?",
+              "o": [
+                "$60",
+                "$180",
+                "$95",
+                "$275"
+              ],
+              "a": 2,
+              "e": "E-mail: chỉ giày chạy bộ được duyệt; biểu mẫu cho biết giày giá $95. $180 là phòng gym (bị từ chối), $60 là bột protein (không được chi trả)."
+            },
+            {
+              "q": "The word “covered” in the e-mail is closest in meaning to",
+              "o": [
+                "hidden",
+                "protected",
+                "reported",
+                "included"
+              ],
+              "a": 3,
+              "e": "“nutrition products are not covered by the stipend” = không nằm trong phạm vi trợ cấp → included. hidden (giấu), protected (bảo vệ), reported (báo cáo) không đúng nghĩa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-4",
+      "part": "C",
+      "questions": [
+        {
+          "q": "The design team worked overtime to ____ the deadline for the client's presentation.",
+          "o": [
+            "touch",
+            "meet",
+            "join",
+            "hold"
+          ],
+          "a": 1,
+          "colloc": "meet the deadline",
+          "cvi": "kịp thời hạn",
+          "e": "meet the deadline = hoàn thành đúng hạn; touch, join, hold không đi với deadline.",
+          "vi": "Nhóm thiết kế làm thêm giờ để kịp thời hạn cho buổi thuyết trình của khách hàng."
+        },
+        {
+          "q": "The internship gave students ____ experience in managing real client accounts.",
+          "o": [
+            "hand-made",
+            "handy",
+            "handed",
+            "hands-on"
+          ],
+          "a": 3,
+          "colloc": "hands-on experience",
+          "cvi": "kinh nghiệm thực hành",
+          "e": "hands-on experience = kinh nghiệm thực hành trực tiếp; hand-made (làm thủ công), handy (tiện dụng), handed không đi với experience.",
+          "vi": "Kỳ thực tập giúp sinh viên có kinh nghiệm thực hành trong việc quản lý tài khoản khách hàng thật."
+        },
+        {
+          "q": "The manager will ____ monitor sales figures throughout the first month of the campaign.",
+          "o": [
+            "closely",
+            "nearly",
+            "shortly",
+            "hardly"
+          ],
+          "a": 0,
+          "colloc": "closely monitor",
+          "cvi": "theo dõi sát sao",
+          "e": "closely monitor = theo dõi sát sao; nearly (gần như), shortly (sắp tới), hardly (hầu như không) không đi với monitor.",
+          "vi": "Người quản lý sẽ theo dõi sát doanh số trong suốt tháng đầu của chiến dịch."
+        },
+        {
+          "q": "____ addition to its head office, the firm operates three regional branches.",
+          "o": [
+            "On",
+            "At",
+            "In",
+            "By"
+          ],
+          "a": 2,
+          "colloc": "in addition to",
+          "cvi": "ngoài ... ra",
+          "e": "in addition to = ngoài ra; các giới từ on, at, by không tạo thành cụm này.",
+          "vi": "Ngoài trụ sở chính, công ty còn điều hành ba chi nhánh khu vực."
+        },
+        {
+          "q": "The trade association is dedicated ____ promoting local manufacturers across the region.",
+          "o": [
+            "in",
+            "to",
+            "by",
+            "as"
+          ],
+          "a": 1,
+          "colloc": "be dedicated to",
+          "cvi": "tận tâm với, chuyên về",
+          "e": "be dedicated to + V-ing = tận tâm, chuyên về; in, by, as không đi với dedicated.",
+          "vi": "Hiệp hội thương mại chuyên về việc quảng bá các nhà sản xuất địa phương trong khu vực."
+        },
+        {
+          "q": "Please reply ____ your earliest convenience so that we can finalize the arrangements.",
+          "o": [
+            "by",
+            "in",
+            "on",
+            "at"
+          ],
+          "a": 3,
+          "colloc": "at your earliest convenience",
+          "cvi": "vào lúc thuận tiện sớm nhất của bạn",
+          "e": "at your earliest convenience = vào lúc thuận tiện sớm nhất; by, in, on không tạo cụm cố định này.",
+          "vi": "Vui lòng phản hồi vào lúc thuận tiện sớm nhất để chúng tôi hoàn tất các sắp xếp."
+        },
+        {
+          "q": "The sales team ____ an ambitious target of 15 percent growth for the next quarter.",
+          "o": [
+            "set",
+            "held",
+            "took",
+            "stood"
+          ],
+          "a": 0,
+          "colloc": "set a target",
+          "cvi": "đặt mục tiêu",
+          "e": "set a target = đặt mục tiêu; held, took, stood không đi với target.",
+          "vi": "Đội bán hàng đặt ra mục tiêu đầy tham vọng là tăng trưởng 15 phần trăm cho quý tới."
+        },
+        {
+          "q": "Please pay the ____ balance on your account by the end of the month to avoid a late fee.",
+          "o": [
+            "excellent",
+            "superior",
+            "outstanding",
+            "prominent"
+          ],
+          "a": 2,
+          "colloc": "outstanding balance",
+          "cvi": "số dư còn nợ",
+          "e": "outstanding balance = số dư còn nợ chưa thanh toán; excellent, superior, prominent không đi với balance.",
+          "vi": "Vui lòng thanh toán số dư còn nợ trong tài khoản trước cuối tháng để tránh phí trả chậm."
+        },
+        {
+          "q": "Customers who cancel within 24 hours of the appointment will ____ a penalty fee.",
+          "o": [
+            "gain",
+            "incur",
+            "earn",
+            "achieve"
+          ],
+          "a": 1,
+          "colloc": "incur a fee",
+          "cvi": "phải chịu phí",
+          "e": "incur a fee/cost = phải chịu khoản phí; gain, earn, achieve mang nghĩa đạt được nên không hợp với penalty fee.",
+          "vi": "Khách hàng hủy trong vòng 24 giờ trước cuộc hẹn sẽ phải chịu phí phạt."
+        },
+        {
+          "q": "The board will ____ a meeting on Thursday to discuss next year's budget.",
+          "o": [
+            "hold",
+            "make",
+            "do",
+            "put"
+          ],
+          "a": 0,
+          "colloc": "hold a meeting",
+          "cvi": "tổ chức cuộc họp",
+          "e": "hold a meeting = tổ chức/triệu tập cuộc họp; make, do, put không đi với meeting.",
+          "vi": "Hội đồng quản trị sẽ họp vào thứ Năm để thảo luận ngân sách năm tới."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "stipend",
+      "pos": "noun",
+      "vi": "khoản trợ cấp",
+      "ex": "Starting this month, Harlan Print Solutions will offer every full-time employee a wellness stipend of up to $300 per year."
+    },
+    {
+      "word": "itinerary",
+      "pos": "noun",
+      "vi": "lịch trình chuyến đi",
+      "ex": "The itinerary is attached to this message."
+    },
+    {
+      "word": "under way",
+      "pos": "adj",
+      "vi": "đang diễn ra",
+      "ex": "We appreciate your patience while this work is under way."
+    },
+    {
+      "word": "notify",
+      "pos": "verb",
+      "vi": "thông báo",
+      "ex": "Can you notify the guests about the new location?"
+    },
+    {
+      "word": "booking",
+      "pos": "noun",
+      "vi": "việc đặt chỗ",
+      "ex": "I'll confirm the Lakeview booking before noon."
+    },
+    {
+      "word": "unusable",
+      "pos": "adj",
+      "vi": "không dùng được",
+      "ex": "A pipe burst last night, and the Oak Room is unusable for Thursday's client seminar."
+    },
+    {
+      "word": "on a single charge",
+      "pos": "phrase",
+      "vi": "chỉ với một lần sạc",
+      "ex": "Each bus can travel 280 kilometers on a single charge and recovers 80 percent of its battery in under two hours."
+    },
+    {
+      "word": "operating costs",
+      "pos": "noun",
+      "vi": "chi phí vận hành",
+      "ex": "Transit director Helen Okafor said the trial will focus on reliability and operating costs."
+    },
+    {
+      "word": "reliability",
+      "pos": "noun",
+      "vi": "độ tin cậy",
+      "ex": "Transit director Helen Okafor said the trial will focus on reliability and operating costs."
+    },
+    {
+      "word": "claim form",
+      "pos": "noun",
+      "vi": "mẫu yêu cầu thanh toán",
+      "ex": "To receive payment, employees must complete a Wellness Claim Form and attach a receipt showing the date and amount."
+    }
+  ]
+}

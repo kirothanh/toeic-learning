@@ -1,5 +1,42 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-14",
+  "stories": [
+   {
+    "id": "2026-12-14-1",
+    "title": "Corner Table, Across from the Hospital",
+    "genre": "Short story",
+    "n": 24,
+    "keys": [
+     "pr:recruitment",
+     "pr:workforce",
+     "2:10",
+     "co:be familiar with",
+     "2:17",
+     "1:8",
+     "1:9",
+     "1:12",
+     "pr:reimbursement",
+     "pr:direct deposit",
+     "co:wide range of",
+     "co:sharp decline",
+     "sp:how about",
+     "pr:shuttle",
+     "sp:what can i get for you",
+     "sp:go on then",
+     "sp:keep the change",
+     "co:carry out",
+     "co:raise funds",
+     "co:abide by",
+     "co:deeply grateful",
+     "co:under construction",
+     "co:break even",
+     "co:make a profit"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-13",
   "stories": [
    {

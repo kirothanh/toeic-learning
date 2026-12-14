@@ -1,5 +1,32 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-15",
+  "stories": [
+   {
+    "id": "2026-12-15-1",
+    "title": "The Job Fair Booth",
+    "genre": "Short story",
+    "n": 14,
+    "keys": [
+     "2:17",
+     "pr:workforce",
+     "pr:recruitment",
+     "pr:shuttle",
+     "1:12",
+     "1:8",
+     "1:9",
+     "sp:how about",
+     "sp:go on then",
+     "2:10",
+     "pr:direct deposit",
+     "pr:reimbursement",
+     "sp:what can i get for you",
+     "sp:keep the change"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "stories": [
    {

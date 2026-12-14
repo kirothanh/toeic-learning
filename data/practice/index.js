@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-15",
+  "sections": [
+   {
+    "id": "2026-12-15-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-15-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Announcement: Chương trình cố vấn cho nhân viên mới",
+     "Instructions: Hướng dẫn đặt phòng họp trực tuyến"
+    ]
+   },
+   {
+    "id": "2026-12-15-3",
+    "part": 7,
+    "n": 12,
+    "titles": [
+     "Chat nhóm: Đặt đồ ăn cho tiệc nghỉ hưu",
+     "Bài báo: Thư viện Riverbend mở không gian sáng tạo miễn phí",
+     "Thông báo + e-mail: Nâng cấp thang máy tòa Crestview"
+    ]
+   },
+   {
+    "id": "2026-12-15-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "sections": [
    {

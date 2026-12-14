@@ -1,0 +1,1165 @@
+{
+ "date": "2026-12-15",
+ "dialogues": [
+  {
+   "id": "2026-12-15-1",
+   "title": "Looking for a Phone Case",
+   "field": "Shopping",
+   "length": "short",
+   "level": "B1",
+   "setting": "Hung is shopping for a tough case for his new phone in an electronics store.",
+   "settingVi": "Hùng đang tìm một chiếc ốp lưng chắc chắn cho điện thoại mới ở cửa hàng điện máy.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Mia",
+     "role": "shop assistant",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Hung",
+     "role": "customer",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hi there! Are you finding everything okay?",
+     "vi": "Chào anh! Anh tìm được món cần chưa ạ?"
+    },
+    {
+     "s": "B",
+     "t": "Yes, thanks. [[I'm after|i'm after]] a case for this phone. It's the latest Galaxy.",
+     "vi": "Vâng, cảm ơn. Tôi đang tìm một chiếc ốp cho điện thoại này. Đây là mẫu Galaxy mới nhất."
+    },
+    {
+     "s": "A",
+     "t": "Those are on the back wall. [[Do you have anything in mind|do you have anything in mind]]?",
+     "vi": "Mấy loại đó ở bức tường phía sau. Anh có ý định chọn loại nào chưa?"
+    },
+    {
+     "s": "B",
+     "t": "[[It's got to be|it's got to be]] strong. I drop my phone all the time.",
+     "vi": "Nó phải thật chắc. Tôi làm rơi điện thoại suốt."
+    },
+    {
+     "s": "A",
+     "t": "Then try this one. [[It comes with|it comes with]] a free screen protector too.",
+     "vi": "Vậy anh thử cái này. Nó còn kèm miếng dán màn hình miễn phí nữa."
+    },
+    {
+     "s": "B",
+     "t": "Nice. How much is it?",
+     "vi": "Hay đấy. Giá bao nhiêu vậy?"
+    },
+    {
+     "s": "A",
+     "t": "Twenty-five dollars.",
+     "vi": "25 đô ạ."
+    },
+    {
+     "s": "B",
+     "t": "[[That's a good deal|that's a good deal]]. [[I'll go with|i'll go with]] the black one.",
+     "vi": "Giá hời đấy. Tôi lấy cái màu đen."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "i'm after",
+     "phrase": "I'm after + danh từ",
+     "vi": "Tôi đang tìm…",
+     "use": "Nói với nhân viên bán hàng bạn đang tìm món gì (hơi thân mật, hay dùng ở Anh).",
+     "register": "informal",
+     "alternatives": [
+      "I'm looking for…",
+      "I need…"
+     ]
+    },
+    {
+     "key": "do you have anything in mind",
+     "phrase": "Do you have anything in mind?",
+     "vi": "Anh/chị có ý định chọn gì chưa?",
+     "use": "Nhân viên hỏi khách muốn loại thế nào để gợi ý đúng.",
+     "register": "neutral",
+     "alternatives": [
+      "Is there something specific you want?"
+     ]
+    },
+    {
+     "key": "it's got to be",
+     "phrase": "It's got to be + tính từ",
+     "vi": "Nó phải là…",
+     "use": "Nói yêu cầu bắt buộc của mình (got to = have to, thân mật).",
+     "register": "informal",
+     "alternatives": [
+      "It has to be…",
+      "It needs to be…"
+     ]
+    },
+    {
+     "key": "it comes with",
+     "phrase": "It comes with + danh từ",
+     "vi": "Nó đi kèm…",
+     "use": "Nói sản phẩm hoặc gói dịch vụ có kèm thêm món gì.",
+     "register": "neutral",
+     "alternatives": [
+      "It includes…"
+     ]
+    },
+    {
+     "key": "that's a good deal",
+     "phrase": "That's a good deal.",
+     "vi": "Giá hời đấy.",
+     "use": "Khen mức giá hoặc ưu đãi tốt, thường trước khi quyết định mua.",
+     "register": "neutral",
+     "alternatives": [
+      "That's a bargain.",
+      "That's good value."
+     ]
+    },
+    {
+     "key": "i'll go with",
+     "phrase": "I'll go with + lựa chọn",
+     "vi": "Tôi chọn…",
+     "use": "Chốt lựa chọn sau khi cân nhắc giữa vài món.",
+     "register": "neutral",
+     "alternatives": [
+      "I'll take…",
+      "I'll have…"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You are in a shop and want to tell the assistant what you are looking for. You say:",
+     "o": [
+      "I'm after for running shoes.",
+      "I'm after a pair of running shoes.",
+      "I after a pair of running shoes.",
+      "I'm afters running shoes."
+     ],
+     "a": 1,
+     "e": "'I'm after + danh từ' = tôi đang tìm cái gì. Các câu còn lại sai ngữ pháp."
+    },
+    {
+     "q": "A friend asks if the hotel room has breakfast. The booking page lists breakfast as an extra at no cost. You say:",
+     "o": [
+      "It comes from breakfast.",
+      "It is coming breakfast.",
+      "It comes to breakfast.",
+      "It comes with breakfast."
+     ],
+     "a": 3,
+     "e": "'It comes with…' = đi kèm. Dùng 'with' chứ không phải 'from/to'."
+    },
+    {
+     "q": "The shop assistant shows you a laptop at half price. You think the price is great. You say:",
+     "o": [
+      "That's a good deal!",
+      "That's a good dealing!",
+      "That good deal is!",
+      "It's a deal good."
+     ],
+     "a": 0,
+     "e": "'That's a good deal.' = giá tốt, đáng mua."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Customer: ____ be waterproof, because I cycle in the rain.",
+     "phrase": "it's got to be",
+     "a": [
+      "It's got to",
+      "It has got to",
+      "It has to"
+     ],
+     "e": "'It's got to be' = nó phải là (yêu cầu bắt buộc)."
+    },
+    {
+     "s": "Customer: I can't decide, but I think I'll ____ the blue one.",
+     "phrase": "i'll go with",
+     "a": [
+      "go with"
+     ],
+     "e": "'I'll go with…' = tôi chọn…"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-2",
+   "title": "A Twisted Ankle",
+   "field": "Health",
+   "length": "short",
+   "level": "B1",
+   "setting": "Carlos phones a clinic to book an appointment after hurting his ankle.",
+   "settingVi": "Carlos gọi điện đến phòng khám để đặt lịch sau khi bị đau mắt cá chân.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Priya",
+     "role": "receptionist",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Carlos",
+     "role": "patient",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Riverside Clinic, how can I help?",
+     "vi": "Phòng khám Riverside xin nghe ạ."
+    },
+    {
+     "s": "B",
+     "t": "Hi, I [[twisted my ankle|twisted my ankle]] playing football yesterday, and it's still swollen.",
+     "vi": "Chào chị, hôm qua tôi bị trẹo mắt cá chân khi đá bóng và giờ vẫn còn sưng."
+    },
+    {
+     "s": "A",
+     "t": "Oh no. [[Does it hurt when you|does it hurt when you]] walk on it?",
+     "vi": "Ôi, khổ quá. Anh đi lại có đau không?"
+    },
+    {
+     "s": "B",
+     "t": "Yes, a bit, especially on the stairs.",
+     "vi": "Có, hơi đau, nhất là khi lên cầu thang."
+    },
+    {
+     "s": "A",
+     "t": "I can [[fit you in|fit you in]] at four o'clock today. [[Is that okay with you|is that okay with you]]?",
+     "vi": "Tôi có thể xếp cho anh lúc 4 giờ chiều nay. Giờ đó có ổn với anh không?"
+    },
+    {
+     "s": "B",
+     "t": "That's perfect. [[Should I bring anything|should i bring anything]]?",
+     "vi": "Rất tốt. Tôi có cần mang theo gì không?"
+    },
+    {
+     "s": "A",
+     "t": "Just your insurance card. And [[try not to|try not to]] put weight on it until then.",
+     "vi": "Chỉ cần thẻ bảo hiểm thôi. Và đến lúc đó anh cố đừng dồn sức vào chân đó nhé."
+    },
+    {
+     "s": "B",
+     "t": "Will do. Thanks a lot.",
+     "vi": "Vâng, tôi sẽ làm thế. Cảm ơn chị nhiều."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "twisted my ankle",
+     "phrase": "I twisted my + bộ phận",
+     "vi": "Tôi bị trẹo…",
+     "use": "Nói về chấn thương nhẹ ở mắt cá, cổ tay, đầu gối (twist = bị trẹo).",
+     "register": "neutral",
+     "alternatives": [
+      "I sprained my ankle"
+     ]
+    },
+    {
+     "key": "does it hurt when you",
+     "phrase": "Does it hurt when you + V?",
+     "vi": "Bạn có đau khi… không?",
+     "use": "Bác sĩ hoặc nhân viên y tế hỏi để hiểu triệu chứng.",
+     "register": "neutral",
+     "alternatives": [
+      "Is it painful when you…?"
+     ]
+    },
+    {
+     "key": "fit you in",
+     "phrase": "I can fit you in at + giờ",
+     "vi": "Tôi có thể xếp anh/chị vào lúc…",
+     "use": "Sắp thêm một lịch hẹn vào lịch đã kín.",
+     "register": "neutral",
+     "alternatives": [
+      "squeeze you in"
+     ]
+    },
+    {
+     "key": "is that okay with you",
+     "phrase": "Is that okay with you?",
+     "vi": "Anh/chị thấy vậy có ổn không?",
+     "use": "Hỏi xem người kia đồng ý với sắp xếp của bạn không.",
+     "register": "neutral",
+     "alternatives": [
+      "Does that work for you?",
+      "Is that all right?"
+     ]
+    },
+    {
+     "key": "should i bring anything",
+     "phrase": "Should I bring anything?",
+     "vi": "Tôi có cần mang gì không?",
+     "use": "Hỏi trước khi đến cuộc hẹn, buổi họp hay bữa tiệc.",
+     "register": "neutral",
+     "alternatives": [
+      "Do I need to bring anything?"
+     ]
+    },
+    {
+     "key": "try not to",
+     "phrase": "Try not to + V",
+     "vi": "Cố đừng…",
+     "use": "Lời khuyên nhẹ nhàng, lịch sự khi dặn ai đó tránh làm gì.",
+     "register": "neutral",
+     "alternatives": [
+      "Avoid + V-ing",
+      "Make sure you don't…"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You fell off your bike and hurt your wrist a little. At the clinic you say:",
+     "o": [
+      "I twist my wrist yesterday.",
+      "I twisting my wrist yesterday.",
+      "I twisted my wrist yesterday.",
+      "My wrist is twisted by me yesterday."
+     ],
+     "a": 2,
+     "e": "Chuyện đã xảy ra hôm qua nên dùng quá khứ 'I twisted my wrist'."
+    },
+    {
+     "q": "A doctor wants to know what makes your knee pain worse. The doctor asks:",
+     "o": [
+      "Does it hurt when you climb stairs?",
+      "Does it hurts when you climb stairs?",
+      "Do it hurt when you climbing stairs?",
+      "It hurt when you climb stairs?"
+     ],
+     "a": 0,
+     "e": "Sau 'Does it' động từ giữ nguyên: 'Does it hurt when you climb…?'"
+    },
+    {
+     "q": "A colleague invites you to a barbecue. You want to know if you should take food or drinks. You say:",
+     "o": [
+      "Should I bringing anything?",
+      "Do I should bring anything?",
+      "I should to bring anything?",
+      "Should I bring anything?"
+     ],
+     "a": 3,
+     "e": "'Should I bring anything?' tự nhiên, lịch sự. Sau should dùng động từ nguyên mẫu."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Doctor: ____ lift anything heavy for a week. – Patient: Okay, I won't.",
+     "phrase": "try not to",
+     "a": [
+      "try not to"
+     ],
+     "e": "'Try not to + V' = cố đừng làm gì."
+    },
+    {
+     "s": "Receptionist: Dr Lee is fully booked, but I can ____ you in at five.",
+     "phrase": "fit you in",
+     "a": [
+      "fit"
+     ],
+     "e": "'fit you in' = xếp thêm cho bạn vào lịch."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-3",
+   "title": "Ken's First Day",
+   "field": "Workplace",
+   "length": "medium",
+   "level": "B1",
+   "setting": "Sara, a team leader, welcomes Ken on his first morning at a marketing agency.",
+   "settingVi": "Sara, trưởng nhóm, chào đón Ken vào buổi sáng đầu tiên ở một công ty marketing.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Sara",
+     "role": "team leader",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Ken",
+     "role": "new employee",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Morning, Ken! Welcome aboard. [[Let me show you around|let me show you around]].",
+     "vi": "Chào buổi sáng Ken! Chào mừng cậu gia nhập. Để mình dẫn cậu đi một vòng nhé."
+    },
+    {
+     "s": "B",
+     "t": "Thanks, Sara. I'm a bit nervous, to be honest.",
+     "vi": "Cảm ơn chị Sara. Nói thật là em hơi hồi hộp."
+    },
+    {
+     "s": "A",
+     "t": "Don't worry, everyone is on day one. This is the open-plan area, and the kitchen's through there. [[By the way|by the way]], lunch is usually around one.",
+     "vi": "Đừng lo, ngày đầu ai cũng vậy. Đây là khu làm việc chung, còn bếp ở đằng kia. À mà bữa trưa thường là khoảng một giờ."
+    },
+    {
+     "s": "B",
+     "t": "Good to know. [[Who should I talk to about|who should i talk to about]] getting my laptop set up?",
+     "vi": "Em biết rồi ạ. Em nên hỏi ai về việc cài đặt laptop?"
+    },
+    {
+     "s": "A",
+     "t": "That's Dev in IT. [[I'll introduce you to|i'll introduce you to]] him after the team meeting.",
+     "vi": "Là Dev bên IT. Chị sẽ giới thiệu em với cậu ấy sau cuộc họp nhóm."
+    },
+    {
+     "s": "B",
+     "t": "Great. [[Is there anything I should prepare|is there anything i should prepare]] for the meeting?",
+     "vi": "Tuyệt. Em có cần chuẩn bị gì cho cuộc họp không?"
+    },
+    {
+     "s": "A",
+     "t": "Not really. [[It's pretty straightforward|it's pretty straightforward]]: we go round the table and everyone gives a quick update.",
+     "vi": "Không cần lắm. Khá đơn giản thôi: cả nhóm ngồi quanh bàn và mỗi người cập nhật ngắn gọn."
+    },
+    {
+     "s": "B",
+     "t": "Should I say something too?",
+     "vi": "Em có phải nói gì không ạ?"
+    },
+    {
+     "s": "A",
+     "t": "Just a short intro about yourself. Two minutes is plenty.",
+     "vi": "Chỉ cần giới thiệu ngắn về bản thân thôi. Hai phút là đủ."
+    },
+    {
+     "s": "B",
+     "t": "Got it. [[I'll make a note of|i'll make a note of]] that.",
+     "vi": "Em hiểu rồi. Em sẽ ghi lại điều đó."
+    },
+    {
+     "s": "A",
+     "t": "Oh, and [[don't hesitate to ask|don't hesitate to ask]] if anything isn't clear. Nobody expects you to know everything in week one.",
+     "vi": "À, và đừng ngại hỏi nếu có gì chưa rõ. Không ai mong cậu biết hết mọi thứ ngay tuần đầu."
+    },
+    {
+     "s": "B",
+     "t": "That's good to hear. I was worried about that.",
+     "vi": "Nghe vậy em yên tâm rồi. Em vốn đang lo chuyện đó."
+    },
+    {
+     "s": "A",
+     "t": "Honestly, you'll [[get into the swing of things|get into the swing of things]] by Friday.",
+     "vi": "Thật ra đến thứ Sáu là cậu sẽ quen nhịp công việc thôi."
+    },
+    {
+     "s": "B",
+     "t": "I hope so! Thanks for making me feel so welcome.",
+     "vi": "Em hy vọng vậy! Cảm ơn chị đã khiến em thấy được chào đón như vậy."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "let me show you around",
+     "phrase": "Let me show you around.",
+     "vi": "Để tôi dẫn bạn đi tham quan một vòng.",
+     "use": "Dùng khi dẫn người mới đi xem văn phòng, nhà hoặc thành phố.",
+     "register": "neutral",
+     "alternatives": [
+      "Let me give you a tour."
+     ]
+    },
+    {
+     "key": "by the way",
+     "phrase": "By the way, …",
+     "vi": "À mà này,…",
+     "use": "Chen thêm một thông tin liên quan hoặc đổi chủ đề nhẹ nhàng.",
+     "register": "neutral",
+     "alternatives": [
+      "Incidentally,…",
+      "Oh, and…"
+     ]
+    },
+    {
+     "key": "who should i talk to about",
+     "phrase": "Who should I talk to about + N?",
+     "vi": "Tôi nên hỏi ai về…?",
+     "use": "Hỏi người phụ trách một việc ở nơi làm việc hoặc cơ quan.",
+     "register": "neutral",
+     "alternatives": [
+      "Who is in charge of…?",
+      "Who handles…?"
+     ]
+    },
+    {
+     "key": "i'll introduce you to",
+     "phrase": "I'll introduce you to + người",
+     "vi": "Tôi sẽ giới thiệu bạn với…",
+     "use": "Hứa kết nối ai đó với người khác.",
+     "register": "neutral",
+     "alternatives": [
+      "Let me introduce you to…"
+     ]
+    },
+    {
+     "key": "is there anything i should prepare",
+     "phrase": "Is there anything I should prepare?",
+     "vi": "Tôi có cần chuẩn bị gì không?",
+     "use": "Hỏi trước một cuộc họp, buổi phỏng vấn hoặc sự kiện.",
+     "register": "neutral",
+     "alternatives": [
+      "Do I need to prepare anything?"
+     ]
+    },
+    {
+     "key": "it's pretty straightforward",
+     "phrase": "It's pretty straightforward.",
+     "vi": "Việc này khá đơn giản.",
+     "use": "Trấn an rằng quy trình dễ, không rắc rối.",
+     "register": "neutral",
+     "alternatives": [
+      "It's quite simple.",
+      "It's easy enough."
+     ]
+    },
+    {
+     "key": "i'll make a note of",
+     "phrase": "I'll make a note of that.",
+     "vi": "Tôi sẽ ghi lại điều đó.",
+     "use": "Báo rằng bạn sẽ ghi nhớ thông tin quan trọng.",
+     "register": "neutral",
+     "alternatives": [
+      "I'll write that down."
+     ]
+    },
+    {
+     "key": "don't hesitate to ask",
+     "phrase": "Don't hesitate to ask if…",
+     "vi": "Đừng ngại hỏi nếu…",
+     "use": "Mời người khác hỏi thoải mái khi cần giúp đỡ (hơi trang trọng).",
+     "register": "formal",
+     "alternatives": [
+      "Feel free to ask",
+      "Just ask"
+     ]
+    },
+    {
+     "key": "get into the swing of things",
+     "phrase": "get into the swing of things",
+     "vi": "quen nhịp, vào guồng",
+     "use": "Nói về việc dần quen với công việc hoặc nhịp sống mới.",
+     "register": "informal",
+     "alternatives": [
+      "settle in",
+      "find your rhythm"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "A new neighbour has just moved in and you want to be helpful. You say:",
+     "o": [
+      "Let me showing you around the neighbourhood.",
+      "I let show you around the neighbourhood.",
+      "Let me show to you around the neighbourhood.",
+      "Let me show you around the neighbourhood."
+     ],
+     "a": 3,
+     "e": "'Let me + V nguyên mẫu': 'Let me show you around.'"
+    },
+    {
+     "q": "You don't know who handles travel expenses in your company. You ask a colleague:",
+     "o": [
+      "Who should I talking to about travel expenses?",
+      "Who should I talk to about travel expenses?",
+      "Who I should talk to about travel expenses?",
+      "Who should talk I to about travel expenses?"
+     ],
+     "a": 1,
+     "e": "Câu hỏi: 'Who should I talk to about…?' đúng trật tự từ."
+    },
+    {
+     "q": "You want to tell a new teammate that filling in the timesheet is easy. You say:",
+     "o": [
+      "It's pretty straightly once you try it.",
+      "It pretty straightforward once you try it.",
+      "It's pretty straightforward once you try it.",
+      "It's pretty straightforwards once you try it."
+     ],
+     "a": 2,
+     "e": "'straightforward' là tính từ: 'It's pretty straightforward.'"
+    }
+   ],
+   "fill": [
+    {
+     "s": "Colleague: Is the form difficult? – You: No, ____ straightforward.",
+     "phrase": "it's pretty straightforward",
+     "a": [
+      "it's pretty",
+      "it is pretty"
+     ],
+     "e": "'It's pretty straightforward' = khá đơn giản."
+    },
+    {
+     "s": "Manager: If you need anything, don't ____ to ask.",
+     "phrase": "don't hesitate to ask",
+     "a": [
+      "hesitate"
+     ],
+     "e": "'Don't hesitate to ask' = đừng ngại hỏi."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-4",
+   "title": "Renting a Car for the Weekend",
+   "field": "Travel",
+   "length": "medium",
+   "level": "B2",
+   "setting": "James rents a small car at the airport before driving to the coast.",
+   "settingVi": "James thuê một chiếc xe nhỏ ở sân bay trước khi lái xe ra vùng ven biển.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Olga",
+     "role": "rental agent",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "James",
+     "role": "customer",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Good morning. [[Do you have a booking|do you have a booking]]?",
+     "vi": "Chào buổi sáng. Anh có đặt trước không ạ?"
+    },
+    {
+     "s": "B",
+     "t": "Not yet. [[I'd like to rent|i'd like to rent]] a car for four days, starting today.",
+     "vi": "Chưa ạ. Tôi muốn thuê một chiếc xe trong bốn ngày, bắt đầu từ hôm nay."
+    },
+    {
+     "s": "A",
+     "t": "No problem. What size [[are you looking for|are you looking for]]?",
+     "vi": "Không vấn đề gì. Anh muốn tìm loại xe cỡ nào?"
+    },
+    {
+     "s": "B",
+     "t": "Something compact. It's just me and one suitcase.",
+     "vi": "Loại nhỏ gọn thôi. Chỉ có tôi và một chiếc vali."
+    },
+    {
+     "s": "A",
+     "t": "We have a small hatchback at sixty dollars a day.",
+     "vi": "Chúng tôi có một chiếc hatchback nhỏ, 60 đô một ngày."
+    },
+    {
+     "s": "B",
+     "t": "Is insurance [[included in the price|included in the price]]?",
+     "vi": "Bảo hiểm đã tính trong giá chưa?"
+    },
+    {
+     "s": "A",
+     "t": "Basic cover is. For [[full coverage|full coverage]], it's another fifteen dollars a day.",
+     "vi": "Bảo hiểm cơ bản thì có. Còn bảo hiểm toàn diện thì thêm 15 đô một ngày."
+    },
+    {
+     "s": "B",
+     "t": "I think basic is fine. Do I need to [[bring it back with a full tank|bring it back with a full tank]]?",
+     "vi": "Tôi nghĩ cơ bản là đủ. Tôi có phải trả xe với bình xăng đầy không?"
+    },
+    {
+     "s": "A",
+     "t": "Yes. Otherwise we'll charge you for the fuel, and it costs more than at the pump.",
+     "vi": "Có ạ. Nếu không chúng tôi sẽ tính phí xăng cho anh, và giá đó cao hơn ở trạm xăng."
+    },
+    {
+     "s": "B",
+     "t": "Understood. Is there [[a mileage limit|a mileage limit]]? I'm driving up to the coast.",
+     "vi": "Tôi hiểu rồi. Có giới hạn số km không? Tôi sẽ lái ra bờ biển."
+    },
+    {
+     "s": "A",
+     "t": "No, it's unlimited. Could I see your driving licence, please?",
+     "vi": "Không, không giới hạn. Anh cho tôi xem bằng lái được không?"
+    },
+    {
+     "s": "B",
+     "t": "Of course. It's from Australia. Is that okay?",
+     "vi": "Dĩ nhiên. Bằng của Úc. Vậy có được không?"
+    },
+    {
+     "s": "A",
+     "t": "That's fine. Please [[read through the terms|read through the terms]], then sign at the bottom.",
+     "vi": "Được ạ. Anh vui lòng đọc kỹ các điều khoản rồi ký ở cuối trang."
+    },
+    {
+     "s": "B",
+     "t": "Done. Where do I pick up the car?",
+     "vi": "Xong rồi. Tôi lấy xe ở đâu?"
+    },
+    {
+     "s": "A",
+     "t": "Level two of the car park. Here's your key. [[Drive safely|drive safely]]!",
+     "vi": "Tầng hai của bãi đỗ xe. Chìa khóa của anh đây. Lái xe cẩn thận nhé!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "do you have a booking",
+     "phrase": "Do you have a booking?",
+     "vi": "Anh/chị có đặt trước không?",
+     "use": "Nhân viên khách sạn, nhà hàng, hãng xe hỏi khách đã đặt chỗ chưa.",
+     "register": "neutral",
+     "alternatives": [
+      "Do you have a reservation?"
+     ]
+    },
+    {
+     "key": "i'd like to rent",
+     "phrase": "I'd like to rent + N",
+     "vi": "Tôi muốn thuê…",
+     "use": "Nói lịch sự khi thuê xe, phòng, thiết bị.",
+     "register": "neutral",
+     "alternatives": [
+      "I'm looking to rent…",
+      "Could I rent…?"
+     ]
+    },
+    {
+     "key": "are you looking for",
+     "phrase": "What … are you looking for?",
+     "vi": "Anh/chị đang tìm… nào?",
+     "use": "Nhân viên hỏi khách muốn loại, cỡ hoặc giá nào.",
+     "register": "neutral",
+     "alternatives": [
+      "What do you need?"
+     ]
+    },
+    {
+     "key": "included in the price",
+     "phrase": "Is + N + included in the price?",
+     "vi": "… đã bao gồm trong giá chưa?",
+     "use": "Hỏi xem khoản nào đã tính sẵn hay phải trả thêm.",
+     "register": "neutral",
+     "alternatives": [
+      "Is … covered?",
+      "Does the price include…?"
+     ]
+    },
+    {
+     "key": "full coverage",
+     "phrase": "full coverage",
+     "vi": "bảo hiểm toàn diện",
+     "use": "Từ hay gặp khi thuê xe hoặc mua bảo hiểm.",
+     "register": "neutral",
+     "alternatives": [
+      "comprehensive insurance"
+     ]
+    },
+    {
+     "key": "bring it back with a full tank",
+     "phrase": "bring it back with a full tank",
+     "vi": "trả xe với bình xăng đầy",
+     "use": "Điều kiện phổ biến khi thuê xe (full-to-full).",
+     "register": "neutral",
+     "alternatives": [
+      "return it with a full tank"
+     ]
+    },
+    {
+     "key": "a mileage limit",
+     "phrase": "Is there a mileage limit?",
+     "vi": "Có giới hạn số km không?",
+     "use": "Hỏi khi thuê xe dài ngày hoặc đi đường dài.",
+     "register": "neutral",
+     "alternatives": [
+      "Is the mileage unlimited?"
+     ]
+    },
+    {
+     "key": "read through the terms",
+     "phrase": "read through the terms",
+     "vi": "đọc kỹ các điều khoản",
+     "use": "Lời nhắc quen thuộc trước khi ký hợp đồng.",
+     "register": "formal",
+     "alternatives": [
+      "go over the terms",
+      "read the small print"
+     ]
+    },
+    {
+     "key": "drive safely",
+     "phrase": "Drive safely!",
+     "vi": "Lái xe cẩn thận nhé!",
+     "use": "Lời chúc khi ai đó chuẩn bị lái xe đi.",
+     "register": "neutral",
+     "alternatives": [
+      "Have a safe drive.",
+      "Take care on the road."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You work at a hotel desk and a guest walks up. You want to ask if they reserved a room. You say:",
+     "o": [
+      "Do you have a booking?",
+      "Are you have a booking?",
+      "Have you a bookings?",
+      "Do you has booking?"
+     ],
+     "a": 0,
+     "e": "'Do you have a booking?' = anh có đặt trước không? Chọn đáp án đúng ngữ pháp, tự nhiên."
+    },
+    {
+     "q": "You want to check whether a rental price already covers insurance. You ask:",
+     "o": [
+      "Is insurance include in the price?",
+      "Does insurance included in the price?",
+      "Is insurance included in the price?",
+      "Insurance is including in the price?"
+     ],
+     "a": 2,
+     "e": "'Is + N + included in the price?' dùng bị động đúng cấu trúc."
+    },
+    {
+     "q": "Your friend is setting off on a long drive. You say:",
+     "o": [
+      "Drive safe-ing!",
+      "Drive safely!",
+      "Driving safely you!",
+      "Drive safely to!"
+     ],
+     "a": 1,
+     "e": "'Drive safely!' = chúc lái xe an toàn."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Agent: Please ____ the terms before you sign. – Customer: Of course.",
+     "phrase": "read through the terms",
+     "a": [
+      "read through"
+     ],
+     "e": "'read through the terms' = đọc kỹ các điều khoản."
+    },
+    {
+     "s": "Customer: Is there ____ mileage limit on this car? – Agent: No, it's unlimited.",
+     "phrase": "a mileage limit",
+     "a": [
+      "a"
+     ],
+     "e": "'a mileage limit' = giới hạn số km."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-5",
+   "title": "A Housewarming Party",
+   "field": "Socialising",
+   "length": "long",
+   "level": "B2",
+   "setting": "Nam visits his old friend Hana's new flat for a housewarming party.",
+   "settingVi": "Nam đến căn hộ mới của người bạn cũ Hana dự tiệc tân gia.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Hana",
+     "role": "host",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Nam",
+     "role": "guest",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Nam! [[I'm glad you could make it|i'm glad you could make it]]!",
+     "vi": "Nam! Mình mừng là cậu đến được!"
+    },
+    {
+     "s": "B",
+     "t": "Hana, hi! [[It's been ages|it's been ages]]. Congratulations on the new place! These are for you.",
+     "vi": "Hana, chào cậu! Lâu lắm rồi mới gặp. Chúc mừng nhà mới nhé! Hoa này tặng cậu."
+    },
+    {
+     "s": "A",
+     "t": "Flowers! [[You shouldn't have|you shouldn't have]]. They're beautiful.",
+     "vi": "Hoa à! Cậu không cần phải thế đâu. Đẹp quá."
+    },
+    {
+     "s": "B",
+     "t": "It's nothing. Wow, [[I love what you've done with the place|i love what you've done with the place]]. The last time I saw this flat, it had brown carpet everywhere.",
+     "vi": "Có gì đâu. Trời, mình thích cách cậu bày trí chỗ này ghê. Lần trước mình thấy căn này thì thảm nâu khắp nơi."
+    },
+    {
+     "s": "A",
+     "t": "Ha, I know. We pulled it all up ourselves, and my arms still hurt. Come in, come in. [[Can I get you a drink|can i get you a drink]]?",
+     "vi": "Ha, mình biết. Tụi mình tự gỡ hết, tay mình vẫn còn đau đây. Vào đi, vào đi. Cậu uống gì không?"
+    },
+    {
+     "s": "B",
+     "t": "Just water for now, thanks. I'm driving.",
+     "vi": "Cho mình nước lọc thôi. Mình còn lái xe."
+    },
+    {
+     "s": "A",
+     "t": "Sure. Still or sparkling?",
+     "vi": "Được. Nước thường hay nước có ga?"
+    },
+    {
+     "s": "B",
+     "t": "Sparkling, please. So, [[how's everything going|how's everything going]] at work? Last I heard, you were changing jobs.",
+     "vi": "Có ga nhé. Mà công việc dạo này sao rồi? Lần trước mình nghe cậu định đổi việc."
+    },
+    {
+     "s": "A",
+     "t": "I did! I started at a design studio in September. Honestly, [[can't complain|can't complain]]. The team's lovely.",
+     "vi": "Mình đổi rồi! Mình bắt đầu ở một studio thiết kế từ tháng Chín. Nói thật là không có gì để phàn nàn. Mọi người rất dễ thương."
+    },
+    {
+     "s": "B",
+     "t": "That's great to hear.",
+     "vi": "Nghe vậy mừng quá."
+    },
+    {
+     "s": "A",
+     "t": "What about you? Are you still at the bank?",
+     "vi": "Còn cậu thì sao? Vẫn làm ở ngân hàng à?"
+    },
+    {
+     "s": "B",
+     "t": "Still there. Busy, but fine.",
+     "vi": "Vẫn ở đó. Bận, nhưng ổn."
+    },
+    {
+     "s": "A",
+     "t": "Come and see the balcony. It's my favourite part.",
+     "vi": "Ra xem ban công đi. Đó là chỗ mình thích nhất."
+    },
+    {
+     "s": "B",
+     "t": "Oh, what a view! This is the perfect spot for a morning coffee.",
+     "vi": "Ôi, cảnh đẹp thật! Đây là chỗ hoàn hảo để uống cà phê buổi sáng."
+    },
+    {
+     "s": "A",
+     "t": "That's exactly what I do every morning.",
+     "vi": "Đúng là việc mình làm mỗi sáng."
+    },
+    {
+     "s": "B",
+     "t": "Lucky you. Hey, do you still see Tuan from our old class?",
+     "vi": "Sướng nhỉ. Này, cậu còn gặp Tuấn hồi cùng lớp không?"
+    },
+    {
+     "s": "A",
+     "t": "Not really. [[We lost touch|we lost touch]] after he moved to Singapore.",
+     "vi": "Không hẳn. Tụi mình mất liên lạc từ khi cậu ấy chuyển sang Singapore."
+    },
+    {
+     "s": "B",
+     "t": "Same here. Maybe we should message the old group and get everyone together. [[Just a thought|just a thought]].",
+     "vi": "Mình cũng vậy. Hay là mình nhắn nhóm cũ rồi rủ mọi người họp mặt. Mình chỉ nghĩ vậy thôi."
+    },
+    {
+     "s": "A",
+     "t": "I love that idea. I'll start a group chat tonight.",
+     "vi": "Mình thích ý đó lắm. Tối nay mình sẽ lập nhóm chat."
+    },
+    {
+     "s": "B",
+     "t": "Perfect. I should mention, I have to leave around ten. I've got an early meeting tomorrow.",
+     "vi": "Tuyệt. À mình phải nói trước là khoảng mười giờ mình phải về. Mai mình có buổi họp sớm."
+    },
+    {
+     "s": "A",
+     "t": "That's fine. Stay as long as you like, though. There's no pressure.",
+     "vi": "Không sao. Nhưng cứ ở lại bao lâu tùy cậu nhé. Không có áp lực gì đâu."
+    },
+    {
+     "s": "B",
+     "t": "Thanks. [[We should do this again|we should do this again]] soon. Next time at my place!",
+     "vi": "Cảm ơn cậu. Mình nên tụ họp thế này nữa. Lần sau ở nhà mình nhé!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "i'm glad you could make it",
+     "phrase": "I'm glad you could make it.",
+     "vi": "Mình mừng là bạn đến được.",
+     "use": "Chào khách mời khi họ đến dự tiệc hoặc sự kiện.",
+     "register": "neutral",
+     "alternatives": [
+      "Thanks for coming.",
+      "It's great to see you."
+     ]
+    },
+    {
+     "key": "it's been ages",
+     "phrase": "It's been ages!",
+     "vi": "Lâu lắm rồi!",
+     "use": "Nói khi gặp lại ai sau thời gian dài (thân mật).",
+     "register": "informal",
+     "alternatives": [
+      "It's been a long time.",
+      "It's been forever."
+     ]
+    },
+    {
+     "key": "you shouldn't have",
+     "phrase": "You shouldn't have.",
+     "vi": "Bạn không cần phải làm vậy đâu.",
+     "use": "Phản ứng lịch sự khi nhận quà hoặc được giúp (thể hiện vui và cảm kích).",
+     "register": "informal",
+     "alternatives": [
+      "That's so kind of you."
+     ]
+    },
+    {
+     "key": "i love what you've done with the place",
+     "phrase": "I love what you've done with the place.",
+     "vi": "Mình thích cách bạn bày trí chỗ này.",
+     "use": "Khen cách trang trí nhà hoặc văn phòng của ai đó.",
+     "register": "informal",
+     "alternatives": [
+      "The place looks great.",
+      "What a lovely home."
+     ]
+    },
+    {
+     "key": "can i get you a drink",
+     "phrase": "Can I get you a drink?",
+     "vi": "Mình lấy đồ uống cho bạn nhé?",
+     "use": "Chủ nhà mời khách đồ uống.",
+     "register": "neutral",
+     "alternatives": [
+      "Would you like something to drink?"
+     ]
+    },
+    {
+     "key": "how's everything going",
+     "phrase": "How's everything going?",
+     "vi": "Mọi thứ dạo này sao rồi?",
+     "use": "Hỏi thăm chung về công việc hoặc cuộc sống của ai đó.",
+     "register": "informal",
+     "alternatives": [
+      "How are things?",
+      "How's it going?"
+     ]
+    },
+    {
+     "key": "can't complain",
+     "phrase": "Can't complain.",
+     "vi": "Không có gì để phàn nàn (vẫn ổn).",
+     "use": "Trả lời lúc được hỏi thăm khi mọi thứ khá ổn.",
+     "register": "informal",
+     "alternatives": [
+      "Not bad.",
+      "Pretty good."
+     ]
+    },
+    {
+     "key": "we lost touch",
+     "phrase": "We lost touch.",
+     "vi": "Chúng tôi mất liên lạc.",
+     "use": "Nói về một người bạn cũ mà bạn không còn liên lạc.",
+     "register": "neutral",
+     "alternatives": [
+      "We drifted apart."
+     ]
+    },
+    {
+     "key": "just a thought",
+     "phrase": "Just a thought.",
+     "vi": "Mình chỉ nghĩ vậy thôi.",
+     "use": "Đưa ra gợi ý nhẹ nhàng để người kia không thấy bị ép.",
+     "register": "informal",
+     "alternatives": [
+      "It's just an idea.",
+      "Just a suggestion."
+     ]
+    },
+    {
+     "key": "we should do this again",
+     "phrase": "We should do this again.",
+     "vi": "Mình nên gặp thế này nữa.",
+     "use": "Kết buổi gặp vui vẻ bằng lời đề nghị gặp lại.",
+     "register": "informal",
+     "alternatives": [
+      "Let's do this again soon."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "A friend gives you a birthday present you didn't expect. You smile and say:",
+     "o": [
+      "You mustn't had!",
+      "You shouldn't to have!",
+      "You shouldn't have!",
+      "You not should have!"
+     ],
+     "a": 2,
+     "e": "'You shouldn't have!' = bạn không cần tốn kém vậy đâu, câu cảm ơn quen thuộc."
+    },
+    {
+     "q": "You meet a former classmate you haven't seen for five years. You say:",
+     "o": [
+      "It's being ages!",
+      "It been ages!",
+      "It has be ages!",
+      "It's been ages!"
+     ],
+     "a": 3,
+     "e": "'It's been ages!' = lâu lắm rồi (hiện tại hoàn thành)."
+    },
+    {
+     "q": "A friend asks how your new job is going and it's going fine, nothing special. You answer:",
+     "o": [
+      "Can't to complain.",
+      "Can't complain.",
+      "I can't complaining.",
+      "Not can complain."
+     ],
+     "a": 1,
+     "e": "'Can't complain.' = vẫn ổn, không có gì phàn nàn."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Host: Hi! ____ you could make it. – Guest: Thanks for inviting me!",
+     "phrase": "i'm glad you could make it",
+     "a": [
+      "I'm glad",
+      "I am glad"
+     ],
+     "e": "'I'm glad you could make it' = mừng là bạn đến được."
+    },
+    {
+     "s": "Nam: We should message the group. ____ thought. – Hana: Good idea!",
+     "phrase": "just a thought",
+     "a": [
+      "Just a"
+     ],
+     "e": "'Just a thought' = chỉ là một ý nghĩ thôi."
+    }
+   ]
+  }
+ ]
+}

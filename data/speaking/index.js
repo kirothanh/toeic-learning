@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-15",
+  "dialogues": [
+   {
+    "id": "2026-12-15-1",
+    "title": "Looking for a Phone Case",
+    "field": "Shopping",
+    "fieldVi": "Mua sắm",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hùng đang tìm một chiếc ốp lưng chắc chắn cho điện thoại mới ở cửa hàng điện máy.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-15-2",
+    "title": "A Twisted Ankle",
+    "field": "Health",
+    "fieldVi": "Sức khỏe",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Carlos gọi điện đến phòng khám để đặt lịch sau khi bị đau mắt cá chân.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-15-3",
+    "title": "Ken's First Day",
+    "field": "Workplace",
+    "fieldVi": "Công sở",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Sara, trưởng nhóm, chào đón Ken vào buổi sáng đầu tiên ở một công ty marketing.",
+    "lines": 14,
+    "phrases": 9
+   },
+   {
+    "id": "2026-12-15-4",
+    "title": "Renting a Car for the Weekend",
+    "field": "Travel",
+    "fieldVi": "Du lịch",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "James thuê một chiếc xe nhỏ ở sân bay trước khi lái xe ra vùng ven biển.",
+    "lines": 15,
+    "phrases": 9
+   },
+   {
+    "id": "2026-12-15-5",
+    "title": "A Housewarming Party",
+    "field": "Socialising",
+    "fieldVi": "Giao tiếp xã giao",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Nam đến căn hộ mới của người bạn cũ Hana dự tiệc tân gia.",
+    "lines": 22,
+    "phrases": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "dialogues": [
    {

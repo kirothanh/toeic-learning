@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-16",
+  "sections": [
+   {
+    "id": "2026-12-16-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-16-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Advertisement: Quảng cáo dịch vụ bảo trì máy lạnh cho văn phòng",
+     "Article: Trung tâm thương mại Westgate kéo dài giờ mở cửa dịp lễ"
+    ]
+   },
+   {
+    "id": "2026-12-16-3",
+    "part": 7,
+    "n": 13,
+    "titles": [
+     "Trang web: Hội thảo kỹ năng thuyết trình của Brightpath",
+     "Thư: Chủ nhà đề nghị gia hạn hợp đồng thuê văn phòng",
+     "Bài báo + e-mail: Trung tâm hội nghị Lakeview mở cửa trở lại"
+    ]
+   },
+   {
+    "id": "2026-12-16-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-15",
   "sections": [
    {

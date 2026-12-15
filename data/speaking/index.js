@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-16",
+  "dialogues": [
+   {
+    "id": "2026-12-16-1",
+    "title": "The Wrong Dish",
+    "field": "Restaurant & Food",
+    "fieldVi": "Nhà hàng – Ẩm thực",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Mai được mang nhầm món ở nhà hàng và nói chuyện với người phục vụ.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-16-2",
+    "title": "After the Lecture",
+    "field": "Education",
+    "fieldVi": "Học tập",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Tuấn và Emma nói chuyện sau buổi giảng về bài luận lớn phải nộp vào tuần sau.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-16-3",
+    "title": "A New Tablet That Won't Connect",
+    "field": "Technology",
+    "fieldVi": "Công nghệ",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Lan nhờ đồng nghiệp Peter giúp vì chiếc máy tính bảng mới của chị không kết nối được Wi-Fi văn phòng.",
+    "lines": 14,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-16-4",
+    "title": "Returning a Missed Call",
+    "field": "Phone calls",
+    "fieldVi": "Gọi điện thoại",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Mia gọi lại cho cửa hàng nội thất đã gọi cô về việc giao ghế sofa.",
+    "lines": 14,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-16-5",
+    "title": "Interview for a Marketing Assistant",
+    "field": "Job interview",
+    "fieldVi": "Phỏng vấn xin việc",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Khoa phỏng vấn cho vị trí trợ lý marketing tại BrightWave với quản lý, bà Park.",
+    "lines": 24,
+    "phrases": 9
+   }
+  ]
+ },
+ {
   "date": "2026-12-15",
   "dialogues": [
    {

@@ -1,0 +1,1121 @@
+{
+ "date": "2026-12-16",
+ "dialogues": [
+  {
+   "id": "2026-12-16-1",
+   "title": "The Wrong Dish",
+   "field": "Restaurant & Food",
+   "length": "short",
+   "level": "B1",
+   "setting": "Mai gets the wrong dish at a restaurant and talks to the waiter.",
+   "settingVi": "Mai được mang nhầm món ở nhà hàng và nói chuyện với người phục vụ.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Marco",
+     "role": "waiter",
+     "gender": "male"
+    },
+    {
+     "id": "B",
+     "name": "Mai",
+     "role": "customer",
+     "gender": "female"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "[[Is everything all right|is everything all right]] with your meal?",
+     "vi": "Mọi thứ ổn với bữa ăn của chị chứ ạ?"
+    },
+    {
+     "s": "B",
+     "t": "Actually, [[this isn't what I ordered|this isn't what i ordered]]. I asked for the chicken curry, not the beef.",
+     "vi": "Thật ra đây không phải món tôi gọi. Tôi gọi cà ri gà chứ không phải bò."
+    },
+    {
+     "s": "A",
+     "t": "Oh, I'm so sorry. [[My mistake|my mistake]]. [[I'll take it back|i'll take it back]] right away.",
+     "vi": "Ôi, tôi xin lỗi chị. Lỗi của tôi. Tôi mang nó về ngay."
+    },
+    {
+     "s": "B",
+     "t": "Thanks. I don't mind waiting, but I only have an hour for lunch.",
+     "vi": "Cảm ơn anh. Tôi không ngại chờ, nhưng tôi chỉ có một tiếng nghỉ trưa."
+    },
+    {
+     "s": "A",
+     "t": "[[It won't take long|it won't take long]], I promise. The kitchen can make it in ten minutes.",
+     "vi": "Sẽ không lâu đâu, tôi hứa. Bếp có thể làm xong trong mười phút."
+    },
+    {
+     "s": "B",
+     "t": "OK, that's fine. Thank you.",
+     "vi": "Được, vậy cũng ổn. Cảm ơn anh."
+    },
+    {
+     "s": "A",
+     "t": "And [[it's on us|it's on us]] today, including your drink.",
+     "vi": "Và hôm nay chúng tôi mời chị, kể cả đồ uống."
+    },
+    {
+     "s": "B",
+     "t": "Oh, that's very kind of you!",
+     "vi": "Ôi, anh chu đáo quá!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "is everything all right",
+     "phrase": "Is everything all right (with…)?",
+     "vi": "Mọi thứ ổn chứ ạ?",
+     "use": "Nhân viên nhà hàng hỏi thăm khách giữa bữa ăn, hoặc bạn hỏi thăm khi thấy ai đó có vẻ lo lắng.",
+     "register": "neutral",
+     "alternatives": [
+      "Is everything OK?",
+      "How is everything?"
+     ]
+    },
+    {
+     "key": "this isn't what i ordered",
+     "phrase": "This isn't what I ordered.",
+     "vi": "Đây không phải món tôi gọi.",
+     "use": "Nói lịch sự khi nhận nhầm món hoặc nhầm hàng. Giọng nhẹ nhàng, không cần trách móc.",
+     "register": "neutral",
+     "alternatives": [
+      "I think there's been a mix-up.",
+      "I didn't order this."
+     ]
+    },
+    {
+     "key": "my mistake",
+     "phrase": "My mistake.",
+     "vi": "Lỗi của tôi.",
+     "use": "Nhận lỗi nhanh gọn với lỗi nhỏ, trong cả giao tiếp thân mật lẫn công việc.",
+     "register": "neutral",
+     "alternatives": [
+      "That was my fault.",
+      "Sorry, I got that wrong."
+     ]
+    },
+    {
+     "key": "i'll take it back",
+     "phrase": "I'll take it back (to…).",
+     "vi": "Tôi sẽ mang nó đi/trả lại.",
+     "use": "Nhân viên nhận lại món hoặc món hàng có vấn đề. 'take back' = mang trả lại.",
+     "register": "neutral",
+     "alternatives": [
+      "I'll send it back.",
+      "I'll bring you a new one."
+     ]
+    },
+    {
+     "key": "it won't take long",
+     "phrase": "It won't take long.",
+     "vi": "Sẽ không mất nhiều thời gian đâu.",
+     "use": "Trấn an người đang chờ hoặc xin ai đó chút thời gian.",
+     "register": "neutral",
+     "alternatives": [
+      "It'll only take a minute.",
+      "It shouldn't be long."
+     ]
+    },
+    {
+     "key": "it's on us",
+     "phrase": "It's on us.",
+     "vi": "Chúng tôi mời (không tính tiền).",
+     "use": "Nhà hàng hoặc người bán mời khách để xin lỗi. 'us' có thể đổi thành 'me', 'the house'.",
+     "register": "informal",
+     "alternatives": [
+      "It's on the house.",
+      "We won't charge you for that."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "The waiter brings you pasta, but you ordered a salad. What is the most natural thing to say?",
+     "o": [
+      "Excuse me, this isn't what I ordered.",
+      "Excuse me, this not is what I order.",
+      "This is not my wanting, take it.",
+      "You are making a wrong with my food."
+     ],
+     "a": 0,
+     "e": "'This isn't what I ordered.' là cách nói lịch sự, tự nhiên khi nhận nhầm món."
+    },
+    {
+     "q": "You sent an email to the wrong person by accident and want to admit it quickly. You say:",
+     "o": [
+      "It was mistaken of me.",
+      "I made mistake you.",
+      "The mistake is not me.",
+      "My mistake. Sorry about that."
+     ],
+     "a": 3,
+     "e": "'My mistake.' là cách nhận lỗi nhanh gọn, tự nhiên."
+    },
+    {
+     "q": "A customer asks how long the repair will be. You want to reassure him. You say:",
+     "o": [
+      "It will not long take.",
+      "It won't take long. Just a few minutes.",
+      "It is taking not long.",
+      "Long it won't be taking."
+     ],
+     "a": 1,
+     "e": "'It won't take long.' = sẽ không lâu đâu. Các đáp án còn lại sai trật tự từ."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Please wait here for a moment. ____ long, I promise.",
+     "phrase": "it won't take long",
+     "a": [
+      "it won't take",
+      "it will not take"
+     ],
+     "e": "'It won't take long.' = sẽ không mất nhiều thời gian."
+    },
+    {
+     "s": "Don't worry about the bill tonight. ____ us.",
+     "phrase": "it's on us",
+     "a": [
+      "it's on",
+      "it is on"
+     ],
+     "e": "'It's on us.' = chúng tôi mời."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-2",
+   "title": "After the Lecture",
+   "field": "Education",
+   "length": "short",
+   "level": "B1",
+   "setting": "Tuan and Emma talk after a lecture about a big essay due next week.",
+   "settingVi": "Tuấn và Emma nói chuyện sau buổi giảng về bài luận lớn phải nộp vào tuần sau.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Tuan",
+     "role": "student",
+     "gender": "male"
+    },
+    {
+     "id": "B",
+     "name": "Emma",
+     "role": "student",
+     "gender": "female"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "[[Did you catch|did you catch]] what Professor Reed said about the essay? I completely [[zoned out|zone out]] for a minute.",
+     "vi": "Cậu có nghe được thầy Reed nói gì về bài luận không? Mình đã hoàn toàn mất tập trung một lúc."
+    },
+    {
+     "s": "B",
+     "t": "Yeah, it's due next Friday, and it has to be at least two thousand words.",
+     "vi": "Có, hạn nộp là thứ Sáu tuần sau, và phải dài ít nhất hai nghìn từ."
+    },
+    {
+     "s": "A",
+     "t": "Two thousand? [[No wonder|no wonder]] everyone looked so stressed.",
+     "vi": "Hai nghìn từ á? Hèn gì ai cũng trông căng thẳng thế."
+    },
+    {
+     "s": "B",
+     "t": "Tell me about it. [[It's a lot to take in|it's a lot to take in]], with the group project due as well.",
+     "vi": "Đúng thế còn gì. Nhiều thứ phải lo một lúc quá, nhất là còn dự án nhóm nữa."
+    },
+    {
+     "s": "A",
+     "t": "I know. Honestly, I don't even know where to start.",
+     "vi": "Mình biết. Thật lòng là mình còn chẳng biết bắt đầu từ đâu."
+    },
+    {
+     "s": "B",
+     "t": "[[Hang in there|hang in there]]. I'm heading to the library at four, so come along.",
+     "vi": "Cố lên nhé. Bốn giờ mình đến thư viện, cậu đi cùng đi."
+    },
+    {
+     "s": "A",
+     "t": "Thanks, Emma. That would really help.",
+     "vi": "Cảm ơn Emma. Vậy thì tốt quá."
+    },
+    {
+     "s": "B",
+     "t": "No problem. Just bring your notes!",
+     "vi": "Không có gì. Nhớ mang theo ghi chú nhé!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "did you catch",
+     "phrase": "Did you catch + what/the…?",
+     "vi": "Bạn có nghe được… không?",
+     "use": "Hỏi bạn xem có nghe/nắm được điều ai đó vừa nói không, khi bạn bỏ lỡ.",
+     "register": "informal",
+     "alternatives": [
+      "Did you hear…?",
+      "Did you get…?"
+     ]
+    },
+    {
+     "key": "zone out",
+     "phrase": "zone out",
+     "vi": "mất tập trung, mơ màng",
+     "use": "Nói mình lơ đãng, không nghe gì trong một lúc (thân mật).",
+     "register": "informal",
+     "alternatives": [
+      "space out",
+      "switch off"
+     ]
+    },
+    {
+     "key": "no wonder",
+     "phrase": "No wonder + clause.",
+     "vi": "Hèn gì…",
+     "use": "Nói khi bạn vừa hiểu ra lý do của điều gì đó, nên không có gì lạ.",
+     "register": "informal",
+     "alternatives": [
+      "That explains it.",
+      "It's no surprise that…"
+     ]
+    },
+    {
+     "key": "it's a lot to take in",
+     "phrase": "It's a lot to take in.",
+     "vi": "Nhiều thông tin quá, khó tiếp thu hết.",
+     "use": "Nói khi nhận được quá nhiều thông tin hoặc tin tức cùng lúc.",
+     "register": "neutral",
+     "alternatives": [
+      "It's a lot to process.",
+      "It's overwhelming."
+     ]
+    },
+    {
+     "key": "hang in there",
+     "phrase": "Hang in there!",
+     "vi": "Cố lên nhé!",
+     "use": "Động viên ai đó đang gặp khó khăn hoặc căng thẳng, nhất là khi mọi thứ sắp qua.",
+     "register": "informal",
+     "alternatives": [
+      "Keep going!",
+      "Stay strong!"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You missed part of the lecture and want to ask a classmate. What do you say?",
+     "o": [
+      "Did you catched what the teacher said about the test?",
+      "Did you catch what the teacher said about the test?",
+      "Have you caught up what the teacher said?",
+      "Do you catching the teacher's test?"
+     ],
+     "a": 1,
+     "e": "'Did you catch…?' + động từ nguyên mẫu 'catch' sau did."
+    },
+    {
+     "q": "Your friend stayed up until 4 a.m. and now looks exhausted. You say:",
+     "o": [
+      "Why not wonder you look tired?",
+      "Wonder no you look so tired!",
+      "Not wondering you are tired!",
+      "No wonder you look so tired!"
+     ],
+     "a": 3,
+     "e": "'No wonder + mệnh đề' = hèn gì."
+    },
+    {
+     "q": "Your friend is exhausted in the middle of exam week. You encourage her:",
+     "o": [
+      "Hang in there. It's almost over!",
+      "Hang up there. It's almost over!",
+      "Hang on the there. It's finishing!",
+      "Stay hanging at here!"
+     ],
+     "a": 0,
+     "e": "'Hang in there!' = cố lên, cố gắng thêm chút nữa."
+    }
+   ],
+   "fill": [
+    {
+     "s": "I didn't hear the last part. ____ what he said about the deadline?",
+     "phrase": "did you catch",
+     "a": [
+      "did you catch"
+     ],
+     "e": "'Did you catch…?' = bạn có nghe được… không?"
+    },
+    {
+     "s": "Sorry, I totally ____ out during the last ten minutes.",
+     "phrase": "zone out",
+     "a": [
+      "zoned"
+     ],
+     "e": "'zone out' ở quá khứ là 'zoned out'."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-3",
+   "title": "A New Tablet That Won't Connect",
+   "field": "Technology",
+   "length": "medium",
+   "level": "B1",
+   "setting": "Lan asks her colleague Peter for help because her new tablet won't connect to the office Wi-Fi.",
+   "settingVi": "Lan nhờ đồng nghiệp Peter giúp vì chiếc máy tính bảng mới của chị không kết nối được Wi-Fi văn phòng.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Lan",
+     "role": "office worker",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Peter",
+     "role": "IT support",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Peter, [[I can't figure out|i can't figure out]] how to connect this new tablet to the office Wi-Fi. Could you take a look?",
+     "vi": "Peter ơi, tôi không biết làm sao để kết nối cái máy tính bảng mới này với Wi-Fi văn phòng. Anh xem giúp được không?"
+    },
+    {
+     "s": "B",
+     "t": "Sure. What happens when you try?",
+     "vi": "Được chứ. Khi chị thử thì có chuyện gì xảy ra?"
+    },
+    {
+     "s": "A",
+     "t": "It finds the network, but every time I type the password, the settings app [[keeps crashing|keeps crashing]].",
+     "vi": "Nó tìm thấy mạng, nhưng mỗi lần tôi gõ mật khẩu thì ứng dụng cài đặt cứ bị sập."
+    },
+    {
+     "s": "B",
+     "t": "[[That's odd|that's odd]]. Did you update the software when you turned it on?",
+     "vi": "Lạ thật. Chị có cập nhật phần mềm khi mới bật máy không?"
+    },
+    {
+     "s": "A",
+     "t": "No, I skipped that part. I tried the Wi-Fi three times, [[no luck|no luck]].",
+     "vi": "Không, tôi bỏ qua phần đó. Tôi thử Wi-Fi ba lần mà không được."
+    },
+    {
+     "s": "B",
+     "t": "That's probably the problem. [[All you have to do is|all you have to do is]] go to Settings, tap General, and choose Software Update.",
+     "vi": "Có lẽ đó là vấn đề. Chị chỉ cần vào Cài đặt, bấm Chung, rồi chọn Cập nhật phần mềm."
+    },
+    {
+     "s": "A",
+     "t": "OK… It says there's a new version, but it needs fifty percent battery first.",
+     "vi": "Được rồi… Nó báo có phiên bản mới, nhưng cần pin năm mươi phần trăm trước."
+    },
+    {
+     "s": "B",
+     "t": "And yours is at thirty. I'll find you a charger.",
+     "vi": "Mà pin của chị mới ba mươi. Tôi tìm cho chị cái sạc."
+    },
+    {
+     "s": "A",
+     "t": "Thanks. Should I wait here?",
+     "vi": "Cảm ơn anh. Tôi chờ ở đây nhé?"
+    },
+    {
+     "s": "B",
+     "t": "Yes. While you wait, let me back up your contacts and photos, [[just in case|just in case]] something goes wrong.",
+     "vi": "Vâng. Trong lúc chờ, để tôi sao lưu danh bạ và ảnh của chị, phòng khi có sự cố."
+    },
+    {
+     "s": "A",
+     "t": "Good idea. I'd hate to lose my photos.",
+     "vi": "Ý hay đấy. Tôi không muốn mất ảnh đâu."
+    },
+    {
+     "s": "B",
+     "t": "OK, the update is finished. Try the Wi-Fi again.",
+     "vi": "Xong rồi, bản cập nhật đã hoàn tất. Chị thử lại Wi-Fi đi."
+    },
+    {
+     "s": "A",
+     "t": "It's connecting… Yes! It works!",
+     "vi": "Nó đang kết nối… Được rồi! Chạy rồi!"
+    },
+    {
+     "s": "B",
+     "t": "Great. Now you're [[up and running|up and running]].",
+     "vi": "Tuyệt. Giờ thì máy của chị chạy bình thường rồi."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "i can't figure out",
+     "phrase": "I can't figure out + how to… / what…",
+     "vi": "Tôi không hiểu/không tìm ra cách…",
+     "use": "Nói khi bạn đã thử nhưng vẫn chưa hiểu cách làm hoặc nguyên nhân.",
+     "register": "neutral",
+     "alternatives": [
+      "I can't work out…",
+      "I have no idea how to…"
+     ]
+    },
+    {
+     "key": "keeps crashing",
+     "phrase": "(It) keeps crashing.",
+     "vi": "(Nó) cứ bị sập/treo mãi.",
+     "use": "Nói về app, máy tính, phần mềm bị tắt đột ngột nhiều lần. 'keep + V-ing' = cứ làm gì liên tục.",
+     "register": "neutral",
+     "alternatives": [
+      "keeps shutting down",
+      "won't stay open"
+     ]
+    },
+    {
+     "key": "that's odd",
+     "phrase": "That's odd.",
+     "vi": "Lạ thật.",
+     "use": "Phản ứng khi gặp điều bất thường, khó giải thích.",
+     "register": "neutral",
+     "alternatives": [
+      "That's strange.",
+      "That's weird."
+     ]
+    },
+    {
+     "key": "no luck",
+     "phrase": "No luck.",
+     "vi": "Không được (kết quả không như ý).",
+     "use": "Nói ngắn gọn khi bạn đã thử mà không thành công.",
+     "register": "informal",
+     "alternatives": [
+      "It didn't work.",
+      "I had no success."
+     ]
+    },
+    {
+     "key": "all you have to do is",
+     "phrase": "All you have to do is + V.",
+     "vi": "Bạn chỉ cần… là xong.",
+     "use": "Hướng dẫn một việc đơn giản. Sau 'is' dùng động từ nguyên mẫu (có hoặc không có 'to').",
+     "register": "neutral",
+     "alternatives": [
+      "You just need to…",
+      "Simply…"
+     ]
+    },
+    {
+     "key": "just in case",
+     "phrase": "(…) just in case + clause",
+     "vi": "phòng khi, đề phòng",
+     "use": "Làm trước một việc để đề phòng sự cố. Mệnh đề sau thường ở hiện tại.",
+     "register": "neutral",
+     "alternatives": [
+      "to be prepared",
+      "in case"
+     ]
+    },
+    {
+     "key": "up and running",
+     "phrase": "(be) up and running",
+     "vi": "đang chạy/hoạt động bình thường",
+     "use": "Nói hệ thống, máy móc hoặc dịch vụ đã hoạt động trở lại hoặc mới bắt đầu hoạt động.",
+     "register": "neutral",
+     "alternatives": [
+      "working again",
+      "back online"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You've tried to set up your new printer for an hour and still don't understand how. You say:",
+     "o": [
+      "I can't figure out how to connect this printer.",
+      "I can't figuring out how connect this printer.",
+      "I don't figure out how it connect.",
+      "I figure not how to connecting."
+     ],
+     "a": 0,
+     "e": "'I can't figure out how to + V' = tôi không biết làm cách nào."
+    },
+    {
+     "q": "A friend asks how to turn on the projector. It's very easy. You say:",
+     "o": [
+      "All you have do is press the green button.",
+      "All you have to do press the green button.",
+      "All you have to do is press the green button.",
+      "All you do have is press the green button."
+     ],
+     "a": 2,
+     "e": "Cấu trúc đúng: 'All you have to do is + V.'"
+    },
+    {
+     "q": "You are taking an umbrella although the sky is clear. You explain:",
+     "o": [
+      "I'm taking it just in case it rains.",
+      "I'm taking it just in case it will rain.",
+      "I'm taking it in case of raining just.",
+      "I'm taking it just if case rain."
+     ],
+     "a": 0,
+     "e": "'just in case' + mệnh đề hiện tại (it rains)."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Good news: the website is back ____ and running.",
+     "phrase": "up and running",
+     "a": [
+      "up"
+     ],
+     "e": "'up and running' = hoạt động bình thường."
+    },
+    {
+     "s": "I tried restarting the laptop twice, but no ____.",
+     "phrase": "no luck",
+     "a": [
+      "luck"
+     ],
+     "e": "'No luck.' = không thành công."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-4",
+   "title": "Returning a Missed Call",
+   "field": "Phone calls",
+   "length": "medium",
+   "level": "B1",
+   "setting": "Mia calls back a furniture store that called her about a sofa delivery.",
+   "settingVi": "Mia gọi lại cho cửa hàng nội thất đã gọi cô về việc giao ghế sofa.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Mia",
+     "role": "customer",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Greg",
+     "role": "store clerk",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hello, this is Mia Chen. [[I'm returning your call|i'm returning your call]]. I had a missed call from this number.",
+     "vi": "Xin chào, tôi là Mia Chen. Tôi gọi lại ạ. Tôi có một cuộc gọi nhỡ từ số này."
+    },
+    {
+     "s": "B",
+     "t": "Oh, hi Ms. Chen. Thanks for calling back. [[Is this a good time|is this a good time]] to talk?",
+     "vi": "À, chào chị Chen. Cảm ơn chị đã gọi lại. Bây giờ chị có tiện nói chuyện không?"
+    },
+    {
+     "s": "A",
+     "t": "Yes, I'm on my lunch break. What's it about?",
+     "vi": "Có, tôi đang nghỉ trưa. Có việc gì vậy anh?"
+    },
+    {
+     "s": "B",
+     "t": "It's about your sofa delivery. The truck can come on Thursday instead of Wednesday. Would that be all right?",
+     "vi": "Là về việc giao ghế sofa của chị. Xe có thể đến vào thứ Năm thay vì thứ Tư. Như vậy có được không ạ?"
+    },
+    {
+     "s": "A",
+     "t": "Sorry, [[you're breaking up|you're breaking up]]. [[Could you say that again|could you say that again]]?",
+     "vi": "Xin lỗi, tín hiệu bị ngắt quãng. Anh nói lại được không?"
+    },
+    {
+     "s": "B",
+     "t": "Sure. We can deliver on Thursday afternoon, between two and five.",
+     "vi": "Được ạ. Chúng tôi có thể giao vào chiều thứ Năm, từ hai đến năm giờ."
+    },
+    {
+     "s": "A",
+     "t": "Thursday afternoon… I'm at work until six. Do you have anything in the morning?",
+     "vi": "Chiều thứ Năm… tôi làm đến sáu giờ. Anh có khung giờ buổi sáng nào không?"
+    },
+    {
+     "s": "B",
+     "t": "Let me check. Friday morning is open, between nine and twelve.",
+     "vi": "Để tôi kiểm tra. Sáng thứ Sáu còn trống, từ chín đến mười hai giờ."
+    },
+    {
+     "s": "A",
+     "t": "Friday works. My neighbour can sign for it, since I'll be at work.",
+     "vi": "Thứ Sáu được. Hàng xóm của tôi có thể ký nhận vì tôi đi làm."
+    },
+    {
+     "s": "B",
+     "t": "Perfect. What's your neighbour's name? [[Let me write that down|let me write that down]].",
+     "vi": "Tuyệt. Hàng xóm của chị tên gì? Để tôi ghi lại."
+    },
+    {
+     "s": "A",
+     "t": "It's Daniel Ortiz, flat 4B.",
+     "vi": "Daniel Ortiz, căn hộ 4B."
+    },
+    {
+     "s": "B",
+     "t": "Got it. I'll [[send you a text|i'll send you a text]] the night before to confirm.",
+     "vi": "Tôi ghi rồi. Tối hôm trước tôi sẽ nhắn tin cho chị để xác nhận."
+    },
+    {
+     "s": "A",
+     "t": "Great, thanks for sorting this out.",
+     "vi": "Tuyệt, cảm ơn anh đã giải quyết giúp."
+    },
+    {
+     "s": "B",
+     "t": "My pleasure. [[Talk to you soon|talk to you soon]], Ms. Chen.",
+     "vi": "Rất hân hạnh. Hẹn sớm liên lạc lại với chị, chị Chen."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "i'm returning your call",
+     "phrase": "I'm returning your call.",
+     "vi": "Tôi gọi lại theo cuộc gọi của bạn.",
+     "use": "Mở đầu khi gọi lại cho người đã gọi nhỡ hoặc để lại tin nhắn.",
+     "register": "neutral",
+     "alternatives": [
+      "I'm calling you back.",
+      "You called me earlier."
+     ]
+    },
+    {
+     "key": "is this a good time",
+     "phrase": "Is this a good time (to talk)?",
+     "vi": "Bây giờ bạn có tiện nói chuyện không?",
+     "use": "Hỏi lịch sự trước khi vào việc chính trong cuộc gọi.",
+     "register": "neutral",
+     "alternatives": [
+      "Do you have a moment to talk?",
+      "Is now convenient?"
+     ]
+    },
+    {
+     "key": "you're breaking up",
+     "phrase": "You're breaking up.",
+     "vi": "Tín hiệu bị ngắt, tôi nghe không rõ.",
+     "use": "Nói khi sóng yếu, giọng người kia bị đứt quãng.",
+     "register": "neutral",
+     "alternatives": [
+      "The line is bad.",
+      "I can barely hear you."
+     ]
+    },
+    {
+     "key": "could you say that again",
+     "phrase": "Could you say that again?",
+     "vi": "Bạn nói lại được không?",
+     "use": "Nhờ người khác lặp lại vì bạn chưa nghe rõ.",
+     "register": "neutral",
+     "alternatives": [
+      "Could you repeat that?",
+      "Sorry, what was that?"
+     ]
+    },
+    {
+     "key": "let me write that down",
+     "phrase": "Let me write that down.",
+     "vi": "Để tôi ghi lại.",
+     "use": "Dùng khi nhận thông tin quan trọng như tên, địa chỉ, số điện thoại.",
+     "register": "neutral",
+     "alternatives": [
+      "Let me note that.",
+      "Hold on, I'll jot that down."
+     ]
+    },
+    {
+     "key": "i'll send you a text",
+     "phrase": "I'll send you a text.",
+     "vi": "Tôi sẽ nhắn tin cho bạn.",
+     "use": "Hứa gửi tin nhắn để nhắc hoặc xác nhận thông tin.",
+     "register": "informal",
+     "alternatives": [
+      "I'll text you.",
+      "I'll message you."
+     ]
+    },
+    {
+     "key": "talk to you soon",
+     "phrase": "Talk to you soon!",
+     "vi": "Hẹn sớm nói chuyện lại!",
+     "use": "Kết thúc cuộc gọi thân thiện với người sẽ còn liên lạc.",
+     "register": "informal",
+     "alternatives": [
+      "Speak to you soon!",
+      "Catch you later!"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You missed a call from your bank. When you call back, you start with:",
+     "o": [
+      "I'm returning your call.",
+      "I'm returning your calling.",
+      "I give back your call.",
+      "I'm turn back your call."
+     ],
+     "a": 0,
+     "e": "'I'm returning your call.' là câu mở đầu quen thuộc khi gọi lại."
+    },
+    {
+     "q": "The phone line is bad and you can hear only half of what your boss says. You say:",
+     "o": [
+      "You are breaking me up.",
+      "Sorry, you're breaking up. Could you say that again?",
+      "You break me. Say again.",
+      "Your voice is being broken. Again."
+     ],
+     "a": 1,
+     "e": "'You're breaking up' kèm 'Could you say that again?' lịch sự và tự nhiên."
+    },
+    {
+     "q": "You're ending a call with a colleague you'll talk to tomorrow. What's natural?",
+     "o": [
+      "Soon talking, bye.",
+      "I talk to you soon, finish.",
+      "Talk to you soon!",
+      "Talk you soon!"
+     ],
+     "a": 2,
+     "e": "'Talk to you soon!' là lời tạm biệt thân thiện."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Hi, this is Jenna. I'm ____ your call.",
+     "phrase": "i'm returning your call",
+     "a": [
+      "returning"
+     ],
+     "e": "'return someone's call' = gọi lại cho ai."
+    },
+    {
+     "s": "Sorry, I can't hear you. You're ____ up.",
+     "phrase": "you're breaking up",
+     "a": [
+      "breaking"
+     ],
+     "e": "'You're breaking up.' = tín hiệu bị đứt quãng."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-5",
+   "title": "Interview for a Marketing Assistant",
+   "field": "Job interview",
+   "length": "long",
+   "level": "B2",
+   "setting": "Khoa interviews for a marketing assistant job at BrightWave with the manager, Ms. Park.",
+   "settingVi": "Khoa phỏng vấn cho vị trí trợ lý marketing tại BrightWave với quản lý, bà Park.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Helen",
+     "role": "hiring manager",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Khoa",
+     "role": "candidate",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Good morning, Khoa. Thanks for coming in. Please, have a seat.",
+     "vi": "Chào buổi sáng, Khoa. Cảm ơn bạn đã đến. Mời bạn ngồi."
+    },
+    {
+     "s": "B",
+     "t": "Good morning, Ms. Park. It's nice to be here.",
+     "vi": "Chào buổi sáng, cô Park. Em rất vui khi được ở đây."
+    },
+    {
+     "s": "A",
+     "t": "Let's begin. Why are you interested in the marketing assistant position?",
+     "vi": "Chúng ta bắt đầu nhé. Vì sao bạn quan tâm đến vị trí trợ lý marketing?"
+    },
+    {
+     "s": "B",
+     "t": "[[I've always been interested in|i've always been interested in]] how brands tell stories, and BrightWave's campaigns for local farmers really impressed me.",
+     "vi": "Em luôn quan tâm đến cách các thương hiệu kể chuyện, và các chiến dịch của BrightWave cho nông dân địa phương thực sự gây ấn tượng với em."
+    },
+    {
+     "s": "A",
+     "t": "Good to hear. Can you describe a project you worked on in your last job?",
+     "vi": "Rất tốt. Bạn kể về một dự án bạn từng làm ở công việc trước được không?"
+    },
+    {
+     "s": "B",
+     "t": "Sure. [[Let me start by|let me start by]] saying that I worked at a small online shop. Last year I ran their social media, and in six months we grew from two thousand followers to eleven thousand.",
+     "vi": "Vâng. Cho em bắt đầu bằng việc nói rằng em làm ở một cửa hàng trực tuyến nhỏ. Năm ngoái em phụ trách mạng xã hội, và trong sáu tháng lượng người theo dõi tăng từ hai nghìn lên mười một nghìn."
+    },
+    {
+     "s": "A",
+     "t": "That's a big jump. How did you do it?",
+     "vi": "Tăng nhiều đấy. Bạn đã làm thế nào?"
+    },
+    {
+     "s": "B",
+     "t": "We posted short videos showing how the products are made, and I replied to every comment. [[I'm proud of|i'm proud of]] that, because we had never made videos before.",
+     "vi": "Chúng em đăng video ngắn về cách làm sản phẩm, và em trả lời mọi bình luận. Em tự hào về điều đó vì trước đây chúng em chưa từng làm video."
+    },
+    {
+     "s": "A",
+     "t": "Was everything smooth? Tell me about a mistake you made.",
+     "vi": "Mọi thứ có suôn sẻ không? Hãy kể về một sai lầm của bạn."
+    },
+    {
+     "s": "B",
+     "t": "Well, in the first month I scheduled a promotion for the wrong date, and customers got confused.",
+     "vi": "À, tháng đầu tiên em lên lịch khuyến mãi nhầm ngày, và khách hàng bị rối."
+    },
+    {
+     "s": "A",
+     "t": "What did you do about it?",
+     "vi": "Bạn đã xử lý thế nào?"
+    },
+    {
+     "s": "B",
+     "t": "I apologised publicly, fixed the post, and added a checklist before anything is published. [[I learned a lot from|i learned a lot from]] that mistake.",
+     "vi": "Em xin lỗi công khai, sửa bài đăng, và thêm một danh sách kiểm tra trước khi đăng bất cứ thứ gì. Em học được rất nhiều từ sai lầm đó."
+    },
+    {
+     "s": "A",
+     "t": "That's a mature answer. Now, how do you handle deadlines when you have several tasks?",
+     "vi": "Đó là câu trả lời chín chắn. Vậy bạn xử lý hạn chót thế nào khi có nhiều việc cùng lúc?"
+    },
+    {
+     "s": "B",
+     "t": "I list everything by priority and check in with my manager every morning. If something might be late, I say so early.",
+     "vi": "Em liệt kê mọi việc theo mức ưu tiên và trao đổi với quản lý mỗi sáng. Nếu việc nào có thể trễ, em nói sớm."
+    },
+    {
+     "s": "A",
+     "t": "Good. Our team is small, so people often work outside their job description. Are you comfortable with that?",
+     "vi": "Tốt. Đội của chúng tôi nhỏ nên mọi người hay làm cả việc ngoài mô tả công việc. Bạn có thoải mái với điều đó không?"
+    },
+    {
+     "s": "B",
+     "t": "Absolutely. I enjoy learning new tools, and I think my mix of design and writing skills would make me [[a good fit|a good fit]] for a small team.",
+     "vi": "Chắc chắn rồi. Em thích học công cụ mới, và em nghĩ sự kết hợp giữa kỹ năng thiết kế và viết sẽ khiến em phù hợp với một đội nhỏ."
+    },
+    {
+     "s": "A",
+     "t": "I agree. Now, is there anything you'd like to ask us?",
+     "vi": "Tôi đồng ý. Giờ bạn có muốn hỏi chúng tôi điều gì không?"
+    },
+    {
+     "s": "B",
+     "t": "Yes. [[What's the team like|what's the team like]]? Who would I work with day to day?",
+     "vi": "Có ạ. Đội mình như thế nào ạ? Hằng ngày em sẽ làm việc với ai?"
+    },
+    {
+     "s": "A",
+     "t": "There are five of us: two designers, a copywriter, an analyst and me. We're friendly, and we have lunch together on Fridays.",
+     "vi": "Chúng tôi có năm người: hai nhà thiết kế, một người viết quảng cáo, một nhà phân tích và tôi. Mọi người thân thiện, và thứ Sáu hay ăn trưa chung."
+    },
+    {
+     "s": "B",
+     "t": "That sounds great. And [[when can I expect to hear back|when can i expect to hear back]] about the decision?",
+     "vi": "Nghe tuyệt quá. Và khi nào em có thể nhận được phản hồi về quyết định ạ?"
+    },
+    {
+     "s": "A",
+     "t": "We're interviewing until Wednesday, so you'll hear from us by Friday.",
+     "vi": "Chúng tôi phỏng vấn đến thứ Tư, nên bạn sẽ nhận tin từ chúng tôi trước thứ Sáu."
+    },
+    {
+     "s": "B",
+     "t": "Perfect. [[Thank you for your time|thank you for your time]]. I really enjoyed our conversation.",
+     "vi": "Tuyệt ạ. Cảm ơn cô đã dành thời gian. Em rất thích buổi trò chuyện này."
+    },
+    {
+     "s": "A",
+     "t": "Thank you, Khoa. [[It was a pleasure meeting you|it was a pleasure meeting you]].",
+     "vi": "Cảm ơn Khoa. Rất vui được gặp bạn."
+    },
+    {
+     "s": "B",
+     "t": "Likewise. Have a good day!",
+     "vi": "Em cũng vậy ạ. Chúc cô một ngày tốt lành!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "i've always been interested in",
+     "phrase": "I've always been interested in + noun/V-ing.",
+     "vi": "Tôi luôn quan tâm đến…",
+     "use": "Giải thích động lực nghề nghiệp trong phỏng vấn; nghe chân thành vì cho thấy sở thích lâu dài.",
+     "register": "neutral",
+     "alternatives": [
+      "I've always had an interest in…",
+      "I've long been fascinated by…"
+     ]
+    },
+    {
+     "key": "let me start by",
+     "phrase": "Let me start by + V-ing.",
+     "vi": "Cho tôi bắt đầu bằng việc…",
+     "use": "Mở đầu một câu trả lời dài cho có cấu trúc, dùng trong phỏng vấn, thuyết trình.",
+     "register": "neutral",
+     "alternatives": [
+      "I'd like to begin by…",
+      "First of all,…"
+     ]
+    },
+    {
+     "key": "i'm proud of",
+     "phrase": "I'm proud of + noun/V-ing.",
+     "vi": "Tôi tự hào về…",
+     "use": "Nói về thành tích; trong phỏng vấn nên đi kèm ví dụ cụ thể để không nghe khoe khoang.",
+     "register": "neutral",
+     "alternatives": [
+      "I'm really pleased with…",
+      "I take pride in…"
+     ]
+    },
+    {
+     "key": "i learned a lot from",
+     "phrase": "I learned a lot from + noun.",
+     "vi": "Tôi học được rất nhiều từ…",
+     "use": "Biến một sai lầm thành bài học, trả lời tích cực khi bị hỏi về thất bại.",
+     "register": "neutral",
+     "alternatives": [
+      "It taught me a lot.",
+      "I gained a lot from…"
+     ]
+    },
+    {
+     "key": "a good fit",
+     "phrase": "(be) a good fit (for…)",
+     "vi": "phù hợp (với…)",
+     "use": "Nói người hay vật phù hợp với vị trí, đội nhóm hoặc môi trường.",
+     "register": "neutral",
+     "alternatives": [
+      "well suited to…",
+      "right for…"
+     ]
+    },
+    {
+     "key": "what's the team like",
+     "phrase": "What's the team like?",
+     "vi": "Đội nhóm như thế nào?",
+     "use": "Câu hỏi hay trong phỏng vấn để thể hiện bạn quan tâm môi trường làm việc.",
+     "register": "neutral",
+     "alternatives": [
+      "Can you tell me about the team?",
+      "Who would I be working with?"
+     ]
+    },
+    {
+     "key": "when can i expect to hear back",
+     "phrase": "When can I expect to hear back?",
+     "vi": "Khi nào tôi có thể nhận được phản hồi?",
+     "use": "Hỏi lịch sự về thời gian nhận kết quả sau phỏng vấn hoặc sau khi gửi hồ sơ.",
+     "register": "formal",
+     "alternatives": [
+      "When will I hear from you?",
+      "What's the timeline for a decision?"
+     ]
+    },
+    {
+     "key": "thank you for your time",
+     "phrase": "Thank you for your time.",
+     "vi": "Cảm ơn bạn đã dành thời gian.",
+     "use": "Kết thúc cuộc gặp, phỏng vấn hoặc cuộc họp một cách lịch sự.",
+     "register": "formal",
+     "alternatives": [
+      "Thanks for taking the time.",
+      "I appreciate your time."
+     ]
+    },
+    {
+     "key": "it was a pleasure meeting you",
+     "phrase": "It was a pleasure meeting you.",
+     "vi": "Rất vui được gặp bạn.",
+     "use": "Lời chào tạm biệt lịch sự sau lần gặp đầu tiên.",
+     "register": "formal",
+     "alternatives": [
+      "Nice meeting you.",
+      "It was great to meet you."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "An interviewer asks why you applied for a design job. Which answer sounds most natural?",
+     "o": [
+      "I have always interesting for design since I small.",
+      "I've always been interested in design, and your company's work really stands out.",
+      "I am always interested at design from child.",
+      "Design is interested to me always."
+     ],
+     "a": 1,
+     "e": "'I've always been interested in + noun' là cấu trúc chuẩn."
+    },
+    {
+     "q": "At the end of an interview, you want to ask politely about the result timeline. You say:",
+     "o": [
+      "When I will hear back?",
+      "When can I expect to hear back?",
+      "When you will tell me the result?",
+      "How long you need to answering?"
+     ],
+     "a": 1,
+     "e": "'When can I expect to hear back?' lịch sự và đúng ngữ pháp."
+    },
+    {
+     "q": "The interviewer asks about a project that failed. You answer positively:",
+     "o": [
+      "It was difficult, but I learned a lot from it.",
+      "It was difficult, but I learned many from it.",
+      "It was difficult, but I learn lot of it.",
+      "It was difficult, so I learned a lot to it."
+     ],
+     "a": 0,
+     "e": "'I learned a lot from + noun' = tôi học được nhiều từ…"
+    }
+   ],
+   "fill": [
+    {
+     "s": "I ____ always been interested in renewable energy, so this job is perfect for me.",
+     "phrase": "i've always been interested in",
+     "a": [
+      "have"
+     ],
+     "e": "'I've always been interested in…' = tôi luôn quan tâm đến…"
+    },
+    {
+     "s": "It was a ____ meeting you. Thank you for the opportunity.",
+     "phrase": "it was a pleasure meeting you",
+     "a": [
+      "pleasure"
+     ],
+     "e": "'It was a pleasure meeting you.' là câu chào tạm biệt trang trọng."
+    }
+   ]
+  }
+ ]
+}

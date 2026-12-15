@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-16",
+ "stories": [
+  {
+   "id": "2026-12-16-1",
+   "title": "Letter from the Northern Office",
+   "genre": "Letter",
+   "summaryVi": "Một nhân viên mới viết thư kể bạn nghe về thời gian thử việc, xe đưa đón, quán cà phê và lời mời cuối tuần.",
+   "paragraphs": [
+    "Dear Lena,",
+    "You asked how the new job is going, so here is a long report from the northern office. The short version: I survived the first month, and I am still on [[probation|2:17]] for two more. Nobody has mentioned it since the first day, but I notice that I check my email more often than I need to.",
+    "The company is small, and the whole [[workforce|pr:workforce]] fits into one meeting room. Last week the manager explained that the [[recruitment|pr:recruitment]] of ten more staff would begin in spring, because orders have doubled. She asked me to help by writing a job advertisement. I gave my own name as a [[reference|2:10]] for a friend who wants to apply, and she laughed and said that, for now, I should wait until my own probation is over.",
+    "Getting to work is an adventure. There is no bus stop near the building, but a free [[shuttle|pr:shuttle]] leaves the train station every fifteen minutes. On my second day I missed it by ten seconds and ran after it like a character in a film. The driver stopped, opened the door and said, \"Hop on.\" Since then we say hello every morning.",
+    "Office life has its small struggles too. On Monday the printer broke, and I could not find any [[supplies|1:9]] in the cabinet except a single pen. I called the technician at [[extension|1:12]] 205, and he promised to bring the missing [[equipment|1:8]] before lunch. He arrived at four, but he fixed everything, so I forgave him.",
+    "Money matters have been a bit confusing. In my first week I paid for a client's taxi myself, and the accountant told me to submit a form for [[reimbursement|pr:reimbursement]]. Two weeks later the full amount appeared in my account, because the company pays everyone by [[direct deposit|pr:direct deposit]] on the last Friday of the month. It was a relief, because that taxi cost more than my lunches for a week.",
+    "Lunch brings me to my favourite café, two streets away. The young man behind the counter always asks, \"[[What can I get for you?|sp:what can i get for you]]\" and I always want the same sandwich. Yesterday he said, \"We have a new cake today. Would you like a slice?\" I hesitated for a second and then said, \"[[Go on then|sp:go on then]].\" It was delicious. When I paid with a twenty and the bill was only eighteen, I smiled and said, \"[[Keep the change|sp:keep the change]].\" He looked as pleased as if I had given him a prize.",
+    "Now, about your visit. I know you are busy on weekdays, and Saturday is my day for laundry. [[How about|sp:how about]] Sunday afternoon instead? We could walk along the river and then have tea at that café. Tell me what you think, and I will book a table.",
+    "Write soon, and send my love to everyone at home.",
+    "Minh"
+   ],
+   "words": [
+    {
+     "key": "pr:reimbursement",
+     "w": "reimbursement",
+     "pos": "noun",
+     "ipa": "/ˌriː.ɪmˈbɜːs.mənt/",
+     "def": "money that is paid back to you for something you spent",
+     "vi": "sự hoàn chi phí"
+    },
+    {
+     "key": "2:17",
+     "w": "probation",
+     "pos": "n.",
+     "ipa": "/prəˈbeɪ.ʃən/",
+     "def": "a period at the start of a job when an employer checks if you are suitable",
+     "vi": "thời gian thử việc"
+    },
+    {
+     "key": "pr:shuttle",
+     "w": "shuttle",
+     "pos": "noun",
+     "ipa": "/ˈʃʌt.əl/",
+     "def": "a bus or train that makes regular short trips between two places",
+     "vi": "xe đưa đón"
+    },
+    {
+     "key": "pr:workforce",
+     "w": "workforce",
+     "pos": "noun",
+     "ipa": "/ˈwɜːk.fɔːs/",
+     "def": "all the people who work for a company or in a country",
+     "vi": "lực lượng lao động"
+    },
+    {
+     "key": "1:12",
+     "w": "extension",
+     "pos": "n.",
+     "ipa": "/ɪkˈsten.ʃən/",
+     "def": "a number for a particular phone inside a large building or company",
+     "vi": "số máy lẻ"
+    },
+    {
+     "key": "1:9",
+     "w": "supplies",
+     "pos": "n.",
+     "ipa": "/səˈplaɪz/",
+     "def": "things such as paper and pens that are needed for work",
+     "vi": "đồ dùng, vật tư"
+    },
+    {
+     "key": "sp:go on then",
+     "w": "Go on then.",
+     "pos": "phrase",
+     "def": "a friendly way of agreeing after someone has offered you something",
+     "vi": "Thôi được, chiều bạn vậy."
+    },
+    {
+     "key": "sp:keep the change",
+     "w": "Keep the change.",
+     "pos": "phrase",
+     "def": "what you say when you give more money than the price and want the extra to stay with the seller",
+     "vi": "Cứ giữ tiền thừa nhé."
+    },
+    {
+     "key": "sp:what can i get for you",
+     "w": "What can I get for you?",
+     "pos": "phrase",
+     "def": "what a server asks a customer who is ready to order",
+     "vi": "Bạn muốn dùng gì?"
+    },
+    {
+     "key": "2:10",
+     "w": "reference",
+     "pos": "n.",
+     "ipa": "/ˈref.rəns/",
+     "def": "a person who tells an employer that you are good for a job",
+     "vi": "người giới thiệu"
+    },
+    {
+     "key": "1:8",
+     "w": "equipment",
+     "pos": "n.",
+     "ipa": "/ɪˈkwɪp.mənt/",
+     "def": "the tools and machines needed for a job",
+     "vi": "thiết bị"
+    },
+    {
+     "key": "sp:how about",
+     "w": "How about + V-ing / noun?",
+     "pos": "phrase",
+     "def": "used to suggest something",
+     "vi": "Hay là…? / … thì sao?"
+    },
+    {
+     "key": "pr:direct deposit",
+     "w": "direct deposit",
+     "pos": "noun",
+     "def": "a way of paying money straight into someone's bank account",
+     "vi": "chuyển khoản trực tiếp"
+    },
+    {
+     "key": "pr:recruitment",
+     "w": "recruitment",
+     "pos": "noun",
+     "ipa": "/rɪˈkruːt.mənt/",
+     "def": "the process of finding new people to work for a company",
+     "vi": "việc tuyển dụng"
+    }
+   ],
+   "fill": [
+    {
+     "s": "The accountant asked me to fill in a form to request ____ for my travel costs.",
+     "key": "pr:reimbursement",
+     "a": [
+      "reimbursement"
+     ],
+     "e": "Request reimbursement = yêu cầu hoàn chi phí."
+    },
+    {
+     "s": "New employees must pass a three-month ____ before they get a permanent contract.",
+     "key": "2:17",
+     "a": [
+      "probation"
+     ],
+     "e": "probation = thời gian thử việc."
+    },
+    {
+     "s": "A free ____ takes visitors from the airport to the conference hotel.",
+     "key": "pr:shuttle",
+     "a": [
+      "shuttle"
+     ],
+     "e": "shuttle = xe đưa đón giữa hai điểm."
+    },
+    {
+     "s": "The factory employs a skilled ____ of nearly two hundred people.",
+     "key": "pr:workforce",
+     "a": [
+      "workforce"
+     ],
+     "e": "workforce = lực lượng lao động."
+    },
+    {
+     "s": "Please call the help desk on ____ 340 if your computer stops working.",
+     "key": "1:12",
+     "a": [
+      "extension"
+     ],
+     "e": "extension + số = số máy lẻ."
+    },
+    {
+     "s": "We are running out of office ____, so please order more paper and pens.",
+     "key": "1:9",
+     "a": [
+      "supplies"
+     ],
+     "e": "office supplies = đồ dùng văn phòng; danh từ số nhiều."
+    }
+   ]
+  }
+ ]
+}

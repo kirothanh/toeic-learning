@@ -1,0 +1,878 @@
+{
+ "date": "2026-12-16",
+ "stories": [
+  {
+   "id": "2026-12-16-1",
+   "title": "The Sea That Holds You Up",
+   "field": "Travel & Geography",
+   "genre": "Explainer",
+   "level": "B2",
+   "summaryVi": "Vì sao Biển Chết giúp người ta nổi dễ dàng, và vì sao mực nước của nó đang tụt xuống nhanh.",
+   "paragraphs": [
+    "Floating in the Dead Sea feels almost like a magic trick. You lie back, and the water simply holds you up, so you can read a newspaper without sinking. The reason is simple: the water is extremely salty, and salty water is denser than fresh water. A swimmer becomes naturally [[buoyant]], and the sea has attracted visitors for thousands of years.",
+    "The Dead Sea lies between Jordan, Israel and the West Bank, and its shore is the lowest dry land on Earth, more than 400 metres below sea level. Water flows in, mainly from the Jordan River, but none flows out. The only way water can leave is to [[evaporate]] under the desert sun. When it does, the salts and minerals stay behind, so the lake becomes saltier and saltier. Around ten times as salty as the ocean, it is a [[hostile]] home for most living things, and fish cannot survive there. That is how the sea got its name.",
+    "The minerals have always been valuable. Ancient peoples collected salt and other minerals from its shores, and today factories along the shore [[extract]] potash and other chemicals that are used in fertilizer. Spas also sell treatments based on the mud and the mineral-rich water, because many visitors believe that bathing there is good for their skin. Whatever the truth of these claims, the experience of being carried by water is memorable in itself.",
+    "Sadly, the sea is in trouble. For decades, countries upstream have taken water from the Jordan River for farms and cities, so far less now reaches the lake. At the same time, mineral works pump lake water into shallow ponds, where the sun dries it and leaves the salts behind. As a result, the level has [[plummeted|plummet]] by about a metre a year in recent decades, and the shoreline has [[retreated|retreat]] by many hundreds of metres. Hotels that once stood beside the water now look out over wide, empty flats.",
+    "The falling water has also created a danger on land. When the sea drops, underground layers of salt that were once covered by water are reached by fresher groundwater, which slowly [[dissolves|dissolve]] them. The ground above is left without support and can suddenly collapse. Thousands of these [[sinkholes|sinkhole]] have appeared along the shore, swallowing roads, fields and even parts of buildings, and some farms have had to be abandoned.",
+    "Can the sea be saved? Engineers have proposed a long pipeline that would carry seawater from the Red Sea to [[replenish]] the lake, but the cost is huge and scientists worry about how mixing different waters would change the colour and chemistry of the Dead Sea. A simpler answer is to leave more river water in the system. Even a small flow into the lake would help, although it would mean using less water on farms and in cities.",
+    "For now, the sea remains one of the strangest places on the planet. Visitors still float in its warm, heavy water, and the freshwater springs at its edge still give shelter to plants and birds. Whether future generations will enjoy the same experience depends on choices that people make about water today."
+   ],
+   "vocab": [
+    {
+     "word": "buoyant",
+     "ipa": "/ˈbɔɪ.ənt/",
+     "pos": "adjective",
+     "cefr": "C2",
+     "def": "able to float easily on water or another liquid",
+     "vi": "nổi được, có sức nổi",
+     "synonyms": [
+      "floating"
+     ],
+     "example": "A swimmer becomes naturally buoyant, and the sea has attracted visitors for thousands of years."
+    },
+    {
+     "word": "evaporate",
+     "ipa": "/ɪˈvæp.ə.reɪt/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to change from a liquid into a gas, usually because of heat",
+     "vi": "bay hơi",
+     "synonyms": [
+      "vaporize"
+     ],
+     "example": "The only way water can leave is to evaporate under the desert sun."
+    },
+    {
+     "word": "hostile",
+     "ipa": "/ˈhɒs.taɪl/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "very unfriendly or not suitable for living things to survive in",
+     "vi": "khắc nghiệt, không thích hợp sinh sống",
+     "synonyms": [
+      "harsh",
+      "unfriendly"
+     ],
+     "example": "Around ten times as salty as the ocean, it is a hostile home for most living things, and fish cannot survive there."
+    },
+    {
+     "word": "extract",
+     "ipa": "/ɪkˈstrækt/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to take something out of something else, often using force or special methods",
+     "vi": "chiết xuất, khai thác",
+     "synonyms": [
+      "remove",
+      "take out"
+     ],
+     "example": "Today factories along the shore extract potash and other chemicals that are used in fertilizer."
+    },
+    {
+     "word": "plummet",
+     "ipa": "/ˈplʌm.ɪt/",
+     "pos": "verb",
+     "cefr": "C1",
+     "def": "to fall very quickly and by a large amount",
+     "vi": "tụt mạnh, giảm nhanh",
+     "synonyms": [
+      "plunge",
+      "drop"
+     ],
+     "example": "As a result, the level has plummeted by about a metre a year in recent decades, and the shoreline has retreated by many hundreds of metres."
+    },
+    {
+     "word": "retreat",
+     "ipa": "/rɪˈtriːt/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to move away from a place or position",
+     "vi": "rút lui, lùi xa",
+     "synonyms": [
+      "withdraw",
+      "recede"
+     ],
+     "example": "As a result, the level has plummeted by about a metre a year in recent decades, and the shoreline has retreated by many hundreds of metres."
+    },
+    {
+     "word": "dissolve",
+     "ipa": "/dɪˈzɒlv/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to mix into a liquid and become part of it",
+     "vi": "hòa tan",
+     "synonyms": [
+      "melt"
+     ],
+     "example": "When the sea drops, underground layers of salt that were once covered by water are reached by fresher groundwater, which slowly dissolves them."
+    },
+    {
+     "word": "sinkhole",
+     "ipa": "/ˈsɪŋk.həʊl/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "a large hole that suddenly appears in the ground when the soil underneath falls away",
+     "vi": "hố sụt",
+     "synonyms": [],
+     "example": "Thousands of these sinkholes have appeared along the shore, swallowing roads, fields and even parts of buildings, and some farms have had to be abandoned."
+    },
+    {
+     "word": "replenish",
+     "ipa": "/rɪˈplen.ɪʃ/",
+     "pos": "verb",
+     "cefr": "C1",
+     "def": "to fill something up again after some of it has been used",
+     "vi": "bổ sung, làm đầy lại",
+     "synonyms": [
+      "refill",
+      "restore"
+     ],
+     "example": "Engineers have proposed a long pipeline that would carry seawater from the Red Sea to replenish the lake, but the cost is huge and scientists worry about how mixing different waters would change the colour and chemistry of the Dead Sea."
+    }
+   ],
+   "extra": [
+    {
+     "word": "abandon",
+     "forms": [
+      "abandoned"
+     ],
+     "ipa": "/əˈbæn.dən/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to leave a place or thing and not return to it",
+     "vi": "bỏ hoang, từ bỏ",
+     "synonyms": [
+      "leave",
+      "desert"
+     ]
+    },
+    {
+     "word": "ancient",
+     "forms": [
+      "ancient"
+     ],
+     "ipa": "/ˈeɪn.ʃənt/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "very old, from a time long ago",
+     "vi": "cổ xưa",
+     "synonyms": []
+    },
+    {
+     "word": "attract",
+     "forms": [
+      "attracted"
+     ],
+     "ipa": "/əˈtrækt/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to make people want to come to a place",
+     "vi": "thu hút",
+     "synonyms": []
+    },
+    {
+     "word": "collapse",
+     "forms": [
+      "collapse"
+     ],
+     "ipa": "/kəˈlæps/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to fall down suddenly",
+     "vi": "sụp đổ",
+     "synonyms": [
+      "fall down"
+     ]
+    },
+    {
+     "word": "chemical",
+     "forms": [
+      "chemicals"
+     ],
+     "ipa": "/ˈkem.ɪ.kəl/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a substance made by or used in chemistry",
+     "vi": "hóa chất",
+     "synonyms": []
+    },
+    {
+     "word": "chemistry",
+     "forms": [
+      "chemistry"
+     ],
+     "ipa": "/ˈkem.ɪ.stri/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "the chemical substances in something and how they act together",
+     "vi": "thành phần hóa học",
+     "synonyms": []
+    },
+    {
+     "word": "claim",
+     "forms": [
+      "claims"
+     ],
+     "ipa": "/kleɪm/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a statement that something is true, although it has not been proved",
+     "vi": "lời khẳng định",
+     "synonyms": [
+      "statement"
+     ]
+    },
+    {
+     "word": "decade",
+     "forms": [
+      "decades"
+     ],
+     "ipa": "/ˈdek.eɪd/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a period of ten years",
+     "vi": "thập kỷ, mười năm",
+     "synonyms": []
+    },
+    {
+     "word": "dense",
+     "forms": [
+      "denser"
+     ],
+     "ipa": "/dens/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "having a lot of weight for its size",
+     "vi": "đặc, có tỉ trọng cao",
+     "synonyms": [
+      "thick"
+     ]
+    },
+    {
+     "word": "desert",
+     "forms": [
+      "desert"
+     ],
+     "ipa": "/ˈdez.ət/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "relating to a dry area with few plants and little rain",
+     "vi": "(thuộc) sa mạc",
+     "synonyms": []
+    },
+    {
+     "word": "engineer",
+     "forms": [
+      "engineers"
+     ],
+     "ipa": "/ˌen.dʒɪˈnɪər/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a person who designs or builds machines, roads or other structures",
+     "vi": "kỹ sư",
+     "synonyms": []
+    },
+    {
+     "word": "experience",
+     "forms": [
+      "experience"
+     ],
+     "ipa": "/ɪkˈspɪə.ri.əns/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "something that happens to you and affects how you feel",
+     "vi": "trải nghiệm",
+     "synonyms": []
+    },
+    {
+     "word": "factory",
+     "forms": [
+      "factories"
+     ],
+     "ipa": "/ˈfæk.tər.i/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a building where goods are made",
+     "vi": "nhà máy",
+     "synonyms": [
+      "plant"
+     ]
+    },
+    {
+     "word": "fertilizer",
+     "forms": [
+      "fertilizer"
+     ],
+     "ipa": "/ˈfɜː.tɪ.laɪ.zər/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a substance put on soil to help plants grow",
+     "vi": "phân bón",
+     "synonyms": []
+    },
+    {
+     "word": "float",
+     "forms": [
+      "float",
+      "floating"
+     ],
+     "ipa": "/fləʊt/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to stay on the surface of a liquid without sinking",
+     "vi": "nổi",
+     "synonyms": []
+    },
+    {
+     "word": "flow",
+     "forms": [
+      "flow",
+      "flows"
+     ],
+     "ipa": "/fləʊ/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to move steadily in one direction, like water",
+     "vi": "chảy",
+     "synonyms": []
+    },
+    {
+     "word": "flat",
+     "forms": [
+      "flats"
+     ],
+     "ipa": "/flæt/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "an area of flat, low land",
+     "vi": "bãi bằng phẳng",
+     "synonyms": []
+    },
+    {
+     "word": "fresh",
+     "forms": [
+      "fresh",
+      "fresher"
+     ],
+     "ipa": "/freʃ/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "not salty, used about water",
+     "vi": "(nước) ngọt",
+     "synonyms": []
+    },
+    {
+     "word": "freshwater",
+     "forms": [
+      "freshwater"
+     ],
+     "ipa": "/ˈfreʃˌwɔː.tər/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "relating to water that is not salty",
+     "vi": "(thuộc) nước ngọt",
+     "synonyms": []
+    },
+    {
+     "word": "generation",
+     "forms": [
+      "generations"
+     ],
+     "ipa": "/ˌdʒen.əˈreɪ.ʃən/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "all the people born at about the same time",
+     "vi": "thế hệ",
+     "synonyms": []
+    },
+    {
+     "word": "groundwater",
+     "forms": [
+      "groundwater"
+     ],
+     "ipa": "/ˈɡraʊnd.wɔː.tər/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "water that is found under the ground",
+     "vi": "nước ngầm",
+     "synonyms": []
+    },
+    {
+     "word": "layer",
+     "forms": [
+      "layers"
+     ],
+     "ipa": "/ˈleɪ.ər/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "an amount of a substance lying over or under another",
+     "vi": "lớp, tầng",
+     "synonyms": []
+    },
+    {
+     "word": "mineral",
+     "forms": [
+      "mineral",
+      "minerals"
+     ],
+     "ipa": "/ˈmɪn.ər.əl/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a natural substance, such as salt, found in the ground or water",
+     "vi": "khoáng chất",
+     "synonyms": []
+    },
+    {
+     "word": "mix",
+     "forms": [
+      "mixing"
+     ],
+     "ipa": "/mɪks/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to put different things together so they become one",
+     "vi": "trộn lẫn",
+     "synonyms": []
+    },
+    {
+     "word": "mud",
+     "forms": [
+      "mud"
+     ],
+     "ipa": "/mʌd/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "wet, soft earth",
+     "vi": "bùn",
+     "synonyms": []
+    },
+    {
+     "word": "pipeline",
+     "forms": [
+      "pipeline"
+     ],
+     "ipa": "/ˈpaɪp.laɪn/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "a long pipe used to carry water, oil or gas over a long distance",
+     "vi": "đường ống dẫn",
+     "synonyms": []
+    },
+    {
+     "word": "planet",
+     "forms": [
+      "planet"
+     ],
+     "ipa": "/ˈplæn.ɪt/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a large round object in space that moves around a star",
+     "vi": "hành tinh",
+     "synonyms": []
+    },
+    {
+     "word": "pump",
+     "forms": [
+      "pump"
+     ],
+     "ipa": "/pʌmp/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to make a liquid move in a particular direction using a machine",
+     "vi": "bơm",
+     "synonyms": []
+    },
+    {
+     "word": "propose",
+     "forms": [
+      "proposed"
+     ],
+     "ipa": "/prəˈpəʊz/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to suggest a plan or idea for people to consider",
+     "vi": "đề xuất",
+     "synonyms": [
+      "suggest"
+     ]
+    },
+    {
+     "word": "shallow",
+     "forms": [
+      "shallow"
+     ],
+     "ipa": "/ˈʃæl.əʊ/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "not deep",
+     "vi": "nông",
+     "synonyms": []
+    },
+    {
+     "word": "shelter",
+     "forms": [
+      "shelter"
+     ],
+     "ipa": "/ˈʃel.tər/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "protection from danger or bad weather",
+     "vi": "nơi trú ẩn, sự che chở",
+     "synonyms": [
+      "protection"
+     ]
+    },
+    {
+     "word": "shore",
+     "forms": [
+      "shore",
+      "shores"
+     ],
+     "ipa": "/ʃɔːr/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "the land along the edge of a sea or lake",
+     "vi": "bờ (biển, hồ)",
+     "synonyms": [
+      "coast"
+     ]
+    },
+    {
+     "word": "shoreline",
+     "forms": [
+      "shoreline"
+     ],
+     "ipa": "/ˈʃɔː.laɪn/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "the edge of a sea or lake, where the water meets the land",
+     "vi": "đường bờ",
+     "synonyms": []
+    },
+    {
+     "word": "survive",
+     "forms": [
+      "survive"
+     ],
+     "ipa": "/səˈvaɪv/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to continue to live in difficult conditions",
+     "vi": "sống sót, tồn tại",
+     "synonyms": []
+    },
+    {
+     "word": "swallow",
+     "forms": [
+      "swallowing"
+     ],
+     "ipa": "/ˈswɒl.əʊ/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to completely cover or take in something",
+     "vi": "nuốt chửng",
+     "synonyms": [
+      "engulf"
+     ]
+    },
+    {
+     "word": "support",
+     "forms": [
+      "support"
+     ],
+     "ipa": "/səˈpɔːt/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "something that holds up the weight of an object",
+     "vi": "vật chống đỡ, sự nâng đỡ",
+     "synonyms": []
+    },
+    {
+     "word": "treatment",
+     "forms": [
+      "treatments"
+     ],
+     "ipa": "/ˈtriːt.mənt/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "something done to improve a person's health or appearance",
+     "vi": "liệu pháp, phương pháp trị liệu",
+     "synonyms": []
+    },
+    {
+     "word": "underground",
+     "forms": [
+      "underground"
+     ],
+     "ipa": "/ˌʌn.dəˈɡraʊnd/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "below the surface of the ground",
+     "vi": "dưới lòng đất",
+     "synonyms": [
+      "subterranean"
+     ]
+    },
+    {
+     "word": "upstream",
+     "forms": [
+      "upstream"
+     ],
+     "ipa": "/ˌʌpˈstriːm/",
+     "pos": "adverb",
+     "cefr": "C1",
+     "def": "in the direction from which a river is flowing",
+     "vi": "ở thượng nguồn",
+     "synonyms": []
+    },
+    {
+     "word": "valuable",
+     "forms": [
+      "valuable"
+     ],
+     "ipa": "/ˈvæl.jə.bəl/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "worth a lot of money or very useful",
+     "vi": "có giá trị",
+     "synonyms": [
+      "precious"
+     ]
+    },
+    {
+     "word": "memorable",
+     "forms": [
+      "memorable"
+     ],
+     "ipa": "/ˈmem.ər.ə.bəl/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "likely to be remembered because it is special",
+     "vi": "đáng nhớ",
+     "synonyms": [
+      "unforgettable"
+     ]
+    },
+    {
+     "word": "spring",
+     "forms": [
+      "springs"
+     ],
+     "ipa": "/sprɪŋ/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a place where water comes out of the ground naturally",
+     "vi": "suối, mạch nước",
+     "synonyms": []
+    },
+    {
+     "word": "salt",
+     "forms": [
+      "salt",
+      "salts"
+     ],
+     "ipa": "/sɒlt/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a white substance found in sea water, used to flavour food",
+     "vi": "muối",
+     "synonyms": []
+    },
+    {
+     "word": "salty",
+     "forms": [
+      "salty",
+      "saltier"
+     ],
+     "ipa": "/ˈsɒl.ti/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "containing a lot of salt",
+     "vi": "mặn",
+     "synonyms": []
+    },
+    {
+     "word": "level",
+     "forms": [
+      "level"
+     ],
+     "ipa": "/ˈlev.əl/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "the height of something, such as water",
+     "vi": "mực nước, độ cao",
+     "synonyms": [
+      "height"
+     ]
+    },
+    {
+     "word": "empty",
+     "forms": [
+      "empty"
+     ],
+     "ipa": "/ˈemp.ti/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "with nothing or no one inside or in it",
+     "vi": "trống trải",
+     "synonyms": []
+    },
+    {
+     "word": "worry",
+     "forms": [
+      "worry"
+     ],
+     "ipa": "/ˈwʌr.i/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to feel anxious about something",
+     "vi": "lo lắng",
+     "synonyms": []
+    },
+    {
+     "word": "reach",
+     "forms": [
+      "reached",
+      "reaches"
+     ],
+     "ipa": "/riːtʃ/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to arrive at a place or touch something",
+     "vi": "đến, chạm tới",
+     "synonyms": []
+    },
+    {
+     "word": "remain",
+     "forms": [
+      "remains"
+     ],
+     "ipa": "/rɪˈmeɪn/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to continue to be in the same state",
+     "vi": "vẫn còn là",
+     "synonyms": [
+      "stay"
+     ]
+    },
+    {
+     "word": "depend",
+     "forms": [
+      "depends"
+     ],
+     "ipa": "/dɪˈpend/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to be decided by something else",
+     "vi": "phụ thuộc vào",
+     "synonyms": []
+    },
+    {
+     "word": "hotel",
+     "forms": [
+      "hotels"
+     ],
+     "ipa": "/həʊˈtel/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a building where people pay to stay for a short time",
+     "vi": "khách sạn",
+     "synonyms": []
+    },
+    {
+     "word": "create",
+     "forms": [
+      "created"
+     ],
+     "ipa": "/kriˈeɪt/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to make something new exist",
+     "vi": "tạo ra, gây ra",
+     "synonyms": []
+    }
+   ],
+   "mcq": [
+    {
+     "q": "What is the main idea of the article?",
+     "o": [
+      "The Dead Sea is a good place to learn how to swim.",
+      "The Dead Sea is unusually salty and is now shrinking, which causes problems.",
+      "Scientists have already found a way to refill the Dead Sea.",
+      "The minerals in the Dead Sea are more valuable than the water."
+     ],
+     "a": 1,
+     "e": "Bài giải thích vì sao Biển Chết rất mặn (nên người nổi được) và vì sao nó đang cạn dần, gây ra nhiều vấn đề."
+    },
+    {
+     "q": "Why does the Dead Sea keep getting saltier?",
+     "o": [
+      "Salt is added to it by factories every day.",
+      "Fish die and leave salt in the water.",
+      "Water leaves only by evaporating, so the salts stay behind.",
+      "A pipeline carries salty water into it."
+     ],
+     "a": 2,
+     "e": "Đoạn 2: nước chỉ thoát ra bằng cách bay hơi nên muối và khoáng chất ở lại."
+    },
+    {
+     "q": "What can we infer about the proposed pipeline from the Red Sea?",
+     "o": [
+      "It would be cheap and risk-free.",
+      "It has already been built.",
+      "It is not a simple solution because of its cost and possible effects.",
+      "It would stop farms from using river water."
+     ],
+     "a": 2,
+     "e": "Đoạn 6: chi phí rất lớn và các nhà khoa học lo ngại về tác động lên hóa học và màu nước."
+    },
+    {
+     "q": "In the text, the word “hostile” in “a hostile home for most living things” is closest in meaning to…",
+     "o": [
+      "crowded",
+      "unsuitable and difficult to live in",
+      "warm and comfortable",
+      "very quiet"
+     ],
+     "a": 1,
+     "e": "Cá không sống được ở đó, nên “hostile” nghĩa là khắc nghiệt, không thích hợp để sinh sống."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Heavy rain made the river level ____ from three metres to less than one in a single night.",
+     "word": "plummet",
+     "a": [
+      "plummeted"
+     ],
+     "e": "Cần quá khứ: plummeted = tụt mạnh, giảm nhanh."
+    },
+    {
+     "s": "If you leave a bowl of salt water in the sun, the water will ____ and a white layer of salt will remain.",
+     "word": "evaporate",
+     "a": [
+      "evaporate"
+     ],
+     "e": "Sau 'will' cần động từ nguyên mẫu: evaporate = bay hơi."
+    },
+    {
+     "s": "After the flood, the army had to ____ from the village and wait on higher ground.",
+     "word": "retreat",
+     "a": [
+      "retreat"
+     ],
+     "e": "Sau 'to' dùng nguyên mẫu: retreat = rút lui."
+    },
+    {
+     "s": "Sugar will ____ faster in hot tea than in cold water.",
+     "word": "dissolve",
+     "a": [
+      "dissolve"
+     ],
+     "e": "Sau 'will' dùng nguyên mẫu: dissolve = hòa tan."
+    }
+   ]
+  }
+ ]
+}

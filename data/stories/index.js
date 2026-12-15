@@ -1,5 +1,21 @@
 window.STORY_INDEX=[
  {
+  "date": "2026-12-16",
+  "stories": [
+   {
+    "id": "2026-12-16-1",
+    "title": "The Sea That Holds You Up",
+    "field": "Travel & Geography",
+    "fieldVi": "Du lịch – Địa lý",
+    "genre": "Explainer",
+    "level": "B2",
+    "summaryVi": "Vì sao Biển Chết giúp người ta nổi dễ dàng, và vì sao mực nước của nó đang tụt xuống nhanh.",
+    "words": 523,
+    "vocab": 9
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "stories": [
    {

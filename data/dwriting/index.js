@@ -1,5 +1,21 @@
 window.DWRITING_INDEX=[
  {
+  "date": "2026-12-16",
+  "pieces": [
+   {
+    "id": "2026-12-16-1",
+    "title": "Cooking Lessons with My Grandmother",
+    "type": "Blog post",
+    "typeVi": "Bài blog",
+    "topic": "Family: learning to cook",
+    "level": "B2",
+    "summaryVi": "Bài blog kể về việc học nấu ăn cùng bà: mở đầu bằng bối cảnh, kể sự thay đổi dần dần, nêu lợi ích và kết bằng lời khuyên cho người đọc.",
+    "words": 222,
+    "linkers": 8
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "pieces": [
    {

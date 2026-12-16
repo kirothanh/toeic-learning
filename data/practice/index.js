@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-17",
+  "sections": [
+   {
+    "id": "2026-12-17-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-17-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "E-mail: Công ty chuyển sang hệ thống chấm công trực tuyến",
+     "Web page: Chương trình giới thiệu bạn bè của cửa hàng xe đạp Greenwheel"
+    ]
+   },
+   {
+    "id": "2026-12-17-3",
+    "part": 7,
+    "n": 11,
+    "titles": [
+     "Chat nhóm: Chuẩn bị phòng cho buổi đào tạo",
+     "Bài báo: Ga Eastbridge được cải tạo",
+     "Quảng cáo + đánh giá: Tour du thuyền Tidewater"
+    ]
+   },
+   {
+    "id": "2026-12-17-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "sections": [
    {

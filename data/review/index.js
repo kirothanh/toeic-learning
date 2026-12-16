@@ -1,5 +1,32 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-17",
+  "stories": [
+   {
+    "id": "2026-12-17-1",
+    "title": "Omar's First Day at the Depot",
+    "genre": "Short story",
+    "n": 14,
+    "keys": [
+     "pr:shuttle",
+     "pr:recruitment",
+     "2:10",
+     "pr:workforce",
+     "1:8",
+     "1:9",
+     "2:17",
+     "1:12",
+     "sp:what can i get for you",
+     "sp:go on then",
+     "sp:keep the change",
+     "pr:direct deposit",
+     "pr:reimbursement",
+     "sp:how about"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "stories": [
    {

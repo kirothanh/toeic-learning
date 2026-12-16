@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-17",
+  "dialogues": [
+   {
+    "id": "2026-12-17-1",
+    "title": "Missing the Morning Bus",
+    "field": "Daily life",
+    "fieldVi": "Đời sống hằng ngày",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hoa lỡ chuyến xe buýt và anh hàng xóm Dan đề nghị cho cô đi nhờ đến chỗ làm.",
+    "lines": 7,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-17-2",
+    "title": "Painting the Bedroom",
+    "field": "Housing",
+    "fieldVi": "Nhà ở",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Priya xin phép chủ nhà cho sơn lại phòng ngủ cô đang thuê.",
+    "lines": 7,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-17-3",
+    "title": "Ordering Paper in Bulk",
+    "field": "Negotiation",
+    "fieldVi": "Thương lượng",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Minh, quản lý văn phòng, thương lượng hợp đồng giấy in cả năm với nhân viên bán hàng của nhà cung cấp.",
+    "lines": 14,
+    "phrases": 8
+   },
+   {
+    "id": "2026-12-17-4",
+    "title": "Sending Money Abroad",
+    "field": "Banking & Money",
+    "fieldVi": "Ngân hàng – Tiền bạc",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Lan đến chi nhánh ngân hàng để chuyển tiền cho em trai ở Canada.",
+    "lines": 14,
+    "phrases": 9
+   },
+   {
+    "id": "2026-12-17-5",
+    "title": "Choosing a Venue for the Client Event",
+    "field": "Meetings",
+    "fieldVi": "Họp hành",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Sofia và Raj họp để chọn địa điểm và lên kế hoạch cho sự kiện tri ân khách hàng thường niên.",
+    "lines": 24,
+    "phrases": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "dialogues": [
    {

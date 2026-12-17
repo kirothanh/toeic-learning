@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-18",
+  "sections": [
+   {
+    "id": "2026-12-18-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-18-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Memo: Nhà để xe đạp an toàn mới của tòa nhà",
+     "Letter: Thư cảm ơn nhà tài trợ giải chạy từ thiện"
+    ]
+   },
+   {
+    "id": "2026-12-18-3",
+    "part": 7,
+    "n": 12,
+    "titles": [
+     "Biểu mẫu: Phiếu yêu cầu sửa chữa máy in văn phòng",
+     "Bài báo: Kestrel Foods chuyển sang bao bì có thể phân hủy",
+     "Trang web + e-mail: Lớp nấu ăn buổi tối của Whitmore"
+    ]
+   },
+   {
+    "id": "2026-12-18-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "sections": [
    {

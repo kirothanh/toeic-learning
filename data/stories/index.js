@@ -1,5 +1,21 @@
 window.STORY_INDEX=[
  {
+  "date": "2026-12-18",
+  "stories": [
+   {
+    "id": "2026-12-18-1",
+    "title": "The Night the Words Disappeared",
+    "field": "Psychology",
+    "fieldVi": "Tâm lý học",
+    "genre": "Short story",
+    "level": "C1",
+    "summaryVi": "Một diễn viên sân khấu bị quên lời giữa buổi diễn và học cách chấp nhận nỗi sợ thay vì chống lại nó.",
+    "words": 494,
+    "vocab": 11
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "stories": [
    {

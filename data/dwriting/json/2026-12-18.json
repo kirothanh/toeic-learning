@@ -1,0 +1,233 @@
+{
+ "date": "2026-12-18",
+ "pieces": [
+  {
+   "id": "2026-12-18-1",
+   "title": "Settling Into a New City",
+   "type": "Advice letter",
+   "topic": "City life: moving for a job",
+   "level": "B2",
+   "summaryVi": "Thư khuyên một người bạn sắp chuyển đến thành phố mới: nêu thách thức chính, đưa lời khuyên theo thứ tự, so sánh hai lựa chọn và kết bằng lời động viên.",
+   "context": "A friend is moving to Hanoi for a new job and has asked you how to settle in quickly. Write a letter giving advice based on your own experience.",
+   "paragraphs": [
+    "Dear Lan,",
+    "Congratulations on your new job in Hanoi! You asked how to settle in quickly, so I have put together a few suggestions based on my own move two years ago. [[The biggest challenge is|the biggest challenge is]] usually finding a place to live, so I would start looking before you arrive.",
+    "[[To begin with,|to begin with]] rent a small room for the first month rather than signing a long contract. [[By doing so,|by doing so]] you can explore different districts and choose the one that suits you best. [[This kind of|this kind of]] flexibility saved me a lot of money, because the flat I liked at first turned out to be very noisy at night.",
+    "[[Another thing to bear in mind is|another thing to bear in mind is]] the journey to work. [[Whereas|whereas]] rents are cheaper on the edge of the city, the daily trip from there can take over an hour each way. [[That is not to say|that is not to say]] you must live next to your office, but a short, simple route will make your mornings much calmer.",
+    "Finally, try to build a social life early, [[such as|such as]] joining a badminton club or a language class. [[In the long run,|in the long run]] the people around you will matter more than the flat you rent.",
+    "[[Above all,|above all]] be patient with yourself. Everyone feels lost during the first month, and it does get easier.",
+    "Good luck, and please call me when you arrive! Warm wishes, Hoa"
+   ],
+   "structure": [
+    "Lời chào thân mật: 'Dear + tên' khi viết cho bạn bè.",
+    "Mở bài: chúc mừng, nhắc lại câu hỏi của bạn rồi đi thẳng vào vấn đề với 'The biggest challenge is…' để nêu thách thức lớn nhất.",
+    "Lời khuyên thứ nhất: 'To begin with' mở đầu chuỗi lời khuyên; 'By doing so' nêu lợi ích của việc làm đó; 'This kind of flexibility' gom lại ý vừa nói để nối câu liền mạch.",
+    "Lời khuyên thứ hai: 'Another thing to bear in mind is' thêm ý mới; 'Whereas' so sánh hai vế đối lập; 'That is not to say' tránh để người đọc hiểu quá mức lời khuyên.",
+    "Lời khuyên thứ ba: 'such as' đưa ví dụ cụ thể, 'In the long run' nói về lợi ích lâu dài.",
+    "Lời khuyên quan trọng nhất được nhấn mạnh bằng 'Above all'.",
+    "Câu chúc, lời mời giữ liên lạc và tên người viết: kết thư thân mật."
+   ],
+   "linkers": [
+    {
+     "key": "the biggest challenge is",
+     "phrase": "The biggest challenge (for X) is…",
+     "func": "emphasis",
+     "vi": "thách thức lớn nhất (của X) là…",
+     "usage": "Dùng để nêu vấn đề chính ngay từ đầu. Theo sau 'is' là danh từ hoặc V-ing, hoặc 'is that + mệnh đề'. Dùng 'The biggest', không dùng 'The most big'.",
+     "alternatives": [
+      "The main difficulty is…",
+      "What worries people most is…"
+     ]
+    },
+    {
+     "key": "to begin with",
+     "phrase": "To begin with,",
+     "func": "sequence",
+     "vi": "trước hết, bắt đầu là",
+     "usage": "Đứng đầu câu + dấu phẩy để mở đầu một chuỗi ý hoặc lời khuyên; thường theo sau là 'Another…', 'Finally,'.",
+     "alternatives": [
+      "First of all,",
+      "To start with,",
+      "In the first place,"
+     ]
+    },
+    {
+     "key": "by doing so",
+     "phrase": "By doing so,",
+     "func": "cause",
+     "vi": "bằng cách làm như vậy",
+     "usage": "'doing so' nhắc lại hành động ở câu trước (thay cho việc lặp lại). Đứng đầu câu + dấu phẩy, theo sau là lợi ích hoặc kết quả. Không dùng cho hành động của người khác.",
+     "alternatives": [
+      "In this way,",
+      "That way,"
+     ]
+    },
+    {
+     "key": "this kind of",
+     "phrase": "This kind of + noun",
+     "func": "reference",
+     "vi": "kiểu/loại … này",
+     "usage": "Nhắc lại ý đã nói bằng một danh từ trừu tượng (flexibility, problem, advice…). Dùng 'This kind of + danh từ', không thêm 'a' trước danh từ không đếm được.",
+     "alternatives": [
+      "This type of…",
+      "Such…",
+      "This sort of…"
+     ]
+    },
+    {
+     "key": "another thing to bear in mind is",
+     "phrase": "Another thing to bear in mind is…",
+     "func": "addition",
+     "vi": "một điều nữa cần lưu ý là…",
+     "usage": "Thêm một ý nữa khi đưa lời khuyên. Theo sau 'is' là danh từ hoặc 'that + mệnh đề'. Thường dùng sau 'To begin with'.",
+     "alternatives": [
+      "Another point to remember is…",
+      "You should also keep in mind that…"
+     ]
+    },
+    {
+     "key": "whereas",
+     "phrase": "Whereas",
+     "func": "contrast",
+     "vi": "trong khi (đối lập)",
+     "usage": "Whereas + mệnh đề 1, mệnh đề 2: so sánh hai điều trái ngược. Dùng dấu phẩy giữa hai mệnh đề, không dùng 'but' trong cùng câu.",
+     "alternatives": [
+      "While",
+      "On the other hand,",
+      "In contrast,"
+     ]
+    },
+    {
+     "key": "that is not to say",
+     "phrase": "That is not to say (that)…",
+     "func": "contrast",
+     "vi": "điều đó không có nghĩa là…",
+     "usage": "Dùng sau một nhận xét để tránh bị hiểu quá mức; theo sau là một mệnh đề. Đứng đầu câu, không cần dấu phẩy.",
+     "alternatives": [
+      "This does not mean that…",
+      "That said,"
+     ]
+    },
+    {
+     "key": "such as",
+     "phrase": "such as",
+     "func": "example",
+     "vi": "chẳng hạn như",
+     "usage": "Đứng giữa câu, theo sau là danh từ hoặc V-ing để đưa ví dụ. Không đặt đầu câu.",
+     "alternatives": [
+      "including",
+      "for example",
+      "like"
+     ]
+    },
+    {
+     "key": "in the long run",
+     "phrase": "In the long run,",
+     "func": "conclusion",
+     "vi": "về lâu dài",
+     "usage": "Đứng đầu câu + dấu phẩy để nói về kết quả sau một thời gian dài. Đối lập với 'In the short term,'.",
+     "alternatives": [
+      "Over time,",
+      "In the end,",
+      "Eventually,"
+     ]
+    },
+    {
+     "key": "above all",
+     "phrase": "Above all,",
+     "func": "emphasis",
+     "vi": "quan trọng nhất là",
+     "usage": "Đứng đầu câu + dấu phẩy để nhấn mạnh lời khuyên quan trọng nhất, thường đặt ở cuối thư hoặc cuối đoạn.",
+     "alternatives": [
+      "Most importantly,",
+      "First and foremost,"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "Book your train ticket early. ____, you will get a much lower price.",
+     "o": [
+      "By doing so",
+      "Whereas",
+      "That is not to say",
+      "Such as"
+     ],
+     "a": 0,
+     "e": "'Book early' là hành động, 'lower price' là lợi ích → By doing so, (bằng cách làm như vậy). Các lựa chọn còn lại sai chức năng."
+    },
+    {
+     "q": "Public transport is cheap in the city centre, ____ taxis are expensive.",
+     "o": [
+      "such as",
+      "whereas",
+      "above all",
+      "to begin with"
+     ],
+     "a": 1,
+     "e": "Hai vế đối lập (rẻ ↔ đắt) trong cùng một câu → whereas."
+    },
+    {
+     "q": "Learning a language takes effort. ____, the time you spend now will make your career easier.",
+     "o": [
+      "Whereas",
+      "Such as",
+      "In the long run",
+      "By doing so"
+     ],
+     "a": 2,
+     "e": "Nói về lợi ích sau một thời gian dài → In the long run,"
+    },
+    {
+     "q": "You can choose many hobbies, ____ cooking, painting or swimming.",
+     "o": [
+      "such as",
+      "whereas",
+      "in the long run",
+      "that is not to say"
+     ],
+     "a": 0,
+     "e": "Đưa ví dụ giữa câu, theo sau là danh từ/V-ing → such as."
+    }
+   ],
+   "combine": [
+    {
+     "a": "Rents are cheap in the suburbs.",
+     "b": "Rents are very high in the city centre.",
+     "use": "Whereas",
+     "answers": [
+      "Whereas rents are cheap in the suburbs, they are very high in the city centre.",
+      "Rents are cheap in the suburbs, whereas they are very high in the city centre."
+     ],
+     "e": "Whereas nối hai vế đối lập; có dấu phẩy giữa hai mệnh đề nếu 'whereas' đứng đầu câu. Không thêm 'but'."
+    },
+    {
+     "a": "Join a club.",
+     "b": "You will meet people with similar interests.",
+     "use": "By doing so",
+     "answers": [
+      "Join a club. By doing so, you will meet people with similar interests.",
+      "Join a club; by doing so, you will meet people with similar interests."
+     ],
+     "e": "'By doing so,' đứng đầu câu thứ hai (hoặc sau dấu chấm phẩy) và có dấu phẩy theo sau; 'doing so' thay cho hành động ở câu trước."
+    }
+   ],
+   "task": {
+    "prompt": "A friend is going to study abroad for a year and has asked you for advice on how to prepare. Write a letter giving three or four suggestions, using your own experience where you can.",
+    "promptVi": "Một người bạn sắp đi du học một năm và nhờ bạn khuyên cách chuẩn bị. Viết một lá thư đưa ra 3–4 lời khuyên, dựa trên kinh nghiệm của chính bạn nếu có.",
+    "words": [
+     150,
+     220
+    ],
+    "targets": [
+     "The biggest challenge is",
+     "To begin with,",
+     "By doing so,",
+     "Another thing to bear in mind is",
+     "In the long run,",
+     "Above all,"
+    ]
+   }
+  }
+ ]
+}

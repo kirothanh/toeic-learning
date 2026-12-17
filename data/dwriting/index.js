@@ -1,5 +1,21 @@
 window.DWRITING_INDEX=[
  {
+  "date": "2026-12-18",
+  "pieces": [
+   {
+    "id": "2026-12-18-1",
+    "title": "Settling Into a New City",
+    "type": "Advice letter",
+    "typeVi": "Thư khuyên nhủ",
+    "topic": "City life: moving for a job",
+    "level": "B2",
+    "summaryVi": "Thư khuyên một người bạn sắp chuyển đến thành phố mới: nêu thách thức chính, đưa lời khuyên theo thứ tự, so sánh hai lựa chọn và kết bằng lời động viên.",
+    "words": 228,
+    "linkers": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "pieces": [
    {

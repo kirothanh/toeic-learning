@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-18",
+  "dialogues": [
+   {
+    "id": "2026-12-18-1",
+    "title": "Lost at the Train Station",
+    "field": "Travel",
+    "fieldVi": "Du lịch",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Ana đang tìm sân ga đúng ở một nhà ga đông đúc và một nhân viên nhà ga đến giúp.",
+    "lines": 8,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-18-2",
+    "title": "Not Sleeping Well",
+    "field": "Health",
+    "fieldVi": "Sức khỏe",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Mai thấy bạn mình là Jack trông rất mệt nên hỏi thăm xem có chuyện gì.",
+    "lines": 8,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-18-3",
+    "title": "Handing Over Before Leave",
+    "field": "Workplace",
+    "fieldVi": "Công sở",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Priya sắp đi nghỉ phép và dặn đồng nghiệp Carlos những việc cần xử lý trong lúc cô vắng mặt.",
+    "lines": 14,
+    "phrases": 10
+   },
+   {
+    "id": "2026-12-18-4",
+    "title": "A Saturday Hike",
+    "field": "Socialising",
+    "fieldVi": "Giao tiếp xã giao",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Leo rủ bạn là Hana đi leo núi vào cuối tuần và thuyết phục cô ấy.",
+    "lines": 14,
+    "phrases": 9
+   },
+   {
+    "id": "2026-12-18-5",
+    "title": "No Internet at Home",
+    "field": "Customer service",
+    "fieldVi": "Chăm sóc khách hàng",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Sofia gọi cho nhà cung cấp internet vì mạng nhà cô bị mất từ tối qua, mà cô làm việc tại nhà.",
+    "lines": 22,
+    "phrases": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "dialogues": [
    {

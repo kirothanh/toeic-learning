@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-19",
+  "dialogues": [
+   {
+    "id": "2026-12-19-1",
+    "title": "A Birthday Present for My Brother",
+    "field": "Shopping",
+    "fieldVi": "Mua sắm",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Mai tìm quà sinh nhật cho em trai trong một cửa hàng đồ thể thao.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-19-2",
+    "title": "Signing Up for a Course",
+    "field": "Education",
+    "fieldVi": "Học tập",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Tuấn đến trung tâm ngoại ngữ để đăng ký khóa tiếng Anh buổi tối.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-19-3",
+    "title": "Splitting the Bill",
+    "field": "Restaurant & Food",
+    "fieldVi": "Nhà hàng – Ẩm thực",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Jake và Hana ăn xong bữa cà ri và quyết định cách thanh toán.",
+    "lines": 14,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-19-4",
+    "title": "Locked Out of My Email",
+    "field": "Technology",
+    "fieldVi": "Công nghệ",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Chen nhờ nhân viên IT giúp vì cô không đăng nhập được vào email công việc.",
+    "lines": 14,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-19-5",
+    "title": "Interview for a Customer Support Agent",
+    "field": "Job interview",
+    "fieldVi": "Phỏng vấn xin việc",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Đức được bà Rivera phỏng vấn cho vị trí nhân viên chăm sóc khách hàng của một cửa hàng trực tuyến.",
+    "lines": 26,
+    "phrases": 7
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "dialogues": [
    {

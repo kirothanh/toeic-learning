@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-19",
+  "sections": [
+   {
+    "id": "2026-12-19-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-19-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "E-mail: Khảo sát nhân viên về căng tin",
+     "Notice: Thay đổi nơi trả xe tại Dalton Car Rental"
+    ]
+   },
+   {
+    "id": "2026-12-19-3",
+    "part": 7,
+    "n": 11,
+    "titles": [
+     "Hóa đơn: Dịch vụ in ấn cho phòng khám nha khoa",
+     "Tin nhắn: Xe nâng ở kho bị hỏng",
+     "Trang web + 2 e-mail: Gói tập gym cho doanh nghiệp"
+    ]
+   },
+   {
+    "id": "2026-12-19-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "sections": [
    {

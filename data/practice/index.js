@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-20",
+  "sections": [
+   {
+    "id": "2026-12-20-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-20-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "E-mail: Công ty chuyển sang hệ thống điện thoại mới",
+     "Article: Công viên thành phố mở khu vườn cộng đồng"
+    ]
+   },
+   {
+    "id": "2026-12-20-3",
+    "part": 7,
+    "n": 11,
+    "titles": [
+     "Memo: Quy định mới khi sử dụng xe công ty",
+     "Chat nhóm: Lô áo khoác mùa đông bị trễ",
+     "Trang web + e-mail: Thuê thiết bị nghe nhìn cho hội nghị"
+    ]
+   },
+   {
+    "id": "2026-12-20-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "sections": [
    {

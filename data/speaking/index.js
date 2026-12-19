@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-20",
+  "dialogues": [
+   {
+    "id": "2026-12-20-1",
+    "title": "Rescheduling a Delivery",
+    "field": "Phone calls",
+    "fieldVi": "Gọi điện thoại",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Daniel gọi cho công ty chuyển phát vì anh ấy sẽ không có nhà khi bưu kiện được giao.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-20-2",
+    "title": "Watering the Plants",
+    "field": "Daily life",
+    "fieldVi": "Đời sống hằng ngày",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hana gặp người hàng xóm ở hành lang và nhờ ông chăm cây giúp khi cô đi du lịch.",
+    "lines": 8,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-20-3",
+    "title": "Renewing the Lease",
+    "field": "Housing",
+    "fieldVi": "Nhà ở",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Priya nói chuyện với chủ nhà về việc gia hạn hợp đồng thuê và khả năng tăng tiền thuê.",
+    "lines": 14,
+    "phrases": 8
+   },
+   {
+    "id": "2026-12-20-4",
+    "title": "Charged Twice Online",
+    "field": "Banking & Money",
+    "fieldVi": "Ngân hàng – Tiền bạc",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Leo gọi điện cho ngân hàng vì cùng một khoản thanh toán trực tuyến xuất hiện hai lần trong sao kê.",
+    "lines": 14,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-20-5",
+    "title": "A Problem Before the App Release",
+    "field": "Meetings",
+    "fieldVi": "Họp hành",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Rachel, quản lý dự án, họp kiểm tra hằng tuần với Omar về bản cập nhật ứng dụng di động bị chậm.",
+    "lines": 22,
+    "phrases": 8
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "dialogues": [
    {

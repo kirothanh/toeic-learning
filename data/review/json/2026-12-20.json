@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-20",
+ "stories": [
+  {
+   "id": "2026-12-20-1",
+   "title": "The Last Shuttle to Harbor Street",
+   "genre": "Short story",
+   "summaryVi": "Một nhân viên mới ở nhà máy kể về buổi sáng căng thẳng cuối thời gian thử việc, và cuộc trò chuyện ở quán cà phê giúp cô giải quyết mọi việc.",
+   "paragraphs": [
+    "Lena had exactly one hour before her meeting with the plant manager, and nothing was going right. She had missed the early [[shuttle|pr:shuttle]] from the train station, so she ran into the café across the street to wait for the next one. The café was crowded with workers from the factory, and the barista was already smiling at her.",
+    "\"[[What can I get for you?|sp:what can i get for you]]\" he asked. Lena had not eaten since the night before, and she was about to say no when he pushed a small plate of lemon cake across the counter. \"It's free today, for new customers.\" She hesitated. \"[[Go on then|sp:go on then]],\" she said at last, and laughed. It was the first good moment of her morning.",
+    "The reason for her stress was simple. Lena was in the last week of her [[probation|2:17]], and her manager, Mr. Ortiz, had asked to see her at nine. In the company's [[recruitment|pr:recruitment]] brochure, probation sounded like a friendly trial period. In real life, it felt like a three-month exam, and every small mistake seemed to be written down somewhere.",
+    "While she ate, she checked her bag. She had brought a folder with the receipts from her trip to the Dayton site, because she wanted to ask about her [[reimbursement|pr:reimbursement]]. Two months earlier she had paid for a hotel and taxis herself, and the money had still not come back. Worse, the form said that the payment would arrive by [[direct deposit|pr:direct deposit]], but she suspected the bank details on file were wrong.",
+    "A man at the next table, wearing a worn company jacket, noticed her folder. \"First year?\" he asked. Lena nodded. He told her that he had worked at the plant for twenty years and had seen the [[workforce|pr:workforce]] double in size. \"Everybody feels nervous at the end of probation,\" he said. \"Just remember that Mr. Ortiz needs good people more than you need him. Last month he told me he could not find enough skilled workers for the new line.\"",
+    "That made her feel better, but she still had questions. Her desk had no pens, no paper and no working printer, and she did not know where to order [[supplies|1:9]]. The old [[equipment|1:8]] in her office was so slow that it took ten minutes to open one file. \"Call the facilities office,\" the man said. \"Their [[extension|1:12]] is 342. Tell them I sent you. And you will need a [[reference|2:10]] from a colleague if you want to apply for the training program. I would be happy to write one.\"",
+    "Lena thanked him and looked at her watch. The next shuttle was due in five minutes. \"[[How about|sp:how about]] I buy your coffee as a thank-you?\" she asked. He shook his head and smiled. She paid the barista for her own cup and put a ten-dollar bill on the counter. \"[[Keep the change|sp:keep the change]],\" she said, and hurried out into the cold.",
+    "At nine o'clock, Mr. Ortiz did not give her a lecture. He gave her a signed letter confirming that she had passed her probation, and he promised to fix her payment problem that same day. On her way back to her desk, Lena was surprised to find that she was smiling, just like the barista."
+   ],
+   "words": [
+    {
+     "key": "pr:reimbursement",
+     "w": "reimbursement",
+     "pos": "n.",
+     "def": "money that is paid back to you for costs you had",
+     "vi": "sự hoàn chi phí",
+     "ipa": "/ˌriː.ɪmˈbɜːs.mənt/"
+    },
+    {
+     "key": "2:17",
+     "w": "probation",
+     "pos": "n.",
+     "def": "a period at the start of a job when an employer checks if you are suitable",
+     "vi": "thời gian thử việc",
+     "ipa": "/prəˈbeɪ.ʃən/"
+    },
+    {
+     "key": "pr:shuttle",
+     "w": "shuttle",
+     "pos": "n.",
+     "def": "a bus or train that makes regular short trips between two places",
+     "vi": "xe đưa đón",
+     "ipa": "/ˈʃʌt.əl/"
+    },
+    {
+     "key": "pr:workforce",
+     "w": "workforce",
+     "pos": "n.",
+     "def": "all the people who work for a company or in an area",
+     "vi": "lực lượng lao động",
+     "ipa": "/ˈwɜːk.fɔːs/"
+    },
+    {
+     "key": "1:12",
+     "w": "extension",
+     "pos": "n.",
+     "def": "a telephone line inside a building with its own number",
+     "vi": "số máy lẻ",
+     "ipa": "/ɪkˈsten.ʃən/"
+    },
+    {
+     "key": "1:9",
+     "w": "supplies",
+     "pos": "n.",
+     "def": "things such as paper and pens that are needed to do a job",
+     "vi": "đồ dùng, vật tư",
+     "ipa": "/səˈplaɪz/"
+    },
+    {
+     "key": "sp:go on then",
+     "w": "Go on then.",
+     "pos": "phr.",
+     "def": "a friendly way to say yes after someone offers or suggests something",
+     "vi": "Thôi được, chiều bạn vậy."
+    },
+    {
+     "key": "sp:keep the change",
+     "w": "Keep the change.",
+     "pos": "phr.",
+     "def": "what you say when you pay more than the price and let the other person keep the extra money",
+     "vi": "Cứ giữ tiền thừa nhé."
+    },
+    {
+     "key": "sp:what can i get for you",
+     "w": "What can I get for you?",
+     "pos": "phr.",
+     "def": "what a worker in a café asks a customer who is ready to order",
+     "vi": "Bạn muốn dùng gì?"
+    },
+    {
+     "key": "2:10",
+     "w": "reference",
+     "pos": "n.",
+     "def": "a letter from someone who knows you, saying you are suitable for a job",
+     "vi": "thư giới thiệu",
+     "ipa": "/ˈref.ər.əns/"
+    },
+    {
+     "key": "1:8",
+     "w": "equipment",
+     "pos": "n.",
+     "def": "the tools and machines needed for a job; never used in the plural",
+     "vi": "thiết bị (không đếm được)",
+     "ipa": "/ɪˈkwɪp.mənt/"
+    },
+    {
+     "key": "sp:how about",
+     "w": "How about + V-ing / noun?",
+     "pos": "phr.",
+     "def": "a way to suggest an idea or another choice",
+     "vi": "Hay là…? / … thì sao?"
+    },
+    {
+     "key": "pr:direct deposit",
+     "w": "direct deposit",
+     "pos": "n.",
+     "def": "a payment sent straight into someone's bank account",
+     "vi": "chuyển khoản trực tiếp"
+    },
+    {
+     "key": "pr:recruitment",
+     "w": "recruitment",
+     "pos": "n.",
+     "def": "the process of finding new people to work for a company",
+     "vi": "việc tuyển dụng",
+     "ipa": "/rɪˈkruːt.mənt/"
+    }
+   ],
+   "fill": [
+    {
+     "s": "Employees can request ____ for travel costs if they attach all receipts.",
+     "key": "pr:reimbursement",
+     "a": [
+      "reimbursement"
+     ],
+     "e": "reimbursement = sự hoàn chi phí; request reimbursement for costs."
+    },
+    {
+     "s": "New staff are on ____ for the first three months and are reviewed at the end.",
+     "key": "2:17",
+     "a": [
+      "probation"
+     ],
+     "e": "on probation = đang trong thời gian thử việc."
+    },
+    {
+     "s": "A free ____ runs between the airport and the hotel every thirty minutes.",
+     "key": "pr:shuttle",
+     "a": [
+      "shuttle"
+     ],
+     "e": "shuttle = xe đưa đón chạy tuyến ngắn đều đặn."
+    },
+    {
+     "s": "Please call me at ____ 410 if you cannot find the report.",
+     "key": "1:12",
+     "a": [
+      "extension"
+     ],
+     "e": "extension + số = số máy lẻ trong công ty."
+    },
+    {
+     "s": "The new factory will hire a large ____ from the local area.",
+     "key": "pr:workforce",
+     "a": [
+      "workforce"
+     ],
+     "e": "workforce = lực lượng lao động, danh từ đếm được dạng tập hợp."
+    },
+    {
+     "s": "All the office ____ are kept in the cabinet next to the printer.",
+     "key": "1:9",
+     "a": [
+      "supplies"
+     ],
+     "e": "office supplies = đồ dùng văn phòng; dạng số nhiều mang nghĩa vật tư."
+    }
+   ]
+  }
+ ]
+}

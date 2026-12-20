@@ -1,5 +1,32 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-21",
+  "stories": [
+   {
+    "id": "2026-12-21-1",
+    "title": "Lunch at Marta's Kitchen",
+    "genre": "Opinion",
+    "n": 14,
+    "keys": [
+     "pr:workforce",
+     "pr:reimbursement",
+     "1:9",
+     "pr:direct deposit",
+     "2:17",
+     "pr:shuttle",
+     "sp:what can i get for you",
+     "sp:how about",
+     "sp:go on then",
+     "sp:keep the change",
+     "pr:recruitment",
+     "1:12",
+     "2:10",
+     "1:8"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-20",
   "stories": [
    {

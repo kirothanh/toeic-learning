@@ -1,5 +1,21 @@
 window.DWRITING_INDEX=[
  {
+  "date": "2026-12-21",
+  "pieces": [
+   {
+    "id": "2026-12-21-1",
+    "title": "LinguaLoop: A Useful App with Limits",
+    "type": "Review",
+    "typeVi": "Bài đánh giá",
+    "topic": "Study: language-learning app review",
+    "level": "B2",
+    "summaryVi": "Bài review một ứng dụng học tiếng Anh: giới thiệu, ưu điểm, nhược điểm và lời khuyên cuối bài, luyện các cụm nối khi đánh giá.",
+    "words": 190,
+    "linkers": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "pieces": [
    {

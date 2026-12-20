@@ -1,5 +1,21 @@
 window.STORY_INDEX=[
  {
+  "date": "2026-12-21",
+  "stories": [
+   {
+    "id": "2026-12-21-1",
+    "title": "The Wall at Four Minutes",
+    "field": "Sports",
+    "fieldVi": "Thể thao",
+    "genre": "Explainer",
+    "level": "B2",
+    "summaryVi": "Cách Roger Bannister và những người bạn phá rào cản bốn phút cho một dặm vào năm 1954, và vì sao niềm tin cũng là một rào cản.",
+    "words": 444,
+    "vocab": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "stories": [
    {

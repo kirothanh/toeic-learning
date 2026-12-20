@@ -1,0 +1,759 @@
+{
+ "date": "2026-12-21",
+ "stories": [
+  {
+   "id": "2026-12-21-1",
+   "title": "The Wall at Four Minutes",
+   "field": "Sports",
+   "genre": "Explainer",
+   "level": "B2",
+   "summaryVi": "Cách Roger Bannister và những người bạn phá rào cản bốn phút cho một dặm vào năm 1954, và vì sao niềm tin cũng là một rào cản.",
+   "paragraphs": [
+    "For centuries, running a mile in under four minutes seemed [[unattainable]]. Newspapers called it a wall in the human body, and some doctors warned that the heart might simply fail. By the early 1950s, several of the world's best runners had come within a few seconds of the mark, but none had crossed it. The idea had become as much a psychological barrier as a physical one.",
+    "Roger Bannister, a young British medical student, refused to accept this. He fitted his training into short, intense sessions between hospital lessons, and he learned to treat every lap as a scientific problem. His training was [[gruelling]], yet he understood that talent alone would not be enough. He needed perfect conditions and a carefully planned race.",
+    "On 6 May 1954, he got his chance at the Iffley Road track in Oxford. The surface was made of [[cinders|cinder]], which is slower than a modern synthetic track, and a strong wind had been blowing all afternoon. Bannister almost cancelled the attempt. Just before the start, however, the wind dropped, and he decided to run.",
+    "The race was carefully [[orchestrated|orchestrate]]. Two friends, Chris Brasher and Chris Chataway, acted as pacemakers. Brasher led for the first half of the race, setting a steady speed so that Bannister could save his energy. Chataway then took over, shielding him from the air and keeping the pace [[relentless]]. Without such help, the whole plan would have been far more difficult.",
+    "With less than 300 metres left, Bannister passed Chataway and began his final push. Later he described a [[surge]] of power that seemed to come from nowhere. His stride lengthened, his face tightened, and he threw himself over the line before collapsing into the arms of the officials. The announcer began to read the time, and the cheering drowned out the last part of the number. It was 3 minutes 59.4 seconds.",
+    "The result was a true [[breakthrough]], and it did more than change a record book. It helped [[dispel]] the old belief that the four-minute mile was impossible. Only 46 days later, the Australian runner John Landy ran the distance in 3:57.9 in Finland, and many other athletes soon followed. What had looked like a wall turned out to be a doorway that had never been tried.",
+    "Bannister did not make running his career. He became a neurologist and spent his working life in medicine, often saying that his work as a doctor mattered more to him than his sporting fame. Still, his [[pioneering]] race remains a famous example of how belief can [[hinder]] progress. When people stop thinking something is impossible, they often find that it was only difficult."
+   ],
+   "vocab": [
+    {
+     "word": "unattainable",
+     "ipa": "/ˌʌn.əˈteɪ.nə.bəl/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "impossible to reach or achieve",
+     "vi": "không thể đạt được",
+     "synonyms": [
+      "unreachable",
+      "impossible"
+     ],
+     "example": "For centuries, running a mile in under four minutes seemed unattainable."
+    },
+    {
+     "word": "gruelling",
+     "ipa": "/ˈɡruː.əl.ɪŋ/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "extremely tiring and needing a lot of effort over a long time",
+     "vi": "kiệt sức, vô cùng vất vả",
+     "synonyms": [
+      "exhausting",
+      "punishing"
+     ],
+     "example": "His training was gruelling, yet he understood that talent alone would not be enough."
+    },
+    {
+     "word": "cinder",
+     "ipa": "/ˈsɪn.dər/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "a small piece of burnt coal or wood, once used to make running tracks",
+     "vi": "xỉ than (dùng lát đường chạy)",
+     "synonyms": [],
+     "example": "The surface was made of cinder, which is slower than a modern synthetic track, and a strong wind had been blowing all afternoon."
+    },
+    {
+     "word": "orchestrate",
+     "ipa": "/ˈɔː.kɪ.streɪt/",
+     "pos": "verb",
+     "cefr": "C1",
+     "def": "to organize something carefully so that it happens the way you want",
+     "vi": "dàn xếp, sắp đặt khéo léo",
+     "synonyms": [
+      "organize",
+      "arrange"
+     ],
+     "example": "The race was carefully orchestrated."
+    },
+    {
+     "word": "relentless",
+     "ipa": "/rɪˈlent.ləs/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "never stopping or becoming less strong",
+     "vi": "không ngừng, dai dẳng",
+     "synonyms": [
+      "constant",
+      "unrelenting"
+     ],
+     "example": "Chataway then took over, shielding him from the air and keeping the pace relentless."
+    },
+    {
+     "word": "surge",
+     "ipa": "/sɜːdʒ/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "a sudden strong increase of a feeling or of power",
+     "vi": "đợt dâng trào, cú tăng tốc",
+     "synonyms": [
+      "rush",
+      "burst"
+     ],
+     "example": "Later he described a surge of power that seemed to come from nowhere."
+    },
+    {
+     "word": "breakthrough",
+     "ipa": "/ˈbreɪk.θruː/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "an important discovery or achievement that makes progress possible",
+     "vi": "bước đột phá",
+     "synonyms": [
+      "advance",
+      "achievement"
+     ],
+     "example": "The result was a true breakthrough, and it did more than change a record book."
+    },
+    {
+     "word": "dispel",
+     "ipa": "/dɪˈspel/",
+     "pos": "verb",
+     "cefr": "C1",
+     "def": "to make a belief or feeling disappear",
+     "vi": "xua tan, làm tan biến",
+     "synonyms": [
+      "banish",
+      "drive away"
+     ],
+     "example": "It helped dispel the old belief that the four-minute mile was impossible."
+    },
+    {
+     "word": "pioneering",
+     "ipa": "/ˌpaɪ.əˈnɪə.rɪŋ/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "being one of the first to do something new",
+     "vi": "tiên phong",
+     "synonyms": [
+      "groundbreaking",
+      "innovative"
+     ],
+     "example": "Still, his pioneering race remains a famous example of how belief can hinder progress."
+    },
+    {
+     "word": "hinder",
+     "ipa": "/ˈhɪn.dər/",
+     "pos": "verb",
+     "cefr": "C1",
+     "def": "to make it difficult for something to happen or develop",
+     "vi": "cản trở",
+     "synonyms": [
+      "hamper",
+      "obstruct"
+     ],
+     "example": "Still, his pioneering race remains a famous example of how belief can hinder progress."
+    }
+   ],
+   "extra": [
+    {
+     "word": "announcer",
+     "forms": [
+      "announcer"
+     ],
+     "ipa": "/əˈnaʊn.sər/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a person whose job is to tell people news or information over a loudspeaker",
+     "vi": "người xướng ngôn",
+     "synonyms": []
+    },
+    {
+     "word": "attempt",
+     "forms": [
+      "attempt"
+     ],
+     "ipa": "/əˈtempt/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "an effort to do something difficult",
+     "vi": "nỗ lực, lần thử",
+     "synonyms": [
+      "try",
+      "effort"
+     ]
+    },
+    {
+     "word": "barrier",
+     "forms": [
+      "barrier"
+     ],
+     "ipa": "/ˈbær.i.ər/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "something that stops you from doing or achieving something",
+     "vi": "rào cản",
+     "synonyms": [
+      "obstacle"
+     ]
+    },
+    {
+     "word": "belief",
+     "forms": [
+      "belief"
+     ],
+     "ipa": "/bɪˈliːf/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a strong feeling that something is true or possible",
+     "vi": "niềm tin",
+     "synonyms": []
+    },
+    {
+     "word": "cancelled",
+     "forms": [
+      "cancelled"
+     ],
+     "ipa": "/ˈkæn.səld/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "decided that a planned event will not happen",
+     "vi": "huỷ bỏ",
+     "synonyms": [
+      "call off"
+     ]
+    },
+    {
+     "word": "career",
+     "forms": [
+      "career"
+     ],
+     "ipa": "/kəˈrɪər/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "the job or series of jobs that you do during your working life",
+     "vi": "sự nghiệp",
+     "synonyms": []
+    },
+    {
+     "word": "collapsing",
+     "forms": [
+      "collapsing"
+     ],
+     "ipa": "/kəˈlæp.sɪŋ/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "falling down suddenly, often because of tiredness",
+     "vi": "gục xuống, đổ sụp",
+     "synonyms": []
+    },
+    {
+     "word": "conditions",
+     "forms": [
+      "conditions"
+     ],
+     "ipa": "/kənˈdɪʃ.ənz/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "the situation or weather in which something happens",
+     "vi": "điều kiện",
+     "synonyms": []
+    },
+    {
+     "word": "crossed",
+     "forms": [
+      "crossed"
+     ],
+     "ipa": "/krɒst/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "went from one side of something to the other",
+     "vi": "vượt qua",
+     "synonyms": []
+    },
+    {
+     "word": "described",
+     "forms": [
+      "described"
+     ],
+     "ipa": "/dɪˈskraɪbd/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "said what something is like",
+     "vi": "mô tả",
+     "synonyms": [
+      "explain"
+     ]
+    },
+    {
+     "word": "drowned",
+     "forms": [
+      "drowned"
+     ],
+     "ipa": "/draʊnd/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "made a sound impossible to hear by being louder",
+     "vi": "át đi (tiếng)",
+     "synonyms": []
+    },
+    {
+     "word": "fame",
+     "forms": [
+      "fame"
+     ],
+     "ipa": "/feɪm/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "the state of being known by many people",
+     "vi": "danh tiếng",
+     "synonyms": [
+      "celebrity"
+     ]
+    },
+    {
+     "word": "intense",
+     "forms": [
+      "intense"
+     ],
+     "ipa": "/ɪnˈtens/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "very strong or extreme",
+     "vi": "dữ dội, cường độ cao",
+     "synonyms": [
+      "extreme"
+     ]
+    },
+    {
+     "word": "lap",
+     "forms": [
+      "lap"
+     ],
+     "ipa": "/læp/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "one journey around a running track",
+     "vi": "vòng chạy (một vòng đường đua)",
+     "synonyms": []
+    },
+    {
+     "word": "mark",
+     "forms": [
+      "mark"
+     ],
+     "ipa": "/mɑːk/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a particular level or number that you want to reach",
+     "vi": "mốc, ngưỡng",
+     "synonyms": []
+    },
+    {
+     "word": "medical",
+     "forms": [
+      "medical"
+     ],
+     "ipa": "/ˈmed.ɪ.kəl/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "relating to the treatment of illness and injury",
+     "vi": "thuộc y khoa",
+     "synonyms": []
+    },
+    {
+     "word": "mile",
+     "forms": [
+      "mile"
+     ],
+     "ipa": "/maɪl/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a distance of about 1.6 kilometres",
+     "vi": "dặm (≈1,6 km)",
+     "synonyms": []
+    },
+    {
+     "word": "neurologist",
+     "forms": [
+      "neurologist"
+     ],
+     "ipa": "/njʊəˈrɒl.ə.dʒɪst/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "a doctor who treats diseases of the brain and nerves",
+     "vi": "bác sĩ thần kinh",
+     "synonyms": []
+    },
+    {
+     "word": "officials",
+     "forms": [
+      "officials"
+     ],
+     "ipa": "/əˈfɪʃ.əlz/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "people who have a position of authority and run an event",
+     "vi": "các quan chức, trọng tài",
+     "synonyms": []
+    },
+    {
+     "word": "pace",
+     "forms": [
+      "pace"
+     ],
+     "ipa": "/peɪs/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "the speed at which someone runs or moves",
+     "vi": "tốc độ, nhịp độ",
+     "synonyms": [
+      "speed"
+     ]
+    },
+    {
+     "word": "pacemakers",
+     "forms": [
+      "pacemakers"
+     ],
+     "ipa": "/ˈpeɪsˌmeɪ.kəz/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "runners who set a steady speed to help another runner",
+     "vi": "vận động viên dẫn nhịp",
+     "synonyms": []
+    },
+    {
+     "word": "physical",
+     "forms": [
+      "physical"
+     ],
+     "ipa": "/ˈfɪz.ɪ.kəl/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "relating to the body",
+     "vi": "thuộc thể chất",
+     "synonyms": []
+    },
+    {
+     "word": "progress",
+     "forms": [
+      "progress"
+     ],
+     "ipa": "/ˈprəʊ.ɡres/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "development towards a better or more advanced state",
+     "vi": "tiến bộ",
+     "synonyms": [
+      "advance"
+     ]
+    },
+    {
+     "word": "psychological",
+     "forms": [
+      "psychological"
+     ],
+     "ipa": "/ˌsaɪ.kəˈlɒdʒ.ɪ.kəl/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "relating to the mind and feelings",
+     "vi": "thuộc tâm lý",
+     "synonyms": []
+    },
+    {
+     "word": "record",
+     "forms": [
+      "record"
+     ],
+     "ipa": "/ˈrek.ɔːd/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "the best result ever officially achieved in a sport",
+     "vi": "kỷ lục",
+     "synonyms": []
+    },
+    {
+     "word": "refused",
+     "forms": [
+      "refused"
+     ],
+     "ipa": "/rɪˈfjuːzd/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "said that you will not do or accept something",
+     "vi": "từ chối",
+     "synonyms": []
+    },
+    {
+     "word": "scientific",
+     "forms": [
+      "scientific"
+     ],
+     "ipa": "/ˌsaɪ.ənˈtɪf.ɪk/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "using careful methods to study and test things",
+     "vi": "mang tính khoa học",
+     "synonyms": []
+    },
+    {
+     "word": "sessions",
+     "forms": [
+      "sessions"
+     ],
+     "ipa": "/ˈseʃ.ənz/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "periods of time spent doing one activity",
+     "vi": "buổi (tập)",
+     "synonyms": []
+    },
+    {
+     "word": "shielding",
+     "forms": [
+      "shielding"
+     ],
+     "ipa": "/ˈʃiː.əld.ɪŋ/",
+     "pos": "verb",
+     "cefr": "C1",
+     "def": "protecting someone or something from harm or wind",
+     "vi": "che chắn",
+     "synonyms": []
+    },
+    {
+     "word": "steady",
+     "forms": [
+      "steady"
+     ],
+     "ipa": "/ˈsted.i/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "continuing at the same speed without big changes",
+     "vi": "đều đặn, ổn định",
+     "synonyms": [
+      "constant"
+     ]
+    },
+    {
+     "word": "stride",
+     "forms": [
+      "stride"
+     ],
+     "ipa": "/straɪd/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "the length of a step when running or walking",
+     "vi": "sải chân",
+     "synonyms": []
+    },
+    {
+     "word": "surface",
+     "forms": [
+      "surface"
+     ],
+     "ipa": "/ˈsɜː.fɪs/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "the top layer of something, such as a track",
+     "vi": "bề mặt",
+     "synonyms": []
+    },
+    {
+     "word": "synthetic",
+     "forms": [
+      "synthetic"
+     ],
+     "ipa": "/sɪnˈθet.ɪk/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "made by people from artificial materials, not natural",
+     "vi": "tổng hợp, nhân tạo",
+     "synonyms": [
+      "artificial"
+     ]
+    },
+    {
+     "word": "talent",
+     "forms": [
+      "talent"
+     ],
+     "ipa": "/ˈtæl.ənt/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a natural ability to do something well",
+     "vi": "tài năng",
+     "synonyms": []
+    },
+    {
+     "word": "treat",
+     "forms": [
+      "treat"
+     ],
+     "ipa": "/triːt/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to deal with something in a particular way",
+     "vi": "đối xử, xem như",
+     "synonyms": []
+    },
+    {
+     "word": "warned",
+     "forms": [
+      "warned"
+     ],
+     "ipa": "/wɔːnd/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "told someone about a possible danger",
+     "vi": "cảnh báo",
+     "synonyms": []
+    },
+    {
+     "word": "wind",
+     "forms": [
+      "wind"
+     ],
+     "ipa": "/wɪnd/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "air that moves outside",
+     "vi": "gió",
+     "synonyms": []
+    },
+    {
+     "word": "mattered",
+     "forms": [
+      "mattered"
+     ],
+     "ipa": "/ˈmæt.əd/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "was important",
+     "vi": "quan trọng",
+     "synonyms": []
+    },
+    {
+     "word": "threw",
+     "forms": [
+      "threw"
+     ],
+     "ipa": "/θruː/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "moved yourself forward with force",
+     "vi": "lao mình, ném",
+     "synonyms": []
+    },
+    {
+     "word": "tightened",
+     "forms": [
+      "tightened"
+     ],
+     "ipa": "/ˈtaɪ.tənd/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "became firmer and less relaxed",
+     "vi": "căng lại",
+     "synonyms": []
+    },
+    {
+     "word": "lengthened",
+     "forms": [
+      "lengthened"
+     ],
+     "ipa": "/ˈleŋ.θənd/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "became longer",
+     "vi": "dài ra",
+     "synonyms": []
+    },
+    {
+     "word": "fitted",
+     "forms": [
+      "fitted"
+     ],
+     "ipa": "/ˈfɪt.ɪd/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "found time or space for something",
+     "vi": "sắp xếp vừa vào",
+     "synonyms": []
+    }
+   ],
+   "mcq": [
+    {
+     "q": "What is the main idea of the text?",
+     "o": [
+      "Doctors should avoid training athletes",
+      "Bannister's run showed that a barrier believed impossible could be broken",
+      "Cinder tracks are faster than modern tracks",
+      "Wind decides the result of every race"
+     ],
+     "a": 1,
+     "e": "Bài nói rằng cú chạy 3:59.4 đã xua tan niềm tin rằng bốn phút là không thể."
+    },
+    {
+     "q": "Why did Bannister almost cancel the attempt on 6 May 1954?",
+     "o": [
+      "He was injured",
+      "His friends were late",
+      "A strong wind was blowing",
+      "The track was closed"
+     ],
+     "a": 2,
+     "e": "Đoạn 3: gió mạnh thổi cả buổi chiều, đến trước giờ chạy mới lặng."
+    },
+    {
+     "q": "What can we infer about Landy's run 46 days later?",
+     "o": [
+      "It proved the barrier was mainly in people's minds",
+      "It was slower than Bannister's",
+      "It happened in Oxford",
+      "It was helped by Brasher"
+     ],
+     "a": 0,
+     "e": "Landy chạy nhanh hơn chỉ sau 46 ngày, cho thấy rào cản chủ yếu là tâm lý."
+    },
+    {
+     "q": "In the text, 'orchestrated' is closest in meaning to:",
+     "o": [
+      "planned carefully",
+      "cancelled",
+      "copied",
+      "hidden"
+     ],
+     "a": 0,
+     "e": "'carefully orchestrated' = được sắp đặt kỹ lưỡng, với hai người dẫn nhịp."
+    }
+   ],
+   "fill": [
+    {
+     "s": "The mountain looked ____ until she found a safe route to the top.",
+     "word": "unattainable",
+     "a": [
+      "unattainable"
+     ],
+     "e": "unattainable = không thể đạt được; tính từ sau 'looked'."
+    },
+    {
+     "s": "After a ____ week of night shifts, the nurses were exhausted.",
+     "word": "gruelling",
+     "a": [
+      "gruelling",
+      "grueling"
+     ],
+     "e": "gruelling = kiệt sức; bổ nghĩa cho 'week'."
+    },
+    {
+     "s": "Heavy snow can ____ rescue teams trying to reach the village.",
+     "word": "hinder",
+     "a": [
+      "hinder"
+     ],
+     "e": "hinder = cản trở; động từ nguyên mẫu sau 'can'."
+    },
+    {
+     "s": "Her clear explanation helped ____ the fears of the nervous students.",
+     "word": "dispel",
+     "a": [
+      "dispel"
+     ],
+     "e": "dispel fears = xua tan nỗi sợ; sau 'helped' dùng động từ nguyên mẫu."
+    }
+   ]
+  }
+ ]
+}

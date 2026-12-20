@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-21",
+  "dialogues": [
+   {
+    "id": "2026-12-21-1",
+    "title": "Haggling Over a Used Bike",
+    "field": "Negotiation",
+    "fieldVi": "Thương lượng",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hana muốn mua một chiếc xe đạp cũ và cố gắng trả giá thấp hơn với người bán.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-21-2",
+    "title": "Feeling Run Down",
+    "field": "Health",
+    "fieldVi": "Sức khỏe",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Ben đến hiệu thuốc vì nghĩ mình sắp bị cảm.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-21-3",
+    "title": "Meeting a Neighbour at a Barbecue",
+    "field": "Socialising",
+    "fieldVi": "Giao tiếp xã giao",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Emma và Diego gặp nhau lần đầu trong buổi tiệc nướng ở vườn nhà một người bạn.",
+    "lines": 14,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-21-4",
+    "title": "Checking in an Overweight Bag",
+    "field": "Travel",
+    "fieldVi": "Du lịch",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Raj làm thủ tục bay đến Singapore nhưng vali của anh quá nặng.",
+    "lines": 15,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-21-5",
+    "title": "Missing a Client Report",
+    "field": "Workplace",
+    "fieldVi": "Công sở",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Daniel quên gửi báo cáo hằng tháng cho khách hàng, và quản lý nói chuyện với anh về việc này.",
+    "lines": 22,
+    "phrases": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-20",
   "dialogues": [
    {

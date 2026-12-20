@@ -1,0 +1,1115 @@
+{
+ "date": "2026-12-21",
+ "dialogues": [
+  {
+   "id": "2026-12-21-1",
+   "title": "Haggling Over a Used Bike",
+   "field": "Negotiation",
+   "length": "short",
+   "level": "B1",
+   "setting": "Hana wants to buy a second-hand bike and tries to get a better price from the seller.",
+   "settingVi": "Hana muốn mua một chiếc xe đạp cũ và cố gắng trả giá thấp hơn với người bán.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Marco",
+     "role": "seller",
+     "gender": "male"
+    },
+    {
+     "id": "B",
+     "name": "Hana",
+     "role": "buyer",
+     "gender": "female"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hi Hana. So, what do you think of the bike?",
+     "vi": "Chào Hana. Bạn thấy chiếc xe thế nào?"
+    },
+    {
+     "s": "B",
+     "t": "It's [[in great shape|in great shape]]. [[Can you do any better|can you do any better]] than $300?",
+     "vi": "Xe còn rất tốt. Anh bớt thêm được không, giá 300 đô hơi cao?"
+    },
+    {
+     "s": "A",
+     "t": "Hmm. [[I can go as low as|i can go as low as]] $280, but not lower. It's practically new.",
+     "vi": "Ừm. Tôi chỉ xuống được tối đa 280 đô thôi, thấp hơn thì không. Xe gần như mới mà."
+    },
+    {
+     "s": "B",
+     "t": "How about $240?",
+     "vi": "Vậy 240 đô thì sao?"
+    },
+    {
+     "s": "A",
+     "t": "That's too low for me. Shall we [[meet in the middle|meet in the middle]]? $260, and the helmet's yours too.",
+     "vi": "Thấp quá với tôi. Hay là mỗi bên nhường một nửa nhé? 260 đô, tặng luôn cái mũ bảo hiểm."
+    },
+    {
+     "s": "B",
+     "t": "Oh, [[that's more like it|that's more like it]]! Okay, I'll take it.",
+     "vi": "Ồ, vậy mới hợp lý chứ! Được, tôi lấy."
+    },
+    {
+     "s": "A",
+     "t": "Great. Do you want to pay cash or by transfer?",
+     "vi": "Tuyệt. Bạn muốn trả tiền mặt hay chuyển khoản?"
+    },
+    {
+     "s": "B",
+     "t": "Cash is fine. I've got it right here.",
+     "vi": "Tiền mặt được rồi. Tôi mang theo đây này."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "in great shape",
+     "phrase": "in great shape",
+     "vi": "trong tình trạng rất tốt",
+     "use": "Nói đồ vật (xe, máy, nhà…) còn rất tốt; cũng dùng cho người khỏe mạnh, thể lực tốt.",
+     "register": "informal",
+     "alternatives": [
+      "in good condition",
+      "as good as new"
+     ]
+    },
+    {
+     "key": "can you do any better",
+     "phrase": "Can you do any better (than + giá)?",
+     "vi": "Anh bớt thêm được không?",
+     "use": "Mặc cả một cách lịch sự khi thấy giá còn cao; dùng được ở chợ, cửa hàng nhỏ, mua bán đồ cũ.",
+     "register": "informal",
+     "alternatives": [
+      "Is that your best price?",
+      "Is there any room on the price?"
+     ]
+    },
+    {
+     "key": "i can go as low as",
+     "phrase": "I can go as low as + giá",
+     "vi": "Tôi chỉ xuống được tối đa…",
+     "use": "Người bán nói mức giá thấp nhất mình có thể chấp nhận; 'go as low as' = hạ xuống tới mức.",
+     "register": "neutral",
+     "alternatives": [
+      "My lowest price is…",
+      "I can't go below…"
+     ]
+    },
+    {
+     "key": "meet in the middle",
+     "phrase": "meet in the middle",
+     "vi": "mỗi bên nhường một nửa",
+     "use": "Đề nghị lấy mức giá ở giữa hai bên, hoặc nhượng bộ ngang nhau khi thương lượng.",
+     "register": "neutral",
+     "alternatives": [
+      "split the difference",
+      "find a compromise"
+     ]
+    },
+    {
+     "key": "that's more like it",
+     "phrase": "That's more like it!",
+     "vi": "Vậy mới được chứ! / Thế mới hợp lý.",
+     "use": "Phản ứng hài lòng khi nhận được đề nghị tốt hơn trước đó; thân mật, có chút vui vẻ.",
+     "register": "informal",
+     "alternatives": [
+      "Now that's better.",
+      "That's much better."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "The seller says $300, but you think it is too much. You want to ask for a lower price politely. You say:",
+     "o": [
+      "Can you do any better on the price?",
+      "Your price is bad, change it.",
+      "Can you doing better price?",
+      "I never pay this price."
+     ],
+     "a": 0,
+     "e": "'Can you do any better?' là cách mặc cả lịch sự. Các câu còn lại sai ngữ pháp hoặc quá thô."
+    },
+    {
+     "q": "You are the seller. $250 is the lowest you will accept. What do you say?",
+     "o": [
+      "I can go as lowest $250.",
+      "My price is going low $250.",
+      "I can go as low as $250.",
+      "I go low at $250 can."
+     ],
+     "a": 2,
+     "e": "'I can go as low as + giá' = tôi xuống được tối đa mức đó. Các câu khác sai cấu trúc."
+    },
+    {
+     "q": "You want $300 and the buyer wants $200. You suggest $250. What do you say?",
+     "o": [
+      "Let's meet at the middle of me.",
+      "Let's meet in the middle: $250.",
+      "Let's meeting in middle: $250.",
+      "We are middle, $250 then."
+     ],
+     "a": 1,
+     "e": "'meet in the middle' = nhường nhau để chốt ở giữa. Các lựa chọn khác sai cụm từ."
+    }
+   ],
+   "fill": [
+    {
+     "s": "The old laptop is ____ — it runs like new.",
+     "phrase": "in great shape",
+     "a": [
+      "in great shape"
+     ],
+     "e": "'in great shape' = trong tình trạng rất tốt."
+    },
+    {
+     "s": "You offered a better price? Oh, ____!",
+     "phrase": "that's more like it",
+     "a": [
+      "that's more like it",
+      "that is more like it"
+     ],
+     "e": "'That's more like it!' = vậy mới hợp lý."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-2",
+   "title": "Feeling Run Down",
+   "field": "Health",
+   "length": "short",
+   "level": "B1",
+   "setting": "Ben goes to the pharmacy because he thinks he is getting a cold.",
+   "settingVi": "Ben đến hiệu thuốc vì nghĩ mình sắp bị cảm.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Priya",
+     "role": "pharmacist",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Ben",
+     "role": "customer",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Good morning. You sound a bit stuffy.",
+     "vi": "Chào buổi sáng. Giọng bạn nghe có vẻ nghẹt mũi."
+    },
+    {
+     "s": "B",
+     "t": "Yeah, I think I'm [[coming down with|come down with]] a cold. I've been feeling [[run down|run down]] all week.",
+     "vi": "Ừ, tôi nghĩ mình sắp bị cảm. Cả tuần nay tôi thấy người mệt mỏi, kiệt sức."
+    },
+    {
+     "s": "A",
+     "t": "Do you have a fever?",
+     "vi": "Bạn có bị sốt không?"
+    },
+    {
+     "s": "B",
+     "t": "No, just a runny nose and a sore throat.",
+     "vi": "Không, chỉ sổ mũi và đau họng thôi."
+    },
+    {
+     "s": "A",
+     "t": "Then [[I'd suggest|i'd suggest]] these tablets. They should help it [[clear up|clear up]] in a few days.",
+     "vi": "Vậy tôi gợi ý bạn dùng loại viên này. Chúng sẽ giúp bệnh khỏi hẳn trong vài ngày."
+    },
+    {
+     "s": "B",
+     "t": "Okay, thanks. Is there anything I should avoid?",
+     "vi": "Vâng, cảm ơn. Có gì tôi nên tránh không?"
+    },
+    {
+     "s": "A",
+     "t": "Try to [[get some rest|get some rest]] and don't push yourself at work.",
+     "vi": "Cố nghỉ ngơi cho đủ và đừng ép bản thân quá ở chỗ làm."
+    },
+    {
+     "s": "B",
+     "t": "That's [[easier said than done|easier said than done]], but I'll try.",
+     "vi": "Nói thì dễ hơn làm, nhưng tôi sẽ cố."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "come down with",
+     "phrase": "come down with + bệnh",
+     "vi": "bắt đầu bị (cảm, cúm…)",
+     "use": "Dùng khi bệnh mới bắt đầu, chưa nặng: 'I'm coming down with the flu.' Theo sau là tên bệnh.",
+     "register": "neutral",
+     "alternatives": [
+      "catch a cold",
+      "be getting sick"
+     ]
+    },
+    {
+     "key": "run down",
+     "phrase": "feel run down",
+     "vi": "thấy mệt mỏi, kiệt sức",
+     "use": "Nói về người thiếu năng lượng vì làm việc quá nhiều hoặc sắp bệnh; thường đi với 'feel' hoặc 'be'.",
+     "register": "informal",
+     "alternatives": [
+      "feel worn out",
+      "feel exhausted"
+     ]
+    },
+    {
+     "key": "i'd suggest",
+     "phrase": "I'd suggest + N / V-ing",
+     "vi": "Tôi gợi ý…",
+     "use": "Dùng khi đưa lời khuyên lịch sự (dược sĩ, bác sĩ, đồng nghiệp). Sau 'suggest' dùng V-ing hoặc danh từ.",
+     "register": "neutral",
+     "alternatives": [
+      "I'd recommend",
+      "You might want to try"
+     ]
+    },
+    {
+     "key": "clear up",
+     "phrase": "clear up",
+     "vi": "khỏi, hết (bệnh, vấn đề)",
+     "use": "Dùng cho triệu chứng, da, vấn đề tự hết hoặc được giải quyết: 'It should clear up soon.'",
+     "register": "neutral",
+     "alternatives": [
+      "go away",
+      "get better"
+     ]
+    },
+    {
+     "key": "get some rest",
+     "phrase": "get some rest",
+     "vi": "nghỉ ngơi một chút",
+     "use": "Lời khuyên phổ biến khi ai đó mệt hoặc ốm.",
+     "register": "neutral",
+     "alternatives": [
+      "take it easy",
+      "have a rest"
+     ]
+    },
+    {
+     "key": "easier said than done",
+     "phrase": "easier said than done",
+     "vi": "nói thì dễ, làm mới khó",
+     "use": "Đáp lại một lời khuyên mà bạn thấy khó làm theo trong thực tế; dùng như câu cảm thán.",
+     "register": "informal",
+     "alternatives": [
+      "That's not so simple.",
+      "Sure, but it's hard."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "A friend asks why you look tired. You think you are about to catch the flu. You say:",
+     "o": [
+      "I think I come down of the flu.",
+      "I think I'm coming down with the flu.",
+      "I'm falling down with flu now.",
+      "I'm going down by the flu."
+     ],
+     "a": 1,
+     "e": "'come down with' + bệnh = bắt đầu bị bệnh."
+    },
+    {
+     "q": "A pharmacist gives you advice that is hard to follow because you are very busy. You say:",
+     "o": [
+      "That's easy to say than do.",
+      "It's more easy said than done.",
+      "That's easily saying than doing.",
+      "That's easier said than done."
+     ],
+     "a": 3,
+     "e": "Thành ngữ cố định: 'easier said than done'."
+    },
+    {
+     "q": "You want to politely suggest your colleague take some medicine. You say:",
+     "o": [
+      "I'd suggest taking some medicine.",
+      "I suggest you to taking medicine.",
+      "I'd suggest you take to medicine.",
+      "I suggest that taking you medicine."
+     ],
+     "a": 0,
+     "e": "'I'd suggest + V-ing' là cấu trúc đúng và lịch sự."
+    }
+   ],
+   "fill": [
+    {
+     "s": "I've had a cold all week, but it should ____ soon.",
+     "phrase": "clear up",
+     "a": [
+      "clear up"
+     ],
+     "e": "'clear up' = khỏi, hết."
+    },
+    {
+     "s": "You look worn out. You should ____ this weekend.",
+     "phrase": "get some rest",
+     "a": [
+      "get some rest"
+     ],
+     "e": "'get some rest' = nghỉ ngơi."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-3",
+   "title": "Meeting a Neighbour at a Barbecue",
+   "field": "Socialising",
+   "length": "medium",
+   "level": "B1",
+   "setting": "Emma and Diego meet for the first time at a friend's garden barbecue.",
+   "settingVi": "Emma và Diego gặp nhau lần đầu trong buổi tiệc nướng ở vườn nhà một người bạn.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Emma",
+     "role": "guest",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Diego",
+     "role": "guest",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hi! I don't think we've met. I'm Emma.",
+     "vi": "Chào bạn! Hình như chúng ta chưa gặp nhau. Mình là Emma."
+    },
+    {
+     "s": "B",
+     "t": "Diego. [[Are you from around here|are you from around here]]?",
+     "vi": "Mình là Diego. Bạn là người ở khu này à?"
+    },
+    {
+     "s": "A",
+     "t": "Not really. I moved here from Seattle last spring. What about you?",
+     "vi": "Không hẳn. Mình chuyển đến từ Seattle hồi mùa xuân năm ngoái. Còn bạn?"
+    },
+    {
+     "s": "B",
+     "t": "[[Born and raised|born and raised]]. So, [[what do you do for a living|what do you do for a living]], if you don't mind me asking?",
+     "vi": "Sinh ra và lớn lên ở đây. Còn bạn làm nghề gì, nếu mình hỏi không phiền?"
+    },
+    {
+     "s": "A",
+     "t": "I'm a nurse at the children's hospital.",
+     "vi": "Mình là y tá ở bệnh viện nhi."
+    },
+    {
+     "s": "B",
+     "t": "Wow, [[that must be|that must be]] tough.",
+     "vi": "Chà, chắc là vất vả lắm."
+    },
+    {
+     "s": "A",
+     "t": "It can be, but I love it. What about you?",
+     "vi": "Có lúc vất vả, nhưng mình yêu công việc đó. Còn bạn thì sao?"
+    },
+    {
+     "s": "B",
+     "t": "I'm a software tester. Nothing as heroic as yours, believe me.",
+     "vi": "Mình làm kiểm thử phần mềm. Chẳng anh hùng được như bạn đâu, tin mình đi."
+    },
+    {
+     "s": "A",
+     "t": "Don't say that. Someone has to find all those bugs!",
+     "vi": "Đừng nói thế. Phải có người tìm ra hết những lỗi đó chứ!"
+    },
+    {
+     "s": "B",
+     "t": "Ha, true. So what made you move to this town?",
+     "vi": "Ha, đúng thật. Vậy điều gì khiến bạn chuyển đến thị trấn này?"
+    },
+    {
+     "s": "A",
+     "t": "My sister lives nearby. [[I've been meaning to|i've been meaning to]] explore the area, but I don't know where to start.",
+     "vi": "Chị gái mình sống gần đây. Mình định đi khám phá khu này lâu rồi mà chưa biết bắt đầu từ đâu."
+    },
+    {
+     "s": "B",
+     "t": "Easy. I can show you the best coffee places. [[Let me give you my number|let me give you my number]].",
+     "vi": "Dễ thôi. Mình dẫn bạn đi mấy quán cà phê ngon nhất. Để mình cho bạn số điện thoại nhé."
+    },
+    {
+     "s": "A",
+     "t": "That'd be lovely, thanks! Oh, it looks like the burgers are ready.",
+     "vi": "Tuyệt quá, cảm ơn bạn! À, có vẻ bánh burger chín rồi."
+    },
+    {
+     "s": "B",
+     "t": "Perfect timing. I'm [[dying for|i'm dying for]] one!",
+     "vi": "Đúng lúc ghê. Mình thèm một cái muốn chết!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "are you from around here",
+     "phrase": "Are you from around here?",
+     "vi": "Bạn là người ở khu này à?",
+     "use": "Câu bắt chuyện với người lạ để biết họ có sống gần đó không; thân thiện, không xâm phạm.",
+     "register": "informal",
+     "alternatives": [
+      "Do you live around here?",
+      "Are you local?"
+     ]
+    },
+    {
+     "key": "born and raised",
+     "phrase": "born and raised (in + nơi)",
+     "vi": "sinh ra và lớn lên ở…",
+     "use": "Trả lời khi nói mình lớn lên ở đâu: 'I was born and raised in Hue.' Có thể dùng đứng riêng như câu trả lời ngắn.",
+     "register": "informal",
+     "alternatives": [
+      "I grew up here",
+      "I've lived here all my life"
+     ]
+    },
+    {
+     "key": "what do you do for a living",
+     "phrase": "What do you do for a living?",
+     "vi": "Bạn làm nghề gì?",
+     "use": "Hỏi nghề nghiệp khi mới quen. Khi nói chuyện lịch sự có thể thêm 'if you don't mind me asking'.",
+     "register": "neutral",
+     "alternatives": [
+      "What line of work are you in?",
+      "What do you do?"
+     ]
+    },
+    {
+     "key": "that must be",
+     "phrase": "That must be + adj",
+     "vi": "Chắc là… lắm",
+     "use": "Đoán cảm xúc hoặc tình huống của người kia dựa trên điều họ vừa kể: 'That must be hard.' (must = suy đoán).",
+     "register": "neutral",
+     "alternatives": [
+      "That sounds + adj",
+      "I bet that's + adj"
+     ]
+    },
+    {
+     "key": "i've been meaning to",
+     "phrase": "I've been meaning to + V",
+     "vi": "Mình định… từ lâu rồi (mà chưa làm)",
+     "use": "Nói về việc định làm từ lâu nhưng chưa có thời gian; dùng thì hiện tại hoàn thành tiếp diễn.",
+     "register": "informal",
+     "alternatives": [
+      "I've been planning to",
+      "I keep meaning to"
+     ]
+    },
+    {
+     "key": "let me give you my number",
+     "phrase": "Let me give you my number.",
+     "vi": "Để mình cho bạn số điện thoại.",
+     "use": "Chủ động trao số điện thoại sau khi trò chuyện vui; mềm mỏng hơn 'Give me your number'.",
+     "register": "informal",
+     "alternatives": [
+      "Here's my number",
+      "Take my number"
+     ]
+    },
+    {
+     "key": "i'm dying for",
+     "phrase": "I'm dying for + N",
+     "vi": "Mình thèm … chết đi được",
+     "use": "Nói rất muốn có hoặc ăn thứ gì ngay lúc đó; cách nói hơi cường điệu, thân mật.",
+     "register": "informal",
+     "alternatives": [
+      "I'm desperate for",
+      "I really fancy"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You meet someone at a party and want to ask about their job. What is the most natural question?",
+     "o": [
+      "What is your doing for living?",
+      "Which work you are do?",
+      "What do you do for a living?",
+      "Do you do what for work?"
+     ],
+     "a": 2,
+     "e": "'What do you do for a living?' là câu hỏi nghề nghiệp chuẩn."
+    },
+    {
+     "q": "A new friend says she works long night shifts in a hospital. You show sympathy:",
+     "o": [
+      "That must to be tough.",
+      "That must be tough.",
+      "That is must tough.",
+      "That musts be tough."
+     ],
+     "a": 1,
+     "e": "'That must be + adj' = chắc là… (đoán cảm xúc)."
+    },
+    {
+     "q": "You haven't visited the city museum yet, but you plan to. You say:",
+     "o": [
+      "I'm meaning go there since.",
+      "I meant to be going there.",
+      "I've meant that I go there.",
+      "I've been meaning to go there."
+     ],
+     "a": 3,
+     "e": "'I've been meaning to + V' = đã định làm từ lâu."
+    }
+   ],
+   "fill": [
+    {
+     "s": "A: Are you from around here? B: Yes, I was ____ in this town.",
+     "phrase": "born and raised",
+     "a": [
+      "born and raised"
+     ],
+     "e": "'born and raised' = sinh ra và lớn lên."
+    },
+    {
+     "s": "I haven't eaten since morning. I'm ____ a sandwich!",
+     "phrase": "i'm dying for",
+     "a": [
+      "dying for"
+     ],
+     "e": "'be dying for + N' = rất thèm; ở đây chỗ trống cần 'dying for'."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-4",
+   "title": "Checking in an Overweight Bag",
+   "field": "Travel",
+   "length": "medium",
+   "level": "B1",
+   "setting": "Raj checks in for a flight to Singapore, but his suitcase is too heavy.",
+   "settingVi": "Raj làm thủ tục bay đến Singapore nhưng vali của anh quá nặng.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Karen",
+     "role": "check-in agent",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Raj",
+     "role": "passenger",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Good morning. Passport, please. Where are you flying to today?",
+     "vi": "Chào buổi sáng. Cho tôi xem hộ chiếu. Hôm nay anh bay đi đâu?"
+    },
+    {
+     "s": "B",
+     "t": "Singapore. Here you go.",
+     "vi": "Singapore. Của chị đây."
+    },
+    {
+     "s": "A",
+     "t": "Thanks. Are you checking any bags?",
+     "vi": "Cảm ơn anh. Anh có ký gửi hành lý không?"
+    },
+    {
+     "s": "B",
+     "t": "Just this one suitcase.",
+     "vi": "Chỉ có một vali này thôi."
+    },
+    {
+     "s": "A",
+     "t": "Could you put it on the scale? Hmm, [[you're over the limit by|you're over the limit by]] three kilos.",
+     "vi": "Anh đặt nó lên cân giúp tôi nhé? Hmm, anh vượt mức cho phép ba ký."
+    },
+    {
+     "s": "B",
+     "t": "Oh no. [[Is there any way I can|is there any way i can]] avoid the extra fee?",
+     "vi": "Ôi không. Có cách nào để tôi không phải trả phí phụ trội không?"
+    },
+    {
+     "s": "A",
+     "t": "You could [[take a few things out|take a few things out]] and put them in your carry-on.",
+     "vi": "Anh có thể lấy bớt vài thứ ra và bỏ vào hành lý xách tay."
+    },
+    {
+     "s": "B",
+     "t": "Good idea. Give me a minute.",
+     "vi": "Ý hay đấy. Cho tôi một phút."
+    },
+    {
+     "s": "B",
+     "t": "Okay, I moved my laptop charger and two books. Can you weigh it again?",
+     "vi": "Xong rồi, tôi chuyển sạc laptop và hai cuốn sách sang. Chị cân lại giúp tôi được không?"
+    },
+    {
+     "s": "A",
+     "t": "Perfect, twenty-two kilos. Would you like a [[window or aisle|window or aisle]] seat?",
+     "vi": "Hoàn hảo, 22 ký. Anh muốn ngồi cạnh cửa sổ hay cạnh lối đi?"
+    },
+    {
+     "s": "B",
+     "t": "Aisle, please. I like to stretch my legs.",
+     "vi": "Cạnh lối đi ạ. Tôi thích duỗi chân."
+    },
+    {
+     "s": "A",
+     "t": "Done. Here's your boarding pass. [[Boarding starts at|boarding starts at]] 10:15 at gate 24.",
+     "vi": "Xong rồi. Thẻ lên máy bay của anh đây. Việc lên máy bay bắt đầu lúc 10:15 tại cổng 24."
+    },
+    {
+     "s": "A",
+     "t": "Please remember that [[the gate closes|the gate closes]] twenty minutes before departure.",
+     "vi": "Xin lưu ý là cổng sẽ đóng trước giờ khởi hành hai mươi phút."
+    },
+    {
+     "s": "B",
+     "t": "Got it. Is it far from here?",
+     "vi": "Tôi hiểu rồi. Cổng đó có xa đây không?"
+    },
+    {
+     "s": "A",
+     "t": "Not really. Just go through security and turn left. Have a good flight!",
+     "vi": "Không xa lắm. Anh cứ qua cửa an ninh rồi rẽ trái. Chúc anh bay vui vẻ!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "you're over the limit by",
+     "phrase": "You're over the limit by + số lượng",
+     "vi": "Anh vượt quá mức cho phép … ",
+     "use": "Nhân viên sân bay, kho bãi nói về việc vượt giới hạn cân nặng, tốc độ, số lượng…",
+     "register": "neutral",
+     "alternatives": [
+      "You're over by…",
+      "It exceeds the limit by…"
+     ]
+    },
+    {
+     "key": "is there any way i can",
+     "phrase": "Is there any way I can + V?",
+     "vi": "Có cách nào để tôi … không?",
+     "use": "Hỏi lịch sự để tìm giải pháp, nhất là khi gặp rắc rối hoặc muốn tránh một khoản phí.",
+     "register": "neutral",
+     "alternatives": [
+      "Is there a way to…?",
+      "Can I somehow…?"
+     ]
+    },
+    {
+     "key": "take a few things out",
+     "phrase": "take a few things out",
+     "vi": "lấy bớt vài thứ ra",
+     "use": "Dùng khi vali, túi hoặc hộp quá đầy, hoặc quá nặng. Có thể nói 'take X out of Y'.",
+     "register": "neutral",
+     "alternatives": [
+      "remove some items",
+      "pull a few things out"
+     ]
+    },
+    {
+     "key": "window or aisle",
+     "phrase": "window or aisle (seat)",
+     "vi": "ghế cạnh cửa sổ hay lối đi",
+     "use": "Câu hỏi quen thuộc khi chọn chỗ ngồi trên máy bay hoặc tàu; trả lời ngắn: 'Window, please.'",
+     "register": "neutral",
+     "alternatives": [
+      "Do you prefer a window seat or an aisle seat?"
+     ]
+    },
+    {
+     "key": "boarding starts at",
+     "phrase": "Boarding starts at + giờ",
+     "vi": "Lên máy bay bắt đầu lúc…",
+     "use": "Thông báo giờ bắt đầu cho hành khách lên máy bay; cũng nghe trong loa thông báo.",
+     "register": "neutral",
+     "alternatives": [
+      "Boarding begins at…",
+      "We'll start boarding at…"
+     ]
+    },
+    {
+     "key": "the gate closes",
+     "phrase": "The gate closes + thời gian",
+     "vi": "Cổng sẽ đóng …",
+     "use": "Nhắc hành khách về giờ chót phải có mặt ở cổng lên máy bay.",
+     "register": "neutral",
+     "alternatives": [
+      "The gate closes at…",
+      "Boarding ends at…"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "At check-in, your bag is heavier than allowed. You want to avoid paying extra. You ask:",
+     "o": [
+      "There is any way to not pay fee me?",
+      "Is there any way I can avoid the fee?",
+      "Can I avoid way for the fee is?",
+      "Is any way avoid me the fee?"
+     ],
+     "a": 1,
+     "e": "'Is there any way I can + V?' là cách hỏi lịch sự."
+    },
+    {
+     "q": "The agent asks what seat you prefer. You like to get up easily. You say:",
+     "o": [
+      "Yes, I like it.",
+      "Hallway seat I want.",
+      "Aisle, please.",
+      "Seat for walking."
+     ],
+     "a": 2,
+     "e": "'window or aisle' → trả lời 'Aisle, please.'"
+    },
+    {
+     "q": "You tell a friend the airline's rule: you must be at the gate 20 minutes early. You say:",
+     "o": [
+      "The gate closes twenty minutes before departure.",
+      "The gate is close twenty minutes before leaving.",
+      "The gate will closing twenty minutes ago.",
+      "The gate closed before departing twenty."
+     ],
+     "a": 0,
+     "e": "'The gate closes + thời gian' diễn đạt đúng quy định."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Your suitcase is ____ three kilos, I'm afraid.",
+     "phrase": "you're over the limit by",
+     "a": [
+      "over the limit by"
+     ],
+     "e": "Cụm đúng: 'you're over the limit by + số lượng'."
+    },
+    {
+     "s": "If it's too heavy, you can ____ and put them in your hand luggage.",
+     "phrase": "take a few things out",
+     "a": [
+      "take a few things out"
+     ],
+     "e": "'take a few things out' = lấy bớt vài món ra."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-5",
+   "title": "Missing a Client Report",
+   "field": "Workplace",
+   "length": "long",
+   "level": "B2",
+   "setting": "Daniel forgot to send a monthly report to a client, and his manager talks to him about it.",
+   "settingVi": "Daniel quên gửi báo cáo hằng tháng cho khách hàng, và quản lý nói chuyện với anh về việc này.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Olivia",
+     "role": "manager",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Daniel",
+     "role": "analyst",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Daniel, come on in. Close the door behind you, would you?",
+     "vi": "Daniel, vào đi. Đóng cửa lại giúp chị nhé?"
+    },
+    {
+     "s": "B",
+     "t": "Sure. Is this about the client report?",
+     "vi": "Vâng. Có phải về báo cáo cho khách hàng không ạ?"
+    },
+    {
+     "s": "A",
+     "t": "It is. The client emailed me this morning. They still haven't received it.",
+     "vi": "Đúng vậy. Sáng nay khách email cho chị. Họ vẫn chưa nhận được báo cáo."
+    },
+    {
+     "s": "B",
+     "t": "I know. [[I dropped the ball|i dropped the ball]] on that one. I'm really sorry.",
+     "vi": "Em biết. Em đã lơ là việc đó. Em thật sự xin lỗi."
+    },
+    {
+     "s": "A",
+     "t": "Okay. [[What went wrong|what went wrong]]?",
+     "vi": "Được rồi. Có chuyện gì đã xảy ra?"
+    },
+    {
+     "s": "B",
+     "t": "I was waiting for the sales figures from Mark's team, and then I [[lost track of|lost track of]] time.",
+     "vi": "Em đang chờ số liệu bán hàng từ nhóm của anh Mark, rồi em quên mất thời gian."
+    },
+    {
+     "s": "A",
+     "t": "Did you ask Mark when they'd be ready?",
+     "vi": "Em có hỏi Mark khi nào họ xong không?"
+    },
+    {
+     "s": "B",
+     "t": "Not really. I just assumed they'd send them. That was my mistake, and I [[take full responsibility|take full responsibility]].",
+     "vi": "Không thật sự ạ. Em chỉ cho là họ sẽ gửi. Đó là lỗi của em, và em xin chịu hoàn toàn trách nhiệm."
+    },
+    {
+     "s": "A",
+     "t": "I appreciate you being honest. Honestly, the report isn't what worries me. It's that I heard it from the client first.",
+     "vi": "Chị rất trân trọng việc em thẳng thắn. Thật ra báo cáo không phải điều chị lo. Chị lo là chị biết chuyện từ khách trước."
+    },
+    {
+     "s": "B",
+     "t": "You're right. I should have [[flagged it|flag it]] earlier.",
+     "vi": "Chị nói đúng. Lẽ ra em phải báo sớm hơn."
+    },
+    {
+     "s": "A",
+     "t": "Exactly. [[Going forward|going forward]], if you're running late on anything, tell me the same day.",
+     "vi": "Đúng vậy. Từ nay về sau, nếu em trễ việc gì, hãy báo chị ngay trong ngày."
+    },
+    {
+     "s": "B",
+     "t": "Understood. Can I [[make it up to|make it up to]] you and the client? I could send it by noon with a short summary.",
+     "vi": "Em hiểu ạ. Em bù đắp cho chị và khách hàng được không? Em có thể gửi trước trưa kèm một bản tóm tắt ngắn."
+    },
+    {
+     "s": "A",
+     "t": "That would help. Is the data ready now?",
+     "vi": "Vậy thì tốt. Dữ liệu đã sẵn sàng chưa?"
+    },
+    {
+     "s": "B",
+     "t": "Almost. I need about an hour to check the totals.",
+     "vi": "Gần xong rồi ạ. Em cần khoảng một tiếng để kiểm tra lại các tổng số."
+    },
+    {
+     "s": "A",
+     "t": "Fine. Send it to me first. I'll [[look it over|look it over]] before it goes out.",
+     "vi": "Được. Gửi cho chị trước. Chị sẽ xem qua trước khi gửi đi."
+    },
+    {
+     "s": "B",
+     "t": "Thanks. Should I call the client to apologise?",
+     "vi": "Cảm ơn chị. Em có nên gọi cho khách để xin lỗi không?"
+    },
+    {
+     "s": "A",
+     "t": "No, I'll [[smooth things over|smooth things over]]. They've been with us for years, and this is the first time we've been late.",
+     "vi": "Không cần, chị sẽ lo việc dàn xếp. Họ làm việc với mình nhiều năm rồi, và đây là lần đầu mình trễ."
+    },
+    {
+     "s": "B",
+     "t": "That's a relief. Thank you for being so understanding.",
+     "vi": "Em nhẹ cả người. Cảm ơn chị đã thông cảm."
+    },
+    {
+     "s": "A",
+     "t": "Everyone slips up now and then. [[The main thing is|the main thing is]] that we learn from it.",
+     "vi": "Ai cũng có lúc sơ suất. Điều chính là mình rút kinh nghiệm."
+    },
+    {
+     "s": "B",
+     "t": "Absolutely. I'll set a reminder for every report deadline, and I'll check in with Mark's team earlier.",
+     "vi": "Chắc chắn ạ. Em sẽ đặt nhắc nhở cho mọi hạn nộp báo cáo, và hỏi nhóm anh Mark sớm hơn."
+    },
+    {
+     "s": "A",
+     "t": "Good idea. Let's get it out the door, and then we can forget about it.",
+     "vi": "Ý hay đấy. Cứ gửi đi đã, rồi mình quên chuyện này luôn."
+    },
+    {
+     "s": "B",
+     "t": "On it. I'll have it with you by eleven.",
+     "vi": "Em làm ngay ạ. Em sẽ gửi chị trước mười một giờ."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "i dropped the ball",
+     "phrase": "I dropped the ball (on + việc)",
+     "vi": "Tôi đã lơ là / làm hỏng việc",
+     "use": "Thừa nhận mình bỏ sót hoặc làm không tốt trách nhiệm của mình; thân mật nhưng dùng được ở công sở.",
+     "register": "informal",
+     "alternatives": [
+      "I let it slip",
+      "I messed up"
+     ]
+    },
+    {
+     "key": "what went wrong",
+     "phrase": "What went wrong?",
+     "vi": "Có chuyện gì đã xảy ra? / Sai ở đâu?",
+     "use": "Hỏi nguyên nhân khi có sự cố hoặc sai sót, thường để tìm cách sửa chứ không để trách.",
+     "register": "neutral",
+     "alternatives": [
+      "What happened?",
+      "Where did it go wrong?"
+     ]
+    },
+    {
+     "key": "lost track of",
+     "phrase": "lose track of + N",
+     "vi": "quên mất, không theo dõi nữa",
+     "use": "Dùng với time, số lượng, thông tin: 'I lost track of time.' Nghĩa là không còn để ý hoặc nhớ nữa.",
+     "register": "neutral",
+     "alternatives": [
+      "forgot about",
+      "stopped keeping count of"
+     ]
+    },
+    {
+     "key": "take full responsibility",
+     "phrase": "take full responsibility (for + N)",
+     "vi": "chịu hoàn toàn trách nhiệm",
+     "use": "Nhận trách nhiệm thẳng thắn khi có sai sót; hợp với tình huống công việc nghiêm túc.",
+     "register": "formal",
+     "alternatives": [
+      "It's my fault",
+      "I own this"
+     ]
+    },
+    {
+     "key": "flag it",
+     "phrase": "flag + N / flag it",
+     "vi": "báo, nêu ra (vấn đề)",
+     "use": "Dùng khi nêu sớm một vấn đề hoặc rủi ro với người khác trong công việc: 'I should have flagged it.'",
+     "register": "neutral",
+     "alternatives": [
+      "raise it",
+      "point it out",
+      "let you know"
+     ]
+    },
+    {
+     "key": "going forward",
+     "phrase": "Going forward, + câu",
+     "vi": "từ nay về sau",
+     "use": "Dùng ở đầu câu khi đưa ra quy định hoặc cách làm mới từ giờ trở đi; thường gặp trong công việc.",
+     "register": "neutral",
+     "alternatives": [
+      "from now on",
+      "in future"
+     ]
+    },
+    {
+     "key": "make it up to",
+     "phrase": "make it up to + người",
+     "vi": "bù đắp cho (ai)",
+     "use": "Muốn sửa sai hoặc đền bù cho người bị ảnh hưởng: 'I'll make it up to you.' Chú ý 'make it up to' đi với người.",
+     "register": "neutral",
+     "alternatives": [
+      "compensate you",
+      "do something to fix it"
+     ]
+    },
+    {
+     "key": "look it over",
+     "phrase": "look it over / look over + N",
+     "vi": "xem qua, kiểm tra nhanh",
+     "use": "Xem lại tài liệu trước khi gửi hoặc ký, thường không quá kỹ như 'proofread'.",
+     "register": "neutral",
+     "alternatives": [
+      "take a look at it",
+      "check it"
+     ]
+    },
+    {
+     "key": "smooth things over",
+     "phrase": "smooth things over",
+     "vi": "làm dịu tình hình, dàn xếp",
+     "use": "Giải quyết xích mích hoặc làm khách/đồng nghiệp bớt khó chịu sau một sự cố.",
+     "register": "neutral",
+     "alternatives": [
+      "sort things out",
+      "patch things up"
+     ]
+    },
+    {
+     "key": "the main thing is",
+     "phrase": "The main thing is + (that) + mệnh đề",
+     "vi": "điều chính là…",
+     "use": "Nhấn mạnh điều quan trọng nhất sau một chuyện không hoàn hảo; mang giọng trấn an.",
+     "register": "neutral",
+     "alternatives": [
+      "What matters is",
+      "The important thing is"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You forgot to send an email to your boss, and you admit it. You say:",
+     "o": [
+      "I dropped the ball on that.",
+      "I dropped ball of that.",
+      "I falling the ball on this.",
+      "I have dropping the ball."
+     ],
+     "a": 0,
+     "e": "'I dropped the ball (on…)' = tôi làm hỏng/ bỏ sót việc."
+    },
+    {
+     "q": "A colleague says the website crashed. You want to understand the cause. You ask:",
+     "o": [
+      "What has gone wronging?",
+      "What is wrong going?",
+      "What went wrong?",
+      "What go wrongly?"
+     ],
+     "a": 2,
+     "e": "'What went wrong?' = chuyện gì đã sai?"
+    },
+    {
+     "q": "You set a new rule for your team from this week. You say:",
+     "o": [
+      "Going forwarding, you send me updates.",
+      "Going forward, please send me updates every Friday.",
+      "Forward going, please every Friday updates.",
+      "Go forward, I sent update Friday."
+     ],
+     "a": 1,
+     "e": "'Going forward,' = từ nay về sau, đặt đầu câu."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Send me the report and I'll ____ before the client sees it.",
+     "phrase": "look it over",
+     "a": [
+      "look it over"
+     ],
+     "e": "'look it over' = xem qua."
+    },
+    {
+     "s": "The client is upset, but I'll ____ with a call.",
+     "phrase": "smooth things over",
+     "a": [
+      "smooth things over"
+     ],
+     "e": "'smooth things over' = dàn xếp, làm dịu tình hình."
+    }
+   ]
+  }
+ ]
+}

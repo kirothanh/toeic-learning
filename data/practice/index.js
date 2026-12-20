@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-21",
+  "sections": [
+   {
+    "id": "2026-12-21-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-21-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Letter: Thư nhắc gia hạn đăng ký tạp chí",
+     "Article: Tiệm bánh Maple Lane mở chi nhánh thứ hai"
+    ]
+   },
+   {
+    "id": "2026-12-21-3",
+    "part": 7,
+    "n": 12,
+    "titles": [
+     "Thông báo: Hội chợ việc làm tại Cao đẳng Dalton",
+     "Tin nhắn: Slide thuyết trình cho khách hàng bị lỗi",
+     "Hóa đơn + e-mail: Đề nghị chỉnh sửa hóa đơn tiệc"
+    ]
+   },
+   {
+    "id": "2026-12-21-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-20",
   "sections": [
    {

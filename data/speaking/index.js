@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-22",
+  "dialogues": [
+   {
+    "id": "2026-12-22-1",
+    "title": "A Damaged Parcel",
+    "field": "Customer service",
+    "fieldVi": "Chăm sóc khách hàng",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Daniel gọi cho công ty giao hàng vì chiếc đèn bị vỡ khi nhận.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-22-2",
+    "title": "Booking a Table by Phone",
+    "field": "Phone calls",
+    "fieldVi": "Gọi điện thoại",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hiro gọi điện đến một nhà hàng Ý đông khách để đặt bàn cho gia đình.",
+    "lines": 8,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-22-3",
+    "title": "Returning a Jacket",
+    "field": "Shopping",
+    "fieldVi": "Mua sắm",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Sofia mang một chiếc áo khoác trả lại cửa hàng sau một tuần mua.",
+    "lines": 14,
+    "phrases": 9
+   },
+   {
+    "id": "2026-12-22-4",
+    "title": "Asking for an Extension",
+    "field": "Education",
+    "fieldVi": "Học tập",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Tuấn đến gặp giảng viên để xin thêm thời gian hoàn thành bài luận.",
+    "lines": 13,
+    "phrases": 10
+   },
+   {
+    "id": "2026-12-22-5",
+    "title": "Planning the Year-End Party",
+    "field": "Meetings",
+    "fieldVi": "Họp hành",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Hai đồng nghiệp ở lại sau cuộc họp để lên kế hoạch cho tiệc tất niên của công ty.",
+    "lines": 24,
+    "phrases": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "dialogues": [
    {

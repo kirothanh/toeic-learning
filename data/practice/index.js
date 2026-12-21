@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-22",
+  "sections": [
+   {
+    "id": "2026-12-22-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-22-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Notice: Thông báo bảo trì mạng nội bộ cuối tuần",
+     "E-mail: Xác nhận đăng ký khóa học an toàn lao động"
+    ]
+   },
+   {
+    "id": "2026-12-22-3",
+    "part": 7,
+    "n": 11,
+    "titles": [
+     "Press release: Ngân hàng Harbor Trust ra mắt ứng dụng cho doanh nghiệp nhỏ",
+     "Web page: Dịch vụ giao hàng của cửa hàng cây cảnh Greenleaf",
+     "Lịch diễn + e-mail: Đổi vé tại nhà hát cộng đồng Westfield"
+    ]
+   },
+   {
+    "id": "2026-12-22-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "sections": [
    {

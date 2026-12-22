@@ -1,0 +1,1088 @@
+{
+ "date": "2026-12-23",
+ "dialogues": [
+  {
+   "id": "2026-12-23-1",
+   "title": "A Laptop That Crawls",
+   "field": "Technology",
+   "length": "short",
+   "level": "B1",
+   "setting": "Mina complains to a coworker that her laptop is painfully slow.",
+   "settingVi": "Mina phàn nàn với đồng nghiệp rằng laptop của cô chạy chậm khủng khiếp.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Mina",
+     "role": "coworker",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Carlos",
+     "role": "coworker",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Ugh, my laptop is crawling today. It took five minutes just to open an email.",
+     "vi": "Trời ơi, hôm nay laptop của mình chạy ì ạch. Mở một cái email mà mất cả năm phút."
+    },
+    {
+     "s": "B",
+     "t": "That's awful. When did you last restart it?",
+     "vi": "Tệ thật. Lần cuối bạn khởi động lại là khi nào?"
+    },
+    {
+     "s": "A",
+     "t": "[[Come to think of it|come to think of it]], I haven't shut it down for weeks.",
+     "vi": "Nghĩ lại thì, mình chưa tắt máy mấy tuần rồi."
+    },
+    {
+     "s": "B",
+     "t": "Well, [[that's probably why|that's probably why]] it's so slow. Restart it, and if it's still bad, I can [[have a look at|have a look at]] it for you.",
+     "vi": "Thế thì chắc đó là lý do nó chậm. Khởi động lại đi, nếu vẫn tệ thì mình xem giúp bạn."
+    },
+    {
+     "s": "A",
+     "t": "Thanks. Honestly, [[it's about time|it's about time]] I got a new one. It's five years old.",
+     "vi": "Cảm ơn nhé. Thật ra cũng đến lúc mình mua cái mới rồi. Nó dùng được năm năm rồi."
+    },
+    {
+     "s": "B",
+     "t": "[[I'd say|i'd say]] it still has some life in it. Try a restart and delete some old files first.",
+     "vi": "Mình thấy nó vẫn dùng được thêm một thời gian. Thử khởi động lại và xoá bớt file cũ trước đã."
+    },
+    {
+     "s": "A",
+     "t": "Okay, I'll give that a go. Thanks, Carlos.",
+     "vi": "Được, mình thử xem. Cảm ơn Carlos nhé."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "come to think of it",
+     "phrase": "Come to think of it, …",
+     "vi": "Nghĩ lại thì…",
+     "use": "Dùng khi chợt nhớ ra hoặc nhận ra điều gì đó trong lúc nói chuyện. Hay đứng đầu câu.",
+     "register": "informal",
+     "alternatives": [
+      "Now that I think about it",
+      "Actually, …"
+     ]
+    },
+    {
+     "key": "that's probably why",
+     "phrase": "That's probably why + clause",
+     "vi": "Có lẽ đó là lý do…",
+     "use": "Dùng khi nghe một thông tin và suy ra nguyên nhân của một vấn đề.",
+     "register": "neutral",
+     "alternatives": [
+      "That would explain why",
+      "That might be why"
+     ]
+    },
+    {
+     "key": "have a look at",
+     "phrase": "have a look at + sth",
+     "vi": "xem qua, kiểm tra",
+     "use": "Dùng khi đề nghị kiểm tra giúp một thứ gì đó (máy móc, tài liệu). Tiếng Anh-Mỹ hay nói 'take a look at'.",
+     "register": "neutral",
+     "alternatives": [
+      "take a look at",
+      "check it out"
+     ]
+    },
+    {
+     "key": "it's about time",
+     "phrase": "It's about time + S + V(quá khứ)",
+     "vi": "đã đến lúc / muộn rồi đấy",
+     "use": "Nói việc nên làm từ lâu rồi. Sau đó dùng thì quá khứ đơn: It's about time I got a new one. Cũng có thể mang ý trách nhẹ.",
+     "register": "informal",
+     "alternatives": [
+      "It's high time",
+      "I should have done it ages ago"
+     ]
+    },
+    {
+     "key": "i'd say",
+     "phrase": "I'd say + clause",
+     "vi": "Tôi cho rằng…",
+     "use": "Đưa ý kiến hoặc ước lượng một cách mềm mại, không quá chắc chắn.",
+     "register": "neutral",
+     "alternatives": [
+      "I'd guess",
+      "If you ask me"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "A friend says her phone dies by lunchtime. You know the battery is four years old. What do you say?",
+     "o": [
+      "That's probably why it dies so early.",
+      "That's probably because dies early it.",
+      "That probably why it's early die.",
+      "That's probably why it dying early is."
+     ],
+     "a": 0,
+     "e": "'That's probably why + mệnh đề' dùng để suy ra nguyên nhân. Các câu còn lại sai cấu trúc."
+    },
+    {
+     "q": "You're asked if you've seen the manager today. After a moment, you remember seeing her in the lift. What do you say?",
+     "o": [
+      "Never think of it, I saw her in the lift.",
+      "Come to think of it, I saw her in the lift this morning.",
+      "Think to come it, I saw her in the lift.",
+      "Coming think of it I see her lift."
+     ],
+     "a": 1,
+     "e": "'Come to think of it' = nghĩ lại thì, dùng khi chợt nhớ ra điều gì."
+    },
+    {
+     "q": "A colleague's printer isn't working and you know a little about printers. How do you offer to check it?",
+     "o": [
+      "I can have look to it if you want.",
+      "I can looking at it for you.",
+      "I can have a look at it for you, if you like.",
+      "I have a look at it you."
+     ],
+     "a": 2,
+     "e": "'have a look at + sth' là cách đề nghị xem giúp, đi với 'I can' + động từ nguyên mẫu."
+    }
+   ],
+   "fill": [
+    {
+     "s": "You've been saying that for months. ____ you finally did it!",
+     "phrase": "it's about time",
+     "a": [
+      "It's about time",
+      "its about time"
+     ],
+     "e": "'It's about time' = cũng đến lúc rồi, nói khi ai đó cuối cùng cũng làm việc đáng ra phải làm từ lâu."
+    },
+    {
+     "s": "How long will the repair take? ____, about two days.",
+     "phrase": "i'd say",
+     "a": [
+      "I'd say",
+      "I would say"
+     ],
+     "e": "'I'd say' dùng để đưa ra ước lượng hoặc ý kiến một cách mềm mại."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-2",
+   "title": "Borrowing a Ladder",
+   "field": "Daily life",
+   "length": "short",
+   "level": "B1",
+   "setting": "Hana asks her neighbour Peter if she can borrow his ladder to change a light bulb.",
+   "settingVi": "Hana hỏi hàng xóm Peter mượn cái thang để thay bóng đèn.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Hana",
+     "role": "neighbour",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Peter",
+     "role": "neighbour",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hi Peter! [[I don't suppose|i don't suppose]] you have a ladder I could borrow? I need to change a light bulb in the hallway.",
+     "vi": "Chào Peter! Không biết anh có cái thang nào cho em mượn không? Em cần thay bóng đèn ngoài hành lang."
+    },
+    {
+     "s": "B",
+     "t": "Sure, [[be my guest|be my guest]]. It's in the garage. [[Watch your step|watch your step]] though, there's stuff everywhere.",
+     "vi": "Được chứ, cứ tự nhiên. Nó ở trong ga-ra. Nhưng nhớ cẩn thận bước chân nhé, đồ đạc để lung tung lắm."
+    },
+    {
+     "s": "A",
+     "t": "Thanks! I'll bring it back this afternoon.",
+     "vi": "Cảm ơn anh! Chiều nay em sẽ mang trả."
+    },
+    {
+     "s": "B",
+     "t": "There's no rush. Do you want me to come over and hold it for you? [[Better safe than sorry|better safe than sorry]].",
+     "vi": "Không vội đâu. Em có muốn anh sang giữ thang giúp không? Cẩn tắc vô áy náy mà."
+    },
+    {
+     "s": "A",
+     "t": "That's kind, but I'll manage. I'm only going up two steps.",
+     "vi": "Anh tốt quá, nhưng em tự làm được. Em chỉ leo hai bậc thôi."
+    },
+    {
+     "s": "B",
+     "t": "Okay, but [[if you change your mind|if you change your mind]], just give me a call.",
+     "vi": "Được thôi, nhưng nếu em đổi ý thì cứ gọi anh nhé."
+    },
+    {
+     "s": "A",
+     "t": "Thanks, Peter. You're the best!",
+     "vi": "Cảm ơn anh Peter. Anh tuyệt nhất!"
+    },
+    {
+     "s": "B",
+     "t": "Anytime. Good luck with the bulb!",
+     "vi": "Lúc nào cũng được. Chúc thay bóng đèn suôn sẻ nhé!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "i don't suppose",
+     "phrase": "I don't suppose you + could/have…?",
+     "vi": "Không biết bạn có… không nhỉ?",
+     "use": "Mở đầu một lời nhờ vả lịch sự và hơi ngại, vì bạn nghĩ câu trả lời có thể là 'không'.",
+     "register": "neutral",
+     "alternatives": [
+      "I was wondering if",
+      "You wouldn't happen to have…, would you?"
+     ]
+    },
+    {
+     "key": "be my guest",
+     "phrase": "Be my guest.",
+     "vi": "Cứ tự nhiên / cứ dùng đi",
+     "use": "Trả lời khi ai đó xin phép dùng đồ hoặc làm gì, và bạn hoàn toàn đồng ý.",
+     "register": "informal",
+     "alternatives": [
+      "Go ahead",
+      "Help yourself"
+     ]
+    },
+    {
+     "key": "watch your step",
+     "phrase": "Watch your step.",
+     "vi": "Cẩn thận bước chân",
+     "use": "Cảnh báo ai đó về sàn trơn, bậc thang, đồ vật dưới chân. Cũng thấy trên biển báo.",
+     "register": "neutral",
+     "alternatives": [
+      "Mind the step",
+      "Be careful"
+     ]
+    },
+    {
+     "key": "better safe than sorry",
+     "phrase": "Better safe than sorry.",
+     "vi": "Cẩn thận vẫn hơn",
+     "use": "Giải thích lý do bạn thận trọng dù có thể không cần thiết.",
+     "register": "informal",
+     "alternatives": [
+      "It's best to be on the safe side",
+      "Can't be too careful"
+     ]
+    },
+    {
+     "key": "if you change your mind",
+     "phrase": "If you change your mind, …",
+     "vi": "Nếu bạn đổi ý…",
+     "use": "Để ngỏ lời đề nghị sau khi ai đó từ chối. Lịch sự, không ép buộc.",
+     "register": "neutral",
+     "alternatives": [
+      "Should you change your mind",
+      "If you think differently later"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "A colleague asks if they can use your desk phone for a quick call. You don't mind at all. Which reply is natural?",
+     "o": [
+      "I'm guest, use it.",
+      "Be guest of me.",
+      "Guest my, please.",
+      "Be my guest! It's right there."
+     ],
+     "a": 3,
+     "e": "'Be my guest' = cứ tự nhiên, dùng khi đồng ý ngay lập tức."
+    },
+    {
+     "q": "You're walking a visitor into a building where the floor is wet. How do you warn them?",
+     "o": [
+      "Watch your step, the floor is wet.",
+      "Watching your step, floor wet.",
+      "Watch steps of you, the floor is wet.",
+      "Look at your steps wet floor."
+     ],
+     "a": 0,
+     "e": "'Watch your step' là câu cảnh báo thường dùng với sàn trơn hoặc bậc thang."
+    },
+    {
+     "q": "Your friend says it's silly to take an umbrella on a sunny morning, but the forecast says rain later. How do you explain?",
+     "o": [
+      "Safe than sorry is better.",
+      "Better safe than sorry. It might rain later.",
+      "Better to safe than to sorry.",
+      "Better safely than sorrily."
+     ],
+     "a": 1,
+     "e": "Thành ngữ cố định là 'Better safe than sorry' (cẩn thận vẫn hơn hối hận)."
+    }
+   ],
+   "fill": [
+    {
+     "s": "____ you could lend me ten dollars until Friday?",
+     "phrase": "i don't suppose",
+     "a": [
+      "I don't suppose"
+     ],
+     "e": "'I don't suppose you could…?' là cách nhờ lịch sự khi ngại."
+    },
+    {
+     "s": "If ____, my offer is still open until tomorrow.",
+     "phrase": "if you change your mind",
+     "a": [
+      "you change your mind"
+     ],
+     "e": "'If you change your mind' = nếu bạn đổi ý, dùng sau khi bị từ chối."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-3",
+   "title": "A Leak Under the Sink",
+   "field": "Housing",
+   "length": "medium",
+   "level": "B1",
+   "setting": "Rosa phones her landlord to report a leak under the kitchen sink.",
+   "settingVi": "Rosa gọi cho chủ nhà để báo rò nước dưới bồn rửa bếp.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Rosa",
+     "role": "tenant",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Mr. Evans",
+     "role": "landlord",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hello, Mr. Evans? It's Rosa from flat 4B. Do you have a minute?",
+     "vi": "Chào ông Evans? Cháu là Rosa ở căn 4B. Ông có rảnh một chút không ạ?"
+    },
+    {
+     "s": "B",
+     "t": "Hi Rosa. Of course. What's up?",
+     "vi": "Chào Rosa. Tất nhiên rồi. Có chuyện gì thế?"
+    },
+    {
+     "s": "A",
+     "t": "There's a leak under my kitchen sink. It started last night and [[it's been getting worse|it's been getting worse]] all morning.",
+     "vi": "Có chỗ rò nước dưới bồn rửa bếp nhà cháu. Nó bắt đầu từ tối qua và cả sáng nay ngày càng tệ."
+    },
+    {
+     "s": "B",
+     "t": "Oh no. Is there a lot of water?",
+     "vi": "Ôi không. Nước ra nhiều không?"
+    },
+    {
+     "s": "A",
+     "t": "It's not a flood, but it fills a bowl every hour.",
+     "vi": "Không đến mức ngập, nhưng cứ một tiếng là đầy một cái tô."
+    },
+    {
+     "s": "B",
+     "t": "Okay, putting a bowl there was smart. Can you see where it's coming from?",
+     "vi": "Được, đặt cái tô vào đó là khôn đấy. Cháu thấy nước chảy từ đâu ra không?"
+    },
+    {
+     "s": "A",
+     "t": "It looks like the pipe under the sink. [[I'd appreciate it if|i'd appreciate it if]] you could [[get someone out|get someone out]] today. I'm worried about the cabinet.",
+     "vi": "Có vẻ là ống nước dưới bồn. Nếu ông cho người đến trong hôm nay thì cháu rất cảm kích. Cháu lo cho cái tủ bếp."
+    },
+    {
+     "s": "B",
+     "t": "Of course. [[The sooner the better|the sooner the better]] with water damage. Let me call my plumber and see when he's free.",
+     "vi": "Dĩ nhiên rồi. Với hư hại do nước thì càng sớm càng tốt. Để ông gọi thợ ống nước xem khi nào ông ấy rảnh."
+    },
+    {
+     "s": "A",
+     "t": "Thank you. I'm working from home today, so I'll be in all day.",
+     "vi": "Cảm ơn ông. Hôm nay cháu làm việc ở nhà nên cháu ở nhà cả ngày."
+    },
+    {
+     "s": "B",
+     "t": "Great. [[I'll arrange for|i'll arrange for]] him to come this afternoon, if possible. He'll call you directly.",
+     "vi": "Tốt. Ông sẽ sắp xếp để anh ấy đến chiều nay nếu được. Anh ấy sẽ gọi trực tiếp cho cháu."
+    },
+    {
+     "s": "A",
+     "t": "Perfect. And what should I do about the water on the floor?",
+     "vi": "Tuyệt quá. Còn nước trên sàn thì cháu nên làm sao ạ?"
+    },
+    {
+     "s": "B",
+     "t": "Just wipe it up and put a towel down. If it gets much worse, switch off the water at the main valve.",
+     "vi": "Cứ lau đi và đặt một cái khăn xuống. Nếu nặng hơn nhiều thì khoá van nước tổng lại."
+    },
+    {
+     "s": "A",
+     "t": "Okay, I know where that is. Thanks so much, Mr. Evans.",
+     "vi": "Vâng, cháu biết chỗ đó. Cảm ơn ông Evans nhiều ạ."
+    },
+    {
+     "s": "B",
+     "t": "No problem. And [[thanks for letting me know|thanks for letting me know]] straight away.",
+     "vi": "Không có gì. Và cảm ơn cháu đã báo ngay cho ông."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "it's been getting worse",
+     "phrase": "It's been getting worse.",
+     "vi": "Nó ngày càng tệ",
+     "use": "Mô tả một vấn đề (đau, hỏng, rò rỉ) đang xấu đi dần. Thì hiện tại hoàn thành tiếp diễn diễn tả quá trình kéo dài đến bây giờ.",
+     "register": "neutral",
+     "alternatives": [
+      "It keeps getting worse",
+      "It's going downhill"
+     ]
+    },
+    {
+     "key": "i'd appreciate it if",
+     "phrase": "I'd appreciate it if you could + V",
+     "vi": "Tôi sẽ rất biết ơn nếu bạn…",
+     "use": "Lời nhờ vả lịch sự, hơi trang trọng. Sau 'if' dùng 'you could' hoặc 'you would'.",
+     "register": "formal",
+     "alternatives": [
+      "I'd be grateful if you could",
+      "Would you mind + V-ing?"
+     ]
+    },
+    {
+     "key": "get someone out",
+     "phrase": "get someone out (to + place)",
+     "vi": "cử người đến (tận nơi)",
+     "use": "Nhờ thợ hoặc kỹ thuật viên đến tận nhà sửa. Hay dùng với dịch vụ sửa chữa.",
+     "register": "neutral",
+     "alternatives": [
+      "send someone out",
+      "send someone round"
+     ]
+    },
+    {
+     "key": "the sooner the better",
+     "phrase": "The sooner the better.",
+     "vi": "Càng sớm càng tốt",
+     "use": "Cấu trúc so sánh kép 'The + so sánh hơn, the + so sánh hơn'. Dùng khi việc gì đó cần làm gấp.",
+     "register": "neutral",
+     "alternatives": [
+      "As soon as possible",
+      "The earlier the better"
+     ]
+    },
+    {
+     "key": "i'll arrange for",
+     "phrase": "I'll arrange for + sb + to V",
+     "vi": "Tôi sẽ sắp xếp để…",
+     "use": "Hứa sẽ lo việc sắp xếp cho ai đó làm gì. Thường dùng trong công việc, dịch vụ.",
+     "register": "formal",
+     "alternatives": [
+      "I'll set it up",
+      "I'll organise it"
+     ]
+    },
+    {
+     "key": "thanks for letting me know",
+     "phrase": "Thanks for letting me know.",
+     "vi": "Cảm ơn bạn đã cho tôi biết",
+     "use": "Cảm ơn khi ai đó báo tin, kể cả tin xấu. Sau 'for' dùng V-ing.",
+     "register": "neutral",
+     "alternatives": [
+      "Thanks for telling me",
+      "I appreciate you telling me"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "Your air conditioner has stopped working and you call the repair company. How do you ask them to send a technician?",
+     "o": [
+      "Can you get out someone my flat today?",
+      "Can you get someone outing to my flat?",
+      "Can you get out to someone my flat?",
+      "Can you get someone out to my flat today?"
+     ],
+     "a": 3,
+     "e": "'get someone out to + nơi' = cử người đến tận nơi."
+    },
+    {
+     "q": "Your manager asks when you'd like the new laptop. You'd like it as early as possible. What do you say?",
+     "o": [
+      "The sooner the better.",
+      "The more soon the better.",
+      "Sooner the more better.",
+      "The soon the best."
+     ],
+     "a": 0,
+     "e": "Cấu trúc cố định: 'The sooner the better' = càng sớm càng tốt."
+    },
+    {
+     "q": "A colleague tells you early that she'll be late to the meeting. How do you thank her?",
+     "o": [
+      "Thanks for let me know.",
+      "Thanks for letting me know.",
+      "Thanks to letting know me.",
+      "Thank for letting me knowing."
+     ],
+     "a": 1,
+     "e": "Sau giới từ 'for' dùng V-ing: 'Thanks for letting me know'."
+    }
+   ],
+   "fill": [
+    {
+     "s": "____ you could send me the invoice today.",
+     "phrase": "i'd appreciate it if",
+     "a": [
+      "I'd appreciate it if",
+      "I would appreciate it if"
+     ],
+     "e": "'I'd appreciate it if you could…' là cách nhờ lịch sự, trang trọng."
+    },
+    {
+     "s": "My cough isn't any better. In fact, ____ since Monday.",
+     "phrase": "it's been getting worse",
+     "a": [
+      "it's been getting worse",
+      "it has been getting worse"
+     ],
+     "e": "Hiện tại hoàn thành tiếp diễn 'it's been getting worse' nói về quá trình xấu đi kéo dài đến giờ."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-4",
+   "title": "Second Interview for a Project Coordinator",
+   "field": "Job interview",
+   "length": "medium",
+   "level": "B2",
+   "setting": "David attends a second interview for a project coordinator job with the hiring manager.",
+   "settingVi": "David dự buổi phỏng vấn vòng hai cho vị trí điều phối dự án với quản lý tuyển dụng.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Ms. Rao",
+     "role": "hiring manager",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "David",
+     "role": "candidate",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Good morning, David. Thanks for coming in. Please, have a seat.",
+     "vi": "Chào buổi sáng David. Cảm ơn anh đã đến. Mời anh ngồi."
+    },
+    {
+     "s": "B",
+     "t": "Good morning, Ms. Rao. Thank you for seeing me again.",
+     "vi": "Chào buổi sáng cô Rao. Cảm ơn cô đã tiếp tôi lần nữa."
+    },
+    {
+     "s": "A",
+     "t": "So, you applied for the project coordinator role. Why does it interest you?",
+     "vi": "Vậy là anh ứng tuyển vị trí điều phối dự án. Điều gì khiến anh quan tâm đến nó?"
+    },
+    {
+     "s": "B",
+     "t": "[[My background is in|my background is in]] event management, so I've spent six years coordinating teams and deadlines. I want a role with longer, bigger projects.",
+     "vi": "Nền tảng của tôi là quản lý sự kiện, nên tôi đã có sáu năm phối hợp đội nhóm và hạn chót. Tôi muốn một vai trò có những dự án dài hơi và lớn hơn."
+    },
+    {
+     "s": "A",
+     "t": "I see. This job can get hectic. How do you handle a lot of tasks at once?",
+     "vi": "Tôi hiểu. Công việc này có thể rất bận rộn. Anh xử lý nhiều việc cùng lúc thế nào?"
+    },
+    {
+     "s": "B",
+     "t": "To be honest, [[I thrive in|i thrive in]] fast-paced places. At my last job I was [[juggling several projects|juggle several projects]] at the same time, and I kept a shared tracker so nothing slipped.",
+     "vi": "Thành thật mà nói, tôi làm việc rất tốt trong môi trường nhịp độ nhanh. Ở công ty cũ, tôi xoay xở nhiều dự án cùng lúc và dùng một bảng theo dõi chung để không bỏ sót gì."
+    },
+    {
+     "s": "A",
+     "t": "Nice. What's the hardest part of working in a team for you?",
+     "vi": "Hay đấy. Với anh, điều khó nhất khi làm việc nhóm là gì?"
+    },
+    {
+     "s": "B",
+     "t": "[[That's a great question|that's a great question]]. For me it's keeping everyone updated. So I send a short summary email every Friday.",
+     "vi": "Câu hỏi hay quá. Với tôi đó là giữ cho mọi người cập nhật thông tin. Vì vậy tôi gửi một email tóm tắt ngắn mỗi thứ Sáu."
+    },
+    {
+     "s": "A",
+     "t": "That's a good habit. We're opening a second office next year. How would you feel about travelling occasionally?",
+     "vi": "Đó là thói quen tốt. Năm sau chúng tôi mở văn phòng thứ hai. Anh thấy thế nào nếu thỉnh thoảng phải đi công tác?"
+    },
+    {
+     "s": "B",
+     "t": "[[I'd welcome the chance to|i'd welcome the chance to]]. I think meeting the other team in person would really help.",
+     "vi": "Tôi rất sẵn lòng có cơ hội đó. Tôi nghĩ gặp trực tiếp đội kia sẽ giúp ích rất nhiều."
+    },
+    {
+     "s": "A",
+     "t": "Great. Do you have any questions for me?",
+     "vi": "Tốt. Anh có câu hỏi nào cho tôi không?"
+    },
+    {
+     "s": "B",
+     "t": "Yes, actually. [[What would success look like|what would success look like]] in this role after the first six months?",
+     "vi": "Có, thật ra là có. Sau sáu tháng đầu, thành công trong vai trò này sẽ như thế nào?"
+    },
+    {
+     "s": "A",
+     "t": "Good one. In six months, we'd like you running the weekly planning meetings on your own and keeping every project on schedule.",
+     "vi": "Câu hỏi hay. Sau sáu tháng, chúng tôi muốn anh tự chủ trì các buổi họp lập kế hoạch hằng tuần và giữ mọi dự án đúng tiến độ."
+    },
+    {
+     "s": "B",
+     "t": "That's very doable. Thank you for the conversation, Ms. Rao.",
+     "vi": "Điều đó hoàn toàn làm được. Cảm ơn cô đã trao đổi, cô Rao."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "my background is in",
+     "phrase": "My background is in + field",
+     "vi": "Nền tảng/chuyên môn của tôi là…",
+     "use": "Giới thiệu lĩnh vực học vấn hoặc kinh nghiệm chính khi phỏng vấn hoặc làm quen.",
+     "register": "formal",
+     "alternatives": [
+      "I come from a … background",
+      "I have experience in"
+     ]
+    },
+    {
+     "key": "i thrive in",
+     "phrase": "I thrive in + environment / situation",
+     "vi": "Tôi phát huy tốt trong…",
+     "use": "Nói môi trường bạn làm việc hiệu quả nhất. Mạnh hơn 'I like'. Rất hợp phỏng vấn.",
+     "register": "formal",
+     "alternatives": [
+      "I do well in",
+      "I work best in"
+     ]
+    },
+    {
+     "key": "juggle several projects",
+     "phrase": "juggle + several projects/tasks",
+     "vi": "xoay xở nhiều dự án cùng lúc",
+     "use": "Dùng nghĩa bóng 'tung hứng' để nói làm nhiều việc cùng lúc. Rất hay gặp trong CV và phỏng vấn.",
+     "register": "neutral",
+     "alternatives": [
+      "handle multiple projects",
+      "manage several tasks at once"
+     ]
+    },
+    {
+     "key": "that's a great question",
+     "phrase": "That's a great question.",
+     "vi": "Câu hỏi hay quá",
+     "use": "Khen câu hỏi và câu giờ để suy nghĩ. Dùng trong phỏng vấn, họp, thuyết trình.",
+     "register": "neutral",
+     "alternatives": [
+      "Good question",
+      "I'm glad you asked"
+     ]
+    },
+    {
+     "key": "i'd welcome the chance to",
+     "phrase": "I'd welcome the chance to + V",
+     "vi": "Tôi rất sẵn lòng có cơ hội để…",
+     "use": "Thể hiện sự hào hứng, chủ động một cách lịch sự. Hay dùng khi nói về cơ hội mới.",
+     "register": "formal",
+     "alternatives": [
+      "I'd love the opportunity to",
+      "I'd be glad to"
+     ]
+    },
+    {
+     "key": "what would success look like",
+     "phrase": "What would success look like in this role?",
+     "vi": "Thành công trong vị trí này sẽ trông như thế nào?",
+     "use": "Câu hỏi thông minh cuối buổi phỏng vấn để biết kỳ vọng của công ty.",
+     "register": "formal",
+     "alternatives": [
+      "How will my performance be measured?",
+      "What are the key goals for this role?"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "In an interview you're asked if you can work under pressure. Say that you do well in it.",
+     "o": [
+      "I thrived on pressured situation.",
+      "I'm thrive in high pressure.",
+      "I thrive in high-pressure situations.",
+      "I thrive at pressure situations of."
+     ],
+     "a": 2,
+     "e": "'I thrive in + danh từ' = tôi phát huy tốt trong…"
+    },
+    {
+     "q": "A customer asks you something you've never thought about. How do you react positively and give yourself a moment?",
+     "o": [
+      "That's a great question. Let me think for a second.",
+      "What a silly question. Why do you ask?",
+      "That's great questions. Let me think.",
+      "Great is that question. Think me."
+     ],
+     "a": 0,
+     "e": "'That's a great question' khen câu hỏi và giúp bạn câu giờ."
+    },
+    {
+     "q": "In an interview, you want to ask how your performance will be judged. What do you ask?",
+     "o": [
+      "What success would looks like in this role?",
+      "What would success look like in this role?",
+      "What would be looks success like in role?",
+      "What success looks would like?"
+     ],
+     "a": 1,
+     "e": "Cấu trúc đúng: 'What would success look like in this role?'"
+    }
+   ],
+   "fill": [
+    {
+     "s": "Thank you for the invitation. ____ work with your team.",
+     "phrase": "i'd welcome the chance to",
+     "a": [
+      "I'd welcome the chance to",
+      "I would welcome the chance to"
+     ],
+     "e": "'I'd welcome the chance to + V' = tôi rất sẵn lòng có cơ hội…"
+    },
+    {
+     "s": "____ finance, but I'm moving into data analysis.",
+     "phrase": "my background is in",
+     "a": [
+      "My background is in",
+      "my background is in"
+     ],
+     "e": "'My background is in + lĩnh vực' giới thiệu chuyên môn."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-5",
+   "title": "Making a Plan for Our Money",
+   "field": "Banking & Money",
+   "length": "long",
+   "level": "B1",
+   "setting": "Roommates Lan and Marcus sit at the kitchen table and decide to budget after running out of money again.",
+   "settingVi": "Hai bạn cùng phòng Lan và Marcus ngồi bên bàn bếp và quyết định lập ngân sách sau khi lại hết tiền.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Lan",
+     "role": "roommate",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Marcus",
+     "role": "roommate",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Marcus, I don't get it. Payday was only ten days ago and my account is almost empty.",
+     "vi": "Marcus, mình không hiểu nổi. Mới có mười ngày sau khi nhận lương mà tài khoản mình gần cạn."
+    },
+    {
+     "s": "B",
+     "t": "Same here, honestly. I always [[end up|end up]] broke before the end of the month.",
+     "vi": "Mình cũng vậy. Mình lúc nào cũng hết tiền trước cuối tháng."
+    },
+    {
+     "s": "A",
+     "t": "We need a plan. Do you [[keep track of|keep track of]] what you spend?",
+     "vi": "Mình cần một kế hoạch. Bạn có theo dõi mình tiêu những gì không?"
+    },
+    {
+     "s": "B",
+     "t": "Not really. I just check my balance at the cash machine and hope for the best.",
+     "vi": "Không hẳn. Mình chỉ xem số dư ở cây ATM rồi cầu may."
+    },
+    {
+     "s": "A",
+     "t": "Okay, let's try this. For one week, we write down everything we buy, even small things like coffee.",
+     "vi": "Được, thử cách này nhé. Trong một tuần, tụi mình ghi lại mọi thứ đã mua, kể cả những thứ nhỏ như cà phê."
+    },
+    {
+     "s": "B",
+     "t": "Even coffee? It's only a few dollars a day. It's nothing.",
+     "vi": "Cả cà phê á? Chỉ vài đô một ngày thôi mà. Có đáng gì đâu."
+    },
+    {
+     "s": "A",
+     "t": "[[It adds up|it adds up]], though. Four dollars a day is about a hundred and twenty a month.",
+     "vi": "Nhưng cộng dồn lại đấy. Bốn đô một ngày là khoảng một trăm hai chục đô một tháng."
+    },
+    {
+     "s": "B",
+     "t": "Wow, [[when you put it like that|when you put it like that]], it's a lot more than I thought.",
+     "vi": "Trời, nghe bạn nói vậy thì nhiều hơn mình nghĩ nhiều."
+    },
+    {
+     "s": "A",
+     "t": "Exactly. Then we decide what to [[cut back on|cut back on]]. I'd start with takeaway food. We order it almost every Friday.",
+     "vi": "Đúng vậy. Sau đó tụi mình quyết định cắt giảm cái gì. Mình sẽ bắt đầu từ đồ ăn mang về. Tụi mình gọi gần như mỗi thứ Sáu."
+    },
+    {
+     "s": "B",
+     "t": "Ouch, but you're right. What about rent and bills? Those can't change.",
+     "vi": "Đau thật, nhưng bạn nói đúng. Còn tiền nhà và hoá đơn thì sao? Mấy thứ đó đâu đổi được."
+    },
+    {
+     "s": "A",
+     "t": "No, those are fixed. After those, I think we should [[set aside|set aside]] at least ten percent of our pay every month.",
+     "vi": "Không, mấy khoản đó cố định. Sau đó mình nghĩ tụi mình nên để riêng ra ít nhất mười phần trăm lương mỗi tháng."
+    },
+    {
+     "s": "B",
+     "t": "Ten percent sounds doable. What would we use it for?",
+     "vi": "Mười phần trăm nghe khả thi. Mình sẽ dùng nó làm gì?"
+    },
+    {
+     "s": "A",
+     "t": "First, a small emergency fund for [[a rainy day|a rainy day]]. Last month my phone broke and I had to borrow from my sister. I hated that.",
+     "vi": "Trước hết là một quỹ khẩn cấp nhỏ để phòng lúc khó khăn. Tháng trước điện thoại mình hỏng và phải mượn chị mình. Mình ghét chuyện đó lắm."
+    },
+    {
+     "s": "B",
+     "t": "Oh, I remember. That was stressful. And my credit card? I still have about six hundred dollars to [[pay off|pay off]].",
+     "vi": "Ừ, mình nhớ. Căng thẳng thật. Còn thẻ tín dụng của mình thì sao? Mình vẫn còn khoảng sáu trăm đô phải trả hết."
+    },
+    {
+     "s": "A",
+     "t": "Then let's put that first. If you pay a bit extra every month, it'll be gone before summer.",
+     "vi": "Vậy ưu tiên cái đó trước. Nếu mỗi tháng bạn trả thêm một chút, trước mùa hè là hết."
+    },
+    {
+     "s": "B",
+     "t": "Okay. But I don't want to live like a monk. I'd like to [[treat myself|treat myself]] sometimes.",
+     "vi": "Được. Nhưng mình không muốn sống như nhà tu đâu. Thỉnh thoảng mình muốn tự thưởng cho bản thân."
+    },
+    {
+     "s": "A",
+     "t": "Of course! That's part of the plan. We'll give ourselves a small fun budget each month.",
+     "vi": "Tất nhiên rồi! Đó là một phần của kế hoạch. Mỗi tháng tụi mình sẽ có một khoản nhỏ để vui chơi."
+    },
+    {
+     "s": "B",
+     "t": "A fun budget. I like that. How much?",
+     "vi": "Khoản vui chơi, mình thích đấy. Bao nhiêu?"
+    },
+    {
+     "s": "A",
+     "t": "Fifty dollars each. When it's gone, it's gone.",
+     "vi": "Mỗi người năm mươi đô. Hết là hết."
+    },
+    {
+     "s": "B",
+     "t": "Deal. And we check in every Sunday to see how we're doing?",
+     "vi": "Chốt. Và mỗi Chủ nhật tụi mình xem lại tình hình nhé?"
+    },
+    {
+     "s": "A",
+     "t": "Perfect. Fifteen minutes with a cup of tea, nothing serious.",
+     "vi": "Hay đấy. Mười lăm phút với tách trà, không nghiêm trọng gì đâu."
+    },
+    {
+     "s": "B",
+     "t": "Alright. Honestly, I feel better already just having a plan.",
+     "vi": "Được. Thật ra mình thấy nhẹ lòng hơn rồi chỉ vì có một kế hoạch."
+    },
+    {
+     "s": "A",
+     "t": "Me too. Let's start tomorrow. I'll make a shared spreadsheet tonight.",
+     "vi": "Mình cũng vậy. Bắt đầu từ mai nhé. Tối nay mình sẽ làm một bảng tính chung."
+    },
+    {
+     "s": "B",
+     "t": "Great. I'll buy the first round of tea. That's allowed, right?",
+     "vi": "Tuyệt. Mình sẽ mua trà lượt đầu. Cái đó được phép chứ nhỉ?"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "end up",
+     "phrase": "end up + adj / V-ing",
+     "vi": "rốt cuộc lại, cuối cùng thì",
+     "use": "Nói kết quả thường không mong muốn, đến sau một quá trình. Ví dụ: I end up broke. We ended up staying home.",
+     "register": "neutral",
+     "alternatives": [
+      "finish up",
+      "wind up"
+     ]
+    },
+    {
+     "key": "keep track of",
+     "phrase": "keep track of + sth",
+     "vi": "theo dõi, ghi lại",
+     "use": "Theo dõi chi tiêu, thời gian, tiến độ… Trái nghĩa: lose track of.",
+     "register": "neutral",
+     "alternatives": [
+      "monitor",
+      "keep a record of"
+     ]
+    },
+    {
+     "key": "it adds up",
+     "phrase": "It adds up.",
+     "vi": "Cộng dồn lại thành nhiều",
+     "use": "Nói những khoản nhỏ cộng lại thành khoản lớn. Hay dùng với tiền và thời gian.",
+     "register": "informal",
+     "alternatives": [
+      "It all adds up",
+      "Small amounts pile up"
+     ]
+    },
+    {
+     "key": "when you put it like that",
+     "phrase": "When you put it like that, …",
+     "vi": "Nghe bạn nói vậy thì…",
+     "use": "Dùng khi ai đó giải thích khiến bạn nhìn vấn đề khác đi, thường là đồng ý.",
+     "register": "informal",
+     "alternatives": [
+      "Now that you mention it",
+      "Looking at it that way"
+     ]
+    },
+    {
+     "key": "cut back on",
+     "phrase": "cut back on + sth",
+     "vi": "cắt giảm…",
+     "use": "Giảm lượng chi tiêu hoặc thói quen. Sau 'on' dùng danh từ hoặc V-ing.",
+     "register": "neutral",
+     "alternatives": [
+      "reduce",
+      "spend less on"
+     ]
+    },
+    {
+     "key": "set aside",
+     "phrase": "set aside + money / time",
+     "vi": "để dành riêng",
+     "use": "Dành riêng một khoản tiền hoặc thời gian cho mục đích nào đó.",
+     "register": "neutral",
+     "alternatives": [
+      "put aside",
+      "save up"
+     ]
+    },
+    {
+     "key": "a rainy day",
+     "phrase": "save for a rainy day",
+     "vi": "lúc khó khăn / phòng khi cần",
+     "use": "Thành ngữ: tiết kiệm tiền phòng khi gặp chuyện bất ngờ. Hay đi với save/put money by for a rainy day.",
+     "register": "informal",
+     "alternatives": [
+      "an emergency",
+      "hard times"
+     ]
+    },
+    {
+     "key": "pay off",
+     "phrase": "pay off + debt / loan",
+     "vi": "trả hết (nợ)",
+     "use": "Trả hết hoàn toàn một khoản nợ, thẻ tín dụng hoặc khoản vay.",
+     "register": "neutral",
+     "alternatives": [
+      "clear",
+      "settle"
+     ]
+    },
+    {
+     "key": "treat myself",
+     "phrase": "treat myself (to sth)",
+     "vi": "tự thưởng cho bản thân",
+     "use": "Chi tiêu cho bản thân như phần thưởng. Đổi 'myself' theo chủ ngữ: treat yourself, treat ourselves.",
+     "register": "informal",
+     "alternatives": [
+      "spoil myself",
+      "reward myself"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "Your friend never knows where her money goes. How do you suggest she record her spending?",
+     "o": [
+      "You should keep track of what you spend.",
+      "You should keep a track at what you spend.",
+      "You should keeping track what spend.",
+      "You should track keep of spending you."
+     ],
+     "a": 0,
+     "e": "'keep track of + sth' = theo dõi, ghi lại. Sau 'should' dùng động từ nguyên mẫu."
+    },
+    {
+     "q": "You want to save 100 dollars from each paycheck. What do you say?",
+     "o": [
+      "I want to aside set 100 dollars every month.",
+      "I want to set asides 100 dollars each month.",
+      "I want setting aside of 100 dollars.",
+      "I want to set aside 100 dollars from every paycheck."
+     ],
+     "a": 3,
+     "e": "'set aside' là cụm động từ: set aside + khoản tiền."
+    },
+    {
+     "q": "Your doctor says you drink too much coffee. How do you say that you'll reduce it?",
+     "o": [
+      "I'll cut off back coffee.",
+      "I'll back cut on coffee.",
+      "I'll cut back on coffee.",
+      "I'll cutting back of coffee."
+     ],
+     "a": 2,
+     "e": "'cut back on + sth' = cắt giảm."
+    }
+   ],
+   "fill": [
+    {
+     "s": "A few dollars here and there doesn't seem like much, but ____.",
+     "phrase": "it adds up",
+     "a": [
+      "it adds up",
+      "it all adds up"
+     ],
+     "e": "'It adds up' = cộng dồn lại thành nhiều."
+    },
+    {
+     "s": "I'm saving some money for ____.",
+     "phrase": "a rainy day",
+     "a": [
+      "a rainy day"
+     ],
+     "e": "'save for a rainy day' = tiết kiệm phòng khi gặp khó khăn."
+    }
+   ]
+  }
+ ]
+}

@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-23",
+  "dialogues": [
+   {
+    "id": "2026-12-23-1",
+    "title": "A Laptop That Crawls",
+    "field": "Technology",
+    "fieldVi": "Công nghệ",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Mina phàn nàn với đồng nghiệp rằng laptop của cô chạy chậm khủng khiếp.",
+    "lines": 7,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-23-2",
+    "title": "Borrowing a Ladder",
+    "field": "Daily life",
+    "fieldVi": "Đời sống hằng ngày",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hana hỏi hàng xóm Peter mượn cái thang để thay bóng đèn.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-23-3",
+    "title": "A Leak Under the Sink",
+    "field": "Housing",
+    "fieldVi": "Nhà ở",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Rosa gọi cho chủ nhà để báo rò nước dưới bồn rửa bếp.",
+    "lines": 14,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-23-4",
+    "title": "Second Interview for a Project Coordinator",
+    "field": "Job interview",
+    "fieldVi": "Phỏng vấn xin việc",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "David dự buổi phỏng vấn vòng hai cho vị trí điều phối dự án với quản lý tuyển dụng.",
+    "lines": 14,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-23-5",
+    "title": "Making a Plan for Our Money",
+    "field": "Banking & Money",
+    "fieldVi": "Ngân hàng – Tiền bạc",
+    "length": "long",
+    "level": "B1",
+    "settingVi": "Hai bạn cùng phòng Lan và Marcus ngồi bên bàn bếp và quyết định lập ngân sách sau khi lại hết tiền.",
+    "lines": 24,
+    "phrases": 9
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "dialogues": [
    {

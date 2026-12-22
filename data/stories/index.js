@@ -1,5 +1,21 @@
 window.STORY_INDEX=[
  {
+  "date": "2026-12-23",
+  "stories": [
+   {
+    "id": "2026-12-23-1",
+    "title": "The River of Stars",
+    "field": "Space",
+    "fieldVi": "Vũ trụ",
+    "genre": "Short story",
+    "level": "B2",
+    "summaryVi": "Cô bé Linh dùng kiến thức và sự kiên trì để thuyết phục hội đồng làng che bớt ánh đèn đường, giúp bầu trời đêm có sao trở lại.",
+    "words": 420,
+    "vocab": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "stories": [
    {

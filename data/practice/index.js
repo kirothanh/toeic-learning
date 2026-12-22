@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-23",
+  "sections": [
+   {
+    "id": "2026-12-23-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-23-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Web page: Chương trình thực tập hè của Calder Engineering",
+     "Notice: Hệ thống thẻ ra vào mới cho nhà để xe Harlow Plaza"
+    ]
+   },
+   {
+    "id": "2026-12-23-3",
+    "part": 7,
+    "n": 12,
+    "titles": [
+     "Đánh giá: Trung tâm hội nghị Orchard Inn",
+     "Chat nhóm: Chọn địa điểm cho tiệc cuối năm",
+     "Quảng cáo + e-mail: Hợp đồng dọn dẹp văn phòng Brightway"
+    ]
+   },
+   {
+    "id": "2026-12-23-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "sections": [
    {

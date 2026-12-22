@@ -1,5 +1,32 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-23",
+  "stories": [
+   {
+    "id": "2026-12-23-1",
+    "title": "Nina's Trip to the Trade Fair",
+    "genre": "Diary",
+    "n": 14,
+    "keys": [
+     "pr:recruitment",
+     "pr:workforce",
+     "pr:shuttle",
+     "2:17",
+     "1:9",
+     "1:12",
+     "1:8",
+     "sp:how about",
+     "sp:what can i get for you",
+     "sp:go on then",
+     "sp:keep the change",
+     "2:10",
+     "pr:reimbursement",
+     "pr:direct deposit"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "stories": [
    {

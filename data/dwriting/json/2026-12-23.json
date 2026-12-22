@@ -1,0 +1,238 @@
+{
+ "date": "2026-12-23",
+ "pieces": [
+  {
+   "id": "2026-12-23-1",
+   "title": "Cash or Phone? Two Ways to Pay",
+   "type": "Comparison",
+   "topic": "Money: cash vs digital payments",
+   "level": "B2",
+   "summaryVi": "Bài so sánh thanh toán tiền mặt và thanh toán bằng điện thoại: dùng các cụm so sánh – đối chiếu để nêu điểm khác biệt, ví dụ, nguyên nhân và kết luận.",
+   "context": "Compare paying with cash and paying with a phone app. Which method is better for everyday use?",
+   "paragraphs": [
+    "Walk into almost any café in Hanoi today and you will see a QR code beside the till, yet many customers still pay with notes. People often ask which method is better. [[In terms of|in terms of]] convenience, safety and budgeting, cash and digital payments turn out to be quite different.",
+    "[[The key difference is that|the key difference is that]] a digital payment takes only a few seconds, [[whereas|whereas]] cash usually means a trip to the ATM first. [[Compared with|compared with]] a thick wallet, a phone is also far easier to carry. [[A typical example is|a typical example is]] splitting a restaurant bill: with an app, everyone pays their share immediately, and nobody has to search for change.",
+    "Safety is a more balanced question. A stolen wallet means the money is gone for good, [[as opposed to|as opposed to]] a lost phone, which you can lock from another device. Most phones are also protected by a fingerprint or a PIN. [[Similarly,|similarly]] banks monitor accounts for suspicious payments, and they can often refund them. Nobody can refund stolen notes.",
+    "Cash, however, has one clear advantage when it comes to budgeting: you can see exactly how much you have left. [[By comparison,|by comparison]] digital payments feel painless, so people often spend more than they planned. [[This is largely because|this is largely because]] there is no physical moment of handing money over.",
+    "[[On the whole,|on the whole]] digital payments win on speed and security. [[Ultimately,|ultimately]] the best choice is to use both: pay by phone for everyday purchases and keep a small amount of cash to control your spending."
+   ],
+   "structure": [
+    "Mở bài: dựng bối cảnh quen thuộc rồi nêu các tiêu chí so sánh bằng 'In terms of' (convenience, safety, budgeting).",
+    "Tiêu chí 1 (tiện lợi): 'The key difference is that…, whereas…' nêu điểm khác biệt chính; 'Compared with' so sánh vật với vật; 'A typical example is' đưa ví dụ cụ thể.",
+    "Tiêu chí 2 (an toàn): 'as opposed to' đối chiếu hai vế trong một câu; 'Similarly,' thêm một điểm cùng hướng với ý trước.",
+    "Tiêu chí 3 (ngân sách): nêu lợi thế của tiền mặt, 'By comparison,' chuyển sang vế còn lại, 'This is largely because' giải thích nguyên nhân.",
+    "Kết bài: 'On the whole,' tóm tắt nhận định chung; 'Ultimately,' đưa ra lời khuyên cuối cùng."
+   ],
+   "linkers": [
+    {
+     "key": "in terms of",
+     "phrase": "In terms of + noun,",
+     "func": "emphasis",
+     "vi": "xét về mặt…, về khía cạnh…",
+     "usage": "Nêu tiêu chí dùng để so sánh hay đánh giá. Theo sau là danh từ/cụm danh từ (không phải mệnh đề). Thường đứng đầu câu + dấu phẩy.",
+     "alternatives": [
+      "As far as ... is concerned,",
+      "When it comes to…"
+     ]
+    },
+    {
+     "key": "the key difference is that",
+     "phrase": "The key difference is that…",
+     "func": "contrast",
+     "vi": "điểm khác biệt chính là…",
+     "usage": "Mở đầu phần so sánh; theo sau là một mệnh đề đầy đủ (S + V). Hay đi với 'whereas' để chỉ vế còn lại.",
+     "alternatives": [
+      "The main difference is that…",
+      "What sets A apart from B is that…"
+     ]
+    },
+    {
+     "key": "whereas",
+     "phrase": "whereas",
+     "func": "contrast",
+     "vi": "trong khi đó, còn",
+     "usage": "Nối hai mệnh đề đối lập trong cùng một câu, thường có dấu phẩy phía trước. Trang trọng hơn 'while'.",
+     "alternatives": [
+      "while",
+      "but"
+     ]
+    },
+    {
+     "key": "compared with",
+     "phrase": "Compared with / to + noun,",
+     "func": "contrast",
+     "vi": "so với…",
+     "usage": "Đứng đầu câu + dấu phẩy, theo sau là danh từ; chủ ngữ của mệnh đề chính phải là vật được so sánh. Không viết 'Compared with' + mệnh đề.",
+     "alternatives": [
+      "In comparison with…",
+      "Unlike…"
+     ]
+    },
+    {
+     "key": "a typical example is",
+     "phrase": "A typical example is…",
+     "func": "example",
+     "vi": "một ví dụ điển hình là…",
+     "usage": "Giới thiệu một ví dụ cụ thể cho ý vừa nêu. Theo sau là danh từ/V-ing hoặc dấu hai chấm kèm mệnh đề.",
+     "alternatives": [
+      "A good illustration of this is…",
+      "For instance,"
+     ]
+    },
+    {
+     "key": "as opposed to",
+     "phrase": "as opposed to + noun",
+     "func": "contrast",
+     "vi": "trái ngược với, thay vì",
+     "usage": "Đứng giữa câu, theo sau là danh từ/cụm danh từ để đối chiếu với vế trước. Không dùng như 'but' nối hai mệnh đề.",
+     "alternatives": [
+      "rather than",
+      "in contrast to"
+     ]
+    },
+    {
+     "key": "similarly",
+     "phrase": "Similarly,",
+     "func": "addition",
+     "vi": "tương tự như vậy",
+     "usage": "Thêm một ý giống hoặc cùng loại với ý trước. Đứng đầu câu + dấu phẩy. Đừng dùng khi hai ý đối lập (dùng 'However,').",
+     "alternatives": [
+      "Likewise,",
+      "In the same way,"
+     ]
+    },
+    {
+     "key": "by comparison",
+     "phrase": "By comparison,",
+     "func": "contrast",
+     "vi": "trái lại, so sánh thì",
+     "usage": "Đặt hai đối tượng cạnh nhau để so sánh; đứng đầu câu + dấu phẩy, theo sau là mệnh đề về đối tượng thứ hai.",
+     "alternatives": [
+      "In contrast,",
+      "On the other hand,"
+     ]
+    },
+    {
+     "key": "this is largely because",
+     "phrase": "This is largely because…",
+     "func": "cause",
+     "vi": "điều này phần lớn là vì…",
+     "usage": "'This' nhắc lại ý trước, rồi giải thích nguyên nhân bằng một mệnh đề (S + V). Khác 'because of' (theo sau là danh từ).",
+     "alternatives": [
+      "This is mainly due to the fact that…",
+      "The reason for this is that…"
+     ]
+    },
+    {
+     "key": "on the whole",
+     "phrase": "On the whole,",
+     "func": "conclusion",
+     "vi": "nhìn chung",
+     "usage": "Tóm tắt nhận định chung sau khi đã so sánh nhiều mặt. Đứng đầu câu + dấu phẩy.",
+     "alternatives": [
+      "Overall,",
+      "By and large,"
+     ]
+    },
+    {
+     "key": "ultimately",
+     "phrase": "Ultimately,",
+     "func": "conclusion",
+     "vi": "rốt cuộc, suy cho cùng",
+     "usage": "Đưa ra điều quan trọng nhất hoặc lời khuyên cuối cùng. Đứng đầu câu + dấu phẩy, thường ở câu cuối bài.",
+     "alternatives": [
+      "In the end,",
+      "When all is said and done,"
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "____ price, the two phones are almost identical.",
+     "o": [
+      "In terms of",
+      "Whereas",
+      "As opposed to",
+      "Ultimately"
+     ],
+     "a": 0,
+     "e": "Cần một cụm + danh từ nêu tiêu chí so sánh (price) → In terms of."
+    },
+    {
+     "q": "Trains are fast and comfortable, ____ buses are cheaper but slower.",
+     "o": [
+      "similarly",
+      "whereas",
+      "this is largely because",
+      "on the whole"
+     ],
+     "a": 1,
+     "e": "Hai mệnh đề đối lập trong cùng một câu → whereas (có dấu phẩy phía trước)."
+    },
+    {
+     "q": "Alex always arrives early. ____, his sister is never late.",
+     "o": [
+      "By comparison",
+      "Similarly",
+      "This is largely because",
+      "A typical example is"
+     ],
+     "a": 1,
+     "e": "Hai người cùng đúng giờ (hai ý giống nhau) → Similarly,. 'By comparison' dùng khi hai ý đối lập."
+    },
+    {
+     "q": "Many students prefer online classes. ____ the lessons can be watched at any time.",
+     "o": [
+      "Compared with",
+      "On the whole,",
+      "This is largely because",
+      "Whereas"
+     ],
+     "a": 2,
+     "e": "Câu sau giải thích nguyên nhân của câu trước (mệnh đề S + V) → This is largely because."
+    }
+   ],
+   "combine": [
+    {
+     "a": "The old laptop is slow and heavy.",
+     "b": "The new laptop is fast and light.",
+     "use": "whereas",
+     "answers": [
+      "The old laptop is slow and heavy, whereas the new one is fast and light.",
+      "The old laptop is slow and heavy, whereas the new laptop is fast and light.",
+      "The new laptop is fast and light, whereas the old laptop is slow and heavy."
+     ],
+     "e": "'whereas' nối hai vế đối lập; thêm dấu phẩy phía trước. Không dùng thêm 'but'."
+    },
+    {
+     "a": "Cats usually sleep during the day.",
+     "b": "Dogs are usually active during the day.",
+     "use": "By comparison",
+     "answers": [
+      "Cats usually sleep during the day. By comparison, dogs are usually active during the day.",
+      "Cats usually sleep during the day; by comparison, dogs are usually active during the day."
+     ],
+     "e": "'By comparison,' đứng đầu câu thứ hai (sau dấu chấm hoặc dấu chấm phẩy) và có dấu phẩy theo sau."
+    }
+   ],
+   "task": {
+    "prompt": "Compare living in a big city with living in a small town. Write about at least two points of comparison (for example, cost, transport or lifestyle) and say which place you prefer.",
+    "promptVi": "So sánh việc sống ở thành phố lớn với sống ở thị trấn nhỏ. Viết về ít nhất hai tiêu chí so sánh (ví dụ chi phí, giao thông, lối sống) và nói bạn thích nơi nào hơn.",
+    "words": [
+     160,
+     230
+    ],
+    "targets": [
+     "In terms of",
+     "The key difference is that",
+     "whereas",
+     "Compared with",
+     "A typical example is",
+     "By comparison,",
+     "On the whole,",
+     "Ultimately,"
+    ]
+   }
+  }
+ ]
+}

@@ -1,5 +1,21 @@
 window.DWRITING_INDEX=[
  {
+  "date": "2026-12-23",
+  "pieces": [
+   {
+    "id": "2026-12-23-1",
+    "title": "Cash or Phone? Two Ways to Pay",
+    "type": "Comparison",
+    "typeVi": "Bài so sánh",
+    "topic": "Money: cash vs digital payments",
+    "level": "B2",
+    "summaryVi": "Bài so sánh thanh toán tiền mặt và thanh toán bằng điện thoại: dùng các cụm so sánh – đối chiếu để nêu điểm khác biệt, ví dụ, nguyên nhân và kết luận.",
+    "words": 248,
+    "linkers": 11
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "pieces": [
    {

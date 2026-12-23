@@ -1,5 +1,32 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-24",
+  "stories": [
+   {
+    "id": "2026-12-24-1",
+    "title": "A Letter About My New Job",
+    "genre": "Letter",
+    "n": 14,
+    "keys": [
+     "pr:recruitment",
+     "2:10",
+     "2:17",
+     "pr:workforce",
+     "pr:shuttle",
+     "1:9",
+     "1:8",
+     "1:12",
+     "pr:direct deposit",
+     "pr:reimbursement",
+     "sp:what can i get for you",
+     "sp:how about",
+     "sp:go on then",
+     "sp:keep the change"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "stories": [
    {

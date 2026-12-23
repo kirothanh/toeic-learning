@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-24",
+  "dialogues": [
+   {
+    "id": "2026-12-24-1",
+    "title": "Welcome Back from Holiday",
+    "field": "Socialising",
+    "fieldVi": "Giao tiếp xã giao",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hoa quay lại văn phòng sau một tuần đi biển và trò chuyện với đồng nghiệp Sam.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-24-2",
+    "title": "A Taxi to the Airport",
+    "field": "Travel",
+    "fieldVi": "Du lịch",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Mai sắp trễ chuyến bay nên nhờ tài xế taxi đưa ra sân bay.",
+    "lines": 7,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-24-3",
+    "title": "The Chicken Isn't Cooked",
+    "field": "Restaurant & Food",
+    "fieldVi": "Nhà hàng – Ẩm thực",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Anna đang ăn tối với bạn thì thấy món chính có vấn đề và nhân viên phục vụ giúp xử lý.",
+    "lines": 13,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-24-4",
+    "title": "Feedback on My Slides",
+    "field": "Workplace",
+    "fieldVi": "Công sở",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Jack nhờ quản lý Priya cho ý kiến về bài thuyết trình trước buổi họp với khách hàng.",
+    "lines": 13,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-24-5",
+    "title": "A Toothache at the Dentist",
+    "field": "Health",
+    "fieldVi": "Sức khỏe",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Minh đến nha sĩ vì đau răng; bác sĩ Lee khám và giải thích các bước tiếp theo.",
+    "lines": 22,
+    "phrases": 7
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "dialogues": [
    {

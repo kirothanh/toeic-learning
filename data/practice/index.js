@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-24",
+  "sections": [
+   {
+    "id": "2026-12-24-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-24-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Letter: Thư chào mừng thành viên mới của quỹ tín dụng",
+     "Announcement: Bảo tàng Pinecrest mở cửa buổi tối miễn phí"
+    ]
+   },
+   {
+    "id": "2026-12-24-3",
+    "part": 7,
+    "n": 12,
+    "titles": [
+     "E-mail: Thông báo chuyển văn phòng lên tầng bốn",
+     "Tin nhắn: Xe giao bánh bị hỏng trước tiệc nghỉ hưu",
+     "Trang web + e-mail: Gói hội viên vườn thực vật Fernwood"
+    ]
+   },
+   {
+    "id": "2026-12-24-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "sections": [
    {

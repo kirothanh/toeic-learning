@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-25",
+  "sections": [
+   {
+    "id": "2026-12-25-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-25-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "E-mail: Lịch kiểm toán thường niên của phòng tài chính",
+     "Advertisement: Dịch vụ sửa laptop tận nơi TechCall"
+    ]
+   },
+   {
+    "id": "2026-12-25-3",
+    "part": 7,
+    "n": 12,
+    "titles": [
+     "Memo: Chương trình thử nghiệm làm việc tại nhà vào thứ Sáu",
+     "Tin nhắn: Kiện hàng banner thất lạc trước ngày khai mạc triển lãm",
+     "Quảng cáo + thư: Tuyển điều phối viên sự kiện tại khách sạn Lakeshore"
+    ]
+   },
+   {
+    "id": "2026-12-25-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "sections": [
    {

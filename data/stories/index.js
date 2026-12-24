@@ -1,5 +1,21 @@
 window.STORY_INDEX=[
  {
+  "date": "2026-12-25",
+  "stories": [
+   {
+    "id": "2026-12-25-1",
+    "title": "In Defence of the Soggy Places",
+    "field": "Environment",
+    "fieldVi": "Môi trường",
+    "genre": "Opinion",
+    "level": "C1",
+    "summaryVi": "Một bài luận bênh vực các vùng đất ngập nước: trông xấu xí và vô dụng nhưng lại giúp chống lũ, lọc nước và giữ carbon.",
+    "words": 495,
+    "vocab": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "stories": [
    {

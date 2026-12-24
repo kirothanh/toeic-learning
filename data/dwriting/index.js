@@ -1,5 +1,21 @@
 window.DWRITING_INDEX=[
  {
+  "date": "2026-12-25",
+  "pieces": [
+   {
+    "id": "2026-12-25-1",
+    "title": "The Train That Never Came",
+    "type": "Narrative",
+    "typeVi": "Kể chuyện",
+    "topic": "Travel: a cancelled train on the way to a wedding",
+    "level": "B2",
+    "summaryVi": "Bài kể chuyện theo trình tự thời gian: mở đầu bối cảnh, sự cố bất ngờ, cách giải quyết, bước ngoặt và bài học rút ra.",
+    "words": 219,
+    "linkers": 9
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "pieces": [
    {

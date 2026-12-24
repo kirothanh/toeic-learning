@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-25",
+ "pieces": [
+  {
+   "id": "2026-12-25-1",
+   "title": "The Train That Never Came",
+   "type": "Narrative",
+   "topic": "Travel: a cancelled train on the way to a wedding",
+   "level": "B2",
+   "summaryVi": "Bài kể chuyện theo trình tự thời gian: mở đầu bối cảnh, sự cố bất ngờ, cách giải quyết, bước ngoặt và bài học rút ra.",
+   "context": "Write a short story about a trip that did not go as planned. Explain what went wrong, how you dealt with it and what you learned.",
+   "paragraphs": [
+    "Last July I travelled to Hue for a friend's wedding, and I planned the trip carefully. [[Because|because]] the ceremony started at noon on Saturday, I booked a night train that would get me there early in the morning.",
+    "[[No sooner had|no sooner ... than]] I reached the station [[than|no sooner ... than]] I saw the departure board: my train was cancelled because of flooding further south. [[At that point,|at that point]] I felt completely lost. I had no plan B, and the wedding was only fourteen hours away.",
+    "[[Fortunately,|fortunately]] a ticket officer noticed my worried face and suggested a coach that left in twenty minutes. [[Not long after|not long after]] I boarded it, heavy rain began to fall, and the journey took three hours longer than expected. [[Even so,|even so]] I was grateful to be moving at all.",
+    "[[What I had not expected was that|what i had not expected was that]] the delay would become the best part of the trip. I was sitting next to an elderly couple who were also going to the wedding, and they turned out to be the groom's grandparents. They spent the whole journey telling me funny stories about him.",
+    "[[In the end,|in the end]] we arrived with only ten minutes to spare, and the grandmother introduced me to half the guests. [[This experience|this + noun]] taught me that a good plan matters, but staying calm and talking to strangers can matter even more."
+   ],
+   "structure": [
+    "Mở bài: giới thiệu bối cảnh (đi dự đám cưới) và lý do đặt tàu đêm. 'Because' nối lý do với hành động, đứng đầu câu thì có dấu phẩy.",
+    "Sự cố xảy ra: 'No sooner had ... than' nhấn mạnh hai việc xảy ra gần như cùng lúc; 'At that point,' đánh dấu khoảnh khắc cảm xúc tụt xuống thấp nhất.",
+    "Cách giải quyết: 'Fortunately,' báo hiệu tin tốt, 'Not long after' tiếp nối thời gian, và 'Even so,' đối lập khó khăn với thái độ tích cực.",
+    "Bước ngoặt: 'What I had not expected was that' tạo sự bất ngờ, báo trước điều tốt đẹp ngoài dự kiến.",
+    "Kết bài: 'In the end,' khép lại diễn biến, còn 'This experience' (This + danh từ) gom cả câu chuyện lại để rút ra bài học."
+   ],
+   "linkers": [
+    {
+     "key": "because",
+     "phrase": "Because",
+     "func": "cause",
+     "vi": "bởi vì",
+     "usage": "Because + S + V, S + V. Đứng đầu câu thì có dấu phẩy sau mệnh đề; đứng giữa câu thì không cần dấu phẩy. Không viết 'Because' một mình thành câu. Khác 'because of' + danh từ.",
+     "alternatives": ["Since", "As", "Given that"]
+    },
+    {
+     "key": "no sooner ... than",
+     "phrase": "No sooner had … than…",
+     "func": "sequence",
+     "vi": "vừa mới … thì",
+     "usage": "Cấu trúc trang trọng, dùng đảo ngữ: No sooner + had + S + V3 + than + S + V (quá khứ đơn). Lỗi thường gặp: dùng 'when' hoặc quên đảo 'had' lên trước chủ ngữ.",
+     "alternatives": ["As soon as", "Hardly had … when…"]
+    },
+    {
+     "key": "at that point",
+     "phrase": "At that point,",
+     "func": "sequence",
+     "vi": "vào lúc đó, tới thời điểm đó",
+     "usage": "Đứng đầu câu + dấu phẩy, chỉ một thời điểm cụ thể trong câu chuyện, thường là lúc có thay đổi quan trọng. Dùng cho quá khứ, không dùng cho thói quen.",
+     "alternatives": ["At that moment,", "Just then,"]
+    },
+    {
+     "key": "fortunately",
+     "phrase": "Fortunately,",
+     "func": "emphasis",
+     "vi": "may mắn thay",
+     "usage": "Trạng từ chỉ thái độ của người viết, đứng đầu câu + dấu phẩy để báo hiệu tin tốt sau một khó khăn. Trái nghĩa: Unfortunately,.",
+     "alternatives": ["Luckily,", "Thankfully,"]
+    },
+    {
+     "key": "not long after",
+     "phrase": "Not long after",
+     "func": "sequence",
+     "vi": "không lâu sau khi",
+     "usage": "Not long after + mệnh đề (hoặc + danh từ), dùng trong kể chuyện quá khứ. Đứng đầu câu thì có dấu phẩy sau mệnh đề thời gian.",
+     "alternatives": ["Shortly after", "Soon after"]
+    },
+    {
+     "key": "even so",
+     "phrase": "Even so,",
+     "func": "contrast",
+     "vi": "dù vậy, dù thế",
+     "usage": "Đứng đầu câu + dấu phẩy; công nhận điều vừa nói nhưng đưa ra kết luận trái ngược. Viết thành hai từ, không viết 'even though' thay thế vì cách dùng khác.",
+     "alternatives": ["Nevertheless,", "Still,", "That said,"]
+    },
+    {
+     "key": "what i had not expected was that",
+     "phrase": "What I had not expected was that…",
+     "func": "emphasis",
+     "vi": "điều tôi không ngờ tới là…",
+     "usage": "Câu nhấn mạnh (cleft sentence): What + S + V + was + that + mệnh đề. Dùng để giới thiệu một điều bất ngờ; theo sau 'was that' là một mệnh đề đầy đủ.",
+     "alternatives": ["What surprised me was that…", "To my surprise,"]
+    },
+    {
+     "key": "in the end",
+     "phrase": "In the end,",
+     "func": "conclusion",
+     "vi": "cuối cùng thì",
+     "usage": "Đứng đầu câu + dấu phẩy, nói về kết quả sau một quá trình dài hoặc nhiều khó khăn. Đừng nhầm với 'At the end of + N' (ở cuối của…).",
+     "alternatives": ["Eventually,", "Finally,", "Ultimately,"]
+    },
+    {
+     "key": "this + noun",
+     "phrase": "This + noun (This experience…)",
+     "func": "reference",
+     "vi": "này + danh từ (Trải nghiệm này…)",
+     "usage": "'This' + danh từ tóm tắt cả đoạn trước thành một ý (experience, situation, delay…), giúp tránh lặp lại và nối đoạn mượt hơn. Danh từ phải phù hợp với nội dung vừa kể.",
+     "alternatives": ["That day", "Such an experience"]
+    }
+   ],
+   "choose": [
+    {
+     "q": "____ I got home, the phone started ringing.",
+     "o": [
+      "No sooner had",
+      "Not long after",
+      "Fortunately",
+      "Even so"
+     ],
+     "a": 1,
+     "e": "Sau chỗ trống là mệnh đề 'I got home' với đúng trật tự S + V, nên dùng 'Not long after' + mệnh đề. 'No sooner had' đòi hỏi đảo ngữ 'had I' và phải có 'than'."
+    },
+    {
+     "q": "The road was closed. ____, a local driver showed us another way.",
+     "o": [
+      "Because",
+      "In the end",
+      "Fortunately",
+      "This experience"
+     ],
+     "a": 2,
+     "e": "Sau một khó khăn là tin tốt (có người chỉ đường khác) → Fortunately,"
+    },
+    {
+     "q": "The hotel was far from the centre. ____, we enjoyed the quiet streets around it.",
+     "o": [
+      "Even so",
+      "Because",
+      "At that point",
+      "No sooner had"
+     ],
+     "a": 0,
+     "e": "Hai câu đối lập (xa trung tâm >< vẫn thích) → Even so,"
+    },
+    {
+     "q": "I missed the first bus ____ I overslept.",
+     "o": [
+      "even so",
+      "because",
+      "fortunately",
+      "in the end"
+     ],
+     "a": 1,
+     "e": "Vế sau là nguyên nhân của vế trước (ngủ quên → lỡ xe) → because. Các lựa chọn khác không nối được hai mệnh đề bằng nghĩa nguyên nhân."
+    }
+   ],
+   "combine": [
+    {
+     "a": "The film started.",
+     "b": "The power went out.",
+     "use": "No sooner had ... than",
+     "answers": [
+      "No sooner had the film started than the power went out."
+     ],
+     "e": "No sooner + had + S + V3 + than + S + V (quá khứ đơn). Đảo 'had' lên trước chủ ngữ, không dùng 'when'."
+    },
+    {
+     "a": "We were tired.",
+     "b": "We walked to the top of the hill.",
+     "use": "Even so",
+     "answers": [
+      "We were tired. Even so, we walked to the top of the hill.",
+      "We were tired; even so, we walked to the top of the hill."
+     ],
+     "e": "'Even so,' đứng đầu câu thứ hai (sau dấu chấm hoặc dấu chấm phẩy) và có dấu phẩy theo sau."
+    }
+   ],
+   "task": {
+    "prompt": "Write a short story about a day when something went wrong while you were travelling or going to an important event. Explain what happened, how you solved the problem and what you learned.",
+    "promptVi": "Viết một câu chuyện ngắn về một ngày có điều gì đó không như dự định khi bạn đi xa hoặc đến một sự kiện quan trọng: chuyện gì xảy ra, bạn giải quyết thế nào và học được gì.",
+    "words": [150, 220],
+    "targets": ["Because", "No sooner had ... than", "At that point,", "Fortunately,", "Not long after", "Even so,", "What I had not expected was that", "In the end,"]
+   }
+  }
+ ]
+}

@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-25",
+  "dialogues": [
+   {
+    "id": "2026-12-25-1",
+    "title": "Where Is My Parcel?",
+    "field": "Phone calls",
+    "fieldVi": "Gọi điện thoại",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Daniel gọi điện cho quầy lễ tân của tòa nhà để tìm một kiện hàng bị thất lạc.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-25-2",
+    "title": "Too Tired to Cook",
+    "field": "Daily life",
+    "fieldVi": "Đời sống hằng ngày",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hai người bạn ở chung nhà quyết định ăn gì sau một ngày làm việc dài.",
+    "lines": 7,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-25-3",
+    "title": "Bargaining for Office Chairs",
+    "field": "Negotiation",
+    "fieldVi": "Thương lượng",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Một quản lý mua hàng thương lượng giá sáu mươi chiếc ghế văn phòng với nhân viên bán hàng của nhà cung cấp.",
+    "lines": 14,
+    "phrases": 8
+   },
+   {
+    "id": "2026-12-25-4",
+    "title": "Shopping for a New Phone",
+    "field": "Shopping",
+    "fieldVi": "Mua sắm",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Một khách hàng đến cửa hàng điện tử để mua điện thoại có pin tốt.",
+    "lines": 14,
+    "phrases": 8
+   },
+   {
+    "id": "2026-12-25-5",
+    "title": "Kick-off for the Website Redesign",
+    "field": "Meetings",
+    "fieldVi": "Họp hành",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Một quản lý dự án và một nhà thiết kế họp khởi động dự án thiết kế lại website.",
+    "lines": 22,
+    "phrases": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "dialogues": [
    {

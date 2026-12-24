@@ -1,0 +1,1151 @@
+{
+ "date": "2026-12-25",
+ "dialogues": [
+  {
+   "id": "2026-12-25-1",
+   "title": "Where Is My Parcel?",
+   "field": "Phone calls",
+   "length": "short",
+   "level": "B1",
+   "setting": "Daniel phones the front desk of his apartment building to find a missing parcel.",
+   "settingVi": "Daniel gọi điện cho quầy lễ tân của tòa nhà để tìm một kiện hàng bị thất lạc.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Maya",
+     "role": "receptionist",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Daniel",
+     "role": "resident",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Front desk, Maya speaking.",
+     "vi": "Lễ tân xin nghe, Maya đây ạ."
+    },
+    {
+     "s": "B",
+     "t": "Hi, Maya. I'm trying to [[track down|track down]] a parcel that was supposed to arrive yesterday.",
+     "vi": "Chào chị Maya. Tôi đang cố tìm một kiện hàng lẽ ra phải đến hôm qua."
+    },
+    {
+     "s": "A",
+     "t": "Sure, [[let me pull it up|let me pull it up]]. What's your flat number?",
+     "vi": "Vâng, để tôi mở thông tin ra xem. Căn hộ của anh số mấy ạ?"
+    },
+    {
+     "s": "B",
+     "t": "4B. It should be under Reyes.",
+     "vi": "4B. Chắc là đứng tên Reyes."
+    },
+    {
+     "s": "A",
+     "t": "Okay, I can see it. The courier came yesterday afternoon, but nobody was in, so he [[left a card|left a card]].",
+     "vi": "Vâng, tôi thấy rồi. Bên giao hàng đến chiều qua nhưng không có ai ở nhà nên họ để lại một tờ thông báo."
+    },
+    {
+     "s": "B",
+     "t": "Oh, I [[must have missed it|must have missed it]]. Where can I pick it up?",
+     "vi": "Ồ, chắc tôi không để ý thấy. Tôi lấy hàng ở đâu được?"
+    },
+    {
+     "s": "A",
+     "t": "It's in the mailroom. We're open until six, so you can [[swing by|swing by]] any time today.",
+     "vi": "Hàng ở phòng thư tín. Bên tôi mở cửa đến sáu giờ nên anh cứ ghé lúc nào trong hôm nay cũng được."
+    },
+    {
+     "s": "B",
+     "t": "Perfect. I'll be there in twenty minutes. [[That's all I needed|that's all i needed]], thanks!",
+     "vi": "Tuyệt. Hai mươi phút nữa tôi có mặt. Tôi chỉ cần biết vậy thôi, cảm ơn chị!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "track down",
+     "phrase": "track down + sth/sb",
+     "vi": "tìm ra, truy tìm",
+     "use": "Dùng khi phải cố công tìm một món đồ, một người hay một thông tin thất lạc. Là cụm động từ, tân ngữ đứng giữa hoặc sau đều được.",
+     "register": "neutral",
+     "alternatives": [
+      "find",
+      "locate"
+     ]
+    },
+    {
+     "key": "let me pull it up",
+     "phrase": "Let me pull it up.",
+     "vi": "Để tôi mở nó ra xem.",
+     "use": "Nhân viên nói khi tra cứu thông tin trên máy tính (đơn hàng, tài khoản, lịch hẹn) trong lúc đang nói chuyện với khách.",
+     "register": "neutral",
+     "alternatives": [
+      "Let me bring that up.",
+      "Let me look it up."
+     ]
+    },
+    {
+     "key": "left a card",
+     "phrase": "leave a card",
+     "vi": "để lại thông báo / danh thiếp",
+     "use": "Bên giao hàng để lại tờ giấy báo khi không gặp người nhận. Cũng dùng khi để lại danh thiếp.",
+     "register": "neutral",
+     "alternatives": [
+      "left a note",
+      "left a notice"
+     ]
+    },
+    {
+     "key": "must have missed it",
+     "phrase": "must have + V3",
+     "vi": "chắc là tôi đã bỏ lỡ/không để ý",
+     "use": "'must have + V3' dùng để suy đoán chắc chắn về điều đã xảy ra trong quá khứ. Rất hay dùng khi nhận ra mình đã bỏ sót gì đó.",
+     "register": "neutral",
+     "alternatives": [
+      "I probably didn't notice it.",
+      "It must have slipped past me."
+     ]
+    },
+    {
+     "key": "swing by",
+     "phrase": "swing by (+ địa điểm)",
+     "vi": "ghé qua",
+     "use": "Nói thân mật khi mời ai ghé một nơi trong chốc lát. Gần nghĩa 'drop by' nhưng nghe thoải mái hơn.",
+     "register": "informal",
+     "alternatives": [
+      "stop by",
+      "pop in",
+      "come by"
+     ]
+    },
+    {
+     "key": "that's all i needed",
+     "phrase": "That's all I needed (to know).",
+     "vi": "Tôi chỉ cần biết thế thôi.",
+     "use": "Dùng để báo hiệu bạn đã có đủ thông tin và có thể kết thúc cuộc gọi một cách lịch sự.",
+     "register": "neutral",
+     "alternatives": [
+      "That's everything, thanks.",
+      "That's all I wanted to know."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You can't find your package and want to ask the post office for help. What is the most natural thing to say?",
+     "o": [
+      "I'm trying to track down a package I was expecting.",
+      "I'm trying to tracking a package.",
+      "I try to find down a package.",
+      "I am tracked down my package."
+     ],
+     "a": 0,
+     "e": "'I'm trying to track down + sth' = tôi đang cố tìm. Các lựa chọn khác sai ngữ pháp."
+    },
+    {
+     "q": "You walk in and see a card on the floor that says someone called. You realise you were not home. You say:",
+     "o": [
+      "I must missed it.",
+      "I must to have missed it.",
+      "I must have missed it.",
+      "I have must missed it."
+     ],
+     "a": 2,
+     "e": "'must have + V3' (must have missed). Không dùng 'must + V3'."
+    },
+    {
+     "q": "A friend asks when they can see you today. You are free all afternoon and your office is near them. You say:",
+     "o": [
+      "Swing me by whenever you like.",
+      "Swing by whenever you like.",
+      "Swinging by is whenever.",
+      "Swing at my office to."
+     ],
+     "a": 1,
+     "e": "'Swing by' = ghé qua, là nội động từ nên không có tân ngữ 'me'."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Sorry, I can't find the file. Let me ____ on the system.",
+     "phrase": "let me pull it up",
+     "a": [
+      "pull it up",
+      "pull that up"
+     ],
+     "e": "'Let me pull it up' = để tôi mở ra xem trên hệ thống."
+    },
+    {
+     "s": "The courier ____ because nobody was home. - Oh, I didn't see it.",
+     "phrase": "left a card",
+     "a": [
+      "left a card",
+      "left a note"
+     ],
+     "e": "Người giao hàng 'left a card' khi không gặp người nhận."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-2",
+   "title": "Too Tired to Cook",
+   "field": "Daily life",
+   "length": "short",
+   "level": "B1",
+   "setting": "Two flatmates decide what to eat after a long day at work.",
+   "settingVi": "Hai người bạn ở chung nhà quyết định ăn gì sau một ngày làm việc dài.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Ken",
+     "role": "flatmate",
+     "gender": "male"
+    },
+    {
+     "id": "B",
+     "name": "Sofia",
+     "role": "flatmate",
+     "gender": "female"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "I'm exhausted. Honestly, [[I don't feel like cooking|i don't feel like cooking]] tonight.",
+     "vi": "Mình mệt rã rời. Thật lòng là tối nay mình không muốn nấu nướng gì cả."
+    },
+    {
+     "s": "B",
+     "t": "Same here. [[Let's just order in|let's just order in]].",
+     "vi": "Mình cũng vậy. Thôi cứ đặt đồ ăn về đi."
+    },
+    {
+     "s": "A",
+     "t": "Good idea. Thai or pizza? [[It's your call|it's your call]].",
+     "vi": "Ý hay đó. Đồ Thái hay pizza? Cậu quyết đi."
+    },
+    {
+     "s": "B",
+     "t": "Hmm, [[I could go either way|i could go either way]]. Pizza, maybe?",
+     "vi": "Ừm, mình thì món nào cũng được. Hay là pizza nhé?"
+    },
+    {
+     "s": "A",
+     "t": "Pizza it is. [[I'll put in the order|i'll put in the order]] now. Do you want your usual?",
+     "vi": "Vậy pizza nhé. Mình đặt luôn đây. Cậu ăn loại quen thuộc chứ?"
+    },
+    {
+     "s": "B",
+     "t": "Yes, please. I'm going to [[put my feet up|put my feet up]] until it arrives.",
+     "vi": "Ừ, nhờ cậu nhé. Mình sẽ nằm nghỉ cho đỡ mệt đến khi đồ ăn tới."
+    },
+    {
+     "s": "A",
+     "t": "Deal. I'll text you when the delivery guy is outside.",
+     "vi": "Chốt. Khi nào shipper tới nơi mình nhắn cho cậu."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "i don't feel like cooking",
+     "phrase": "I don't feel like + V-ing",
+     "vi": "Tôi không có hứng làm gì đó",
+     "use": "Dùng khi không muốn làm việc gì lúc này. Sau 'feel like' dùng V-ing hoặc danh từ.",
+     "register": "informal",
+     "alternatives": [
+      "I'm not in the mood for cooking.",
+      "I can't be bothered to cook."
+     ]
+    },
+    {
+     "key": "let's just order in",
+     "phrase": "Let's just order in.",
+     "vi": "Cứ gọi đồ ăn về nhà đi.",
+     "use": "'order in' = gọi đồ ăn giao tận nhà. 'just' cho thấy đây là giải pháp đơn giản, đỡ mệt.",
+     "register": "informal",
+     "alternatives": [
+      "Let's get a takeaway.",
+      "Let's get delivery."
+     ]
+    },
+    {
+     "key": "it's your call",
+     "phrase": "It's your call.",
+     "vi": "Cậu quyết định đi.",
+     "use": "Trao quyền quyết định cho người khác, nghe thân thiện, không ép buộc.",
+     "register": "informal",
+     "alternatives": [
+      "It's up to you.",
+      "You decide."
+     ]
+    },
+    {
+     "key": "i could go either way",
+     "phrase": "I could go either way.",
+     "vi": "Mình thế nào cũng được.",
+     "use": "Dùng khi bạn không có sở thích đặc biệt giữa hai lựa chọn.",
+     "register": "informal",
+     "alternatives": [
+      "I don't mind either way.",
+      "I'm easy."
+     ]
+    },
+    {
+     "key": "i'll put in the order",
+     "phrase": "put in an order",
+     "vi": "đặt hàng / gọi món",
+     "use": "'Put in an order' là cách nói tự nhiên của 'place an order', hay dùng với đồ ăn hoặc hàng hoá.",
+     "register": "neutral",
+     "alternatives": [
+      "I'll place the order.",
+      "I'll order it now."
+     ]
+    },
+    {
+     "key": "put my feet up",
+     "phrase": "put your feet up",
+     "vi": "nghỉ ngơi thư giãn",
+     "use": "Nghĩa đen là gác chân lên; nghĩa bóng là nghỉ ngơi sau khi làm việc mệt.",
+     "register": "informal",
+     "alternatives": [
+      "take a load off",
+      "relax"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "Your friend asks where you want to eat, and you honestly don't mind. You say:",
+     "o": [
+      "I could go any ways.",
+      "I could go either way.",
+      "I go either one way.",
+      "I could to go either."
+     ],
+     "a": 1,
+     "e": "'I could go either way' = thế nào cũng được."
+    },
+    {
+     "q": "You are too tired to cook and want to get food delivered. You say:",
+     "o": [
+      "Let's just ordering in.",
+      "Let's order on.",
+      "Let us just in order.",
+      "Let's just order in."
+     ],
+     "a": 3,
+     "e": "'order in' = gọi đồ ăn giao tận nhà."
+    },
+    {
+     "q": "Your friend asks which film to watch tonight, and you want them to choose. You say:",
+     "o": [
+      "It's you call.",
+      "It's your calling.",
+      "It's your call.",
+      "Is your call."
+     ],
+     "a": 2,
+     "e": "'It's your call.' = bạn quyết định. 'your' là sở hữu cách."
+    }
+   ],
+   "fill": [
+    {
+     "s": "I'm tired. I don't ____ cooking tonight.",
+     "phrase": "i don't feel like cooking",
+     "a": [
+      "feel like"
+     ],
+     "e": "'feel like + V-ing' = có hứng làm gì."
+    },
+    {
+     "s": "After a long week I just want to ____ my feet up and watch TV.",
+     "phrase": "put my feet up",
+     "a": [
+      "put"
+     ],
+     "e": "'put your feet up' = nghỉ ngơi."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-3",
+   "title": "Bargaining for Office Chairs",
+   "field": "Negotiation",
+   "length": "medium",
+   "level": "B2",
+   "setting": "A procurement manager negotiates the price of sixty office chairs with a supplier's sales rep.",
+   "settingVi": "Một quản lý mua hàng thương lượng giá sáu mươi chiếc ghế văn phòng với nhân viên bán hàng của nhà cung cấp.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Priya",
+     "role": "procurement manager",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Mark",
+     "role": "sales representative",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Thanks for sending over the quote, Mark. I've gone through it, and the price is [[on the high side|on the high side]].",
+     "vi": "Cảm ơn anh Mark đã gửi báo giá. Tôi đã xem qua rồi, và giá hơi cao."
+    },
+    {
+     "s": "B",
+     "t": "I understand. These chairs are our premium line, and they come with a five-year warranty.",
+     "vi": "Tôi hiểu. Đây là dòng cao cấp của chúng tôi và được bảo hành năm năm."
+    },
+    {
+     "s": "A",
+     "t": "The quality is great. [[The sticking point is|the sticking point is]] the price per unit, especially since we're ordering sixty.",
+     "vi": "Chất lượng thì rất tốt. Điểm vướng là giá mỗi chiếc, nhất là khi chúng tôi đặt tới sáu mươi chiếc."
+    },
+    {
+     "s": "B",
+     "t": "That's a decent volume. [[What sort of figure did you have in mind|what sort of figure did you have in mind]]?",
+     "vi": "Số lượng đó khá lớn. Chị đang nghĩ đến mức giá khoảng bao nhiêu?"
+    },
+    {
+     "s": "A",
+     "t": "If you could bring it down to two hundred and ten each, we'd be ready to sign today.",
+     "vi": "Nếu anh giảm xuống hai trăm mười đô mỗi chiếc thì hôm nay chúng tôi sẵn sàng ký."
+    },
+    {
+     "s": "B",
+     "t": "Two ten is [[a bit of a stretch|a bit of a stretch]]. Our margin on that model is already thin.",
+     "vi": "Hai trăm mười thì hơi quá sức với chúng tôi. Biên lợi nhuận của mẫu này vốn đã mỏng rồi."
+    },
+    {
+     "s": "A",
+     "t": "Then what can you do? Is two twenty-five realistic?",
+     "vi": "Vậy anh làm được mức nào? Hai trăm hai mươi lăm có khả thi không?"
+    },
+    {
+     "s": "B",
+     "t": "Two thirty is [[my limit|that's my limit]], I'm afraid. But I could include free delivery and assembly.",
+     "vi": "Hai trăm ba mươi là giới hạn của tôi rồi, tiếc là vậy. Nhưng tôi có thể miễn phí vận chuyển và lắp ráp."
+    },
+    {
+     "s": "A",
+     "t": "Free assembly would help, since we don't have the staff for it. And [[while we're on the subject|while we're on the subject]], could the warranty go up to seven years?",
+     "vi": "Miễn phí lắp ráp thì giúp ích nhiều vì chúng tôi không đủ nhân sự. Nhân tiện đang nói chuyện này, bảo hành có thể tăng lên bảy năm không?"
+    },
+    {
+     "s": "B",
+     "t": "Seven years is a big ask. I'd have to [[clear it with my manager|clear it with my manager]] first. Could I call you tomorrow morning?",
+     "vi": "Bảy năm là một yêu cầu lớn. Tôi phải xin ý kiến quản lý trước đã. Sáng mai tôi gọi lại cho chị được không?"
+    },
+    {
+     "s": "A",
+     "t": "Of course. [[Just so we're clear|just so we're clear]], two thirty with free delivery and assembly works for us. The warranty is the only open point.",
+     "vi": "Tất nhiên rồi. Để rõ ràng: hai trăm ba mươi kèm miễn phí vận chuyển và lắp ráp là chấp nhận được. Bảo hành là điểm duy nhất còn bỏ ngỏ."
+    },
+    {
+     "s": "B",
+     "t": "Understood. If my manager agrees, we have a deal.",
+     "vi": "Tôi hiểu. Nếu quản lý của tôi đồng ý thì chúng ta chốt."
+    },
+    {
+     "s": "A",
+     "t": "Great. Could you email me the revised quote once it's confirmed?",
+     "vi": "Tuyệt. Anh gửi email báo giá điều chỉnh cho tôi khi mọi thứ được xác nhận nhé?"
+    },
+    {
+     "s": "B",
+     "t": "Absolutely. I'll send it over first thing tomorrow.",
+     "vi": "Chắc chắn rồi. Sáng mai việc đầu tiên tôi làm là gửi cho chị."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "on the high side",
+     "phrase": "on the high side",
+     "vi": "hơi cao",
+     "use": "Cách nói giảm nhẹ khi chê giá/số lượng hơi cao mà không gây mất lòng. Rất hữu ích khi mặc cả.",
+     "register": "neutral",
+     "alternatives": [
+      "a little expensive",
+      "a bit pricey"
+     ]
+    },
+    {
+     "key": "the sticking point is",
+     "phrase": "The sticking point is + N",
+     "vi": "Điểm vướng mắc là…",
+     "use": "Nêu vấn đề chính đang cản trở thỏa thuận. Hay dùng trong đàm phán và họp.",
+     "register": "neutral",
+     "alternatives": [
+      "The main issue is",
+      "The problem is"
+     ]
+    },
+    {
+     "key": "what sort of figure did you have in mind",
+     "phrase": "What sort of figure did you have in mind?",
+     "vi": "Chị đang nghĩ đến con số khoảng bao nhiêu?",
+     "use": "Hỏi lịch sự để đối phương nêu mức giá/con số của họ trước. 'Figure' ở đây là số tiền.",
+     "register": "formal",
+     "alternatives": [
+      "What price range are you thinking of?",
+      "What were you hoping to pay?"
+     ]
+    },
+    {
+     "key": "a bit of a stretch",
+     "phrase": "a bit of a stretch",
+     "vi": "hơi quá sức / hơi khiên cưỡng",
+     "use": "Từ chối nhẹ nhàng một đề nghị vượt khả năng của mình mà không nói 'không' thẳng thừng.",
+     "register": "neutral",
+     "alternatives": [
+      "a bit much",
+      "a big ask"
+     ]
+    },
+    {
+     "key": "that's my limit",
+     "phrase": "That's my limit.",
+     "vi": "Đó là giới hạn của tôi.",
+     "use": "Báo rằng bạn không thể nhượng bộ thêm. Thường kèm 'I'm afraid' để lịch sự hơn.",
+     "register": "neutral",
+     "alternatives": [
+      "That's as far as I can go.",
+      "That's my final offer."
+     ]
+    },
+    {
+     "key": "while we're on the subject",
+     "phrase": "While we're on the subject, + câu",
+     "vi": "Nhân tiện đang nói về chuyện này…",
+     "use": "Dùng để chuyển sang một điểm liên quan trong cùng chủ đề mà không đột ngột.",
+     "register": "neutral",
+     "alternatives": [
+      "On that note",
+      "Speaking of which"
+     ]
+    },
+    {
+     "key": "clear it with my manager",
+     "phrase": "clear it with + sb",
+     "vi": "xin phép / xin ý kiến ai trước",
+     "use": "Nói bạn cần được người có thẩm quyền chấp thuận trước khi đồng ý. Cũng là cách câu giờ lịch sự khi đàm phán.",
+     "register": "neutral",
+     "alternatives": [
+      "check with my manager",
+      "get approval from my manager"
+     ]
+    },
+    {
+     "key": "just so we're clear",
+     "phrase": "Just so we're clear, + câu",
+     "vi": "Để cho rõ ràng nhé…",
+     "use": "Dùng khi tóm lại những gì đã thống nhất, tránh hiểu lầm về sau.",
+     "register": "neutral",
+     "alternatives": [
+      "Just to be clear",
+      "To make sure we're on the same page"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "A supplier's quote is too expensive for you, and you want to say so politely. You say:",
+     "o": [
+      "Your price is on high side of.",
+      "Your price is the stupid high.",
+      "Your price is on the high side.",
+      "Your price high is side."
+     ],
+     "a": 2,
+     "e": "'on the high side' = hơi cao, cách nói giảm nhẹ. Các câu khác sai hoặc thô."
+    },
+    {
+     "q": "You are in a negotiation and cannot agree without your boss's permission. You say:",
+     "o": [
+      "I'll clear it with my manager first.",
+      "I'll clearing it with my manager.",
+      "I'll clear for my manager it.",
+      "I clear it to my manager before."
+     ],
+     "a": 0,
+     "e": "'clear it with + sb' = xin phép/xin chấp thuận."
+    },
+    {
+     "q": "Someone asks for a discount that goes beyond what you can offer. You say it politely:",
+     "o": [
+      "That is a stretching for us.",
+      "That's bit of stretched.",
+      "That stretch bits for us.",
+      "That's a bit of a stretch for us."
+     ],
+     "a": 3,
+     "e": "'a bit of a stretch' = hơi quá sức, từ chối nhẹ nhàng."
+    }
+   ],
+   "fill": [
+    {
+     "s": "We agree on everything, but ____ is the delivery date.",
+     "phrase": "the sticking point is",
+     "a": [
+      "the sticking point"
+     ],
+     "e": "'The sticking point is…' = điểm vướng là…. Câu có sẵn 'is' nên đáp án là 'the sticking point'."
+    },
+    {
+     "s": "____ so we're clear, you'll deliver by the 15th and we'll pay on delivery.",
+     "phrase": "just so we're clear",
+     "a": [
+      "just"
+     ],
+     "e": "'Just so we're clear' dùng để xác nhận lại thỏa thuận."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-4",
+   "title": "Shopping for a New Phone",
+   "field": "Shopping",
+   "length": "medium",
+   "level": "B1",
+   "setting": "A customer visits an electronics shop to buy a phone with good battery life.",
+   "settingVi": "Một khách hàng đến cửa hàng điện tử để mua điện thoại có pin tốt.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Raj",
+     "role": "sales assistant",
+     "gender": "male"
+    },
+    {
+     "id": "B",
+     "name": "Chloe",
+     "role": "customer",
+     "gender": "female"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hi, welcome in. Are you looking for anything in particular?",
+     "vi": "Chào bạn. Bạn đang tìm món gì cụ thể không?"
+    },
+    {
+     "s": "B",
+     "t": "Yes. My phone is on its last legs, so [[I'm in the market for|i'm in the market for]] a new one.",
+     "vi": "Có. Điện thoại của mình sắp hỏng hẳn rồi nên mình đang muốn mua một chiếc mới."
+    },
+    {
+     "s": "A",
+     "t": "Okay. [[What's your price range|what's your price range]]?",
+     "vi": "Vâng. Tầm giá bạn dự định là bao nhiêu?"
+    },
+    {
+     "s": "B",
+     "t": "Around four hundred, [[give or take|give or take]]. Battery life matters most to me.",
+     "vi": "Khoảng bốn trăm đô, hơn kém chút. Thời lượng pin là điều mình quan tâm nhất."
+    },
+    {
+     "s": "A",
+     "t": "Then this one is [[right up your alley|right up your alley]]. It lasts about two days on a single charge.",
+     "vi": "Vậy thì chiếc này hợp với bạn lắm. Pin dùng được khoảng hai ngày mỗi lần sạc."
+    },
+    {
+     "s": "B",
+     "t": "Two days? [[That sounds too good to be true|that sounds too good to be true]].",
+     "vi": "Hai ngày á? Nghe khó tin quá."
+    },
+    {
+     "s": "A",
+     "t": "It's true, honestly. It has a big battery and it charges fast too.",
+     "vi": "Thật đấy. Pin của nó lớn và sạc cũng nhanh nữa."
+    },
+    {
+     "s": "B",
+     "t": "Nice. How does it compare to the one next to it?",
+     "vi": "Hay đấy. Nó so với chiếc bên cạnh thế nào?"
+    },
+    {
+     "s": "A",
+     "t": "The camera's better on that one, but it's a hundred more. And honestly, [[you get what you pay for|you get what you pay for]].",
+     "vi": "Máy ảnh chiếc kia tốt hơn nhưng đắt hơn một trăm đô. Mà nói thật, tiền nào của nấy."
+    },
+    {
+     "s": "B",
+     "t": "True, but I'd rather stay within budget. Could I hold it for a minute and [[get a feel for|get a feel for]] it?",
+     "vi": "Đúng, nhưng mình muốn giữ trong ngân sách. Mình cầm thử một lát cho quen tay được không?"
+    },
+    {
+     "s": "A",
+     "t": "Of course, go ahead.",
+     "vi": "Tất nhiên, bạn cứ thử."
+    },
+    {
+     "s": "B",
+     "t": "It's lighter than I expected. Okay, [[I'm sold|i'm sold]].",
+     "vi": "Nó nhẹ hơn mình tưởng. Được rồi, mình chốt luôn."
+    },
+    {
+     "s": "A",
+     "t": "Great choice. Would you like a case with it? We have a special offer on accessories this week.",
+     "vi": "Lựa chọn tuyệt. Bạn có muốn mua kèm ốp lưng không? Tuần này bên mình có ưu đãi phụ kiện."
+    },
+    {
+     "s": "B",
+     "t": "Why not? Just a simple clear case, please.",
+     "vi": "Sao lại không nhỉ? Cho mình một chiếc ốp trong suốt đơn giản nhé."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "i'm in the market for",
+     "phrase": "I'm in the market for + N",
+     "vi": "Tôi đang có nhu cầu mua…",
+     "use": "Nói bạn đang tìm mua một món đồ, thường là đồ có giá trị. Dùng được cả khi nói với nhân viên bán hàng lẫn bạn bè.",
+     "register": "neutral",
+     "alternatives": [
+      "I'm looking to buy",
+      "I'm thinking of getting"
+     ]
+    },
+    {
+     "key": "what's your price range",
+     "phrase": "What's your price range?",
+     "vi": "Tầm giá của bạn là bao nhiêu?",
+     "use": "Nhân viên bán hàng hỏi để biết ngân sách. Trả lời: 'Around…', 'Up to…', 'Under…'.",
+     "register": "neutral",
+     "alternatives": [
+      "What's your budget?",
+      "How much were you thinking of spending?"
+     ]
+    },
+    {
+     "key": "give or take",
+     "phrase": "số + give or take (+ số nhỏ)",
+     "vi": "khoảng, hơn kém chút",
+     "use": "Đặt sau một con số để nói đó là con số ước chừng, có thể chênh lệch một chút.",
+     "register": "informal",
+     "alternatives": [
+      "or so",
+      "roughly",
+      "around"
+     ]
+    },
+    {
+     "key": "right up your alley",
+     "phrase": "be right up your alley",
+     "vi": "rất hợp với sở thích/khả năng của bạn",
+     "use": "Thành ngữ chỉ thứ gì đó đúng sở trường hoặc đúng gu của người nghe.",
+     "register": "informal",
+     "alternatives": [
+      "just your thing",
+      "perfect for you"
+     ]
+    },
+    {
+     "key": "that sounds too good to be true",
+     "phrase": "That sounds too good to be true.",
+     "vi": "Nghe tốt đến mức khó tin.",
+     "use": "Nói khi nghi ngờ một lời hứa, giá rẻ hoặc ưu đãi quá hấp dẫn. Thường dùng với giọng nửa đùa.",
+     "register": "neutral",
+     "alternatives": [
+      "That seems too good to be true.",
+      "Really? What's the catch?"
+     ]
+    },
+    {
+     "key": "you get what you pay for",
+     "phrase": "You get what you pay for.",
+     "vi": "Tiền nào của nấy.",
+     "use": "Câu tục ngữ: đồ rẻ thường chất lượng thấp. Dùng để biện minh cho việc nên mua đồ đắt hơn.",
+     "register": "neutral",
+     "alternatives": [
+      "Quality costs money."
+     ]
+    },
+    {
+     "key": "get a feel for",
+     "phrase": "get a feel for + N",
+     "vi": "làm quen / cảm nhận thử",
+     "use": "Dùng khi muốn thử dùng một món đồ hay làm quen với một việc để biết nó thế nào.",
+     "register": "neutral",
+     "alternatives": [
+      "try it out",
+      "get used to"
+     ]
+    },
+    {
+     "key": "i'm sold",
+     "phrase": "I'm sold.",
+     "vi": "Tôi bị thuyết phục rồi, tôi lấy.",
+     "use": "Nói khi quyết định mua hoặc đồng ý sau khi nghe giới thiệu. Nghe vui vẻ, thân mật.",
+     "register": "informal",
+     "alternatives": [
+      "You've convinced me.",
+      "I'll go for it."
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "A shop assistant asks how much you want to spend. What is natural?",
+     "o": [
+      "Around three hundred, taking or give.",
+      "Three hundred give or take of.",
+      "I give or take three hundred.",
+      "Around three hundred, give or take."
+     ],
+     "a": 3,
+     "e": "'give or take' đứng sau con số = khoảng chừng."
+    },
+    {
+     "q": "A friend says a cheap watch is as good as an expensive one, but you disagree. You say:",
+     "o": [
+      "You pay what you get for.",
+      "You get what you pay for.",
+      "You get for what pay you.",
+      "You are getting paying."
+     ],
+     "a": 1,
+     "e": "'You get what you pay for' = tiền nào của nấy."
+    },
+    {
+     "q": "A salesman offers you a very cheap laptop with unbelievable features. You doubt it. You say:",
+     "o": [
+      "That sounds too good to be true.",
+      "That sounds too good for be true.",
+      "That sound too well to true.",
+      "That is sounds enough true."
+     ],
+     "a": 0,
+     "e": "'too good to be true' = tốt đến khó tin, dùng khi nghi ngờ."
+    }
+   ],
+   "fill": [
+    {
+     "s": "I'm ____ the market for a new laptop.",
+     "phrase": "i'm in the market for",
+     "a": [
+      "in"
+     ],
+     "e": "'be in the market for' = đang muốn mua."
+    },
+    {
+     "s": "After trying the sofa, I said, 'Okay, I'm ____.'",
+     "phrase": "i'm sold",
+     "a": [
+      "sold"
+     ],
+     "e": "'I'm sold' = tôi bị thuyết phục."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-5",
+   "title": "Kick-off for the Website Redesign",
+   "field": "Meetings",
+   "length": "long",
+   "level": "B2",
+   "setting": "A project manager and a designer hold the kick-off meeting for a website redesign.",
+   "settingVi": "Một quản lý dự án và một nhà thiết kế họp khởi động dự án thiết kế lại website.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Elena",
+     "role": "project manager",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Tom",
+     "role": "designer",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Morning, Tom. [[Let's get the ball rolling|let's get the ball rolling]] on the website redesign.",
+     "vi": "Chào Tom. Mình bắt đầu dự án thiết kế lại website nhé."
+    },
+    {
+     "s": "B",
+     "t": "Sounds good. I've written down a few ideas, but I'd like to hear your priorities first.",
+     "vi": "Được. Tôi đã ghi vài ý tưởng nhưng muốn nghe ưu tiên của chị trước."
+    },
+    {
+     "s": "A",
+     "t": "The main goal is to make the site faster and easier to use on mobile. Most of our visitors are on their phones now.",
+     "vi": "Mục tiêu chính là làm website nhanh hơn và dễ dùng hơn trên điện thoại. Hiện giờ hầu hết khách truy cập dùng điện thoại."
+    },
+    {
+     "s": "B",
+     "t": "That makes sense. Do we have a hard deadline?",
+     "vi": "Hợp lý. Mình có hạn chót cứng không?"
+    },
+    {
+     "s": "A",
+     "t": "Yes, the new site has to go live before the March campaign, so we're [[against the clock|against the clock]].",
+     "vi": "Có, website mới phải lên sóng trước chiến dịch tháng Ba nên chúng ta đang chạy đua với thời gian."
+    },
+    {
+     "s": "B",
+     "t": "That's about ten weeks. It's doable, [[provided that|provided that]] we agree on the scope early.",
+     "vi": "Khoảng mười tuần. Làm được, miễn là mình chốt phạm vi sớm."
+    },
+    {
+     "s": "A",
+     "t": "Agreed. Let's keep the first version simple: home page, product pages and checkout.",
+     "vi": "Đồng ý. Phiên bản đầu cứ đơn giản: trang chủ, trang sản phẩm và thanh toán."
+    },
+    {
+     "s": "B",
+     "t": "What about the blog? A few people on the team want to redo that as well.",
+     "vi": "Còn blog thì sao? Một vài người trong nhóm cũng muốn làm lại phần đó."
+    },
+    {
+     "s": "A",
+     "t": "I'd say [[let's park that for now|let's park that for now]] and revisit it after launch.",
+     "vi": "Tôi nghĩ tạm gác chuyện đó lại và xem lại sau khi ra mắt."
+    },
+    {
+     "s": "B",
+     "t": "Works for me. Then I'll start with the wireframes for the home page.",
+     "vi": "Được ạ. Vậy tôi sẽ bắt đầu với bản phác thảo cho trang chủ."
+    },
+    {
+     "s": "A",
+     "t": "Great. How long [[do you reckon|do you reckon]] you'll need?",
+     "vi": "Tốt. Anh nghĩ sẽ cần bao lâu?"
+    },
+    {
+     "s": "B",
+     "t": "Realistically, about a week. I'd like to [[run them past|run them past]] a few customers before we go further.",
+     "vi": "Thực tế thì khoảng một tuần. Tôi muốn cho vài khách hàng xem qua trước khi đi tiếp."
+    },
+    {
+     "s": "A",
+     "t": "I love that. It'll save us a lot of headaches later.",
+     "vi": "Tôi thích ý đó. Nó sẽ giúp mình đỡ rắc rối về sau."
+    },
+    {
+     "s": "B",
+     "t": "Exactly. Who will be [[signing off on|signing off on]] the designs?",
+     "vi": "Đúng vậy. Ai sẽ là người duyệt thiết kế?"
+    },
+    {
+     "s": "A",
+     "t": "Me first, then our director, Mr. Hall. He's [[a stickler for|a stickler for]] details, so be ready.",
+     "vi": "Tôi trước, rồi đến giám đốc Hall. Ông ấy rất khắt khe với chi tiết, nên anh chuẩn bị nhé."
+    },
+    {
+     "s": "B",
+     "t": "Noted. I'll make sure the spacing and fonts are consistent.",
+     "vi": "Tôi hiểu rồi. Tôi sẽ đảm bảo khoảng cách và phông chữ thống nhất."
+    },
+    {
+     "s": "A",
+     "t": "One more thing. Could you [[keep me in the loop|keep me in the loop]] if anything slips?",
+     "vi": "Còn một việc nữa. Nếu có gì chậm trễ, anh nhớ báo cho tôi biết nhé?"
+    },
+    {
+     "s": "B",
+     "t": "Of course. I'll send a short update every Friday.",
+     "vi": "Tất nhiên. Tôi sẽ gửi cập nhật ngắn vào mỗi thứ Sáu."
+    },
+    {
+     "s": "A",
+     "t": "Perfect. And if you [[hit a snag|hit a snag]], tell me straight away rather than waiting for Friday.",
+     "vi": "Tuyệt. Và nếu anh gặp trục trặc thì báo ngay, đừng chờ đến thứ Sáu."
+    },
+    {
+     "s": "B",
+     "t": "Understood. I'll message you as soon as something comes up.",
+     "vi": "Rõ ạ. Có gì phát sinh tôi sẽ nhắn chị ngay."
+    },
+    {
+     "s": "A",
+     "t": "Okay. Anything on your side before we finish?",
+     "vi": "Được rồi. Trước khi kết thúc, anh còn gì muốn hỏi không?"
+    },
+    {
+     "s": "B",
+     "t": "Not at the moment. Let's meet again on Friday to see the first drafts.",
+     "vi": "Hiện thì chưa. Mình gặp lại thứ Sáu để xem bản nháp đầu nhé."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "let's get the ball rolling",
+     "phrase": "Let's get the ball rolling.",
+     "vi": "Bắt đầu thôi.",
+     "use": "Dùng để mở đầu cuộc họp hoặc dự án, ý là khởi động công việc.",
+     "register": "neutral",
+     "alternatives": [
+      "Let's get started.",
+      "Let's kick things off."
+     ]
+    },
+    {
+     "key": "against the clock",
+     "phrase": "(be/work) against the clock",
+     "vi": "chạy đua với thời gian",
+     "use": "Nói khi thời gian rất gấp. Thường đi với 'be', 'work', 'race'.",
+     "register": "neutral",
+     "alternatives": [
+      "under time pressure",
+      "racing the clock"
+     ]
+    },
+    {
+     "key": "provided that",
+     "phrase": "provided (that) + mệnh đề",
+     "vi": "miễn là, với điều kiện là",
+     "use": "Nêu điều kiện cần để một việc khả thi. Trang trọng hơn 'as long as' một chút.",
+     "register": "formal",
+     "alternatives": [
+      "as long as",
+      "on condition that"
+     ]
+    },
+    {
+     "key": "let's park that for now",
+     "phrase": "Let's park that for now.",
+     "vi": "Tạm gác chuyện đó lại.",
+     "use": "Dùng trong họp khi muốn hoãn một chủ đề để quay lại sau, mà không bác bỏ hẳn.",
+     "register": "neutral",
+     "alternatives": [
+      "Let's leave that for later.",
+      "Let's put that on hold."
+     ]
+    },
+    {
+     "key": "do you reckon",
+     "phrase": "Do you reckon + mệnh đề?",
+     "vi": "Bạn nghĩ là… không?",
+     "use": "'Reckon' = nghĩ, đoán (tiếng Anh-Anh, Úc). Dùng trong hội thoại thân thiện, không quá trang trọng.",
+     "register": "informal",
+     "alternatives": [
+      "Do you think",
+      "Would you estimate"
+     ]
+    },
+    {
+     "key": "run them past",
+     "phrase": "run sth past + sb",
+     "vi": "đưa cho ai xem để lấy ý kiến",
+     "use": "Nhờ người khác xem qua ý tưởng hay kế hoạch trước khi quyết định.",
+     "register": "neutral",
+     "alternatives": [
+      "show to",
+      "get feedback from"
+     ]
+    },
+    {
+     "key": "signing off on",
+     "phrase": "sign off on + sth",
+     "vi": "duyệt, phê chuẩn",
+     "use": "Nói người có quyền chấp thuận cuối cùng cho một tài liệu, kế hoạch hay thiết kế.",
+     "register": "neutral",
+     "alternatives": [
+      "approve",
+      "give the green light to"
+     ]
+    },
+    {
+     "key": "a stickler for",
+     "phrase": "be a stickler for + N",
+     "vi": "người rất khắt khe về…",
+     "use": "Nói ai đó nghiêm ngặt và chú ý chi tiết, thường là quy tắc hoặc độ chính xác.",
+     "register": "neutral",
+     "alternatives": [
+      "very particular about",
+      "a perfectionist about"
+     ]
+    },
+    {
+     "key": "keep me in the loop",
+     "phrase": "keep sb in the loop",
+     "vi": "cập nhật tình hình cho tôi",
+     "use": "Nhờ ai thông báo tiến độ để mình luôn nắm thông tin.",
+     "register": "neutral",
+     "alternatives": [
+      "keep me posted",
+      "keep me updated"
+     ]
+    },
+    {
+     "key": "hit a snag",
+     "phrase": "hit a snag",
+     "vi": "gặp trục trặc",
+     "use": "Nói khi công việc gặp vướng mắc nhỏ, bất ngờ.",
+     "register": "neutral",
+     "alternatives": [
+      "run into a problem",
+      "hit a roadblock"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You want to open a meeting and begin the project. What is natural?",
+     "o": [
+      "Let's roll the ball getting.",
+      "Let's get the ball rolling.",
+      "Let's rolling the ball.",
+      "Let get ball the rolling."
+     ],
+     "a": 1,
+     "e": "'get the ball rolling' = bắt đầu."
+    },
+    {
+     "q": "Your project is delayed and your boss needs updates. You ask a colleague:",
+     "o": [
+      "Please keep me on the loop at.",
+      "Please keeping loop me.",
+      "Please keep me in the loop.",
+      "Please hold loop for me."
+     ],
+     "a": 2,
+     "e": "'keep me in the loop' = cập nhật cho tôi."
+    },
+    {
+     "q": "In a meeting, a side topic is distracting everyone, so you suggest talking about it later. You say:",
+     "o": [
+      "Let's parking that for now.",
+      "Let park that to now.",
+      "Let's park for that now it.",
+      "Let's park that for now."
+     ],
+     "a": 3,
+     "e": "'park that for now' = tạm gác lại chủ đề đó."
+    }
+   ],
+   "fill": [
+    {
+     "s": "We can finish by Friday, ____ that nobody changes the plan.",
+     "phrase": "provided that",
+     "a": [
+      "provided"
+     ],
+     "e": "'provided (that)' = với điều kiện là. Câu đã có sẵn 'that'."
+    },
+    {
+     "s": "The designs are good, but the director has to ____ off on them.",
+     "phrase": "signing off on",
+     "a": [
+      "sign"
+     ],
+     "e": "'sign off on' = duyệt, phê chuẩn."
+    }
+   ]
+  }
+ ]
+}

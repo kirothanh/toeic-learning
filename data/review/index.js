@@ -1,5 +1,32 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-25",
+  "stories": [
+   {
+    "id": "2026-12-25-1",
+    "title": "The Café Beside the New Factory",
+    "genre": "Short story",
+    "n": 14,
+    "keys": [
+     "pr:recruitment",
+     "pr:workforce",
+     "sp:what can i get for you",
+     "2:17",
+     "sp:keep the change",
+     "pr:shuttle",
+     "1:9",
+     "1:8",
+     "1:12",
+     "pr:direct deposit",
+     "2:10",
+     "sp:how about",
+     "sp:go on then",
+     "pr:reimbursement"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "stories": [
    {

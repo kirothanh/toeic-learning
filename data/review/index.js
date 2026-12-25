@@ -1,5 +1,32 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-26",
+  "stories": [
+   {
+    "id": "2026-12-26-1",
+    "title": "Saturday Notes from the Night Shift",
+    "genre": "Diary",
+    "n": 14,
+    "keys": [
+     "pr:shuttle",
+     "2:17",
+     "1:9",
+     "1:12",
+     "1:8",
+     "pr:reimbursement",
+     "pr:direct deposit",
+     "pr:workforce",
+     "pr:recruitment",
+     "2:10",
+     "sp:what can i get for you",
+     "sp:how about",
+     "sp:go on then",
+     "sp:keep the change"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "stories": [
    {

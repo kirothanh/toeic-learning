@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-26",
+  "sections": [
+   {
+    "id": "2026-12-26-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-26-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Memo: Chương trình thử thách đạp xe đi làm",
+     "Advertisement: Lớp ngoại ngữ buổi tối của Linguaway"
+    ]
+   },
+   {
+    "id": "2026-12-26-3",
+    "part": 7,
+    "n": 11,
+    "titles": [
+     "Thư: Phản hồi khiếu nại về tiếng ồn tại khách sạn",
+     "Bài báo: Orion Logistics mở kho lạnh gần sân bay Denver",
+     "Press release + e-mail: Hội sách Harlan chuyển địa điểm"
+    ]
+   },
+   {
+    "id": "2026-12-26-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "sections": [
    {

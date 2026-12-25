@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-26",
+  "dialogues": [
+   {
+    "id": "2026-12-26-1",
+    "title": "Borrowing Notes After Missing Class",
+    "field": "Education",
+    "fieldVi": "Học tập",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Daniel nghỉ một buổi giảng nên nhờ bạn cùng lớp là Mai cho mượn ghi chép.",
+    "lines": 7,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-26-2",
+    "title": "The Heater Is Broken",
+    "field": "Housing",
+    "fieldVi": "Nhà ở",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hannah báo với chủ nhà, ông Patel, rằng máy sưởi trong phòng ngủ của cô đang bị trục trặc.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-26-3",
+    "title": "Cancelling a Gym Membership",
+    "field": "Customer service",
+    "fieldVi": "Chăm sóc khách hàng",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Marco gọi cho phòng tập vì sắp chuyển ra nước ngoài và muốn kết thúc thẻ thành viên.",
+    "lines": 13,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-26-4",
+    "title": "A Cough That Won't Go Away",
+    "field": "Health",
+    "fieldVi": "Sức khỏe",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Ben hỏi dược sĩ thuốc trị cơn ho đã kéo dài một tuần.",
+    "lines": 14,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-26-5",
+    "title": "Planning a Weekend Hike",
+    "field": "Socialising",
+    "fieldVi": "Giao tiếp xã giao",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Jake rủ bạn là Lucia đi leo núi vào thứ Bảy cùng vài người bạn và hai người cùng bàn kế hoạch.",
+    "lines": 22,
+    "phrases": 9
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "dialogues": [
    {

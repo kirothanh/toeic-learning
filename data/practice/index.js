@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-27",
+  "sections": [
+   {
+    "id": "2026-12-27-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-27-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Letter: Thư xin lỗi khách hàng về đơn hàng giao trễ",
+     "Notice: Thông báo trạm thu gom pin và thiết bị điện tử cũ"
+    ]
+   },
+   {
+    "id": "2026-12-27-3",
+    "part": 7,
+    "n": 12,
+    "titles": [
+     "Thông báo: Thư viện Brookfield lắp máy mượn sách tự phục vụ",
+     "Chat nhóm: Chuẩn bị gian hàng tại triển lãm thương mại",
+     "E-mail + lịch trình: Hội thảo kỹ năng lãnh đạo cho giám sát viên mới"
+    ]
+   },
+   {
+    "id": "2026-12-27-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "sections": [
    {

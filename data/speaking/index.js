@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-27",
+  "dialogues": [
+   {
+    "id": "2026-12-27-1",
+    "title": "Setting Up a Monthly Transfer",
+    "field": "Banking & Money",
+    "fieldVi": "Ngân hàng – Tiền bạc",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hana nhờ nhân viên ngân hàng cài đặt khoản chuyển tiền tự động hằng tháng để trả tiền thuê nhà.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-27-2",
+    "title": "Locked Out",
+    "field": "Daily life",
+    "fieldVi": "Đời sống hằng ngày",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Tuấn bị khóa ngoài nhà và gọi cho bạn Emma, người đang giữ chìa khóa dự phòng của anh.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-27-3",
+    "title": "Choosing Where to Have Dinner",
+    "field": "Restaurant & Food",
+    "fieldVi": "Nhà hàng – Ẩm thực",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Hai người bạn quyết định ăn tối ở đâu sau giờ làm.",
+    "lines": 14,
+    "phrases": 8
+   },
+   {
+    "id": "2026-12-27-4",
+    "title": "Trouble Sharing a Screen",
+    "field": "Technology",
+    "fieldVi": "Công nghệ",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Sam chủ trì một cuộc họp trực tuyến và gặp trục trặc khi chia sẻ slide với đồng nghiệp Priya.",
+    "lines": 14,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-27-5",
+    "title": "Interview for a Marketing Assistant",
+    "field": "Job interview",
+    "fieldVi": "Phỏng vấn xin việc",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Đức được bà Carter, trưởng phòng marketing, phỏng vấn cho vị trí trợ lý marketing.",
+    "lines": 22,
+    "phrases": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "dialogues": [
    {

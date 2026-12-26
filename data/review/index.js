@@ -1,5 +1,32 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-27",
+  "stories": [
+   {
+    "id": "2026-12-27-1",
+    "title": "Brightwater Hires Big, and the Café Next Door Feels It",
+    "genre": "News article",
+    "n": 14,
+    "keys": [
+     "pr:recruitment",
+     "pr:workforce",
+     "2:17",
+     "2:10",
+     "pr:direct deposit",
+     "pr:shuttle",
+     "pr:reimbursement",
+     "1:12",
+     "1:9",
+     "1:8",
+     "sp:what can i get for you",
+     "sp:keep the change",
+     "sp:how about",
+     "sp:go on then"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "stories": [
    {

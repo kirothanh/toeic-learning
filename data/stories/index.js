@@ -1,5 +1,21 @@
 window.STORY_INDEX=[
  {
+  "date": "2026-12-28",
+  "stories": [
+   {
+    "id": "2026-12-28-1",
+    "title": "The Woman Who Drew the Ocean Floor",
+    "field": "Biography",
+    "fieldVi": "Tiểu sử",
+    "genre": "Biography",
+    "level": "B2",
+    "summaryVi": "Marie Tharp, nhà vẽ bản đồ người Mỹ, đã vẽ lại đáy đại dương và phát hiện ra thung lũng nứt khổng lồ giữa Đại Tây Dương, góp phần thay đổi khoa học về Trái Đất.",
+    "words": 440,
+    "vocab": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "stories": [
    {

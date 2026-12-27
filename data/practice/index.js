@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-28",
+  "sections": [
+   {
+    "id": "2026-12-28-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-28-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Article: Kellan Tools được vinh danh là nhà tuyển dụng của năm",
+     "Instructions: Hướng dẫn trả hàng của cửa hàng nội thất Oakridge"
+    ]
+   },
+   {
+    "id": "2026-12-28-3",
+    "part": 7,
+    "n": 12,
+    "titles": [
+     "Quảng cáo: Tuyển nhân viên bán hàng thời vụ tại trung tâm cây cảnh Fairmont",
+     "Chat nhóm: Dời lịch phỏng vấn ứng viên kế toán",
+     "Thư + lịch ăn uống: Khóa đào tạo tại Lakewood Inn"
+    ]
+   },
+   {
+    "id": "2026-12-28-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-27",
   "sections": [
    {

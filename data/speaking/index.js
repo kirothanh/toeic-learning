@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-28",
+  "dialogues": [
+   {
+    "id": "2026-12-28-1",
+    "title": "Checking on My Car",
+    "field": "Phone calls",
+    "fieldVi": "Gọi điện thoại",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Sara gọi cho gara để hỏi xem xe của cô đã sửa xong để đến lấy chưa.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-28-2",
+    "title": "Help with a Group Presentation",
+    "field": "Education",
+    "fieldVi": "Học tập",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hai bạn cùng lớp nói về bài thuyết trình nhóm, và một bạn nhờ giúp giải thích một biểu đồ.",
+    "lines": 7,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-28-3",
+    "title": "Looking for a Birthday Present",
+    "field": "Shopping",
+    "fieldVi": "Mua sắm",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Daniel đang mua quà sinh nhật cho mẹ ở một cửa hàng bách hóa.",
+    "lines": 14,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-28-4",
+    "title": "My Suitcase Didn't Arrive",
+    "field": "Travel",
+    "fieldVi": "Du lịch",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Carlos báo mất hành lý ký gửi tại quầy dịch vụ hành lý ở sân bay.",
+    "lines": 14,
+    "phrases": 9
+   },
+   {
+    "id": "2026-12-28-5",
+    "title": "Handing Over Before My Leave",
+    "field": "Workplace",
+    "fieldVi": "Công sở",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Nam bàn giao cho đồng nghiệp Emma về một khách hàng quan trọng trước khi anh nghỉ phép ba tuần.",
+    "lines": 22,
+    "phrases": 9
+   }
+  ]
+ },
+ {
   "date": "2026-12-27",
   "dialogues": [
    {

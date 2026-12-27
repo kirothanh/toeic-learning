@@ -1,5 +1,21 @@
 window.DWRITING_INDEX=[
  {
+  "date": "2026-12-28",
+  "pieces": [
+   {
+    "id": "2026-12-28-1",
+    "title": "Reducing Plastic Waste in Our Office",
+    "type": "Report",
+    "typeVi": "Báo cáo ngắn",
+    "topic": "Environment: plastic waste at work",
+    "level": "B2",
+    "summaryVi": "Báo cáo ngắn về lượng rác nhựa trong văn phòng: nêu phạm vi, trình bày số liệu, phân tích nguyên nhân – kết quả, đưa ra giải pháp và kiến nghị.",
+    "words": 229,
+    "linkers": 9
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "pieces": [
    {

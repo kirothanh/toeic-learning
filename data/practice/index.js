@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-29",
+  "sections": [
+   {
+    "id": "2026-12-29-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-29-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Memo: Quy trình xin nghỉ phép trực tuyến mới",
+     "E-mail: Báo giá ghế và bàn cho văn phòng chi nhánh mới"
+    ]
+   },
+   {
+    "id": "2026-12-29-3",
+    "part": 7,
+    "n": 12,
+    "titles": [
+     "Trang web: Dịch vụ lưu trữ hồ sơ Securefile",
+     "Tin nhắn: Phòng họp bị đặt trùng trước buổi giới thiệu cho khách",
+     "Biểu mẫu + e-mail: Đăng ký gian hàng tại hội chợ nhà và vườn"
+    ]
+   },
+   {
+    "id": "2026-12-29-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "sections": [
    {

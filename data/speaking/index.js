@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-29",
+  "dialogues": [
+   {
+    "id": "2026-12-29-1",
+    "title": "Pulled a Muscle",
+    "field": "Health",
+    "fieldVi": "Sức khỏe",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Mai đi khập khiễng ở văn phòng và bạn cô là Ken hỏi chuyện gì xảy ra.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-29-2",
+    "title": "Fancy Meeting You Here",
+    "field": "Socialising",
+    "fieldVi": "Giao tiếp xã giao",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hai người bạn cũ tình cờ gặp nhau ở một hiệu sách.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-29-3",
+    "title": "Negotiating a Freelance Rate",
+    "field": "Negotiation",
+    "fieldVi": "Thương lượng",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Một khách hàng và một nhà thiết kế tự do bàn về giá của dự án website.",
+    "lines": 14,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-29-4",
+    "title": "Viewing a Shared Flat",
+    "field": "Housing",
+    "fieldVi": "Nhà ở",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Thu đến xem một căn hộ ở ghép và hỏi người đang thuê về cuộc sống ở đó.",
+    "lines": 14,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-29-5",
+    "title": "Weekly Check-in on the Loyalty App",
+    "field": "Meetings",
+    "fieldVi": "Họp hành",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Một quản lý sản phẩm và một lập trình viên họp kiểm tra tiến độ hằng tuần về ứng dụng tích điểm mới.",
+    "lines": 22,
+    "phrases": 8
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "dialogues": [
    {

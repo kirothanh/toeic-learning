@@ -1,5 +1,32 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2026-12-30",
+  "stories": [
+   {
+    "id": "2026-12-30-1",
+    "title": "Why Good Hiring Starts Before the Interview",
+    "genre": "Opinion",
+    "n": 14,
+    "keys": [
+     "pr:reimbursement",
+     "2:17",
+     "pr:shuttle",
+     "pr:workforce",
+     "1:12",
+     "1:9",
+     "sp:go on then",
+     "sp:keep the change",
+     "sp:what can i get for you",
+     "2:10",
+     "1:8",
+     "sp:how about",
+     "pr:direct deposit",
+     "pr:recruitment"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "stories": [
    {

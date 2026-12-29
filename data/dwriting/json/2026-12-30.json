@@ -1,0 +1,216 @@
+{
+ "date": "2026-12-30",
+ "pieces": [
+  {
+   "id": "2026-12-30-1",
+   "title": "A Complaint About a Closed Swimming Pool",
+   "type": "Complaint letter",
+   "topic": "Health: gym membership problems",
+   "level": "B2",
+   "summaryVi": "Thư khiếu nại phòng gym: nêu mục đích, mô tả vấn đề cụ thể, thêm các vấn đề khác, rồi đề nghị giải pháp và kết thư lịch sự.",
+   "context": "You joined a gym mainly because of its swimming pool, but the pool has been closed for weeks. Write a letter of complaint to the manager and ask for a solution.",
+   "paragraphs": [
+    "Dear Sir or Madam,",
+    "[[I am writing to complain about|i am writing to complain about]] the service I have received at your Hillside gym since I joined in September. [[To be specific,|to be specific]] the swimming pool, which was the main reason I chose your club, has been closed for six weeks, and nobody told me about it before I paid my annual fee.",
+    "[[Regardless of|regardless of]] how many times I have asked at reception, no one has been able to tell me when the pool will reopen. The staff are polite, but they seem to know nothing. [[Besides,|besides]] the changing rooms are often dirty, and several showers have not worked since October. [[This lack of maintenance|this + noun]] has affected my training badly, [[so much so that|so much so that]] I have started paying for entry to a public pool as well.",
+    "[[Meanwhile,|meanwhile]] I continue to pay the full monthly fee for facilities that I cannot use. [[I would therefore like to request|i would therefore like to request]] a refund for the weeks the pool has been closed, together with a written date for its reopening.",
+    "[[I look forward to|i look forward to]] receiving your reply within seven days. If I do not hear from you, I will contact the consumer protection office.",
+    "Yours faithfully, Daniel Pham"
+   ],
+   "structure": [
+    "Lời chào mở thư: dùng 'Dear Sir or Madam,' khi không biết tên người nhận.",
+    "Đoạn 1 (mục đích + vấn đề chính): 'I am writing to complain about' nêu thẳng lý do viết thư → 'To be specific,' đi vào chi tiết cụ thể của vấn đề.",
+    "Đoạn 2 (thêm vấn đề và hậu quả): 'Regardless of' cho thấy bạn đã hỏi nhiều lần mà vẫn không có kết quả → 'Besides,' thêm vấn đề thứ hai → 'This + danh từ' gom các vấn đề lại → 'so much so that' nêu mức độ ảnh hưởng.",
+    "Đoạn 3 (yêu cầu): 'Meanwhile,' nói về tình trạng đang diễn ra trong lúc chờ → 'I would therefore like to request' đưa ra yêu cầu lịch sự nhưng rõ ràng, 'therefore' nối yêu cầu với lý do vừa nêu.",
+    "Đoạn 4 (kết thư): 'I look forward to' + V-ing kết thư lịch sự, kèm thời hạn và hệ quả nếu không được trả lời.",
+    "Lời chào cuối thư: 'Yours faithfully,' đi với 'Dear Sir or Madam,', rồi đến tên người viết."
+   ],
+   "linkers": [
+    {
+     "key": "i am writing to complain about",
+     "phrase": "I am writing to complain about…",
+     "func": "emphasis",
+     "vi": "tôi viết thư này để phàn nàn về…",
+     "usage": "Câu mở đầu chuẩn của thư khiếu nại; theo sau là danh từ hoặc cụm danh từ (the service, the delay). Không nói 'complain about to'.",
+     "alternatives": [
+      "I am writing to express my dissatisfaction with…",
+      "I wish to complain about…"
+     ]
+    },
+    {
+     "key": "to be specific",
+     "phrase": "To be specific,",
+     "func": "example",
+     "vi": "cụ thể là",
+     "usage": "Đứng đầu câu + dấu phẩy, dùng để làm rõ câu trước bằng chi tiết chính xác hơn. Không thêm 'for example' trong cùng câu.",
+     "alternatives": [
+      "More precisely,",
+      "In particular,"
+     ]
+    },
+    {
+     "key": "regardless of",
+     "phrase": "Regardless of",
+     "func": "contrast",
+     "vi": "bất kể, dù cho",
+     "usage": "Theo sau là danh từ hoặc mệnh đề bắt đầu bằng 'how/what/whether'. Không dùng 'regardless of' trước một mệnh đề đầy đủ không có từ nghi vấn.",
+     "alternatives": [
+      "No matter how…",
+      "Irrespective of"
+     ]
+    },
+    {
+     "key": "besides",
+     "phrase": "Besides,",
+     "func": "addition",
+     "vi": "hơn nữa, ngoài ra",
+     "usage": "Đứng đầu câu + dấu phẩy để thêm một lý do hoặc vấn đề nữa. Đừng nhầm với 'beside' (bên cạnh).",
+     "alternatives": [
+      "Moreover,",
+      "In addition,",
+      "What is more,"
+     ]
+    },
+    {
+     "key": "this + noun",
+     "phrase": "This + noun",
+     "func": "reference",
+     "vi": "(danh từ) này",
+     "usage": "'This' + danh từ tóm tắt (lack of maintenance, situation, problem) gom ý của các câu trước, giúp tránh lặp lại.",
+     "alternatives": [
+      "Such + noun",
+      "This kind of"
+     ]
+    },
+    {
+     "key": "so much so that",
+     "phrase": "so much so that",
+     "func": "cause",
+     "vi": "đến mức mà",
+     "usage": "Đứng sau một mệnh đề và dấu phẩy, theo sau là một mệnh đề đầy đủ nói về kết quả hoặc mức độ. Hợp với văn viết trang trọng.",
+     "alternatives": [
+      "to such an extent that",
+      "so … that"
+     ]
+    },
+    {
+     "key": "meanwhile",
+     "phrase": "Meanwhile,",
+     "func": "sequence",
+     "vi": "trong lúc đó",
+     "usage": "Đứng đầu câu + dấu phẩy, nói về việc đang diễn ra cùng lúc với tình huống vừa nêu.",
+     "alternatives": [
+      "In the meantime,",
+      "At the same time,"
+     ]
+    },
+    {
+     "key": "i would therefore like to request",
+     "phrase": "I would therefore like to request…",
+     "func": "conclusion",
+     "vi": "vì vậy tôi muốn đề nghị…",
+     "usage": "Dùng để chuyển từ lý do sang yêu cầu; theo sau là danh từ (a refund) hoặc 'that + mệnh đề'. 'Therefore' nằm giữa 'would' và 'like'.",
+     "alternatives": [
+      "I would therefore ask you to…",
+      "I must therefore request…"
+     ]
+    },
+    {
+     "key": "i look forward to",
+     "phrase": "I look forward to…",
+     "func": "conclusion",
+     "vi": "tôi mong đợi…",
+     "usage": "Sau 'to' là V-ing hoặc danh từ, không phải động từ nguyên mẫu: 'I look forward to hearing from you'.",
+     "alternatives": [
+      "I await your reply.",
+      "I hope to hear from you soon."
+     ]
+    }
+   ],
+   "choose": [
+    {
+     "q": "____ the heavy rain, the outdoor concert went ahead as planned.",
+     "o": [
+      "Meanwhile",
+      "Besides,",
+      "Regardless of",
+      "To be specific,"
+     ],
+     "a": 2,
+     "e": "'Regardless of' + cụm danh từ (the heavy rain) = bất kể. Các lựa chọn khác không thể đứng trước một cụm danh từ như vậy."
+    },
+    {
+     "q": "The hotel room was small and noisy. ____, the breakfast was cold.",
+     "o": [
+      "Regardless of",
+      "Besides",
+      "So much so that",
+      "I look forward to"
+     ],
+     "a": 1,
+     "e": "Cần thêm một vấn đề nữa cùng hướng → Besides,"
+    },
+    {
+     "q": "My order is a month late. ____ a full refund.",
+     "o": [
+      "Meanwhile,",
+      "So much so that",
+      "Regardless of",
+      "I would therefore like to request"
+     ],
+     "a": 3,
+     "e": "Câu sau đưa ra yêu cầu dựa trên lý do ở câu trước → I would therefore like to request + danh từ."
+    },
+    {
+     "q": "Prices rose sharply last year, ____ many families had to cut their spending.",
+     "o": [
+      "besides",
+      "regardless of",
+      "so much so that",
+      "meanwhile"
+     ],
+     "a": 2,
+     "e": "Mệnh đề sau là mức độ/kết quả của mệnh đề trước → so much so that + mệnh đề."
+    }
+   ],
+   "combine": [
+    {
+     "a": "The room was too small.",
+     "b": "It had no window.",
+     "use": "Besides",
+     "answers": [
+      "The room was too small. Besides, it had no window.",
+      "The room was too small; besides, it had no window."
+     ],
+     "e": "'Besides,' đứng đầu câu thứ hai (sau dấu chấm hoặc dấu chấm phẩy) và có dấu phẩy theo sau."
+    },
+    {
+     "a": "The traffic was terrible this morning.",
+     "b": "Many people arrived an hour late.",
+     "use": "so much so that",
+     "answers": [
+      "The traffic was terrible this morning, so much so that many people arrived an hour late."
+     ],
+     "e": "Nối hai mệnh đề bằng dấu phẩy + 'so much so that'; mệnh đề sau nêu kết quả."
+    }
+   ],
+   "task": {
+    "prompt": "Write a letter of complaint to a hotel manager. You booked a room with a sea view, but you were given a room facing a car park, and the air conditioning did not work. Explain the problems and ask for a solution.",
+    "promptVi": "Viết thư khiếu nại gửi quản lý khách sạn: bạn đặt phòng nhìn ra biển nhưng được xếp phòng nhìn ra bãi đỗ xe và máy lạnh hỏng. Nêu các vấn đề và đề nghị cách giải quyết.",
+    "words": [
+     150,
+     220
+    ],
+    "targets": [
+     "I am writing to complain about",
+     "To be specific,",
+     "Regardless of",
+     "Besides,",
+     "so much so that",
+     "I would therefore like to request",
+     "I look forward to"
+    ]
+   }
+  }
+ ]
+}

@@ -1,5 +1,21 @@
 window.DWRITING_INDEX=[
  {
+  "date": "2026-12-30",
+  "pieces": [
+   {
+    "id": "2026-12-30-1",
+    "title": "A Complaint About a Closed Swimming Pool",
+    "type": "Complaint letter",
+    "typeVi": "Thư phàn nàn",
+    "topic": "Health: gym membership problems",
+    "level": "B2",
+    "summaryVi": "Thư khiếu nại phòng gym: nêu mục đích, mô tả vấn đề cụ thể, thêm các vấn đề khác, rồi đề nghị giải pháp và kết thư lịch sự.",
+    "words": 197,
+    "linkers": 9
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "pieces": [
    {

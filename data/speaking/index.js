@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-30",
+  "dialogues": [
+   {
+    "id": "2026-12-30-1",
+    "title": "Running Late for Coffee",
+    "field": "Daily life",
+    "fieldVi": "Đời sống hằng ngày",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Mai đang đứng đợi bạn là Ben ngoài quán cà phê nhưng anh ấy đến trễ.",
+    "lines": 7,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-30-2",
+    "title": "My Card Was Declined",
+    "field": "Banking & Money",
+    "fieldVi": "Ngân hàng – Tiền bạc",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Paul hỏi nhân viên ngân hàng vì sao thẻ của anh liên tục bị từ chối.",
+    "lines": 8,
+    "phrases": 5
+   },
+   {
+    "id": "2026-12-30-3",
+    "title": "Setting Up Two-Step Login",
+    "field": "Technology",
+    "fieldVi": "Công nghệ",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Rina không đăng nhập được email công việc nên Sam bên IT giúp cô ấy.",
+    "lines": 14,
+    "phrases": 9
+   },
+   {
+    "id": "2026-12-30-4",
+    "title": "Checking In Early at a Hotel",
+    "field": "Travel",
+    "fieldVi": "Du lịch",
+    "length": "medium",
+    "level": "B1",
+    "settingVi": "Chuyến bay của Grace đến sớm nên cô hỏi lễ tân xem có nhận phòng sớm được không.",
+    "lines": 14,
+    "phrases": 7
+   },
+   {
+    "id": "2026-12-30-5",
+    "title": "A Wrong Item Arrived",
+    "field": "Customer service",
+    "fieldVi": "Chăm sóc khách hàng",
+    "length": "long",
+    "level": "B2",
+    "settingVi": "Mark gọi chăm sóc khách hàng vì nhận được đèn cây thay vì đèn bàn đã đặt.",
+    "lines": 23,
+    "phrases": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "dialogues": [
    {

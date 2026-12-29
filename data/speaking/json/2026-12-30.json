@@ -1,0 +1,1131 @@
+{
+ "date": "2026-12-30",
+ "dialogues": [
+  {
+   "id": "2026-12-30-1",
+   "title": "Running Late for Coffee",
+   "field": "Daily life",
+   "length": "short",
+   "level": "B1",
+   "setting": "Mai is waiting outside a café for her friend Ben, who is late.",
+   "settingVi": "Mai đang đứng đợi bạn là Ben ngoài quán cà phê nhưng anh ấy đến trễ.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Mai",
+     "role": "friend",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Ben",
+     "role": "friend",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hey, where are you? I've been standing outside the café for ten minutes.",
+     "vi": "Này, cậu đang ở đâu vậy? Tớ đứng ngoài quán cả mười phút rồi."
+    },
+    {
+     "s": "B",
+     "t": "I'm so sorry! I [[got held up|got held up]] at work. I'm on my way now.",
+     "vi": "Xin lỗi cậu nhé! Tớ bị vướng việc ở chỗ làm. Giờ tớ đang trên đường đến đây."
+    },
+    {
+     "s": "A",
+     "t": "How long will you be?",
+     "vi": "Chừng bao lâu nữa cậu tới?"
+    },
+    {
+     "s": "B",
+     "t": "Fifteen minutes, [[tops|tops]]. The traffic's a nightmare.",
+     "vi": "Tối đa mười lăm phút thôi. Kẹt xe kinh khủng luôn."
+    },
+    {
+     "s": "A",
+     "t": "Okay, I'll [[grab a table|grab a table]] and order for us.",
+     "vi": "Được rồi, tớ sẽ giành một bàn và gọi đồ cho hai đứa."
+    },
+    {
+     "s": "B",
+     "t": "You're a star. Get me a flat white, [[would you|would you]]?",
+     "vi": "Cậu tốt quá. Gọi giúp tớ một ly flat white nhé?"
+    },
+    {
+     "s": "A",
+     "t": "Will do. [[See you in a bit|see you in a bit]]!",
+     "vi": "Được thôi. Lát nữa gặp nhé!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "got held up",
+     "phrase": "I got held up (at work / in traffic)",
+     "vi": "Tôi bị vướng/bị giữ lại",
+     "use": "Dùng khi giải thích vì sao đến trễ: có việc đột xuất hoặc kẹt xe. Hay đi với 'at work', 'in traffic'.",
+     "register": "neutral",
+     "alternatives": [
+      "I got stuck at work",
+      "Something came up"
+     ]
+    },
+    {
+     "key": "tops",
+     "phrase": "+ thời gian/số lượng, tops",
+     "vi": "tối đa, nhiều nhất là",
+     "use": "Đặt cuối câu để nói con số tối đa, rất thân mật. Ví dụ: 'Ten minutes, tops.'",
+     "register": "informal",
+     "alternatives": [
+      "at the most",
+      "at most"
+     ]
+    },
+    {
+     "key": "grab a table",
+     "phrase": "grab a table",
+     "vi": "giành/lấy một bàn",
+     "use": "'Grab' là cách nói thân mật của 'get/take'. Dùng ở quán ăn, quán cà phê đông khách.",
+     "register": "informal",
+     "alternatives": [
+      "find us a table",
+      "get us a table"
+     ]
+    },
+    {
+     "key": "would you",
+     "phrase": "Câu mệnh lệnh, would you?",
+     "vi": "…nhé?, được không?",
+     "use": "Thêm vào cuối lời nhờ vả để làm mềm giọng, dùng với bạn bè hoặc người quen.",
+     "register": "informal",
+     "alternatives": [
+      "will you?",
+      "could you?"
+     ]
+    },
+    {
+     "key": "see you in a bit",
+     "phrase": "See you in a bit!",
+     "vi": "Lát nữa gặp nhé!",
+     "use": "Chào tạm biệt khi sắp gặp lại trong thời gian ngắn.",
+     "register": "informal",
+     "alternatives": [
+      "See you soon",
+      "See you in a while"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "Your friend asks why you are late. What is the most natural thing to say?",
+     "o": [
+      "I was held me up at work.",
+      "I hold up at work.",
+      "I got held up at work.",
+      "I am holding by work."
+     ],
+     "a": 2,
+     "e": "'I got held up' = bị vướng/bị giữ lại. Các lựa chọn khác sai ngữ pháp."
+    },
+    {
+     "q": "You will arrive in ten minutes at the most. You say:",
+     "o": [
+      "Ten minutes, tops.",
+      "Tops, ten minutes is.",
+      "Ten minutes top of.",
+      "Top ten minutes."
+     ],
+     "a": 0,
+     "e": "'…, tops' đặt cuối câu để chỉ mức tối đa."
+    },
+    {
+     "q": "You are leaving a friend and will meet again in a few minutes. You say:",
+     "o": [
+      "Goodbye forever.",
+      "See you in a bit!",
+      "I see you in a bit ago.",
+      "Seeing you bit."
+     ],
+     "a": 1,
+     "e": "'See you in a bit!' = lát nữa gặp."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Ben: I'm stuck in traffic. – Mai: No problem. I'll ____ a table for us.",
+     "phrase": "grab a table",
+     "a": [
+      "grab"
+     ],
+     "e": "'grab a table' = giành/lấy một bàn."
+    },
+    {
+     "s": "Could you pick up some milk on the way home, ____ you?",
+     "phrase": "would you",
+     "a": [
+      "would"
+     ],
+     "e": "Thêm 'would you' cuối lời nhờ để nhẹ nhàng hơn."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-2",
+   "title": "My Card Was Declined",
+   "field": "Banking & Money",
+   "length": "short",
+   "level": "B1",
+   "setting": "Paul asks a bank teller why his card keeps being declined.",
+   "settingVi": "Paul hỏi nhân viên ngân hàng vì sao thẻ của anh liên tục bị từ chối.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Hana",
+     "role": "bank teller",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Paul",
+     "role": "customer",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Good morning. How can I help you today?",
+     "vi": "Chào buổi sáng. Tôi có thể giúp gì cho anh ạ?"
+    },
+    {
+     "s": "B",
+     "t": "Hi. My card [[was declined|was declined]] twice yesterday, and I know there's enough money in my account.",
+     "vi": "Chào chị. Hôm qua thẻ của tôi bị từ chối hai lần, mà tôi biết trong tài khoản vẫn còn đủ tiền."
+    },
+    {
+     "s": "A",
+     "t": "Let me [[take a look|take a look]]. Hmm, there's a hold on it as a security precaution.",
+     "vi": "Để tôi xem thử. Ừm, thẻ đang bị tạm khóa như một biện pháp bảo mật."
+    },
+    {
+     "s": "B",
+     "t": "Really? I haven't bought anything unusual.",
+     "vi": "Vậy sao? Tôi đâu có mua gì bất thường."
+    },
+    {
+     "s": "A",
+     "t": "Did you make a payment abroad yesterday?",
+     "vi": "Hôm qua anh có thanh toán ở nước ngoài không ạ?"
+    },
+    {
+     "s": "B",
+     "t": "Oh, yes, I booked a hotel online. [[That must be it|that must be it]].",
+     "vi": "À có, tôi đặt khách sạn trên mạng. Chắc là do vậy rồi."
+    },
+    {
+     "s": "A",
+     "t": "[[That explains it|that explains it]]. I'll lift the hold now, and you'll be [[good to go|good to go]] in a few minutes.",
+     "vi": "Thế thì rõ rồi. Tôi sẽ gỡ khóa ngay, và vài phút nữa anh dùng thẻ bình thường được."
+    },
+    {
+     "s": "B",
+     "t": "Great, thanks for sorting that out.",
+     "vi": "Tuyệt quá, cảm ơn chị đã giải quyết giúp."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "was declined",
+     "phrase": "My card was declined.",
+     "vi": "Thẻ của tôi bị từ chối",
+     "use": "Nói khi thẻ không thanh toán được ở cửa hàng hay máy ATM. Dạng bị động: 'be declined'.",
+     "register": "neutral",
+     "alternatives": [
+      "got rejected",
+      "didn't go through"
+     ]
+    },
+    {
+     "key": "take a look",
+     "phrase": "Let me take a look.",
+     "vi": "Để tôi xem thử",
+     "use": "Nhân viên nói khi bắt đầu kiểm tra một vấn đề cho khách. Cũng dùng với bạn bè.",
+     "register": "neutral",
+     "alternatives": [
+      "Let me have a look",
+      "Let me check"
+     ]
+    },
+    {
+     "key": "that must be it",
+     "phrase": "That must be it.",
+     "vi": "Chắc là vậy rồi",
+     "use": "Dùng khi vừa nhớ ra hoặc tìm ra nguyên nhân có vẻ đúng. 'Must' = suy đoán chắc chắn.",
+     "register": "neutral",
+     "alternatives": [
+      "That's probably it",
+      "That has to be it"
+     ]
+    },
+    {
+     "key": "that explains it",
+     "phrase": "That explains it.",
+     "vi": "Hèn gì, thế thì rõ rồi",
+     "use": "Nói khi vừa hiểu ra lý do của điều lạ trước đó.",
+     "register": "neutral",
+     "alternatives": [
+      "That explains a lot",
+      "Now it makes sense"
+     ]
+    },
+    {
+     "key": "good to go",
+     "phrase": "You're good to go.",
+     "vi": "Xong rồi, dùng được rồi",
+     "use": "Báo rằng mọi thứ đã sẵn sàng, không còn trở ngại gì.",
+     "register": "informal",
+     "alternatives": [
+      "all set",
+      "ready to go"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "A shop's card machine says your payment did not work. You tell the cashier:",
+     "o": [
+      "My card was declined, can you try again?",
+      "My card declined me, can you try?",
+      "My card has declining.",
+      "My card is declining by machine."
+     ],
+     "a": 0,
+     "e": "'My card was declined' là câu bị động đúng và tự nhiên."
+    },
+    {
+     "q": "A colleague says the printer broke on Monday, and now you realise why your file is missing. You say:",
+     "o": [
+      "That explain it me.",
+      "That explains it.",
+      "It explains to that.",
+      "That is explained of it."
+     ],
+     "a": 1,
+     "e": "'That explains it.' = Hèn gì."
+    },
+    {
+     "q": "An IT worker finished fixing your laptop. What might they say?",
+     "o": [
+      "You're going to good.",
+      "You good go to.",
+      "Good you are go.",
+      "You're good to go."
+     ],
+     "a": 3,
+     "e": "'You're good to go.' = Xong rồi, dùng được rồi."
+    }
+   ],
+   "fill": [
+    {
+     "s": "I can't open the file. – Let me ____ a look at it.",
+     "phrase": "take a look",
+     "a": [
+      "take"
+     ],
+     "e": "'take a look' = xem thử."
+    },
+    {
+     "s": "You haven't slept in two days? Well, that ____ it.",
+     "phrase": "that explains it",
+     "a": [
+      "explains"
+     ],
+     "e": "'That explains it.' = Hèn gì."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-3",
+   "title": "Setting Up Two-Step Login",
+   "field": "Technology",
+   "length": "medium",
+   "level": "B1",
+   "setting": "Rina can't log in to her work email, so Sam from the IT team helps her.",
+   "settingVi": "Rina không đăng nhập được email công việc nên Sam bên IT giúp cô ấy.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Rina",
+     "role": "office worker",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Sam",
+     "role": "IT support",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hi Sam, [[Got a quick question|got a quick question]]? I can't get into my work email.",
+     "vi": "Chào Sam, anh có rảnh một chút không? Em không vào được email công việc."
+    },
+    {
+     "s": "B",
+     "t": "Sure. What happens when you try to log in?",
+     "vi": "Được chứ. Khi đăng nhập thì có chuyện gì xảy ra?"
+    },
+    {
+     "s": "A",
+     "t": "It [[keeps asking for|keeps asking for]] a code, but I never got one.",
+     "vi": "Nó cứ đòi một mã, mà em chưa nhận được mã nào."
+    },
+    {
+     "s": "B",
+     "t": "Ah, that's the new two-step login. Did you set up the app on your phone?",
+     "vi": "À, đó là đăng nhập hai bước mới. Em đã cài ứng dụng trên điện thoại chưa?"
+    },
+    {
+     "s": "A",
+     "t": "What app? I guess I [[didn't get the memo|didn't get the memo]].",
+     "vi": "Ứng dụng nào ạ? Chắc em chưa nhận được thông báo rồi."
+    },
+    {
+     "s": "B",
+     "t": "It was only announced yesterday. I can [[walk you through it|walk you through it]], if you like.",
+     "vi": "Hôm qua mới thông báo thôi. Nếu em muốn, anh có thể hướng dẫn từng bước."
+    },
+    {
+     "s": "A",
+     "t": "That would be great. It's all [[Greek to me|greek to me]], honestly.",
+     "vi": "Vậy thì tốt quá. Thật lòng thì em chẳng hiểu gì cả."
+    },
+    {
+     "s": "B",
+     "t": "It's easy, I promise. First, download the authenticator app and open it.",
+     "vi": "Dễ lắm, anh hứa đấy. Trước tiên hãy tải ứng dụng xác thực và mở nó ra."
+    },
+    {
+     "s": "A",
+     "t": "Okay, it's downloaded. Now it's asking me to scan something.",
+     "vi": "Xong rồi ạ. Giờ nó bảo em quét cái gì đó."
+    },
+    {
+     "s": "B",
+     "t": "Right. A square code should [[pop up|pop up]] on your laptop screen. Point your phone camera at it.",
+     "vi": "Đúng rồi. Một mã vuông sẽ hiện lên trên màn hình laptop. Em hướng camera điện thoại vào đó."
+    },
+    {
+     "s": "A",
+     "t": "Oh, there it is! Now it's showing six numbers.",
+     "vi": "Ồ, nó đây rồi! Giờ nó hiện sáu con số."
+    },
+    {
+     "s": "B",
+     "t": "Type those in, and that should [[do the trick|do the trick]].",
+     "vi": "Nhập mấy số đó vào, thế là xong."
+    },
+    {
+     "s": "A",
+     "t": "It worked! Thanks, Sam. [[You're a legend|you're a legend]].",
+     "vi": "Được rồi! Cảm ơn anh Sam. Em nợ anh một lần nhé."
+    },
+    {
+     "s": "B",
+     "t": "Anytime. [[Shoot me a message|shoot me a message]] if anything else goes wrong.",
+     "vi": "Không có gì. Có gì trục trặc nữa thì cứ gọi anh."
+    }
+   ],
+   "phrases": [
+    {
+     "key": "got a quick question",
+     "phrase": "Got a quick question?",
+     "vi": "Cho tôi hỏi nhanh một câu nhé?",
+     "use": "Mở đầu khi muốn hỏi nhanh đồng nghiệp hoặc bạn bè; nói tắt của 'Have you got a quick question?'. Rất thân mật.",
+     "register": "informal",
+     "alternatives": [
+      "Can I ask you something?",
+      "Can I ask a quick question?"
+     ]
+    },
+    {
+     "key": "keeps asking for",
+     "phrase": "It keeps asking for + danh từ",
+     "vi": "Nó cứ đòi…",
+     "use": "'Keep + V-ing' là cứ lặp đi lặp lại. Dùng khi máy móc hoặc ai đó lặp lại yêu cầu.",
+     "register": "neutral",
+     "alternatives": [
+      "keeps requesting",
+      "keeps prompting me for"
+     ]
+    },
+    {
+     "key": "didn't get the memo",
+     "phrase": "I guess I didn't get the memo.",
+     "vi": "Chắc tôi chưa nhận được thông báo",
+     "use": "Nói khi mọi người biết điều gì đó còn mình thì không. Có thể dùng đùa.",
+     "register": "informal",
+     "alternatives": [
+      "Nobody told me",
+      "I wasn't in the loop"
+     ]
+    },
+    {
+     "key": "walk you through it",
+     "phrase": "I can walk you through it.",
+     "vi": "Tôi sẽ hướng dẫn bạn từng bước",
+     "use": "Dùng khi giải thích từng bước một quy trình hay cách dùng.",
+     "register": "neutral",
+     "alternatives": [
+      "take you through it",
+      "show you how it works"
+     ]
+    },
+    {
+     "key": "greek to me",
+     "phrase": "It's all Greek to me.",
+     "vi": "Tôi chẳng hiểu gì cả",
+     "use": "Thành ngữ nói điều gì đó quá khó hiểu, thường là kỹ thuật hoặc ngôn ngữ lạ.",
+     "register": "informal",
+     "alternatives": [
+      "I can't make head or tail of it",
+      "I have no idea"
+     ]
+    },
+    {
+     "key": "pop up",
+     "phrase": "pop up",
+     "vi": "hiện lên, xuất hiện đột ngột",
+     "use": "Cụm động từ cho cửa sổ, thông báo hoặc vấn đề bất ngờ xuất hiện.",
+     "register": "neutral",
+     "alternatives": [
+      "appear",
+      "show up"
+     ]
+    },
+    {
+     "key": "do the trick",
+     "phrase": "That should do the trick.",
+     "vi": "Thế là được rồi / hiệu quả đấy",
+     "use": "Nói khi một cách làm đơn giản giải quyết được vấn đề.",
+     "register": "informal",
+     "alternatives": [
+      "That should work",
+      "That should fix it"
+     ]
+    },
+    {
+     "key": "you're a legend",
+     "phrase": "You're a legend!",
+     "vi": "Bạn đỉnh thật đấy!",
+     "use": "Khen và cảm ơn thân mật khi ai đó giúp bạn rất nhiều (thường dùng ở Anh/Úc).",
+     "register": "informal",
+     "alternatives": [
+      "You're the best",
+      "You're a star"
+     ]
+    },
+    {
+     "key": "shoot me a message",
+     "phrase": "Shoot me a message if…",
+     "vi": "Nhắn cho tôi nếu…",
+     "use": "Mời ai đó nhắn tin hoặc chat khi cần. Thân mật, rất hay dùng ở nơi làm việc.",
+     "register": "informal",
+     "alternatives": [
+      "Message me",
+      "Drop me a line"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "A colleague is busy at their desk and you need to ask a quick question. What is the most natural way to start?",
+     "o": [
+      "Do you have minute of time?",
+      "Got a quick question?",
+      "Have you a time minute?",
+      "Are you minute free?"
+     ],
+     "a": 1,
+     "e": "'Got a quick question?' là cách mở lời tự nhiên."
+    },
+    {
+     "q": "You don't understand the new accounting software at all. You say:",
+     "o": [
+      "It's all Greek to me.",
+      "It is all Greek for me to.",
+      "It all Greek me.",
+      "Greek is to me all."
+     ],
+     "a": 0,
+     "e": "'It's all Greek to me.' = chẳng hiểu gì cả."
+    },
+    {
+     "q": "A friend helped you move house. What might you say, casually?",
+     "o": [
+      "Legend you are to me.",
+      "A legend you be.",
+      "You're a legend!",
+      "Million thanks are me."
+     ],
+     "a": 2,
+     "e": "'You're a legend!' = bạn đỉnh thật đấy!"
+    }
+   ],
+   "fill": [
+    {
+     "s": "Just try restarting it. That should do the ____.",
+     "phrase": "do the trick",
+     "a": [
+      "trick"
+     ],
+     "e": "'do the trick' = giải quyết được vấn đề."
+    },
+    {
+     "s": "If the printer jams again, shoot me a ____ and I'll come over.",
+     "phrase": "shoot me a message",
+     "a": [
+      "message"
+     ],
+     "e": "'shoot me a message' = nhắn cho tôi."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-4",
+   "title": "Checking In Early at a Hotel",
+   "field": "Travel",
+   "length": "medium",
+   "level": "B1",
+   "setting": "Grace's flight landed early, and she asks the receptionist if she can check in before the usual time.",
+   "settingVi": "Chuyến bay của Grace đến sớm nên cô hỏi lễ tân xem có nhận phòng sớm được không.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Leo",
+     "role": "receptionist",
+     "gender": "male"
+    },
+    {
+     "id": "B",
+     "name": "Grace",
+     "role": "guest",
+     "gender": "female"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Good morning, and welcome to the Harbour Hotel. How can I help?",
+     "vi": "Chào buổi sáng, chào mừng chị đến khách sạn Harbour. Tôi có thể giúp gì ạ?"
+    },
+    {
+     "s": "B",
+     "t": "Hi, I have a booking under Okafor. My flight landed early, so [[I hate to ask, but|i hate to ask]] could I check in now?",
+     "vi": "Chào anh, tôi có đặt phòng tên Okafor. Chuyến bay đến sớm nên tôi mong có thể nhận phòng ngay bây giờ, nếu được."
+    },
+    {
+     "s": "A",
+     "t": "Standard check-in is at three, I'm afraid.",
+     "vi": "Giờ nhận phòng tiêu chuẩn là ba giờ chiều, tiếc là vậy."
+    },
+    {
+     "s": "B",
+     "t": "I thought so. But I've been travelling for fourteen hours, so I'd really appreciate it.",
+     "vi": "Tôi cũng đoán thế. Nhưng tôi đã đi suốt mười bốn tiếng rồi, nên nếu được thì tôi rất biết ơn."
+    },
+    {
+     "s": "A",
+     "t": "I understand. [[Let me look into that|let me look into that]]. One moment, please.",
+     "vi": "Tôi hiểu. Để tôi xem có thể làm được gì. Chị vui lòng đợi một chút."
+    },
+    {
+     "s": "B",
+     "t": "Of course, take your time.",
+     "vi": "Tất nhiên, anh cứ từ từ."
+    },
+    {
+     "s": "A",
+     "t": "Good news. A room on the fifth floor has just been cleaned, and I can offer it to you [[at no extra charge|at no extra charge]].",
+     "vi": "Có tin vui đây. Một phòng ở tầng năm vừa dọn xong, và tôi có thể cho chị nhận phòng đó mà không tính thêm phí."
+    },
+    {
+     "s": "B",
+     "t": "That's wonderful, thank you so much!",
+     "vi": "Tuyệt quá, cảm ơn anh rất nhiều!"
+    },
+    {
+     "s": "A",
+     "t": "Here's your key card. Breakfast is served until ten, and checkout is at eleven [[at the latest|at the latest]].",
+     "vi": "Đây là thẻ phòng của chị. Bữa sáng phục vụ đến mười giờ, và trả phòng muộn nhất là mười một giờ."
+    },
+    {
+     "s": "B",
+     "t": "Perfect. Is there somewhere nearby where I can [[grab a bite|grab a bite]]?",
+     "vi": "Hay quá. Gần đây có chỗ nào để tôi ăn nhanh chút gì không?"
+    },
+    {
+     "s": "A",
+     "t": "There's a lovely café around the corner, about two minutes on foot.",
+     "vi": "Có một quán cà phê rất dễ thương ở góc đường, đi bộ khoảng hai phút."
+    },
+    {
+     "s": "B",
+     "t": "Great. I'll [[head up|head up]] and drop my things first, then.",
+     "vi": "Tuyệt. Vậy tôi sẽ lên phòng cất đồ trước đã."
+    },
+    {
+     "s": "A",
+     "t": "Enjoy your stay, Ms Okafor, and [[don't hesitate to|don't hesitate to]] call reception if you need anything.",
+     "vi": "Chúc chị lưu trú vui vẻ, chị Okafor, và đừng ngại gọi lễ tân nếu cần gì nhé."
+    },
+    {
+     "s": "B",
+     "t": "Will do. Thanks again!",
+     "vi": "Vâng. Cảm ơn anh lần nữa!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "i hate to ask",
+     "phrase": "I hate to ask, but…",
+     "vi": "Tôi ngại hỏi, nhưng…",
+     "use": "Mở đầu lịch sự khi nhờ việc có thể làm phiền người khác.",
+     "register": "neutral",
+     "alternatives": [
+      "I hate to bother you, but",
+      "Sorry to ask, but"
+     ]
+    },
+    {
+     "key": "let me look into that",
+     "phrase": "Let me look into that.",
+     "vi": "Để tôi xem xét việc đó",
+     "use": "Nhân viên nói khi sẽ kiểm tra vấn đề hoặc yêu cầu, chưa hứa chắc kết quả.",
+     "register": "neutral",
+     "alternatives": [
+      "I'll look into it",
+      "Let me check on that"
+     ]
+    },
+    {
+     "key": "at no extra charge",
+     "phrase": "at no extra charge",
+     "vi": "không tính thêm phí",
+     "use": "Dùng khi dịch vụ được cung cấp miễn phí kèm theo, trong văn cảnh kinh doanh.",
+     "register": "formal",
+     "alternatives": [
+      "free of charge",
+      "for free"
+     ]
+    },
+    {
+     "key": "at the latest",
+     "phrase": "+ giờ/ngày, at the latest",
+     "vi": "muộn nhất là…",
+     "use": "Đặt cuối câu để nói hạn chót. Ví dụ: 'by Friday at the latest'.",
+     "register": "neutral",
+     "alternatives": [
+      "no later than",
+      "by"
+     ]
+    },
+    {
+     "key": "grab a bite",
+     "phrase": "grab a bite (to eat)",
+     "vi": "ăn nhanh chút gì",
+     "use": "Cách nói thân mật cho việc ăn một bữa nhỏ hay ăn vội.",
+     "register": "informal",
+     "alternatives": [
+      "get something to eat",
+      "have a quick snack"
+     ]
+    },
+    {
+     "key": "head up",
+     "phrase": "head up (to the room)",
+     "vi": "đi lên (phòng/tầng trên)",
+     "use": "Cụm động từ nói về việc đi lên tầng trên. Đối lập là 'head down'.",
+     "register": "informal",
+     "alternatives": [
+      "go up",
+      "go upstairs"
+     ]
+    },
+    {
+     "key": "don't hesitate to",
+     "phrase": "Don't hesitate to + V",
+     "vi": "Đừng ngần ngại…",
+     "use": "Lời mời lịch sự, thường dùng cuối email hoặc khi phục vụ khách.",
+     "register": "formal",
+     "alternatives": [
+      "Feel free to",
+      "Please feel free to"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "You arrive at a hotel early and want to ask very politely to check in now. You say:",
+     "o": [
+      "I hope check in early now.",
+      "I want the room immediately.",
+      "I hate to ask, but could I check in early?",
+      "Check in me now."
+     ],
+     "a": 2,
+     "e": "'I hate to ask, but…' rất lịch sự và tự nhiên."
+    },
+    {
+     "q": "The hotel staff says breakfast ends at ten sharp. Which sentence means 'ten or earlier'?",
+     "o": [
+      "Please arrive no later ten than.",
+      "Please arrive not later at ten.",
+      "Please arrive by ten at the latest.",
+      "Please at the latest arrive ten by."
+     ],
+     "a": 2,
+     "e": "'by ten at the latest' = muộn nhất là mười giờ."
+    },
+    {
+     "q": "A guest has a problem and you want to invite them to call you. You say:",
+     "o": [
+      "Don't hesitate to call us.",
+      "Don't hesitate calling to us.",
+      "Hesitate not call us.",
+      "Don't hesitating call us."
+     ],
+     "a": 0,
+     "e": "'Don't hesitate to + V' là cấu trúc đúng."
+    }
+   ],
+   "fill": [
+    {
+     "s": "I'm starving. Is there a place nearby where I can grab a ____?",
+     "phrase": "grab a bite",
+     "a": [
+      "bite"
+     ],
+     "e": "'grab a bite' = ăn nhanh chút gì."
+    },
+    {
+     "s": "I'll drop my bags and ____ up to the room.",
+     "phrase": "head up",
+     "a": [
+      "head"
+     ],
+     "e": "'head up' = đi lên phòng."
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-5",
+   "title": "A Wrong Item Arrived",
+   "field": "Customer service",
+   "length": "long",
+   "level": "B2",
+   "setting": "Mark phones customer service because he received a floor lamp instead of the desk lamp he ordered.",
+   "settingVi": "Mark gọi chăm sóc khách hàng vì nhận được đèn cây thay vì đèn bàn đã đặt.",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Priya",
+     "role": "customer service agent",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Mark",
+     "role": "customer",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "s": "A",
+     "t": "Thank you for calling Brightline Home. This is Priya speaking. How can I help?",
+     "vi": "Cảm ơn quý khách đã gọi Brightline Home. Tôi là Priya. Tôi có thể giúp gì ạ?"
+    },
+    {
+     "s": "B",
+     "t": "Hi Priya. I ordered a desk lamp two weeks ago, but a floor lamp arrived instead.",
+     "vi": "Chào Priya. Hai tuần trước tôi đặt một chiếc đèn bàn, nhưng lại nhận được đèn cây."
+    },
+    {
+     "s": "A",
+     "t": "I'm so sorry to hear that. Could I have your order number, please?",
+     "vi": "Tôi rất tiếc khi nghe vậy. Anh vui lòng cho tôi mã đơn hàng được không ạ?"
+    },
+    {
+     "s": "B",
+     "t": "Yes, it's B-four-seven-two-nine-one.",
+     "vi": "Vâng, là B-4-7-2-9-1."
+    },
+    {
+     "s": "A",
+     "t": "Thanks. Just a moment while I pull up your order. Yes, I can see it. You're right, you ordered the desk lamp.",
+     "vi": "Cảm ơn anh. Xin chờ một chút để tôi mở đơn hàng của anh. Vâng, tôi thấy rồi. Anh nói đúng, anh đã đặt đèn bàn."
+    },
+    {
+     "s": "B",
+     "t": "Exactly. And I need it for my home office this week, so it's [[a bit of a pain|a bit of a pain]].",
+     "vi": "Đúng vậy. Tuần này tôi cần nó cho phòng làm việc ở nhà, nên hơi phiền một chút."
+    },
+    {
+     "s": "A",
+     "t": "I completely understand, and I apologise for the [[mix-up|mix-up]].",
+     "vi": "Tôi hoàn toàn hiểu, và xin lỗi anh vì sự nhầm lẫn này."
+    },
+    {
+     "s": "B",
+     "t": "Thanks. So what can we do about it?",
+     "vi": "Cảm ơn chị. Vậy chúng ta xử lý thế nào?"
+    },
+    {
+     "s": "A",
+     "t": "I can [[send out a replacement|send out a replacement]] today, or I can give you a full refund. It's up to you.",
+     "vi": "Tôi có thể gửi hàng thay thế ngay hôm nay, hoặc hoàn tiền đầy đủ. Anh quyết định nhé."
+    },
+    {
+     "s": "B",
+     "t": "How long would the replacement take?",
+     "vi": "Hàng thay thế mất bao lâu?"
+    },
+    {
+     "s": "A",
+     "t": "Normally three to five working days, but I can [[put a rush on it|put a rush on it]] so it arrives within two.",
+     "vi": "Thường là ba đến năm ngày làm việc, nhưng tôi có thể xử lý gấp để hàng đến trong hai ngày."
+    },
+    {
+     "s": "B",
+     "t": "Two days would be fine. Do I have to send back the floor lamp first?",
+     "vi": "Hai ngày thì được. Tôi có phải gửi trả đèn cây trước không?"
+    },
+    {
+     "s": "A",
+     "t": "No, [[no need to|no need to]] wait. We'll email you a prepaid label, and you can send it back whenever it suits you.",
+     "vi": "Không cần chờ đâu ạ. Chúng tôi sẽ gửi email nhãn trả hàng trả trước, anh gửi lại lúc nào tiện cũng được."
+    },
+    {
+     "s": "B",
+     "t": "[[What a relief|what a relief]]. I was afraid I'd have to pay for postage.",
+     "vi": "Thế thì nhẹ cả người. Tôi cứ sợ phải tự trả phí gửi."
+    },
+    {
+     "s": "A",
+     "t": "Not at all. The mistake was ours. And [[to make up for it|to make up for it]], I'll add ten percent off your next order.",
+     "vi": "Không đâu ạ. Lỗi là của chúng tôi. Và để bù lại, tôi sẽ giảm mười phần trăm cho đơn hàng tiếp theo của anh."
+    },
+    {
+     "s": "B",
+     "t": "Oh, that's kind of you. I wasn't expecting that.",
+     "vi": "Ồ, chị chu đáo quá. Tôi không ngờ đến điều đó."
+    },
+    {
+     "s": "A",
+     "t": "It's [[the least we can do|the least we can do]]. Now, can I confirm your delivery address?",
+     "vi": "Đó là điều tối thiểu chúng tôi nên làm. Giờ cho tôi xác nhận địa chỉ giao hàng nhé?"
+    },
+    {
+     "s": "B",
+     "t": "It's 12 Maple Road, flat 3, same as before.",
+     "vi": "Là 12 đường Maple, căn hộ số 3, như lần trước."
+    },
+    {
+     "s": "A",
+     "t": "Perfect. You'll get a tracking number by email within the hour. Please [[be on the lookout for|be on the lookout for]] it.",
+     "vi": "Tuyệt. Anh sẽ nhận được mã theo dõi qua email trong vòng một giờ. Anh để ý email đó nhé."
+    },
+    {
+     "s": "B",
+     "t": "Will do. Just so I'm clear, [[to recap|to recap]]: a replacement desk lamp in two days, a return label by email, and ten percent off.",
+     "vi": "Vâng. Để chắc là tôi hiểu đúng, tóm lại: đèn bàn thay thế trong hai ngày, nhãn trả hàng qua email, và giảm mười phần trăm."
+    },
+    {
+     "s": "A",
+     "t": "That's right. Is there anything else I can help you with today?",
+     "vi": "Chính xác ạ. Hôm nay còn gì tôi có thể giúp anh nữa không?"
+    },
+    {
+     "s": "B",
+     "t": "No, that's everything. Thanks for sorting this out so quickly.",
+     "vi": "Không, vậy là đủ rồi. Cảm ơn chị đã giải quyết nhanh như vậy."
+    },
+    {
+     "s": "A",
+     "t": "You're welcome, Mark. Have a lovely evening!",
+     "vi": "Không có gì, anh Mark. Chúc anh buổi tối vui vẻ!"
+    }
+   ],
+   "phrases": [
+    {
+     "key": "a bit of a pain",
+     "phrase": "It's a bit of a pain.",
+     "vi": "hơi phiền, hơi rắc rối",
+     "use": "Phàn nàn nhẹ nhàng về một chuyện bất tiện. 'A pain' = chuyện phiền phức.",
+     "register": "informal",
+     "alternatives": [
+      "a bit of a hassle",
+      "a bit annoying"
+     ]
+    },
+    {
+     "key": "mix-up",
+     "phrase": "a mix-up",
+     "vi": "sự nhầm lẫn",
+     "use": "Danh từ chỉ nhầm lẫn do sai sót trong đơn hàng, lịch hẹn, giấy tờ.",
+     "register": "neutral",
+     "alternatives": [
+      "a mistake",
+      "a mess-up"
+     ]
+    },
+    {
+     "key": "send out a replacement",
+     "phrase": "send out a replacement",
+     "vi": "gửi hàng thay thế",
+     "use": "Cách giải quyết khi hàng bị lỗi hoặc sai. Có thể dùng 'send out' với nhiều thứ khác.",
+     "register": "neutral",
+     "alternatives": [
+      "ship a new one",
+      "send a new one"
+     ]
+    },
+    {
+     "key": "put a rush on it",
+     "phrase": "put a rush on it",
+     "vi": "xử lý gấp",
+     "use": "Yêu cầu hoặc hứa làm nhanh hơn thông thường. Thường tốn thêm công sức.",
+     "register": "informal",
+     "alternatives": [
+      "expedite it",
+      "speed it up"
+     ]
+    },
+    {
+     "key": "no need to",
+     "phrase": "(There's) no need to + V",
+     "vi": "Không cần phải…",
+     "use": "Nói với khách hoặc người khác rằng họ không phải làm điều gì đó.",
+     "register": "neutral",
+     "alternatives": [
+      "You don't have to",
+      "You needn't"
+     ]
+    },
+    {
+     "key": "what a relief",
+     "phrase": "What a relief!",
+     "vi": "Thế thì nhẹ cả người",
+     "use": "Phản ứng khi một nỗi lo biến mất.",
+     "register": "informal",
+     "alternatives": [
+      "What a relief",
+      "Thank goodness"
+     ]
+    },
+    {
+     "key": "to make up for it",
+     "phrase": "to make up for it",
+     "vi": "để bù lại",
+     "use": "Dùng khi đền bù cho một lỗi lầm hoặc điều bất tiện đã gây ra.",
+     "register": "neutral",
+     "alternatives": [
+      "to compensate",
+      "as an apology"
+     ]
+    },
+    {
+     "key": "the least we can do",
+     "phrase": "It's the least we can do.",
+     "vi": "Đó là điều tối thiểu chúng tôi nên làm",
+     "use": "Khiêm tốn đáp lại lời cảm ơn khi đền bù hoặc giúp đỡ.",
+     "register": "neutral",
+     "alternatives": [
+      "It's only fair",
+      "Don't mention it"
+     ]
+    },
+    {
+     "key": "be on the lookout for",
+     "phrase": "be on the lookout for + danh từ",
+     "vi": "để ý, chú ý xem có…",
+     "use": "Dặn ai đó chú ý đến thứ sẽ xuất hiện, như email hoặc bưu kiện.",
+     "register": "neutral",
+     "alternatives": [
+      "keep an eye out for",
+      "watch for"
+     ]
+    },
+    {
+     "key": "to recap",
+     "phrase": "Just to recap, …",
+     "vi": "Tóm lại",
+     "use": "Dùng để tóm tắt lại những điểm đã thống nhất, nhất là trong cuộc gọi hoặc họp.",
+     "register": "neutral",
+     "alternatives": [
+      "To sum up",
+      "So, to summarise"
+     ]
+    }
+   ],
+   "mcq": [
+    {
+     "q": "Your online order arrived, but the wrong item was inside. You say to customer service:",
+     "o": [
+      "My order has mixed up me.",
+      "The mix-up is happen.",
+      "There's been a mix-up with my order.",
+      "I mix-up my order."
+     ],
+     "a": 2,
+     "e": "'There's been a mix-up' là cách tự nhiên để báo nhầm lẫn."
+    },
+    {
+     "q": "An agent apologises and offers a discount. How can they say it politely?",
+     "o": [
+      "To make up for it, here's ten percent off.",
+      "For make up it, ten percent off.",
+      "To make up it, you get off.",
+      "Making up for to it, ten percent."
+     ],
+     "a": 0,
+     "e": "'To make up for it' = để bù lại."
+    },
+    {
+     "q": "You want to summarise the agreed points at the end of a phone call. You say:",
+     "o": [
+      "Just to recap, …",
+      "Just recapping to, …",
+      "Just for recap of, …",
+      "Just recap me, …"
+     ],
+     "a": 0,
+     "e": "'Just to recap' = tóm lại."
+    }
+   ],
+   "fill": [
+    {
+     "s": "Please be on the ____ for the delivery email.",
+     "phrase": "be on the lookout for",
+     "a": [
+      "lookout"
+     ],
+     "e": "'be on the lookout for' = để ý xem có."
+    },
+    {
+     "s": "Thank you for fixing this. – It's the ____ we can do.",
+     "phrase": "the least we can do",
+     "a": [
+      "least"
+     ],
+     "e": "'the least we can do' = điều tối thiểu chúng tôi nên làm."
+    }
+   ]
+  }
+ ]
+}

@@ -1,5 +1,21 @@
 window.STORY_INDEX=[
  {
+  "date": "2026-12-30",
+  "stories": [
+   {
+    "id": "2026-12-30-1",
+    "title": "The Pot That Remembered",
+    "field": "Food",
+    "fieldVi": "Ẩm thực",
+    "genre": "Short story",
+    "level": "B2",
+    "summaryVi": "Linh thừa kế quầy phở của bà và học được rằng một tô nước dùng ngon cần nguyên liệu tốt và sự kiên nhẫn.",
+    "words": 506,
+    "vocab": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "stories": [
    {

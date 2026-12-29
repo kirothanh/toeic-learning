@@ -1,0 +1,859 @@
+{
+ "date": "2026-12-30",
+ "stories": [
+  {
+   "id": "2026-12-30-1",
+   "title": "The Pot That Remembered",
+   "field": "Food",
+   "genre": "Short story",
+   "level": "B2",
+   "summaryVi": "Linh thừa kế quầy phở của bà và học được rằng một tô nước dùng ngon cần nguyên liệu tốt và sự kiên nhẫn.",
+   "paragraphs": [
+    "Every morning at four o'clock, Linh lit the gas stove in a narrow alley in Hanoi and put a huge pot of bones on top. The broth had to [[simmer]] for six hours, and by dawn a [[pungent]] smell of star anise, ginger and grilled onions drifted down the street. Neighbours said they never needed an alarm clock. They just woke up hungry.",
+    "The stall had belonged to her grandmother, who had left Linh two things: a dented aluminium pot and a handwritten notebook. The pot was a family [[heirloom]], older than Linh's mother. The notebook was less helpful than it looked. It said things like \"add salt until it feels right\" and \"cook until the smell is happy\". Linh, who had studied accounting at university, had no idea what a happy smell was.",
+    "For months, the results were disappointing. Her broth tasted either too thin or too sweet, and the number of customers began to fall. Money was tight, and Linh became [[frugal]] in every way she could. She bought the cheapest vegetables, reused the same charcoal twice and stopped buying new bowls. The soup became even worse, and she began to wonder whether she should sell the pot and look for an office job.",
+    "One rainy morning, an old man named Mr Tuan sat down at the stall and ate in silence. When he finished, he did not complain. Instead, he asked her a question: \"Did your grandmother ever serve a [[lavish]] meal, or only a [[meagre]] one?\" Linh laughed. Her grandmother had never been rich. \"Exactly,\" said Mr Tuan. \"Yet she always put the best bones into the pot, even in years when she could barely pay for them. Her broth was never cheap. Only the stall was.\"",
+    "That sentence changed everything. The next day, Linh went to the market before sunrise and chose the best bones she could afford, even though it cost nearly twice as much. She stopped rushing and let the pot work at its own speed, tasting the broth every hour. The notebook's strange instructions slowly began to make sense. A \"happy\" smell, she realised, was the moment when the sweetness of the onions and the warmth of the spices finally came together.",
+    "Within a month, a queue started to form. Hungry office workers began to [[jostle]] for the few plastic stools, and a food blogger wrote a short review praising the \"[[hearty]], honest flavour\" of the soup. Linh did not mind the attention, but what she enjoyed most was quieter. Each evening, after the last customer had gone, she would pour herself a small bowl and [[savour]] it slowly, remembering her grandmother's hands.",
+    "A year later, a cousin offered to help her open a bigger restaurant with air conditioning and a bright sign. Linh thanked him but said no. The alley, the dented pot and the four o'clock mornings were part of what the soup meant. Her goal was not to grow fast but to [[rekindle]] something that had almost been lost: the patience that good food demands."
+   ],
+   "vocab": [
+    {
+     "word": "simmer",
+     "ipa": "/ˈsɪm.ər/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to cook in liquid that is very hot but not quite boiling",
+     "vi": "ninh nhỏ lửa",
+     "synonyms": [
+      "stew"
+     ],
+     "example": "The broth had to simmer for six hours, and by dawn a pungent smell of star anise, ginger and grilled onions drifted down the street."
+    },
+    {
+     "word": "pungent",
+     "ipa": "/ˈpʌn.dʒənt/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "having a strong, sharp smell or taste",
+     "vi": "nồng, hăng",
+     "synonyms": [
+      "sharp",
+      "strong"
+     ],
+     "example": "The broth had to simmer for six hours, and by dawn a pungent smell of star anise, ginger and grilled onions drifted down the street."
+    },
+    {
+     "word": "heirloom",
+     "ipa": "/ˈeə.luːm/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "a valuable object that has been in a family for many years",
+     "vi": "vật gia truyền",
+     "synonyms": [],
+     "example": "The pot was a family heirloom, older than Linh's mother."
+    },
+    {
+     "word": "frugal",
+     "ipa": "/ˈfruː.ɡəl/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "careful to spend as little money as possible",
+     "vi": "tiết kiệm, thanh đạm",
+     "synonyms": [
+      "thrifty",
+      "economical"
+     ],
+     "example": "Money was tight, and Linh became frugal in every way she could."
+    },
+    {
+     "word": "lavish",
+     "ipa": "/ˈlæv.ɪʃ/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "very generous or expensive, with more than is needed",
+     "vi": "xa hoa, thịnh soạn",
+     "synonyms": [
+      "luxurious",
+      "generous"
+     ],
+     "example": "Instead, he asked her a question: \"Did your grandmother ever serve a lavish meal, or only a meagre one?\" Linh laughed."
+    },
+    {
+     "word": "meagre",
+     "ipa": "/ˈmiː.ɡər/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "very small in amount and not enough",
+     "vi": "ít ỏi, đạm bạc",
+     "synonyms": [
+      "scanty",
+      "small"
+     ],
+     "example": "Instead, he asked her a question: \"Did your grandmother ever serve a lavish meal, or only a meagre one?\" Linh laughed."
+    },
+    {
+     "word": "jostle",
+     "ipa": "/ˈdʒɒs.l̩/",
+     "pos": "verb",
+     "cefr": "C1",
+     "def": "to push against other people in a crowd to get space or reach something",
+     "vi": "chen lấn",
+     "synonyms": [
+      "push",
+      "shove"
+     ],
+     "example": "Hungry office workers began to jostle for the few plastic stools, and a food blogger wrote a short review praising the \"hearty, honest flavour\" of the soup."
+    },
+    {
+     "word": "hearty",
+     "ipa": "/ˈhɑː.ti/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "large, filling and good for you, usually describing food",
+     "vi": "đậm đà, no nê",
+     "synonyms": [
+      "filling",
+      "wholesome"
+     ],
+     "example": "Hungry office workers began to jostle for the few plastic stools, and a food blogger wrote a short review praising the \"hearty, honest flavour\" of the soup."
+    },
+    {
+     "word": "savour",
+     "ipa": "/ˈseɪ.vər/",
+     "pos": "verb",
+     "cefr": "C1",
+     "def": "to enjoy something slowly so that you notice every pleasure in it",
+     "vi": "thưởng thức chậm rãi",
+     "synonyms": [
+      "relish",
+      "enjoy"
+     ],
+     "example": "Each evening, after the last customer had gone, she would pour herself a small bowl and savour it slowly, remembering her grandmother's hands."
+    },
+    {
+     "word": "rekindle",
+     "ipa": "/ˌriːˈkɪn.dl̩/",
+     "pos": "verb",
+     "cefr": "C2",
+     "def": "to make a feeling, interest or tradition strong again",
+     "vi": "thắp lại, khơi lại",
+     "synonyms": [
+      "revive",
+      "renew"
+     ],
+     "example": "Her goal was not to grow fast but to rekindle something that had almost been lost: the patience that good food demands."
+    }
+   ],
+   "extra": [
+    {
+     "word": "alley",
+     "forms": [
+      "alley"
+     ],
+     "ipa": "/ˈæl.i/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a narrow street between buildings",
+     "vi": "con hẻm",
+     "synonyms": [
+      "lane"
+     ]
+    },
+    {
+     "word": "afford",
+     "forms": [
+      "afford"
+     ],
+     "ipa": "/əˈfɔːd/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to have enough money to pay for something",
+     "vi": "có đủ tiền mua",
+     "synonyms": []
+    },
+    {
+     "word": "alarm",
+     "forms": [
+      "alarm"
+     ],
+     "ipa": "/əˈlɑːm/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a loud sound that wakes you up or warns you",
+     "vi": "chuông báo (thức)",
+     "synonyms": []
+    },
+    {
+     "word": "aluminium",
+     "forms": [
+      "aluminium"
+     ],
+     "ipa": "/ˌæl.jəˈmɪn.i.əm/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a light silver-coloured metal used to make pots and cans",
+     "vi": "nhôm",
+     "synonyms": []
+    },
+    {
+     "word": "anise",
+     "forms": [
+      "anise"
+     ],
+     "ipa": "/ˈæn.ɪs/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "a plant whose seeds give food a sweet, strong flavour (star anise)",
+     "vi": "hồi",
+     "synonyms": []
+    },
+    {
+     "word": "barely",
+     "forms": [
+      "barely"
+     ],
+     "ipa": "/ˈbeə.li/",
+     "pos": "adverb",
+     "cefr": "B2",
+     "def": "only just; almost not",
+     "vi": "vừa đủ, hầu như không",
+     "synonyms": [
+      "hardly"
+     ]
+    },
+    {
+     "word": "belong",
+     "forms": [
+      "belonged"
+     ],
+     "ipa": "/bɪˈlɒŋ/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to be owned by someone",
+     "vi": "thuộc về",
+     "synonyms": []
+    },
+    {
+     "word": "blogger",
+     "forms": [
+      "blogger"
+     ],
+     "ipa": "/ˈblɒɡ.ər/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a person who writes a regular online journal",
+     "vi": "người viết blog",
+     "synonyms": []
+    },
+    {
+     "word": "bone",
+     "forms": [
+      "bones"
+     ],
+     "ipa": "/bəʊn/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "one of the hard parts inside the body of a person or animal",
+     "vi": "xương",
+     "synonyms": []
+    },
+    {
+     "word": "broth",
+     "forms": [
+      "broth"
+     ],
+     "ipa": "/brɒθ/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "a thin soup made by cooking meat or bones in water",
+     "vi": "nước dùng",
+     "synonyms": [
+      "stock"
+     ]
+    },
+    {
+     "word": "charcoal",
+     "forms": [
+      "charcoal"
+     ],
+     "ipa": "/ˈtʃɑː.kəʊl/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "black material from burnt wood, used as fuel",
+     "vi": "than củi",
+     "synonyms": []
+    },
+    {
+     "word": "complain",
+     "forms": [
+      "complain"
+     ],
+     "ipa": "/kəmˈpleɪn/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to say that you are not satisfied with something",
+     "vi": "phàn nàn",
+     "synonyms": [
+      "grumble"
+     ]
+    },
+    {
+     "word": "cousin",
+     "forms": [
+      "cousin"
+     ],
+     "ipa": "/ˈkʌz.ən/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "the child of your uncle or aunt",
+     "vi": "anh/chị/em họ",
+     "synonyms": []
+    },
+    {
+     "word": "customer",
+     "forms": [
+      "customer",
+      "customers"
+     ],
+     "ipa": "/ˈkʌs.tə.mər/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a person who buys things from a shop or stall",
+     "vi": "khách hàng",
+     "synonyms": [
+      "client"
+     ]
+    },
+    {
+     "word": "dawn",
+     "forms": [
+      "dawn"
+     ],
+     "ipa": "/dɔːn/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "the time of day when light first appears",
+     "vi": "bình minh",
+     "synonyms": [
+      "daybreak"
+     ]
+    },
+    {
+     "word": "dented",
+     "forms": [
+      "dented"
+     ],
+     "ipa": "/ˈden.tɪd/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "having a small hollow where something hit it",
+     "vi": "móp méo",
+     "synonyms": []
+    },
+    {
+     "word": "demand",
+     "forms": [
+      "demands"
+     ],
+     "ipa": "/dɪˈmɑːnd/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to need something as a requirement",
+     "vi": "đòi hỏi",
+     "synonyms": [
+      "require"
+     ]
+    },
+    {
+     "word": "disappointing",
+     "forms": [
+      "disappointing"
+     ],
+     "ipa": "/ˌdɪs.əˈpɔɪn.tɪŋ/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "not as good as you hoped",
+     "vi": "đáng thất vọng",
+     "synonyms": []
+    },
+    {
+     "word": "drift",
+     "forms": [
+      "drifted"
+     ],
+     "ipa": "/drɪft/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to move slowly through the air or water",
+     "vi": "lan toả, trôi",
+     "synonyms": [
+      "float"
+     ]
+    },
+    {
+     "word": "flavour",
+     "forms": [
+      "flavour"
+     ],
+     "ipa": "/ˈfleɪ.vər/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "the taste of food or drink",
+     "vi": "hương vị",
+     "synonyms": [
+      "taste"
+     ]
+    },
+    {
+     "word": "ginger",
+     "forms": [
+      "ginger"
+     ],
+     "ipa": "/ˈdʒɪn.dʒər/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a root with a hot taste, used in cooking",
+     "vi": "gừng",
+     "synonyms": []
+    },
+    {
+     "word": "goal",
+     "forms": [
+      "goal"
+     ],
+     "ipa": "/ɡəʊl/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "something you hope to achieve",
+     "vi": "mục tiêu",
+     "synonyms": [
+      "aim"
+     ]
+    },
+    {
+     "word": "grilled",
+     "forms": [
+      "grilled"
+     ],
+     "ipa": "/ɡrɪld/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "cooked over direct heat",
+     "vi": "nướng",
+     "synonyms": []
+    },
+    {
+     "word": "handwritten",
+     "forms": [
+      "handwritten"
+     ],
+     "ipa": "/ˌhændˈrɪt.ən/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "written with a pen, not printed",
+     "vi": "viết tay",
+     "synonyms": []
+    },
+    {
+     "word": "honest",
+     "forms": [
+      "honest"
+     ],
+     "ipa": "/ˈɒn.ɪst/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "simple and without tricks",
+     "vi": "chân thật",
+     "synonyms": [
+      "genuine"
+     ]
+    },
+    {
+     "word": "instruction",
+     "forms": [
+      "instructions"
+     ],
+     "ipa": "/ɪnˈstrʌk.ʃən/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a piece of information telling you how to do something",
+     "vi": "chỉ dẫn",
+     "synonyms": [
+      "direction"
+     ]
+    },
+    {
+     "word": "neighbour",
+     "forms": [
+      "neighbours"
+     ],
+     "ipa": "/ˈneɪ.bər/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a person who lives near you",
+     "vi": "hàng xóm",
+     "synonyms": []
+    },
+    {
+     "word": "notebook",
+     "forms": [
+      "notebook"
+     ],
+     "ipa": "/ˈnəʊt.bʊk/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a small book for writing notes",
+     "vi": "sổ tay",
+     "synonyms": []
+    },
+    {
+     "word": "patience",
+     "forms": [
+      "patience"
+     ],
+     "ipa": "/ˈpeɪ.ʃəns/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "the ability to wait calmly without getting angry",
+     "vi": "sự kiên nhẫn",
+     "synonyms": []
+    },
+    {
+     "word": "pour",
+     "forms": [
+      "pour"
+     ],
+     "ipa": "/pɔːr/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to make liquid flow out of a container",
+     "vi": "rót",
+     "synonyms": []
+    },
+    {
+     "word": "praise",
+     "forms": [
+      "praising"
+     ],
+     "ipa": "/preɪz/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to say that someone or something is very good",
+     "vi": "khen ngợi",
+     "synonyms": [
+      "compliment"
+     ]
+    },
+    {
+     "word": "queue",
+     "forms": [
+      "queue"
+     ],
+     "ipa": "/kjuː/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a line of people waiting for something",
+     "vi": "hàng người xếp chờ",
+     "synonyms": [
+      "line"
+     ]
+    },
+    {
+     "word": "realise",
+     "forms": [
+      "realised"
+     ],
+     "ipa": "/ˈrɪə.laɪz/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to suddenly understand something",
+     "vi": "nhận ra",
+     "synonyms": []
+    },
+    {
+     "word": "review",
+     "forms": [
+      "review"
+     ],
+     "ipa": "/rɪˈvjuː/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a written opinion about a product or place",
+     "vi": "bài đánh giá",
+     "synonyms": []
+    },
+    {
+     "word": "reuse",
+     "forms": [
+      "reused"
+     ],
+     "ipa": "/ˌriːˈjuːz/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to use something again",
+     "vi": "dùng lại",
+     "synonyms": []
+    },
+    {
+     "word": "rush",
+     "forms": [
+      "rushing"
+     ],
+     "ipa": "/rʌʃ/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to do something too quickly",
+     "vi": "vội vàng",
+     "synonyms": [
+      "hurry"
+     ]
+    },
+    {
+     "word": "serve",
+     "forms": [
+      "serve"
+     ],
+     "ipa": "/sɜːv/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to give food or drink to someone",
+     "vi": "phục vụ, dọn ra",
+     "synonyms": []
+    },
+    {
+     "word": "spice",
+     "forms": [
+      "spices"
+     ],
+     "ipa": "/spaɪs/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a powder or seed that adds flavour to food",
+     "vi": "gia vị",
+     "synonyms": []
+    },
+    {
+     "word": "stall",
+     "forms": [
+      "stall"
+     ],
+     "ipa": "/stɔːl/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a small open shop in a market or street",
+     "vi": "quầy hàng",
+     "synonyms": [
+      "stand"
+     ]
+    },
+    {
+     "word": "stool",
+     "forms": [
+      "stools"
+     ],
+     "ipa": "/stuːl/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a seat with no back",
+     "vi": "ghế đẩu",
+     "synonyms": []
+    },
+    {
+     "word": "stove",
+     "forms": [
+      "stove"
+     ],
+     "ipa": "/stəʊv/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a device for cooking food using heat",
+     "vi": "bếp",
+     "synonyms": [
+      "cooker"
+     ]
+    },
+    {
+     "word": "tight",
+     "forms": [
+      "tight"
+     ],
+     "ipa": "/taɪt/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "(of money) limited, with little to spare",
+     "vi": "eo hẹp",
+     "synonyms": []
+    },
+    {
+     "word": "thin",
+     "forms": [
+      "thin"
+     ],
+     "ipa": "/θɪn/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "(of soup) watery, not rich in flavour",
+     "vi": "loãng, nhạt",
+     "synonyms": [
+      "watery"
+     ]
+    },
+    {
+     "word": "vegetable",
+     "forms": [
+      "vegetables"
+     ],
+     "ipa": "/ˈvedʒ.tə.bl̩/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a plant used as food, like carrots",
+     "vi": "rau củ",
+     "synonyms": []
+    },
+    {
+     "word": "warmth",
+     "forms": [
+      "warmth"
+     ],
+     "ipa": "/wɔːmθ/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a pleasant feeling of being warm",
+     "vi": "hơi ấm",
+     "synonyms": []
+    },
+    {
+     "word": "wonder",
+     "forms": [
+      "wonder"
+     ],
+     "ipa": "/ˈwʌn.dər/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to ask yourself a question about something",
+     "vi": "tự hỏi",
+     "synonyms": []
+    },
+    {
+     "word": "worker",
+     "forms": [
+      "workers"
+     ],
+     "ipa": "/ˈwɜː.kər/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a person who works for a company",
+     "vi": "nhân viên",
+     "synonyms": [
+      "employee"
+     ]
+    },
+    {
+     "word": "sweetness",
+     "forms": [
+      "sweetness"
+     ],
+     "ipa": "/ˈswiːt.nəs/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "the quality of tasting of sugar",
+     "vi": "vị ngọt",
+     "synonyms": []
+    },
+    {
+     "word": "sentence",
+     "forms": [
+      "sentence"
+     ],
+     "ipa": "/ˈsen.təns/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a group of words that expresses a complete thought",
+     "vi": "câu nói",
+     "synonyms": []
+    }
+   ],
+   "mcq": [
+    {
+     "q": "What is the main idea of the story?",
+     "o": [
+      "Cooking is easier with a university degree.",
+      "Restaurants with air conditioning always fail.",
+      "Good food needs good ingredients and patience, not just saving money.",
+      "Old recipes are impossible to follow."
+     ],
+     "a": 2,
+     "e": "Linh chỉ cải thiện khi chọn xương tốt và kiên nhẫn nấu, không phải cắt giảm chi phí."
+    },
+    {
+     "q": "Why did Linh's soup become worse after she bought cheaper ingredients?",
+     "o": [
+      "She used lower-quality ingredients to save money.",
+      "She stopped tasting it.",
+      "She cooked it for too long.",
+      "She lost her grandmother's notebook."
+     ],
+     "a": 0,
+     "e": "Đoạn 3: cô mua rau rẻ nhất, dùng lại than và súp ngày càng tệ."
+    },
+    {
+     "q": "What does Mr Tuan's sentence \"Her broth was never cheap. Only the stall was.\" suggest?",
+     "o": [
+      "The stall was dirty.",
+      "Her grandmother cheated customers.",
+      "The soup was expensive.",
+      "Her grandmother cared more about the quality of the soup than about appearances."
+     ],
+     "a": 3,
+     "e": "Bà dù nghèo vẫn dùng xương tốt nhất: nước dùng chất lượng, chỉ quầy hàng là đơn sơ."
+    },
+    {
+     "q": "In the story, the word \"meagre\" means:",
+     "o": [
+      "delicious",
+      "very small and not enough",
+      "expensive",
+      "unusual"
+     ],
+     "a": 1,
+     "e": "Đối lập với 'lavish' (thịnh soạn) nên meagre = ít ỏi, đạm bạc."
+    }
+   ],
+   "fill": [
+    {
+     "s": "After a long hike, we sat down to ____ the sunset in silence.",
+     "word": "savour",
+     "a": [
+      "savour"
+     ],
+     "e": "savour = thưởng thức chậm rãi; sau 'to' cần động từ nguyên mẫu."
+    },
+    {
+     "s": "The sauce needs to ____ gently for twenty minutes.",
+     "word": "simmer",
+     "a": [
+      "simmer"
+     ],
+     "e": "simmer = ninh nhỏ lửa; sau 'to' dùng nguyên mẫu."
+    },
+    {
+     "s": "Because the family was ____, they never wasted food or money.",
+     "word": "frugal",
+     "a": [
+      "frugal"
+     ],
+     "e": "frugal = tiết kiệm; tính từ sau 'was'."
+    },
+    {
+     "s": "The wedding was a ____ party with live music and a huge buffet.",
+     "word": "lavish",
+     "a": [
+      "lavish"
+     ],
+     "e": "lavish = xa hoa; tính từ đứng trước danh từ 'party'."
+    }
+   ]
+  }
+ ]
+}

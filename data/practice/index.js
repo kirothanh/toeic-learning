@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-30",
+  "sections": [
+   {
+    "id": "2026-12-30-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-30-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Thông báo: Garage tầng hầm đóng cửa để sơn lại",
+     "Thư: Chào mừng khách hàng mới của Ridgeway Insurance"
+    ]
+   },
+   {
+    "id": "2026-12-30-3",
+    "part": 7,
+    "n": 12,
+    "titles": [
+     "Bài báo: Thành phố Marlow đưa xe buýt điện vào hoạt động",
+     "E-mail: Đổi nhà cung cấp văn phòng phẩm",
+     "Thông báo + e-mail: Ngày cộng đồng của Fenwick Logistics"
+    ]
+   },
+   {
+    "id": "2026-12-30-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "sections": [
    {

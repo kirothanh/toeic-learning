@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2026-12-31",
+  "sections": [
+   {
+    "id": "2026-12-31-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2026-12-31-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Press release: Sweetmont Foods ra mắt dòng snack không đường",
+     "Letter: Thư mời nhận việc tại Hartwell Design Studio"
+    ]
+   },
+   {
+    "id": "2026-12-31-3",
+    "part": 7,
+    "n": 11,
+    "titles": [
+     "Đánh giá: Không gian làm việc chung Brightdesk",
+     "Tin nhắn: Xe đưa đón khách bị trễ ở sân bay",
+     "Lịch trình + memo: Chuyến tham quan nhà máy Hollis Manufacturing"
+    ]
+   },
+   {
+    "id": "2026-12-31-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "sections": [
    {

@@ -1,5 +1,65 @@
 window.SPEAKING_INDEX=[
  {
+  "date": "2026-12-31",
+  "dialogues": [
+   {
+    "id": "2026-12-31-1",
+    "title": "Sharing a Dessert",
+    "field": "Restaurant & Food",
+    "fieldVi": "Nhà hàng – Ẩm thực",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Hai người bạn đã no sau bữa tối nên quyết định gọi chung một món tráng miệng.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-31-2",
+    "title": "Booking a Haircut",
+    "field": "Phone calls",
+    "fieldVi": "Gọi điện thoại",
+    "length": "short",
+    "level": "B1",
+    "settingVi": "Daniel gọi điện đến tiệm cắt tóc để đặt lịch cắt tóc vào cuối tuần.",
+    "lines": 8,
+    "phrases": 6
+   },
+   {
+    "id": "2026-12-31-3",
+    "title": "Asking for a Week Off",
+    "field": "Workplace",
+    "fieldVi": "Công sở",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Jun xin quản lý Karen nghỉ một tuần vào tháng Một để dự đám cưới của chị gái.",
+    "lines": 14,
+    "phrases": 8
+   },
+   {
+    "id": "2026-12-31-4",
+    "title": "Asking for More Time",
+    "field": "Education",
+    "fieldVi": "Học tập",
+    "length": "medium",
+    "level": "B2",
+    "settingVi": "Một sinh viên xin giáo sư gia hạn nộp bài sau khi mất gần hết bản nháp.",
+    "lines": 13,
+    "phrases": 9
+   },
+   {
+    "id": "2026-12-31-5",
+    "title": "Plans for New Year's Eve",
+    "field": "Socialising",
+    "fieldVi": "Giao tiếp xã giao",
+    "length": "long",
+    "level": "B1",
+    "settingVi": "Hoa mời người bạn Marcus, vốn không thích tiệc tùng, đến một bữa tiệc đêm giao thừa.",
+    "lines": 24,
+    "phrases": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "dialogues": [
    {

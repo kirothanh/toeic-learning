@@ -1,0 +1,916 @@
+{
+ "date": "2027-01-01",
+ "sections": [
+  {
+   "id": "2027-01-01-1",
+   "part": 5,
+   "questions": [
+    {
+     "q": "The new software has significantly improved the ____ of our payroll process.",
+     "o": [
+      "accuracy",
+      "accurate",
+      "accurately",
+      "inaccurate"
+     ],
+     "a": 0,
+     "topic": "wordform",
+     "e": "Sau mạo từ “the” và trước “of” cần danh từ → accuracy (độ chính xác). Các từ còn lại là tính từ/trạng từ.",
+     "vi": "Phần mềm mới đã cải thiện đáng kể độ chính xác của quy trình tính lương của chúng tôi."
+    },
+    {
+     "q": "Ms. Patel was ____ praised for her handling of the client's complaint.",
+     "o": [
+      "public",
+      "publicly",
+      "publicize",
+      "publicity"
+     ],
+     "a": 1,
+     "topic": "wordform",
+     "e": "Cần trạng từ bổ nghĩa cho động từ bị động “praised” → publicly (một cách công khai). public là tính từ, publicity là danh từ.",
+     "vi": "Bà Patel đã được khen ngợi công khai vì cách xử lý khiếu nại của khách hàng."
+    },
+    {
+     "q": "Applicants must submit a ____ résumé along with a cover letter.",
+     "o": [
+      "completely",
+      "completion",
+      "complete",
+      "completing"
+     ],
+     "a": 2,
+     "topic": "wordform",
+     "e": "Trước danh từ “résumé” cần tính từ → complete (đầy đủ). completely là trạng từ, completion là danh từ.",
+     "vi": "Ứng viên phải nộp một bản sơ yếu lý lịch đầy đủ cùng với thư xin việc."
+    },
+    {
+     "q": "The ____ of the new terminal has been delayed by heavy rain.",
+     "o": [
+      "constructive",
+      "constructed",
+      "constructively",
+      "construction"
+     ],
+     "a": 3,
+     "topic": "wordform",
+     "e": "Sau “The” và trước “of” cần danh từ → construction (việc xây dựng). constructive là tính từ, constructed là phân từ.",
+     "vi": "Việc xây dựng nhà ga mới đã bị trì hoãn do mưa lớn."
+    },
+    {
+     "q": "Employees are ____ to attend the safety briefing on Monday.",
+     "o": [
+      "encouraged",
+      "encourage",
+      "encouraging",
+      "encouragement"
+     ],
+     "a": 0,
+     "topic": "wordform",
+     "e": "Sau “are” và trước “to attend” cần phân từ bị động: be encouraged to V (được khuyến khích làm gì). encouraging mang nghĩa chủ động.",
+     "vi": "Nhân viên được khuyến khích tham dự buổi hướng dẫn an toàn vào thứ Hai."
+    },
+    {
+     "q": "Mr. Lim is a highly ____ sales representative who consistently meets his monthly targets.",
+     "o": [
+      "motivate",
+      "motivated",
+      "motivation",
+      "motivating"
+     ],
+     "a": 1,
+     "topic": "wordform",
+     "e": "Sau trạng từ “highly” và trước danh từ cần tính từ chỉ người: motivated (có động lực). motivating nghĩa là “tạo động lực” cho người khác.",
+     "vi": "Ông Lim là một đại diện bán hàng rất có động lực, luôn đạt chỉ tiêu hằng tháng."
+    },
+    {
+     "q": "The committee will make a ____ on the proposal by the end of the week.",
+     "o": [
+      "decide",
+      "decisive",
+      "decision",
+      "decisively"
+     ],
+     "a": 2,
+     "topic": "wordform",
+     "e": "Sau mạo từ “a” và động từ make cần danh từ → decision (make a decision = đưa ra quyết định).",
+     "vi": "Ủy ban sẽ đưa ra quyết định về đề xuất trước cuối tuần này."
+    },
+    {
+     "q": "Our delivery staff handle fragile items very ____.",
+     "o": [
+      "careful",
+      "care",
+      "carefulness",
+      "carefully"
+     ],
+     "a": 3,
+     "topic": "wordform",
+     "e": "Cần trạng từ bổ nghĩa cho động từ “handle” (đứng sau very) → carefully. careful là tính từ, care/carefulness là danh từ.",
+     "vi": "Nhân viên giao hàng của chúng tôi xử lý các mặt hàng dễ vỡ rất cẩn thận."
+    },
+    {
+     "q": "The manufacturer will ____ its latest electric model at the auto show next month.",
+     "o": [
+      "unveil",
+      "tolerate",
+      "retain",
+      "resume"
+     ],
+     "a": 0,
+     "topic": "vocabulary",
+     "e": "unveil a model = giới thiệu/ra mắt mẫu xe. tolerate = chịu đựng, retain = giữ lại, resume = tiếp tục.",
+     "vi": "Nhà sản xuất sẽ ra mắt mẫu xe điện mới nhất của mình tại triển lãm ô tô vào tháng tới."
+    },
+    {
+     "q": "Passengers must ____ their boarding passes at the gate before entering the aircraft.",
+     "o": [
+      "invest",
+      "present",
+      "adopt",
+      "attach"
+     ],
+     "a": 1,
+     "topic": "vocabulary",
+     "e": "present a boarding pass = xuất trình thẻ lên máy bay. invest = đầu tư, adopt = áp dụng, attach = đính kèm (không hợp với gate).",
+     "vi": "Hành khách phải xuất trình thẻ lên máy bay tại cổng trước khi vào máy bay."
+    },
+    {
+     "q": "Only ____ staff members may enter the server room.",
+     "o": [
+      "spacious",
+      "hesitant",
+      "authorized",
+      "appreciative"
+     ],
+     "a": 2,
+     "topic": "vocabulary",
+     "e": "authorized staff = nhân viên được ủy quyền. spacious = rộng rãi, hesitant = do dự, appreciative = biết ơn: không đi với staff members trong ngữ cảnh này.",
+     "vi": "Chỉ những nhân viên được ủy quyền mới được vào phòng máy chủ."
+    },
+    {
+     "q": "The restaurant's ____ for freshly baked bread has attracted many regular customers.",
+     "o": [
+      "rotation",
+      "hesitation",
+      "fixture",
+      "reputation"
+     ],
+     "a": 3,
+     "topic": "vocabulary",
+     "e": "reputation for + N = danh tiếng về. rotation = sự luân phiên, hesitation = sự do dự, fixture = vật cố định.",
+     "vi": "Danh tiếng về bánh mì nướng tươi của nhà hàng đã thu hút nhiều khách quen."
+    },
+    {
+     "q": "Orders placed before noon are ____ shipped on the same day.",
+     "o": [
+      "usually",
+      "lately",
+      "hardly",
+      "formerly"
+     ],
+     "a": 0,
+     "topic": "vocabulary",
+     "e": "usually shipped on the same day = thường được gửi trong ngày. lately = gần đây, hardly = hầu như không, formerly = trước đây: sai nghĩa với “are shipped”.",
+     "vi": "Các đơn hàng đặt trước buổi trưa thường được gửi đi ngay trong ngày."
+    },
+    {
+     "q": "The new policy aims to ____ unnecessary paperwork in the accounting department.",
+     "o": [
+      "inherit",
+      "eliminate",
+      "decorate",
+      "afford"
+     ],
+     "a": 1,
+     "topic": "vocabulary",
+     "e": "eliminate paperwork = loại bỏ giấy tờ. inherit = thừa kế, decorate = trang trí, afford = có đủ khả năng.",
+     "vi": "Chính sách mới nhằm loại bỏ các giấy tờ không cần thiết ở phòng kế toán."
+    },
+    {
+     "q": "Thank you for being a ____ customer of Greenfield Grocers for the past ten years.",
+     "o": [
+      "weighed",
+      "measured",
+      "valued",
+      "priced"
+     ],
+     "a": 2,
+     "topic": "vocabulary",
+     "e": "a valued customer = khách hàng quý giá (cách nói quen thuộc trong thư cảm ơn). weighed, measured, priced là phân từ chỉ vật, không dùng cho customer.",
+     "vi": "Cảm ơn quý vị đã là khách hàng quý giá của Greenfield Grocers trong mười năm qua."
+    },
+    {
+     "q": "Staff must submit all travel ____ with the original receipts by the end of the month.",
+     "o": [
+      "distances",
+      "ventures",
+      "tendencies",
+      "expenses"
+     ],
+     "a": 3,
+     "topic": "vocabulary",
+     "e": "travel expenses = chi phí đi lại, đi với “receipts” (biên lai). Các từ còn lại không nộp kèm biên lai.",
+     "vi": "Nhân viên phải nộp tất cả chi phí đi lại kèm biên lai gốc trước cuối tháng."
+    },
+    {
+     "q": "By the time the auditors arrive, the finance team ____ all of the quarterly reports.",
+     "o": [
+      "will have completed",
+      "completes",
+      "has completed",
+      "completed"
+     ],
+     "a": 0,
+     "topic": "verb",
+     "e": "“By the time + hiện tại đơn” (arrive) cho hành động hoàn tất trước một mốc tương lai → tương lai hoàn thành will have completed.",
+     "vi": "Trước khi các kiểm toán viên đến, nhóm tài chính sẽ đã hoàn thành tất cả báo cáo hằng quý."
+    },
+    {
+     "q": "Every contractor ____ to wear a safety helmet while working on the construction site.",
+     "o": [
+      "requires",
+      "is required",
+      "requiring",
+      "require"
+     ],
+     "a": 1,
+     "topic": "verb",
+     "e": "Chủ ngữ số ít “Every contractor” chịu tác động và theo sau là “to wear” → bị động is required to V (bị yêu cầu làm gì). requires cần tân ngữ.",
+     "vi": "Mọi nhà thầu đều được yêu cầu đội mũ bảo hộ khi làm việc tại công trường."
+    },
+    {
+     "q": "The new branch ____ next spring if the city approves the building permit.",
+     "o": [
+      "opened",
+      "has opened",
+      "will open",
+      "opening"
+     ],
+     "a": 2,
+     "topic": "verb",
+     "e": "Mệnh đề if ở hiện tại đơn (approves) và có “next spring” → mệnh đề chính dùng tương lai will open.",
+     "vi": "Chi nhánh mới sẽ mở cửa vào mùa xuân tới nếu thành phố chấp thuận giấy phép xây dựng."
+    },
+    {
+     "q": "Neither the manager nor the assistants ____ informed of the schedule change before Tuesday.",
+     "o": [
+      "was",
+      "has been",
+      "being",
+      "were"
+     ],
+     "a": 3,
+     "topic": "verb",
+     "e": "Với neither… nor, động từ hòa hợp với chủ ngữ gần nhất (assistants – số nhiều) và “before Tuesday” chỉ quá khứ → were. was/has been là số ít.",
+     "vi": "Cả người quản lý lẫn các trợ lý đều không được thông báo về thay đổi lịch trước thứ Ba."
+    },
+    {
+     "q": "The conference will be held ____ the Grand Hotel from March 3 to 5.",
+     "o": [
+      "at",
+      "during",
+      "since",
+      "toward"
+     ],
+     "a": 0,
+     "topic": "preposition",
+     "e": "at + tên địa điểm cụ thể (at the Grand Hotel). during/since chỉ thời gian, toward chỉ hướng.",
+     "vi": "Hội nghị sẽ được tổ chức tại khách sạn Grand từ ngày 3 đến ngày 5 tháng Ba."
+    },
+    {
+     "q": "Please submit your expense report ____ Friday at the latest.",
+     "o": [
+      "until",
+      "by",
+      "among",
+      "over"
+     ],
+     "a": 1,
+     "topic": "preposition",
+     "e": "by + mốc thời gian = không muộn hơn; đi với “at the latest”. until diễn tả hành động kéo dài tới mốc đó.",
+     "vi": "Vui lòng nộp báo cáo chi phí chậm nhất là vào thứ Sáu."
+    },
+    {
+     "q": "The seminar was canceled ____ the speaker's illness.",
+     "o": [
+      "because",
+      "even though",
+      "because of",
+      "in case"
+     ],
+     "a": 2,
+     "topic": "preposition",
+     "e": "Sau chỗ trống là cụm danh từ “the speaker's illness” nên cần giới từ because of. because/even though/in case đi với mệnh đề.",
+     "vi": "Buổi hội thảo bị hủy vì diễn giả bị ốm."
+    },
+    {
+     "q": "____ the demand for electric vehicles has grown, the factory has hired two hundred more workers.",
+     "o": [
+      "Despite",
+      "Instead",
+      "However",
+      "Because"
+     ],
+     "a": 3,
+     "topic": "conjunction",
+     "e": "Sau chỗ trống là một mệnh đề đầy đủ và quan hệ nguyên nhân – kết quả → liên từ Because. Despite cần danh từ; Instead/However là trạng từ nối.",
+     "vi": "Vì nhu cầu về xe điện tăng lên, nhà máy đã tuyển thêm hai trăm công nhân."
+    },
+    {
+     "q": "The training is free of charge ____ participants register before April 1.",
+     "o": [
+      "as long as",
+      "so that",
+      "whereas",
+      "rather than"
+     ],
+     "a": 0,
+     "topic": "conjunction",
+     "e": "as long as = miễn là, chỉ điều kiện. so that = để, whereas = trong khi (đối lập), rather than = thay vì.",
+     "vi": "Khóa đào tạo miễn phí miễn là người tham gia đăng ký trước ngày 1 tháng Tư."
+    },
+    {
+     "q": "The first proposal was too expensive; ____, the board asked for a revised budget.",
+     "o": [
+      "nonetheless",
+      "therefore",
+      "likewise",
+      "meanwhile"
+     ],
+     "a": 1,
+     "topic": "conjunction",
+     "e": "Quan hệ nguyên nhân – kết quả (quá đắt → yêu cầu sửa ngân sách) → therefore. nonetheless = tuy nhiên, likewise = tương tự, meanwhile = trong khi đó.",
+     "vi": "Đề xuất đầu tiên quá đắt; do đó, hội đồng yêu cầu một ngân sách điều chỉnh."
+    },
+    {
+     "q": "Ms. Reyes asked the interns to introduce ____ to the department heads.",
+     "o": [
+      "them",
+      "their",
+      "themselves",
+      "theirs"
+     ],
+     "a": 2,
+     "topic": "pronoun",
+     "e": "Tân ngữ trùng với chủ thể của hành động (interns tự giới thiệu) → đại từ phản thân themselves. them chỉ người khác.",
+     "vi": "Bà Reyes yêu cầu các thực tập sinh tự giới thiệu với các trưởng phòng."
+    },
+    {
+     "q": "The woman ____ designed our new logo has been offered a full-time position.",
+     "o": [
+      "whom",
+      "whose",
+      "which",
+      "who"
+     ],
+     "a": 3,
+     "topic": "relative",
+     "e": "Chỗ trống làm chủ ngữ của “designed”, tiền ngữ là người → who. whom là tân ngữ, whose chỉ sở hữu, which dùng cho vật.",
+     "vi": "Người phụ nữ đã thiết kế logo mới của chúng tôi đã được mời làm việc toàn thời gian."
+    },
+    {
+     "q": "This year's attendance was ____ than we had expected.",
+     "o": [
+      "higher",
+      "high",
+      "highest",
+      "highly"
+     ],
+     "a": 0,
+     "topic": "comparison",
+     "e": "Có “than” → so sánh hơn: higher. high là nguyên cấp, highest là so sánh nhất, highly là trạng từ.",
+     "vi": "Lượng người tham dự năm nay cao hơn chúng tôi dự kiến."
+    },
+    {
+     "q": "The manager suggested ____ the meeting until all of the data are available.",
+     "o": [
+      "to postpone",
+      "postponing",
+      "postpone",
+      "postponed"
+     ],
+     "a": 1,
+     "topic": "verbform",
+     "e": "suggest + V-ing (suggest không đi với to V). postpone trần/postponed không đúng cấu trúc.",
+     "vi": "Người quản lý đề nghị hoãn cuộc họp cho đến khi có đầy đủ dữ liệu."
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-2",
+   "part": 6,
+   "passages": [
+    {
+     "title": "Web page: Tour xe đạp điện ven biển Seaview",
+     "label": "Web page",
+     "paragraphs": [
+      "Seaview E-Bike Tours\nDiscover the coastline on two wheels",
+      "Our guided tours are [1] to riders of all fitness levels, because the electric motors make even steep hills easy. Every group is led by a local guide who will point out historic landmarks and the best photo spots.",
+      "Tours depart daily at 9:00 A.M. and 2:00 P.M. from our shop on Harbor Road. [2] They are all included in the price of your ticket.",
+      "Because our groups are small, we recommend that you [3] a spot at least two days in advance. Bookings can be changed free of charge up to 24 hours before departure. Guests who cancel later than that [4] a fee of 50 percent."
+     ],
+     "questions": [
+      {
+       "o": [
+        "accessible",
+        "access",
+        "accessibly",
+        "accessibility"
+       ],
+       "a": 0,
+       "kind": "word",
+       "topic": "wordform",
+       "e": "Sau “are” và trước “to riders” cần tính từ → accessible (phù hợp/dễ tiếp cận với). access là danh từ/động từ, accessibly là trạng từ."
+      },
+      {
+       "o": [
+        "Guests under the age of twelve must be accompanied by an adult.",
+        "The shop has been renovated to include a small café.",
+        "Helmets, water bottles, and rain jackets are available for every guest.",
+        "Most tours are led by guides who were born in the area."
+       ],
+       "a": 2,
+       "kind": "sentence",
+       "e": "Câu sau nói “They are all included in the price” → “They” phải chỉ nhiều vật cụ thể ở câu trước: mũ bảo hiểm, chai nước, áo mưa. Các câu khác không có danh từ số nhiều nào để “They” thay thế."
+      },
+      {
+       "o": [
+        "reserve",
+        "reserves",
+        "reserved",
+        "reserving"
+       ],
+       "a": 0,
+       "kind": "grammar",
+       "topic": "verb",
+       "e": "Sau “recommend that you” dùng động từ nguyên mẫu không “to” (cách nói giả định): recommend that you reserve. reserves/reserved không đúng dạng."
+      },
+      {
+       "o": [
+        "will be charged",
+        "will charge",
+        "are charging",
+        "charged"
+       ],
+       "a": 0,
+       "kind": "grammar",
+       "topic": "verb",
+       "e": "Chủ ngữ “Guests” nhận khoản phí nên dùng bị động; mốc “later than that” (nói về việc hủy sau này) → will be charged a fee. will charge/are charging là chủ động, charged thiếu trợ động từ."
+      }
+     ]
+    },
+    {
+     "title": "E-mail: Chương trình cố vấn nghề nghiệp mới",
+     "label": "E-mail",
+     "paragraphs": [
+      "To: All Employees\nFrom: Rachel Gomez, Human Resources\nDate: January 4\nSubject: Mentorship Program",
+      "I am pleased to announce that Delmar Associates will launch a new mentorship program on February 1. The program pairs employees who have been with the company for less than two years with [1] colleagues from other departments.",
+      "Mentors and mentees will meet once a month to discuss career goals, workplace challenges, and professional development. [2], participants may attend optional workshops on topics such as public speaking and time management.",
+      "Employees who wish to take part [3] the program should complete the online application by January 20. Applications will be reviewed by a committee, and you will be notified by e-mail no later than January 27. [4] Those who are not selected will be given priority in the next round."
+     ],
+     "questions": [
+      {
+       "o": [
+        "experienced",
+        "experience",
+        "experiencing",
+        "experiences"
+       ],
+       "a": 0,
+       "kind": "word",
+       "topic": "wordform",
+       "e": "Trước danh từ “colleagues” cần tính từ chỉ người: experienced (có kinh nghiệm). experiencing mang nghĩa chủ động “đang trải nghiệm”."
+      },
+      {
+       "o": [
+        "In addition",
+        "Otherwise",
+        "Nevertheless",
+        "As a result"
+       ],
+       "a": 0,
+       "kind": "vocabulary",
+       "topic": "conjunction",
+       "e": "Câu trước nói về các buổi gặp hằng tháng, câu này bổ sung thêm hội thảo tùy chọn → In addition (ngoài ra). Otherwise/Nevertheless/As a result không đúng logic bổ sung."
+      },
+      {
+       "o": [
+        "in",
+        "on",
+        "at",
+        "with"
+       ],
+       "a": 0,
+       "kind": "grammar",
+       "topic": "preposition",
+       "e": "Cụm cố định take part in = tham gia vào."
+      },
+      {
+       "o": [
+        "Mentors will receive a small gift card at the end of the year.",
+        "Because spaces are limited, not every applicant can be accepted in February.",
+        "Delmar Associates was founded in 1985 by two engineers.",
+        "The workshops will be held in the main conference room."
+       ],
+       "a": 1,
+       "kind": "sentence",
+       "e": "Câu sau nói “Those who are not selected…” → câu trước phải nói rằng không phải ai cũng được chọn (không gian hạn chế). Các câu khác không dẫn tới ý “những người không được chọn”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-3",
+   "part": 7,
+   "passages": [
+    {
+     "title": "Bài báo: Khách sạn Alder Bay mở cửa lại sau cải tạo sảnh",
+     "type": "single",
+     "texts": [
+      {
+       "label": "Article",
+       "paragraphs": [
+        "The Alder Bay Hotel, a landmark on the waterfront since 1962, reopened its doors on Monday after a six-month renovation of its lobby and ground-floor restaurant. The $4.2 million project was funded in part by a city grant for the preservation of historic buildings.",
+        "General manager Helen Marsh said the goal was to modernize the space without losing its original character. \"We kept the marble floor and the brass staircase,\" she said. \"But we replaced the old lighting with energy-efficient fixtures and added charging stations for electronic devices.\" The restaurant, now called Tide & Table, has doubled its seating to 80 and will serve locally sourced seafood.",
+        "During the renovation, the hotel remained open, but the number of rooms available was cut by a third, and several corporate events were moved to other venues. Ms. Marsh said that business has since recovered, with 90 percent of rooms booked for the coming month. The hotel will hold a public open house on Saturday, January 9, from 11:00 A.M. to 3:00 P.M., when residents may tour the lobby and sample dishes from the new menu."
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "q": "What is the article mainly about?",
+       "o": [
+        "A hotel's plan to open a second restaurant",
+        "The reopening of a hotel after renovation work",
+        "A city grant for new construction projects",
+        "The retirement of a hotel manager"
+       ],
+       "a": 1,
+       "e": "Bài báo mở đầu nói khách sạn mở cửa lại sau sáu tháng cải tạo sảnh và nhà hàng → nội dung chính là việc mở cửa lại sau cải tạo."
+      },
+      {
+       "q": "What is NOT mentioned as a change made to the hotel?",
+       "o": [
+        "New lighting",
+        "Charging stations for devices",
+        "A larger restaurant",
+        "Additional guest rooms"
+       ],
+       "a": 3,
+       "e": "Đoạn 2 nhắc đến đèn mới, trạm sạc và nhà hàng tăng gấp đôi số chỗ; không hề nói đến việc thêm phòng khách (số phòng chỉ bị giảm tạm thời trong lúc sửa)."
+      },
+      {
+       "q": "What will happen on January 9?",
+       "o": [
+        "The hotel will offer discounted rooms.",
+        "Local residents will be invited to see the new lobby.",
+        "The restaurant will close for further repairs.",
+        "Corporate events will return to the hotel."
+       ],
+       "a": 1,
+       "e": "Đoạn 3: open house công khai vào thứ Bảy 9/1, người dân có thể tham quan sảnh và nếm món ăn → cư dân được mời xem sảnh mới."
+      }
+     ]
+    },
+    {
+     "title": "Chat nhóm: Lô máy tính xách tay về thiếu",
+     "type": "single",
+     "texts": [
+      {
+       "label": "Online chat discussion",
+       "paragraphs": [
+        "Priya Nair (10:02 A.M.)\nOur new laptops arrived this morning, but only 12 of the 20 we ordered.\nTom Becker (10:04 A.M.)\nThe supplier told me the rest are on back order until the 18th. Which team should get the new ones first?\nPriya Nair (10:05 A.M.)\nSales. Three new hires start on Monday.\nDana Cho (10:07 A.M.)\nI can set up the 12 this afternoon. But I'll need the old laptops back so I can wipe the data. Can someone collect them?\nTom Becker (10:08 A.M.)\nI'll do it right after lunch. Should marketing get the rest?\nPriya Nair (10:09 A.M.)\nYes. The other departments will have to wait.\nDana Cho (10:10 A.M.)\nUnderstood. I'll send everyone an e-mail so no one is surprised."
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "q": "Why is Ms. Nair concerned?",
+       "o": [
+        "Some laptops were damaged during delivery.",
+        "Fewer laptops were delivered than ordered.",
+        "The supplier raised its prices.",
+        "New employees have not been hired yet."
+       ],
+       "a": 1,
+       "e": "Cô Nair nói chỉ có 12 trong 20 máy đã đặt được giao → số máy giao ít hơn số đặt."
+      },
+      {
+       "q": "At 10:10 A.M., what does Ms. Cho most likely mean when she writes, \"so no one is surprised\"?",
+       "o": [
+        "She wants staff to know about the delay in advance.",
+        "She plans to give everyone a new laptop.",
+        "She hopes to hold a party for the new hires.",
+        "She needs employees to return their old laptops by Monday."
+       ],
+       "a": 0,
+       "e": "Cô Cho sẽ gửi e-mail để mọi người biết trước rằng phòng ban khác phải chờ máy mới → báo trước về sự chậm trễ. Việc thu máy cũ do ông Becker lo, không phải mục đích của e-mail."
+      },
+      {
+       "q": "What will Mr. Becker do after lunch?",
+       "o": [
+        "Contact the supplier",
+        "Set up the new laptops",
+        "Collect the old laptops",
+        "Interview new hires"
+       ],
+       "a": 2,
+       "e": "Cô Cho nhờ ai đó thu lại máy cũ; ông Becker trả lời “I'll do it right after lunch” → thu máy cũ."
+      }
+     ]
+    },
+    {
+     "title": "Bài báo + e-mail: Chợ nông sản Riverton chuyển vào trong nhà",
+     "type": "double",
+     "texts": [
+      {
+       "label": "Article",
+       "paragraphs": [
+        "RIVERTON FARMERS' MARKET GOES INDOORS\nDecember 15",
+        "The Riverton Farmers' Market will move indoors for the winter, organizers announced yesterday. Beginning January 10, the market will be held at the Millbrook Community Hall, 220 Cedar Lane, instead of Dunlap Square. Hours will change as well: the market will open from 10:00 A.M. to 2:00 P.M. every Sunday, rather than 8:00 A.M. to 1:00 P.M.",
+        "Because the hall can hold fewer stalls, the number of vendors will be limited to 40, compared with 65 in the summer. Returning vendors will be given first choice of spaces, and their applications must be received by December 22. Any remaining spaces will then be offered to new vendors.",
+        "Market manager Olivia Grant said the indoor location will also offer free parking, something customers have requested for years. The winter market will run through March 28, when it will return to Dunlap Square."
+       ]
+      },
+      {
+       "label": "E-mail",
+       "paragraphs": [
+        "To: Olivia Grant\nFrom: Jonas Weber\nDate: December 20\nSubject: Winter market",
+        "Dear Ms. Grant,",
+        "I have sold honey and candles at the Riverton market every Sunday for the past three summers. After reading about the move to Millbrook Community Hall, I would like to apply for a table for the winter season. I usually arrive at 6:30 A.M. to set up, so please let me know when vendors may enter the hall.",
+        "Thank you for your time.\n\nJonas Weber"
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "q": "Why was the article written?",
+       "o": [
+        "To announce changes to a market's location and schedule",
+        "To recruit volunteers for a community event",
+        "To advertise a new parking facility",
+        "To report on a rise in food prices"
+       ],
+       "a": 0,
+       "e": "Bài báo thông báo chợ chuyển vào Millbrook Community Hall, đổi giờ họp chợ và thời gian áp dụng → thay đổi về địa điểm và lịch."
+      },
+      {
+       "q": "How many vendors will be able to sell at the winter market?",
+       "o": [
+        "25",
+        "40",
+        "65",
+        "105"
+       ],
+       "a": 1,
+       "e": "Đoạn 3: số người bán bị giới hạn ở 40 (so với 65 vào mùa hè). 25 là mức chênh lệch."
+      },
+      {
+       "q": "What is NOT indicated about the winter market?",
+       "o": [
+        "It will take place on Sundays.",
+        "It will offer free parking.",
+        "It will end on March 28.",
+        "It will be held in Dunlap Square."
+       ],
+       "a": 3,
+       "e": "Bài báo nói chợ mùa đông họp ở Millbrook Community Hall, không phải Dunlap Square (chợ chỉ quay lại đó sau ngày 28/3). Các ý còn lại đều được nêu."
+      },
+      {
+       "q": "What is suggested about Mr. Weber?",
+       "o": [
+        "He has never sold at the market before.",
+        "He sent his application before the deadline for returning vendors.",
+        "He will sell only honey at the winter market.",
+        "He prefers the market's summer hours."
+       ],
+       "a": 1,
+       "e": "E-mail đề ngày 20/12 và ông Weber đã bán ở chợ ba mùa hè (người bán quay lại); bài báo nêu hạn nộp đơn của người bán quay lại là 22/12 → ông gửi trước hạn. Cần kết hợp cả hai văn bản."
+      },
+      {
+       "q": "What does Mr. Weber ask Ms. Grant to do?",
+       "o": [
+        "Lower the price of a table",
+        "Move his stall to Dunlap Square",
+        "Extend the application deadline",
+        "Tell him when he can enter the hall to set up"
+       ],
+       "a": 3,
+       "e": "Cuối đoạn 2 e-mail: “please let me know when vendors may enter the hall” → hỏi khi nào người bán được vào hội trường để chuẩn bị."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-4",
+   "part": "C",
+   "questions": [
+    {
+     "q": "The revised budget must ____ approval from the board before work can begin.",
+     "o": [
+      "gain",
+      "lift",
+      "drag",
+      "tilt"
+     ],
+     "a": 0,
+     "colloc": "gain approval",
+     "cvi": "nhận được sự chấp thuận",
+     "e": "gain approval = nhận được sự chấp thuận. lift/drag/tilt không đi với approval.",
+     "vi": "Ngân sách điều chỉnh phải nhận được sự chấp thuận của hội đồng trước khi công việc có thể bắt đầu."
+    },
+    {
+     "q": "After weeks of talks, the two firms managed to ____ a deal on shared shipping costs.",
+     "o": [
+      "beat",
+      "strike",
+      "mark",
+      "catch"
+     ],
+     "a": 1,
+     "colloc": "strike a deal",
+     "cvi": "chốt/đạt được thỏa thuận",
+     "e": "strike a deal = chốt một thỏa thuận. beat/mark/catch không đi với deal theo nghĩa này.",
+     "vi": "Sau nhiều tuần đàm phán, hai công ty đã chốt được thỏa thuận về chi phí vận chuyển chung."
+    },
+    {
+     "q": "There is a ____ reason to upgrade the accounting system before the next tax season.",
+     "o": [
+      "pushing",
+      "dragging",
+      "compelling",
+      "forcing"
+     ],
+     "a": 2,
+     "colloc": "compelling reason",
+     "cvi": "lý do thuyết phục",
+     "e": "compelling reason = lý do thuyết phục. pushing/dragging/forcing không đi với reason.",
+     "vi": "Có một lý do thuyết phục để nâng cấp hệ thống kế toán trước mùa thuế tới."
+    },
+    {
+     "q": "Online sales are expected to rise ____ during the holiday season.",
+     "o": [
+      "loosely",
+      "blindly",
+      "tightly",
+      "sharply"
+     ],
+     "a": 3,
+     "colloc": "rise sharply",
+     "cvi": "tăng mạnh",
+     "e": "rise sharply = tăng mạnh. loosely/blindly/tightly không đi với rise trong ngữ cảnh doanh số.",
+     "vi": "Doanh số bán hàng trực tuyến dự kiến sẽ tăng mạnh trong mùa lễ."
+    },
+    {
+     "q": "The company is committed ____ reducing packaging waste by half within three years.",
+     "o": [
+      "to",
+      "for",
+      "with",
+      "on"
+     ],
+     "a": 0,
+     "colloc": "be committed to",
+     "cvi": "cam kết với",
+     "e": "be committed to + V-ing = cam kết làm gì. for/with/on không đi với committed.",
+     "vi": "Công ty cam kết giảm một nửa rác thải bao bì trong vòng ba năm."
+    },
+    {
+     "q": "The east entrance will remain closed for the time ____.",
+     "o": [
+      "going",
+      "being",
+      "living",
+      "waiting"
+     ],
+     "a": 1,
+     "colloc": "for the time being",
+     "cvi": "trong lúc này, tạm thời",
+     "e": "for the time being = tạm thời, trong lúc này (cụm cố định). going/living/waiting không tạo thành cụm.",
+     "vi": "Lối vào phía đông sẽ tạm thời đóng cửa trong lúc này."
+    },
+    {
+     "q": "Please ____ arrangements for your airport transfer at least a week before you travel.",
+     "o": [
+      "do",
+      "hold",
+      "make",
+      "keep"
+     ],
+     "a": 2,
+     "colloc": "make arrangements",
+     "cvi": "sắp xếp, thu xếp",
+     "e": "make arrangements = sắp xếp, thu xếp. do/hold/keep không đi với arrangements.",
+     "vi": "Vui lòng sắp xếp việc đưa đón sân bay của quý vị ít nhất một tuần trước khi đi."
+    },
+    {
+     "q": "Mr. Alonso wished to ____ his appreciation to everyone who helped organize the event.",
+     "o": [
+      "expose",
+      "expand",
+      "extract",
+      "express"
+     ],
+     "a": 3,
+     "colloc": "express appreciation",
+     "cvi": "bày tỏ lòng cảm kích",
+     "e": "express appreciation = bày tỏ sự cảm kích. expose = phơi bày, expand = mở rộng, extract = trích xuất.",
+     "vi": "Ông Alonso muốn bày tỏ lòng cảm kích đến tất cả những người đã giúp tổ chức sự kiện."
+    },
+    {
+     "q": "The safety committee will carry out a ____ review of all factory procedures this month.",
+     "o": [
+      "comprehensive",
+      "spacious",
+      "edible",
+      "fragile"
+     ],
+     "a": 0,
+     "colloc": "comprehensive review",
+     "cvi": "đánh giá toàn diện",
+     "e": "comprehensive review = đánh giá toàn diện. spacious = rộng rãi, edible = ăn được, fragile = dễ vỡ.",
+     "vi": "Ủy ban an toàn sẽ thực hiện đánh giá toàn diện tất cả quy trình của nhà máy trong tháng này."
+    },
+    {
+     "q": "The film is expected to ____ the record for opening-weekend ticket sales.",
+     "o": [
+      "bend",
+      "break",
+      "fold",
+      "bite"
+     ],
+     "a": 1,
+     "colloc": "break a record",
+     "cvi": "phá kỷ lục",
+     "e": "break a record = phá kỷ lục. bend/fold/bite không đi với record.",
+     "vi": "Bộ phim được kỳ vọng sẽ phá kỷ lục doanh thu vé cuối tuần đầu tiên."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "word": "in advance",
+   "pos": "adverb",
+   "vi": "trước, từ trước",
+   "ex": "We recommend that you reserve a spot at least two days in advance."
+  },
+  {
+   "word": "landmarks",
+   "pos": "noun",
+   "vi": "địa danh, công trình nổi tiếng",
+   "ex": "Every group is led by a local guide who will point out historic landmarks and the best photo spots."
+  },
+  {
+   "word": "mentorship",
+   "pos": "noun",
+   "vi": "sự cố vấn, hướng dẫn nghề nghiệp",
+   "ex": "Subject: Mentorship Program"
+  },
+  {
+   "word": "priority",
+   "pos": "noun",
+   "vi": "sự ưu tiên",
+   "ex": "Those who are not selected will be given priority in the next round."
+  },
+  {
+   "word": "renovation",
+   "pos": "noun",
+   "vi": "sự cải tạo, tu sửa",
+   "ex": "The Alder Bay Hotel reopened its doors on Monday after a six-month renovation of its lobby and ground-floor restaurant."
+  },
+  {
+   "word": "funded",
+   "pos": "verb",
+   "vi": "được tài trợ",
+   "ex": "The $4.2 million project was funded in part by a city grant for the preservation of historic buildings."
+  },
+  {
+   "word": "back order",
+   "pos": "noun",
+   "vi": "hàng đặt trước chưa có, chờ nhập",
+   "ex": "The supplier told me the rest are on back order until the 18th."
+  },
+  {
+   "word": "vendors",
+   "pos": "noun",
+   "vi": "người bán hàng, nhà cung cấp",
+   "ex": "The number of vendors will be limited to 40, compared with 65 in the summer."
+  },
+  {
+   "word": "returning",
+   "pos": "adjective",
+   "vi": "quay lại, đã tham gia trước đây",
+   "ex": "Returning vendors will be given first choice of spaces."
+  },
+  {
+   "word": "notified",
+   "pos": "verb",
+   "vi": "được thông báo",
+   "ex": "You will be notified by e-mail no later than January 27."
+  }
+ ]
+}

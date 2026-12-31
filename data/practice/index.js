@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2027-01-01",
+  "sections": [
+   {
+    "id": "2027-01-01-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2027-01-01-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Web page: Tour xe đạp điện ven biển Seaview",
+     "E-mail: Chương trình cố vấn nghề nghiệp mới"
+    ]
+   },
+   {
+    "id": "2027-01-01-3",
+    "part": 7,
+    "n": 11,
+    "titles": [
+     "Bài báo: Khách sạn Alder Bay mở cửa lại sau cải tạo sảnh",
+     "Chat nhóm: Lô máy tính xách tay về thiếu",
+     "Bài báo + e-mail: Chợ nông sản Riverton chuyển vào trong nhà"
+    ]
+   },
+   {
+    "id": "2027-01-01-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "sections": [
    {

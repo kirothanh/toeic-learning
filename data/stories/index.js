@@ -1,5 +1,21 @@
 window.STORY_INDEX=[
  {
+  "date": "2027-01-01",
+  "stories": [
+   {
+    "id": "2027-01-01-1",
+    "title": "Why Does the Year Begin on 1 January?",
+    "field": "History",
+    "fieldVi": "Lịch sử",
+    "genre": "Explainer",
+    "level": "C1",
+    "summaryVi": "Vì sao năm mới bắt đầu vào ngày 1 tháng 1? Câu trả lời đi qua La Mã cổ đại, lịch Julius và cải cách của Giáo hoàng Gregory.",
+    "words": 494,
+    "vocab": 10
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "stories": [
    {

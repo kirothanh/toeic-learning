@@ -1,0 +1,954 @@
+{
+ "date": "2027-01-01",
+ "stories": [
+  {
+   "id": "2027-01-01-1",
+   "title": "Why Does the Year Begin on 1 January?",
+   "field": "History",
+   "genre": "Explainer",
+   "level": "C1",
+   "summaryVi": "Vì sao năm mới bắt đầu vào ngày 1 tháng 1? Câu trả lời đi qua La Mã cổ đại, lịch Julius và cải cách của Giáo hoàng Gregory.",
+   "paragraphs": [
+    "Nothing in nature marks 1 January as the start of a year. No solstice or equinox falls on that day, and in most of the world the weather gives no hint that anything has ended or begun. The choice is [[arbitrary]], a product of history rather than astronomy. And for many centuries, European countries did not [[adhere to]] it at all.",
+    "The story begins in ancient Rome. According to tradition, the earliest Roman calendar started the year in March, which is why September, October, November and December still carry the Latin names for the seventh to tenth months. Over time, however, the system became [[haphazard]]. Priests were responsible for adding extra days to keep the months in step with the seasons, but they sometimes used that power for political reasons, stretching or shortening the term of an official. By the first century BC, the calendar had slipped months out of line with the real seasons.",
+    "A change had already begun in 153 BC, when Roman consuls started taking office on 1 January, so the civil year slowly began to [[coincide]] with that date. Then Julius Caesar, advised by astronomers, [[devised|devise]] a more reliable system: a year of 365 days, with an extra day added every fourth year. His new Julian calendar came into force on 1 January 45 BC.",
+    "After the Roman Empire collapsed, Europe's calendar became a [[patchwork]] again. Christian communities often preferred dates with religious meaning, such as 25 December, Easter or 25 March. In medieval England, the legal year began on 25 March for centuries, while other cities chose different days. Two cities could therefore disagree about what year it was for the first three months of every calendar year.",
+    "Meanwhile, a small mathematical error was growing. The Julian year was about eleven minutes too long, and by the sixteenth century the spring equinox had drifted ten days from its expected date. This mattered because the date of Easter [[hinged on|hinge on]] the equinox. In 1582, Pope Gregory XIII issued a [[decree]] that removed ten days: 4 October was followed immediately by 15 October. The reform also changed the leap-year rules, so that most century years, such as 1700 and 1900, no longer received an extra day.",
+    "Catholic countries adopted the new calendar quickly, but many Protestant and Orthodox nations [[lagged behind|lag behind]] for generations. Britain and its American colonies waited until 1752, by which time eleven days had to be dropped, and 2 September was followed by 14 September. The same reform finally moved the start of the British year to 1 January.",
+    "Today, the Gregorian calendar is so familiar that it seems like a law of nature. Governments [[tally]] their budgets by it, airlines publish their timetables by it, and billions of people celebrate its first midnight. Yet it is the result of Roman politics, a medieval habit and a papal decision. Even now it is not perfect: it will be wrong by about one day in roughly three thousand years."
+   ],
+   "vocab": [
+    {
+     "word": "arbitrary",
+     "ipa": "/ˈɑː.bɪ.trər.i/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "based on chance or personal choice, not on a reason or plan",
+     "vi": "tùy tiện, ngẫu nhiên",
+     "synonyms": [
+      "random",
+      "unreasoned"
+     ],
+     "example": "The choice is arbitrary, a product of history rather than astronomy."
+    },
+    {
+     "word": "adhere to",
+     "ipa": "/ədˈhɪər tuː/",
+     "pos": "phrasal verb",
+     "cefr": "C1",
+     "def": "to continue to follow a rule, system or belief",
+     "vi": "tuân thủ, bám theo",
+     "synonyms": [
+      "follow",
+      "obey",
+      "stick to"
+     ],
+     "example": "And for many centuries, European countries did not adhere to it at all."
+    },
+    {
+     "word": "haphazard",
+     "ipa": "/ˌhæpˈhæz.əd/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "not organized or planned in any way",
+     "vi": "bừa bãi, thiếu hệ thống",
+     "synonyms": [
+      "random",
+      "disorganized"
+     ],
+     "example": "Over time, however, the system became haphazard."
+    },
+    {
+     "word": "coincide",
+     "ipa": "/ˌkəʊ.ɪnˈsaɪd/",
+     "pos": "verb",
+     "cefr": "C1",
+     "def": "to happen at the same time or to be the same",
+     "vi": "trùng khớp",
+     "synonyms": [
+      "match",
+      "overlap"
+     ],
+     "example": "A change had already begun in 153 BC, when Roman consuls started taking office on 1 January, so the civil year slowly began to coincide with that date."
+    },
+    {
+     "word": "devise",
+     "ipa": "/dɪˈvaɪz/",
+     "pos": "verb",
+     "cefr": "C1",
+     "def": "to invent a plan, system or object using careful thought",
+     "vi": "nghĩ ra, sáng chế",
+     "synonyms": [
+      "invent",
+      "design",
+      "create"
+     ],
+     "example": "Then Julius Caesar, advised by astronomers, devised a more reliable system: a year of 365 days, with an extra day added every fourth year."
+    },
+    {
+     "word": "patchwork",
+     "ipa": "/ˈpætʃ.wɜːk/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "something made of many different parts that do not fit together neatly",
+     "vi": "mớ chắp vá",
+     "synonyms": [
+      "mixture",
+      "jumble"
+     ],
+     "example": "After the Roman Empire collapsed, Europe's calendar became a patchwork again."
+    },
+    {
+     "word": "hinge on",
+     "ipa": "/hɪndʒ ɒn/",
+     "pos": "phrasal verb",
+     "cefr": "C2",
+     "def": "to depend completely on something",
+     "vi": "phụ thuộc hoàn toàn vào",
+     "synonyms": [
+      "depend on",
+      "rest on"
+     ],
+     "example": "This mattered because the date of Easter hinged on the equinox."
+    },
+    {
+     "word": "decree",
+     "ipa": "/dɪˈkriː/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "an official order from a ruler or government",
+     "vi": "sắc lệnh",
+     "synonyms": [
+      "order",
+      "edict"
+     ],
+     "example": "In 1582, Pope Gregory XIII issued a decree that removed ten days: 4 October was followed immediately by 15 October."
+    },
+    {
+     "word": "lag behind",
+     "ipa": "/læɡ bɪˈhaɪnd/",
+     "pos": "phrasal verb",
+     "cefr": "C1",
+     "def": "to move or develop more slowly than others",
+     "vi": "tụt lại phía sau",
+     "synonyms": [
+      "fall behind",
+      "trail"
+     ],
+     "example": "Catholic countries adopted the new calendar quickly, but many Protestant and Orthodox nations lagged behind for generations."
+    },
+    {
+     "word": "tally",
+     "ipa": "/ˈtæl.i/",
+     "pos": "verb",
+     "cefr": "C1",
+     "def": "to count the total of something",
+     "vi": "tính tổng, kiểm đếm",
+     "synonyms": [
+      "count",
+      "add up"
+     ],
+     "example": "Governments tally their budgets by it, airlines publish their timetables by it, and billions of people celebrate its first midnight."
+    }
+   ],
+   "extra": [
+    {
+     "word": "according",
+     "forms": [
+      "according"
+     ],
+     "ipa": "/əˈkɔː.dɪŋ/",
+     "pos": "adverb",
+     "cefr": "B1",
+     "def": "used in 'according to' to show who said or reported something",
+     "vi": "theo như (according to)",
+     "synonyms": []
+    },
+    {
+     "word": "ancient",
+     "forms": [
+      "ancient"
+     ],
+     "ipa": "/ˈeɪn.ʃənt/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "very old; from a time long ago in history",
+     "vi": "cổ đại",
+     "synonyms": [
+      "old"
+     ]
+    },
+    {
+     "word": "astronomers",
+     "forms": [
+      "astronomers"
+     ],
+     "ipa": "/əˈstrɒn.ə.məz/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "scientists who study the stars, planets and space",
+     "vi": "nhà thiên văn",
+     "synonyms": []
+    },
+    {
+     "word": "astronomy",
+     "forms": [
+      "astronomy"
+     ],
+     "ipa": "/əˈstrɒn.ə.mi/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "the scientific study of the stars, planets and space",
+     "vi": "thiên văn học",
+     "synonyms": []
+    },
+    {
+     "word": "budget",
+     "forms": [
+      "budgets"
+     ],
+     "ipa": "/ˈbʌdʒ.ɪt/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a plan of how much money will be earned and spent",
+     "vi": "ngân sách",
+     "synonyms": []
+    },
+    {
+     "word": "celebrate",
+     "forms": [
+      "celebrate"
+     ],
+     "ipa": "/ˈsel.ə.breɪt/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to do something enjoyable on a special day",
+     "vi": "ăn mừng",
+     "synonyms": [
+      "mark"
+     ]
+    },
+    {
+     "word": "century",
+     "forms": [
+      "century",
+      "centuries"
+     ],
+     "ipa": "/ˈsen.tʃər.i/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a period of 100 years",
+     "vi": "thế kỷ",
+     "synonyms": []
+    },
+    {
+     "word": "choice",
+     "forms": [
+      "choice"
+     ],
+     "ipa": "/tʃɔɪs/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "the act of choosing something; the thing chosen",
+     "vi": "sự lựa chọn",
+     "synonyms": [
+      "decision"
+     ]
+    },
+    {
+     "word": "civil",
+     "forms": [
+      "civil"
+     ],
+     "ipa": "/ˈsɪv.əl/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "relating to ordinary public life rather than religion or the army",
+     "vi": "dân sự, thông thường",
+     "synonyms": []
+    },
+    {
+     "word": "collapse",
+     "forms": [
+      "collapsed"
+     ],
+     "ipa": "/kəˈlæps/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to fall down or fail suddenly",
+     "vi": "sụp đổ",
+     "synonyms": [
+      "fall",
+      "break down"
+     ]
+    },
+    {
+     "word": "colony",
+     "forms": [
+      "colonies"
+     ],
+     "ipa": "/ˈkɒl.ə.ni/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a country or area controlled by another, more powerful country",
+     "vi": "thuộc địa",
+     "synonyms": []
+    },
+    {
+     "word": "community",
+     "forms": [
+      "communities"
+     ],
+     "ipa": "/kəˈmjuː.nə.ti/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a group of people who live in the same area or share a belief",
+     "vi": "cộng đồng",
+     "synonyms": []
+    },
+    {
+     "word": "consul",
+     "forms": [
+      "consuls"
+     ],
+     "ipa": "/ˈkɒn.səl/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "one of the two highest officials in ancient Rome",
+     "vi": "chấp chính quan",
+     "synonyms": []
+    },
+    {
+     "word": "disagree",
+     "forms": [
+      "disagree"
+     ],
+     "ipa": "/ˌdɪs.əˈɡriː/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to have a different opinion from someone",
+     "vi": "bất đồng, không đồng ý",
+     "synonyms": []
+    },
+    {
+     "word": "drift",
+     "forms": [
+      "drifted"
+     ],
+     "ipa": "/drɪft/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to move slowly away from a position",
+     "vi": "trôi lệch dần",
+     "synonyms": [
+      "move away"
+     ]
+    },
+    {
+     "word": "earliest",
+     "forms": [
+      "earliest"
+     ],
+     "ipa": "/ˈɜː.li.ɪst/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "first; coming before all others in time",
+     "vi": "sớm nhất, đầu tiên",
+     "synonyms": [
+      "first"
+     ]
+    },
+    {
+     "word": "empire",
+     "forms": [
+      "empire"
+     ],
+     "ipa": "/ˈem.paɪər/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a group of countries ruled by one person or government",
+     "vi": "đế chế",
+     "synonyms": []
+    },
+    {
+     "word": "equinox",
+     "forms": [
+      "equinox"
+     ],
+     "ipa": "/ˈiː.kwɪ.nɒks/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "one of the two days in a year when day and night are the same length",
+     "vi": "điểm phân (ngày đêm bằng nhau)",
+     "synonyms": []
+    },
+    {
+     "word": "error",
+     "forms": [
+      "error"
+     ],
+     "ipa": "/ˈer.ər/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a mistake",
+     "vi": "lỗi, sai sót",
+     "synonyms": [
+      "mistake"
+     ]
+    },
+    {
+     "word": "expected",
+     "forms": [
+      "expected"
+     ],
+     "ipa": "/ɪkˈspek.tɪd/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "thought likely or normal to happen",
+     "vi": "dự kiến, theo lẽ thường",
+     "synonyms": []
+    },
+    {
+     "word": "extra",
+     "forms": [
+      "extra"
+     ],
+     "ipa": "/ˈek.strə/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "more than what is usual or already there",
+     "vi": "thêm, phụ",
+     "synonyms": [
+      "additional"
+     ]
+    },
+    {
+     "word": "familiar",
+     "forms": [
+      "familiar"
+     ],
+     "ipa": "/fəˈmɪl.i.ər/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "well known because you have seen or heard it often",
+     "vi": "quen thuộc",
+     "synonyms": [
+      "well-known"
+     ]
+    },
+    {
+     "word": "generation",
+     "forms": [
+      "generations"
+     ],
+     "ipa": "/ˌdʒen.əˈreɪ.ʃən/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "all the people born around the same time; a period of about 30 years",
+     "vi": "thế hệ",
+     "synonyms": []
+    },
+    {
+     "word": "government",
+     "forms": [
+      "governments"
+     ],
+     "ipa": "/ˈɡʌv.ən.mənt/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "the group of people who officially control a country",
+     "vi": "chính phủ",
+     "synonyms": []
+    },
+    {
+     "word": "hint",
+     "forms": [
+      "hint"
+     ],
+     "ipa": "/hɪnt/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a small sign that shows something",
+     "vi": "dấu hiệu nhỏ, gợi ý",
+     "synonyms": [
+      "sign",
+      "clue"
+     ]
+    },
+    {
+     "word": "issue",
+     "forms": [
+      "issued"
+     ],
+     "ipa": "/ˈɪʃ.uː/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to officially make something known or give it out",
+     "vi": "ban hành",
+     "synonyms": [
+      "announce"
+     ]
+    },
+    {
+     "word": "law",
+     "forms": [
+      "law"
+     ],
+     "ipa": "/lɔː/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a rule made by a government; here, a basic rule of nature",
+     "vi": "luật, quy luật",
+     "synonyms": []
+    },
+    {
+     "word": "legal",
+     "forms": [
+      "legal"
+     ],
+     "ipa": "/ˈliː.ɡəl/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "allowed by or relating to the law",
+     "vi": "hợp pháp, thuộc pháp lý",
+     "synonyms": []
+    },
+    {
+     "word": "leap year",
+     "forms": [
+      "leap-year"
+     ],
+     "ipa": "/ˈliːp ˌjɪər/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a year of 366 days, with an extra day in February",
+     "vi": "năm nhuận",
+     "synonyms": []
+    },
+    {
+     "word": "mathematical",
+     "forms": [
+      "mathematical"
+     ],
+     "ipa": "/ˌmæθ.əˈmæt.ɪ.kəl/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "relating to numbers and calculations",
+     "vi": "thuộc toán học",
+     "synonyms": []
+    },
+    {
+     "word": "matter",
+     "forms": [
+      "mattered"
+     ],
+     "ipa": "/ˈmæt.ər/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to be important",
+     "vi": "quan trọng",
+     "synonyms": [
+      "count"
+     ]
+    },
+    {
+     "word": "medieval",
+     "forms": [
+      "medieval"
+     ],
+     "ipa": "/ˌmed.iˈiː.vəl/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "relating to the Middle Ages, about AD 500 to 1500",
+     "vi": "thuộc thời Trung cổ",
+     "synonyms": []
+    },
+    {
+     "word": "midnight",
+     "forms": [
+      "midnight"
+     ],
+     "ipa": "/ˈmɪd.naɪt/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "twelve o'clock at night",
+     "vi": "nửa đêm",
+     "synonyms": []
+    },
+    {
+     "word": "nation",
+     "forms": [
+      "nations"
+     ],
+     "ipa": "/ˈneɪ.ʃənz/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a country with its own government",
+     "vi": "quốc gia",
+     "synonyms": [
+      "country"
+     ]
+    },
+    {
+     "word": "official",
+     "forms": [
+      "official"
+     ],
+     "ipa": "/əˈfɪʃ.əl/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a person with an important position in an organization",
+     "vi": "quan chức",
+     "synonyms": []
+    },
+    {
+     "word": "papal",
+     "forms": [
+      "papal"
+     ],
+     "ipa": "/ˈpeɪ.pəl/",
+     "pos": "adjective",
+     "cefr": "C1",
+     "def": "relating to the Pope",
+     "vi": "thuộc giáo hoàng",
+     "synonyms": []
+    },
+    {
+     "word": "political",
+     "forms": [
+      "political"
+     ],
+     "ipa": "/pəˈlɪt.ɪ.kəl/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "relating to the way a country is governed",
+     "vi": "thuộc chính trị",
+     "synonyms": []
+    },
+    {
+     "word": "power",
+     "forms": [
+      "power"
+     ],
+     "ipa": "/ˈpaʊər/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "the ability or right to control people or events",
+     "vi": "quyền lực",
+     "synonyms": [
+      "authority"
+     ]
+    },
+    {
+     "word": "preferred",
+     "forms": [
+      "preferred"
+     ],
+     "ipa": "/prɪˈfɜːd/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "liked or chose one thing more than another",
+     "vi": "thích hơn",
+     "synonyms": []
+    },
+    {
+     "word": "priest",
+     "forms": [
+      "priests"
+     ],
+     "ipa": "/priːst/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a person who performs religious duties",
+     "vi": "giáo sĩ, thầy tế",
+     "synonyms": []
+    },
+    {
+     "word": "publish",
+     "forms": [
+      "publish"
+     ],
+     "ipa": "/ˈpʌb.lɪʃ/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to make information available to the public",
+     "vi": "công bố, phát hành",
+     "synonyms": []
+    },
+    {
+     "word": "reform",
+     "forms": [
+      "reform"
+     ],
+     "ipa": "/rɪˈfɔːm/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a change made to improve a system or law",
+     "vi": "cải cách",
+     "synonyms": []
+    },
+    {
+     "word": "reliable",
+     "forms": [
+      "reliable"
+     ],
+     "ipa": "/rɪˈlaɪ.ə.bəl/",
+     "pos": "adjective",
+     "cefr": "B2",
+     "def": "able to be trusted to work well",
+     "vi": "đáng tin cậy",
+     "synonyms": [
+      "dependable"
+     ]
+    },
+    {
+     "word": "religious",
+     "forms": [
+      "religious"
+     ],
+     "ipa": "/rɪˈlɪdʒ.əs/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "relating to a belief in a god or gods",
+     "vi": "thuộc tôn giáo",
+     "synonyms": []
+    },
+    {
+     "word": "remove",
+     "forms": [
+      "removed"
+     ],
+     "ipa": "/rɪˈmuːv/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to take something away",
+     "vi": "loại bỏ, bỏ đi",
+     "synonyms": [
+      "take away"
+     ]
+    },
+    {
+     "word": "responsible",
+     "forms": [
+      "responsible"
+     ],
+     "ipa": "/rɪˈspɒn.sə.bəl/",
+     "pos": "adjective",
+     "cefr": "B1",
+     "def": "having the job of looking after something",
+     "vi": "chịu trách nhiệm",
+     "synonyms": []
+    },
+    {
+     "word": "season",
+     "forms": [
+      "seasons"
+     ],
+     "ipa": "/ˈsiː.zən/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "one of the four periods of the year: spring, summer, autumn or winter",
+     "vi": "mùa",
+     "synonyms": []
+    },
+    {
+     "word": "slip",
+     "forms": [
+      "slipped"
+     ],
+     "ipa": "/slɪp/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to move gradually away from the correct position",
+     "vi": "trượt lệch dần",
+     "synonyms": []
+    },
+    {
+     "word": "solstice",
+     "forms": [
+      "solstice"
+     ],
+     "ipa": "/ˈsɒl.stɪs/",
+     "pos": "noun",
+     "cefr": "C1",
+     "def": "the longest or shortest day of the year",
+     "vi": "điểm chí (ngày dài nhất/ngắn nhất)",
+     "synonyms": []
+    },
+    {
+     "word": "stretch",
+     "forms": [
+      "stretching"
+     ],
+     "ipa": "/stretʃ/",
+     "pos": "verb",
+     "cefr": "B2",
+     "def": "to make something longer",
+     "vi": "kéo dài",
+     "synonyms": [
+      "lengthen"
+     ]
+    },
+    {
+     "word": "system",
+     "forms": [
+      "system"
+     ],
+     "ipa": "/ˈsɪs.təm/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a set of methods or rules for doing something",
+     "vi": "hệ thống, cách tính",
+     "synonyms": []
+    },
+    {
+     "word": "term",
+     "forms": [
+      "term"
+     ],
+     "ipa": "/tɜːm/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "the period of time someone holds an official position",
+     "vi": "nhiệm kỳ",
+     "synonyms": []
+    },
+    {
+     "word": "therefore",
+     "forms": [
+      "therefore"
+     ],
+     "ipa": "/ˈðeə.fɔːr/",
+     "pos": "adverb",
+     "cefr": "B2",
+     "def": "used to show a result of what was just said",
+     "vi": "do đó",
+     "synonyms": [
+      "so",
+      "as a result"
+     ]
+    },
+    {
+     "word": "timetable",
+     "forms": [
+      "timetables"
+     ],
+     "ipa": "/ˈtaɪmˌteɪ.bəl/",
+     "pos": "noun",
+     "cefr": "B1",
+     "def": "a list showing the times when trains, planes or events happen",
+     "vi": "lịch trình, thời gian biểu",
+     "synonyms": [
+      "schedule"
+     ]
+    },
+    {
+     "word": "tradition",
+     "forms": [
+      "tradition"
+     ],
+     "ipa": "/trəˈdɪʃ.ən/",
+     "pos": "noun",
+     "cefr": "B2",
+     "def": "a belief or custom passed down over a long time",
+     "vi": "truyền thống",
+     "synonyms": []
+    },
+    {
+     "word": "wait",
+     "forms": [
+      "waited"
+     ],
+     "ipa": "/weɪt/",
+     "pos": "verb",
+     "cefr": "B1",
+     "def": "to stay until something happens",
+     "vi": "chờ đợi",
+     "synonyms": []
+    }
+   ],
+   "mcq": [
+    {
+     "q": "What is the main idea of the passage?",
+     "o": [
+      "Astronomers discovered that 1 January is the best day to begin a year.",
+      "The Roman calendar was always more accurate than the modern one.",
+      "The start of the year on 1 January is a human choice shaped by long historical changes.",
+      "Britain invented the calendar used all over the world."
+     ],
+     "a": 2,
+     "e": "Đoạn 1 nói ngày 1/1 không có cơ sở thiên văn và là 'sản phẩm của lịch sử'; cả bài kể lại quá trình đó."
+    },
+    {
+     "q": "Why did Julius Caesar introduce a new calendar?",
+     "o": [
+      "The Roman year had drifted out of line with the seasons.",
+      "The Pope asked him to change the date of Easter.",
+      "Consuls refused to take office in January.",
+      "The old calendar had too many leap years."
+     ],
+     "a": 0,
+     "e": "Đoạn 2: đến thế kỷ I TCN, lịch đã lệch nhiều tháng so với các mùa, nên Caesar cần một hệ thống đáng tin cậy hơn."
+    },
+    {
+     "q": "What can be inferred about England before 1752?",
+     "o": [
+      "People there always celebrated the new year on 1 January.",
+      "It used the Gregorian calendar earlier than Catholic countries.",
+      "It had no calendar until the eighteenth century.",
+      "Its legal year started on a different date from many other places."
+     ],
+     "a": 3,
+     "e": "Đoạn 4 và 6: năm pháp lý ở Anh bắt đầu ngày 25/3 và chỉ chuyển sang 1/1 vào năm 1752."
+    },
+    {
+     "q": "In paragraph 2, the word 'haphazard' is closest in meaning to:",
+     "o": [
+      "carefully designed",
+      "very old",
+      "badly organized",
+      "widely admired"
+     ],
+     "a": 2,
+     "e": "'Haphazard' = thiếu tổ chức; câu sau kể các thầy tu thêm ngày tùy ý vì lý do chính trị."
+    }
+   ],
+   "fill": [
+    {
+     "s": "The manager's decision seemed ____, because nobody could see any reason for it.",
+     "word": "arbitrary",
+     "a": [
+      "arbitrary"
+     ],
+     "e": "arbitrary = tùy tiện, không có lý do rõ ràng; cần tính từ sau 'seemed'."
+    },
+    {
+     "s": "Our holiday dates ____ with the national festival, so the hotels were full.",
+     "word": "coincide",
+     "a": [
+      "coincided",
+      "coincide"
+     ],
+     "e": "coincide with = trùng với; chọn dạng chia phù hợp với ngữ cảnh."
+    },
+    {
+     "s": "The success of the project will ____ on whether we find enough funding.",
+     "word": "hinge on",
+     "a": [
+      "hinge",
+      "hinge on"
+     ],
+     "e": "hinge on = phụ thuộc hoàn toàn vào; sau 'will' dùng nguyên mẫu 'hinge'."
+    },
+    {
+     "s": "At the end of the day, the cashier had to ____ the money in the till.",
+     "word": "tally",
+     "a": [
+      "tally"
+     ],
+     "e": "tally = đếm tổng; sau 'to' dùng động từ nguyên mẫu."
+    }
+   ]
+  }
+ ]
+}

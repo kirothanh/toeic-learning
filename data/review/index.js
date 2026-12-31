@@ -1,5 +1,32 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2027-01-01",
+  "stories": [
+   {
+    "id": "2027-01-01-1",
+    "title": "A Letter from the New Plant in Cedar Falls",
+    "genre": "Letter",
+    "n": 14,
+    "keys": [
+     "pr:recruitment",
+     "pr:workforce",
+     "2:17",
+     "pr:shuttle",
+     "1:12",
+     "pr:direct deposit",
+     "pr:reimbursement",
+     "1:9",
+     "1:8",
+     "2:10",
+     "sp:what can i get for you",
+     "sp:go on then",
+     "sp:keep the change",
+     "sp:how about"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "stories": [
    {

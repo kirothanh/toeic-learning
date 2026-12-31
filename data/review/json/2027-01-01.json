@@ -1,0 +1,181 @@
+{
+ "date": "2027-01-01",
+ "stories": [
+  {
+   "id": "2027-01-01-1",
+   "title": "A Letter from the New Plant in Cedar Falls",
+   "genre": "Letter",
+   "summaryVi": "Tomas viết thư cho bạn kể về tuần đầu đi làm ở nhà máy mới: thử việc, xe đưa đón, giấy tờ và quán cà phê gần cổng.",
+   "paragraphs": [
+    "Dear Jun,",
+    "You asked how the new job in Cedar Falls is going, so here is a long letter instead of a quick message. First, the big news: the plant has started its first large [[recruitment|pr:recruitment]] drive, and the [[workforce|pr:workforce]] has grown from forty people to almost two hundred in three months. I am one of the new faces. I am still on [[probation|2:17]] for another eight weeks, so I try to look calm and useful at all times, even when I am completely lost.",
+    "My first morning was a small adventure. There is a free [[shuttle|pr:shuttle]] that runs from the train station to the factory gate, but I missed it by two minutes and had to wait for the next one. The driver laughed and told me everybody does that once. At reception, a friendly woman gave me a badge, a map, and a card with her [[extension|1:12]], number 205, in case I needed help. I have called that number at least six times already.",
+    "The company is very organised about paperwork. For my salary, they asked me to fill in a form for [[direct deposit|pr:direct deposit]], so the money goes straight into my bank account every month and I never see a paper cheque. They also explained that any business trip is covered: I only have to keep my receipts and send them in, and then I will receive a [[reimbursement|pr:reimbursement]] for the approved costs. For a person who spends too much on train tickets, that is very good news.",
+    "On Tuesday my manager sent me to the storeroom to collect what I need for my desk. I found a shelf of office [[supplies|1:9]], including pens, folders and sticky notes, and I took more sticky notes than I will ever use. Next to them stood the heavy [[equipment|1:8]] for the production line, such as scanners and testing machines, which I am not allowed to touch yet. Notice that the word is never plural: the manager corrected me kindly when I said \"equipments\".",
+    "The other thing everyone asked me for was a [[reference|2:10]]. HR wanted a letter from my old boss, and I was so nervous that I forgot to ask her until the last day. She wrote it in one evening. I owe her a big thank-you gift. If you ever change jobs, ask for that letter early.",
+    "Lunch is my favourite part of the day. There is a small café outside the gate, and the owner knows everybody by name. On Wednesday she said, \"[[What can I get for you?|sp:what can i get for you]]\" and I ordered a coffee. Then she held up a plate of her homemade cookies and asked if I wanted one. \"[[Go on then|sp:go on then]],\" I said, laughing, because I had promised myself no sweets that week. When I paid with a ten-dollar note, I smiled and said, \"[[Keep the change|sp:keep the change]].\" She gave me an extra cookie, so I think I won.",
+    "Anyway, the reason I am writing is that I want you to visit. The company is closing for a long weekend in March. [[How about|sp:how about]] coming then? We could walk by the river on Saturday, and I will show you the plant from the outside, since visitors are not allowed in. Write back soon and tell me which dates suit you.",
+    "Your friend,\nTomas"
+   ],
+   "words": [
+    {
+     "key": "pr:recruitment",
+     "w": "recruitment",
+     "pos": "noun",
+     "ipa": "/rɪˈkruːt.mənt/",
+     "def": "the process of finding and hiring new people for a company",
+     "vi": "việc tuyển dụng"
+    },
+    {
+     "key": "pr:workforce",
+     "w": "workforce",
+     "pos": "noun",
+     "ipa": "/ˈwɜːk.fɔːs/",
+     "def": "all the people who work for a company or in an area",
+     "vi": "lực lượng lao động"
+    },
+    {
+     "key": "2:17",
+     "w": "probation",
+     "pos": "n.",
+     "ipa": "/prəˈbeɪ.ʃən/",
+     "def": "a short period at the start of a job when a company checks if you are suitable",
+     "vi": "thời gian thử việc"
+    },
+    {
+     "key": "pr:shuttle",
+     "w": "shuttle",
+     "pos": "noun",
+     "ipa": "/ˈʃʌt.əl/",
+     "def": "a bus or train that makes regular short trips between two places",
+     "vi": "xe đưa đón"
+    },
+    {
+     "key": "1:12",
+     "w": "extension",
+     "pos": "n.",
+     "ipa": "/ɪkˈsten.ʃən/",
+     "def": "a telephone number inside a large organisation that you add to the main number",
+     "vi": "số máy lẻ"
+    },
+    {
+     "key": "pr:direct deposit",
+     "w": "direct deposit",
+     "pos": "noun",
+     "def": "a way of paying money straight into someone's bank account",
+     "vi": "chuyển khoản trực tiếp"
+    },
+    {
+     "key": "pr:reimbursement",
+     "w": "reimbursement",
+     "pos": "noun",
+     "ipa": "/ˌriː.ɪmˈbɜːs.mənt/",
+     "def": "money that is paid back to you for costs you had",
+     "vi": "sự hoàn chi phí"
+    },
+    {
+     "key": "1:9",
+     "w": "supplies",
+     "pos": "n.",
+     "ipa": "/səˈplaɪz/",
+     "def": "things such as pens and paper that are needed for work",
+     "vi": "đồ dùng, vật tư"
+    },
+    {
+     "key": "1:8",
+     "w": "equipment",
+     "pos": "n.",
+     "ipa": "/ɪˈkwɪp.mənt/",
+     "def": "the machines and tools needed for a job or activity",
+     "vi": "thiết bị"
+    },
+    {
+     "key": "2:10",
+     "w": "reference",
+     "pos": "n.",
+     "ipa": "/ˈref.rəns/",
+     "def": "a letter from a person who says if you are good for a job",
+     "vi": "thư giới thiệu"
+    },
+    {
+     "key": "sp:what can i get for you",
+     "w": "What can I get for you?",
+     "pos": "Trung tính",
+     "def": "a question a café worker asks to find out what a customer wants",
+     "vi": "Bạn muốn dùng gì?"
+    },
+    {
+     "key": "sp:go on then",
+     "w": "Go on then.",
+     "pos": "Thân mật",
+     "def": "a friendly way to say yes after someone offers you something",
+     "vi": "Thôi được, chiều bạn vậy."
+    },
+    {
+     "key": "sp:keep the change",
+     "w": "Keep the change.",
+     "pos": "Thân mật",
+     "def": "words you say when you pay too much and want the extra money kept as a tip",
+     "vi": "Cứ giữ tiền thừa nhé."
+    },
+    {
+     "key": "sp:how about",
+     "w": "How about + V-ing / noun?",
+     "pos": "Trung tính",
+     "def": "a way to suggest an idea or another choice",
+     "vi": "Hay là…? / … thì sao?"
+    }
+   ],
+   "fill": [
+    {
+     "s": "The new hire must pass a three-month ____ before getting a permanent contract.",
+     "key": "2:17",
+     "a": [
+      "probation"
+     ],
+     "e": "probation = thời gian thử việc."
+    },
+    {
+     "s": "Please submit your receipts to claim ____ for the taxi fare.",
+     "key": "pr:reimbursement",
+     "a": [
+      "reimbursement"
+     ],
+     "e": "reimbursement = sự hoàn chi phí."
+    },
+    {
+     "s": "A free ____ takes visitors from the airport to the hotel every hour.",
+     "key": "pr:shuttle",
+     "a": [
+      "shuttle"
+     ],
+     "e": "shuttle = xe đưa đón."
+    },
+    {
+     "s": "The factory has a skilled ____ that can handle large orders.",
+     "key": "pr:workforce",
+     "a": [
+      "workforce"
+     ],
+     "e": "workforce = lực lượng lao động."
+    },
+    {
+     "s": "You can reach the sales manager at ____ 310.",
+     "key": "1:12",
+     "a": [
+      "extension"
+     ],
+     "e": "extension 310 = số máy lẻ 310."
+    },
+    {
+     "s": "All the lab ____ must be checked before the inspection.",
+     "key": "1:8",
+     "a": [
+      "equipment"
+     ],
+     "e": "equipment không đếm được, không có dạng số nhiều."
+    }
+   ]
+  }
+ ]
+}

@@ -1,5 +1,21 @@
 window.DWRITING_INDEX=[
  {
+  "date": "2027-01-01",
+  "pieces": [
+   {
+    "id": "2027-01-01-1",
+    "title": "The Right to Switch Off",
+    "type": "Opinion essay",
+    "typeVi": "Bài nêu quan điểm",
+    "topic": "Work: messages after hours",
+    "level": "B2",
+    "summaryVi": "Bài luận bàn về việc có nên cấm tin nhắn công việc sau giờ làm: nêu ý kiến trái chiều, phản đối, lập luận chính và kết luận.",
+    "words": 204,
+    "linkers": 12
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "pieces": [
    {

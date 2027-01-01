@@ -1,5 +1,32 @@
 window.REVIEW_INDEX=[
  {
+  "date": "2027-01-02",
+  "stories": [
+   {
+    "id": "2027-01-02-1",
+    "title": "My First Week at Harlow Logistics",
+    "genre": "Diary",
+    "n": 14,
+    "keys": [
+     "pr:reimbursement",
+     "2:17",
+     "pr:shuttle",
+     "pr:workforce",
+     "1:12",
+     "1:9",
+     "sp:go on then",
+     "sp:keep the change",
+     "sp:what can i get for you",
+     "2:10",
+     "1:8",
+     "sp:how about",
+     "pr:direct deposit",
+     "pr:recruitment"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2027-01-01",
   "stories": [
    {

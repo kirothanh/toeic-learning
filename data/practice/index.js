@@ -1,5 +1,39 @@
 window.PRACTICE_INDEX=[
  {
+  "date": "2027-01-02",
+  "sections": [
+   {
+    "id": "2027-01-02-1",
+    "part": 5,
+    "n": 30
+   },
+   {
+    "id": "2027-01-02-2",
+    "part": 6,
+    "n": 8,
+    "titles": [
+     "Announcement: Delmar Textiles đổi lịch ca làm việc",
+     "E-mail: Mời tham dự buổi hướng dẫn an toàn thông tin"
+    ]
+   },
+   {
+    "id": "2027-01-02-3",
+    "part": 7,
+    "n": 13,
+    "titles": [
+     "Biểu mẫu: Phiếu đặt tiệc nhẹ của Bellweather Catering",
+     "Tin nhắn: Máy làm thẻ chìa khóa ở quầy lễ tân bị hỏng",
+     "Đánh giá + e-mail: Dịch vụ chuyển văn phòng Swift Haul Movers"
+    ]
+   },
+   {
+    "id": "2027-01-02-4",
+    "part": "C",
+    "n": 10
+   }
+  ]
+ },
+ {
   "date": "2027-01-01",
   "sections": [
    {
